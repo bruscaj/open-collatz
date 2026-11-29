@@ -2,11 +2,13 @@
 
 We welcome proof reviews, counterexamples, reproducible experiments, Lean formalizations, and documentation corrections. Start with the [open research tasks](https://github.com/bruscaj/perturbed_collatz/issues?q=is%3Aissue%20is%3Aopen) or open an issue describing the question you want to investigate. Small, well-scoped contributions are welcome.
 
-## Work on a claim
+## From a research question to a pull request
 
-1. Find the result in the [claim catalogue](../claims.json) or [paper](../paper.pdf). Give the claim ID or section and the public source you used.
-2. For a new result or a substantial revision, open an issue with the proposed question and scope. For a local correction, open a pull request directly.
-3. Fork the repository, make the change on a branch, and open a pull request against `main`. Include a short derivation or reproducible artifact along with the manuscript or catalogue change, as applicable.
+1. Pick an [open task](https://github.com/bruscaj/perturbed_collatz/issues?q=is%3Aissue%20is%3Aopen) or find a result in the [research roadmap](RESEARCH_ROADMAP.md), [claim catalogue](../claims.json), or [paper](../paper.pdf). Comment on the task if you are starting it. For a new result or substantial revision, open an issue with the question and proposed scope. Small corrections can go straight to a pull request.
+2. On GitHub, select **Fork**. Clone your fork and create a branch for one question or correction. Keep the proof notes, checker, and manuscript or catalogue edits together when they depend on each other.
+3. Run the relevant checks below, commit your changes, and push your branch to your fork.
+4. Open [a pull request](https://github.com/bruscaj/perturbed_collatz/compare) with `bruscaj/perturbed_collatz:main` as the base and your fork branch as the head. Choose **compare across forks** if needed. Link the issue and claim ID or paper section. Fill in the PR template with the evidence, commands, results, and limits. A draft PR is welcome if you want early feedback.
+5. Respond to review on the same PR and push any revisions to the same branch. A maintainer reviews the mathematical scope and evidence before merging. GitHub requires the verification checks to pass and review threads to be resolved.
 
 ## Record the evidence
 

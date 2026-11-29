@@ -6,9 +6,11 @@
 
 This repository studies the shortcut Collatz map with fixed periodic integer impulses and an explicit forcing phase. The dynamics continue through zero. It contains a self-contained manuscript, the selected Lean proof projects, and exact arithmetic certificates with their reproduction programs.
 
-## Contribute
+## Research goals and contributions
 
-Help reproduce an estimate, review a proof, build a small Lean formalization, or document a counterexample. See the [contributor guide](.github/CONTRIBUTING.md) and the [open research tasks](https://github.com/bruscaj/perturbed_collatz/issues?q=is%3Aissue%20is%3Aopen).
+Our concrete proof goal is to settle the remaining capture obligation for the fixed seven-step forcing. Two parallel directions study how nearby trajectories separate or merge and how affine branches compose to describe their basins. The [research roadmap](.github/RESEARCH_ROADMAP.md) gives the current milestones, starting references, and a first task for each direction.
+
+Pick an [open research task](https://github.com/bruscaj/perturbed_collatz/issues?q=is%3Aissue%20is%3Aopen) or propose one. The [contributor guide](.github/CONTRIBUTING.md) walks through choosing a claim, preparing evidence, and opening a pull request.
 
 ## The current seven-step result
 

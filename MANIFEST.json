@@ -4,8 +4,13 @@
   "files": [
     {
       "path": ".github/CONTRIBUTING.md",
-      "bytes": 2668,
-      "sha256": "16f2e6cab7045b7ff15bf86a2d1e5c0d165b4aa22b37c18437e2b613571ea603"
+      "bytes": 3512,
+      "sha256": "8ec818fc7e4e55fbade853f12e702ff79a13cfa6f99137e4cb719243bea23c50"
+    },
+    {
+      "path": ".github/RESEARCH_ROADMAP.md",
+      "bytes": 2615,
+      "sha256": "b3490872902154ccba0a561b73deb0179499204d81de6ac48a38c69bb6517ac5"
     },
     {
       "path": ".github/pull_request_template.md",
@@ -34,8 +39,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 21250,
-      "sha256": "a84d6a14025758e3885cc288cd8ae654fa5c3801b88d3fcd7ab13b82eb19e16c"
+      "bytes": 21629,
+      "sha256": "65ab9a6d27ed5632614fa0bd4274d4e30a7f14bb57e2d8ca73c42eaefab58d31"
     },
     {
       "path": "certificates/exposition/examples.json",
