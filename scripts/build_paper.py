@@ -20,8 +20,8 @@ def main():
         shutil.copytree(ROOT / "tex", tmp / "tex")
         shutil.copytree(ROOT / "figures", tmp / "figures")
         env = dict(os.environ)
-        env.setdefault("SOURCE_DATE_EPOCH", "1795651200")
-        env.setdefault("FORCE_SOURCE_DATE", "1")
+        env["SOURCE_DATE_EPOCH"] = "1795651200"
+        env["FORCE_SOURCE_DATE"] = "1"
         command = ["latexmk", "-pdf", "-interaction=nonstopmode", "-halt-on-error",
                    "-file-line-error", "-latexoption=-no-shell-escape", "paper.tex"]
         result = subprocess.run(command, cwd=tmp, env=env, text=True,
