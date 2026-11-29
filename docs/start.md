@@ -25,3 +25,5 @@ Expect `12166` exact transition cases in the public baseline. Choose one phase a
 **About 1–2 hours if you know Lean.** In phase two, the positive cylinder `z = 128q + 19` follows seven shrink steps to `q + 1` in phase two. For `q = 0`, the trace is `19 → 10 → 5 → 3 → 2 → 1 → 1 → 1`. Use the Lean 4.24.0 project in `lean/frontier`. Start with `cd lean/frontier && lake build` and check the existing declarations. Submit the exact matching declaration if it already exists, or a small lemma with the build result and the output of `#print axioms` for that declaration. [Issue #3](https://github.com/bruscaj/open-collatz/issues/3)
 
 The [review guide](review.md) explains what to record. If you use an agent, the [AI contributor guide](ai-contributors.md) has a prompt for working through one task.
+
+To share work underway, comment on its open issue with a first line beginning **Attempt:** followed by the case you are checking. Include an evidence link or command when available. The site surfaces recent public attempt notes with their author and date.

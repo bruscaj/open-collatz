@@ -1,5 +1,17 @@
 # Release history
 
+## Research update — 29 November 2026
+
+- Added a ledger-wide theory digest for 335 additional in-scope entries, preserving each claim, evidence description, and limit.
+
+- Added a ledger-based public register for perturbation-population and basin-algebra theory, preserving result IDs, evidence types, and open limits.
+
+- Added a separate manuscript section with the newer B1 witness-search residual and directed two-stage A3/N03 reductions, followed by scoped results from unmerged development drafts OPR-67, OPR-69, OPR-70 and OPR-71.
+- Clearly separated proof status: the development project reports Lean-checked counterparts for the B1 residual equivalence and two-stage W reductions, but their Lean sources are not shipped here. The inverse sieve, schedule constructions, schedule-uniform descent, and first-meeting packages have no Lean proof reported.
+- Kept the residual capture obligation open, documented the distinct W/B1 guards, and screened out scaled-mirror results without a transfer to this physical map. No external-problem results were changed.
+- Rebuilt the manuscript PDF and refreshed its exact payload manifest. This documentation update is not independent mathematical or source verification.
+
+
 ## Word and pressure helper assurance — 28 November 2026
 
 - All ten mandatory jobs and45 regressions passed d1d641c/run46158942911. The64-target pressure package passed1357 owned declaration checks,77 model origins, source-bound replay and trusted comparison in all six modes, a full positive rerun and22 controls.

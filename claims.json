@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scope": "Selected manuscript results. Exact Lean types are in lean/inventory.json; supporting names do not certify the complete manuscript claim.",
+  "scope": "Selected manuscript results plus later research updates. Development-project proof status and unformalized draft results are distinguished; new additions do not enlarge the Lean source inventory in this release.",
   "claims": [
     {
       "id": "REL-01",
@@ -533,7 +533,9 @@
         "citation_keys": [],
         "relationship": "Internal development of the specified fixed forced system.",
         "transfer_limit": "No transfer to ordinary Collatz is established."
-      }
+      },
+      "record_type": "Theorem",
+      "statement": "For the fixed seven-step word, every safe phased state is captured if and only if every positive B1 launch (height 6t−1, phase one) outside the five sufficient guards is captured."
     },
     {
       "id": "REL-22",
@@ -579,7 +581,9 @@
         ],
         "relationship": "Earlier ordinary-map pair methods; the supplement gives attributions for the phased adaptation.",
         "transfer_limit": "No transfer to ordinary Collatz is established."
-      }
+      },
+      "record_type": "Result family",
+      "statement": "In every fixed arithmetic progression of t ≥ 2, the parameters for which B(t) and B(t−1) reach the same state after equally many updates have relative natural density one. This is the neighbor-merger component of the record."
     },
     {
       "id": "REL-24",
@@ -693,7 +697,7 @@
       "limitations": "The intended rung-only entropy limit and certified entropy table remain unresolved. The separate all-length c=1 fixed-B_r extension is not an unqualified refutation of intended M4.",
       "literature": {
         "citation_keys": [],
-        "relationship": "Candidate response to Polson\u2013Sokolov edition 1 v1.4.0; no priority assertion.",
+        "relationship": "Candidate response to Polson–Sokolov edition 1 v1.4.0; no priority assertion.",
         "source_commit": "5840497a23fc0d64127b850aea68862d7c93f2b7",
         "transfer_limit": "No implication to ordinary Collatz convergence or all-seed forced capture."
       },
@@ -752,7 +756,7 @@
       "limitations": "Full critical stationary Gibbs-law argument and all analytic prerequisites require full formalization.",
       "literature": {
         "citation_keys": [],
-        "relationship": "Candidate response to Polson\u2013Sokolov edition 1 v1.4.0; no priority assertion.",
+        "relationship": "Candidate response to Polson–Sokolov edition 1 v1.4.0; no priority assertion.",
         "source_commit": "5840497a23fc0d64127b850aea68862d7c93f2b7",
         "transfer_limit": "No implication to ordinary Collatz convergence or all-seed forced capture."
       },
@@ -796,7 +800,7 @@
       "limitations": "Existence, matching microcanonical lower bound, uniform large-tilt estimates and ordered limits require full proof assurance.",
       "literature": {
         "citation_keys": [],
-        "relationship": "Candidate response to Polson\u2013Sokolov edition 1 v1.4.0; no priority assertion.",
+        "relationship": "Candidate response to Polson–Sokolov edition 1 v1.4.0; no priority assertion.",
         "source_commit": "5840497a23fc0d64127b850aea68862d7c93f2b7",
         "transfer_limit": "No implication to ordinary Collatz convergence or all-seed forced capture."
       },
@@ -828,7 +832,7 @@
     },
     {
       "id": "REL-EXT-O3PRIME",
-      "title": "Run-length-only O3\u2032: computable infima, vanishing and inverse-depth rate",
+      "title": "Run-length-only O3′: computable infima, vanishing and inverse-depth rate",
       "evidence_status": "machine-checked algorithmic answer for the stated run-length-only class",
       "artifacts": [
         "papers/external_problems/README.md",
@@ -844,12 +848,12 @@
       "limitations": "No closed-form general-depth values, practical evaluated higher-depth table, efficient runtime, general-depth attainment, sharp leading constant or optional stronger liminf is established. Exit-valuation/full-pair, arbitrary-digit, launch-integer and infinite-window information classes, M4/R8/R9 analytic limits and all-seed Collatz capture are excluded.",
       "literature": {
         "citation_keys": [],
-        "relationship": "Algorithmic answer to the three stated requests for the pinned run-length-only O3\u2032 class; no novelty, priority or external acceptance assertion.",
+        "relationship": "Algorithmic answer to the three stated requests for the pinned run-length-only O3′ class; no novelty, priority or external acceptance assertion.",
         "source_commit": "5840497a23fc0d64127b850aea68862d7c93f2b7",
         "transfer_limit": "No implication to ordinary Collatz convergence or all-seed forced capture."
       },
       "status_fields": {
-        "problem": "O3\u2032",
+        "problem": "O3′",
         "id": "EXT-O3PRIME",
         "status": "machine-checked algorithmic answer for the stated run-length-only class",
         "target": "Uniform certified determination of every finite-depth literal failure-density infimum, vanishing limit and Theta(1/h) decay order",
@@ -979,7 +983,7 @@
         "lean/external_rate/inventory.json",
         "verification/external_rate/README.md"
       ],
-      "claim": "For every positive finite h, 1/[4(h+33)] \u2264 p_h \u2264 5/(2h), hence the frozen weaker lower bound 127/(32768h) and p_h\u21920, for unrestricted run-window corrections and literal odd-seed failure densities.",
+      "claim": "For every positive finite h, 1/[4(h+33)] ≤ p_h ≤ 5/(2h), hence the frozen weaker lower bound 127/(32768h) and p_h→0, for unrestricted run-window corrections and literal odd-seed failure densities.",
       "limitations": "This rate package has exact source-pinned assurance at1406f1a; later heads require their own regression. Finite optimization/truncation and uniform computable infimum brackets are proved separately by REL-O3-OPTIMIZATION atb5dcda3. The optional stronger liminf, closed-form higher-depth values and sharp leading constant remain outside this rate claim. No novelty, human refereeing, Collatz convergence or capture follows."
     },
     {
@@ -1202,6 +1206,201 @@
         "ExternalBridgePressureSupportChallenge.word_zeroVolumeConvention"
       ],
       "limitations": "30WORD+34analytic helper meanings only. Auxiliary x1 differs from physical phase0. Arbitrary source closing tracks variable tilt. No full canonical48 model/entropy/critical/effectivity/table or M4/R8/R9 acceptance. Raw77model entries preserve17null current values; historical legacy metadata is separate. No capture, novelty or human expert refereeing."
+    },
+    {
+      "id": "DRAFT-67-IFS",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "Fixed-grow inverse-family sieve for the seven-step word",
+      "evidence_status": "Open-PR written arguments and exact BigInt finite checker; not Lean-certified or independently specialist-reviewed.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "The bounded-grow family union does not cover the unbounded grow-budget problem. Finite sieve coverage and the sparsity bound do not imply universal capture or divergence.",
+      "record_type": "Research update",
+      "lean_coverage": "Open-PR written arguments and exact BigInt finite checker; not Lean-certified or independently specialist-reviewed."
+    },
+    {
+      "id": "DRAFT-69-CYCLES",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "Constructed periodic words with many synchronized cycles",
+      "evidence_status": "Open-PR written arguments with exact rational finite verifiers; no Lean build, full repository gate, independent specialist review, or comprehensive novelty audit.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "The construction concerns new schedules, not a complete cycle classification or capture result for the fixed seven-step word. The typical short-cycle estimate inherits an earlier coupling package.",
+      "record_type": "Research update",
+      "lean_coverage": "Open-PR written arguments with exact rational finite verifiers; no Lean build, full repository gate, independent specialist review, or comprehensive novelty audit."
+    },
+    {
+      "id": "DRAFT-70-DESCENT",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "Schedule-uniform polylogarithmic descent",
+      "evidence_status": "Open-PR written proof candidate with exact finite checker receipts; no Lean build, full repository gate, independent specialist acceptance, or capture proof.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "Density-one descent to a growing height threshold does not imply capture, convergence to a particular cycle, or a result for every seed. Transfer uses the paper’s phase and height conjugacy.",
+      "record_type": "Research update",
+      "lean_coverage": "Open-PR written proof candidate with exact finite checker receipts; no Lean build, full repository gate, independent specialist acceptance, or capture proof."
+    },
+    {
+      "id": "DRAFT-70-B1",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "B1 first-meeting and sparse-landing candidates",
+      "evidence_status": "Open-PR written arguments with exact finite checker receipts; no Lean proof or independent specialist acceptance.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "The finite-source clock window is bounded, sparse landings do not control complete-component mass, and the universal B1 capture obligation remains open.",
+      "record_type": "Research update",
+      "lean_coverage": "Open-PR written arguments with exact finite checker receipts; no Lean proof or independent specialist acceptance."
+    },
+    {
+      "id": "UPDATE-PEAK-01",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "Two executable B1 witness searches and an infinite power-sparse residual",
+      "evidence_status": "A separate development Lean module proves the screen decision and global-safe-capture equivalence to the residual. The asymptotic residual count, infinitude and witness-peak lower bound are written arguments with exact finite checks; they are not Lean theorems and their source modules are not included here.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "Capture of the infinite residual remains open. The ballot bound and peak obstruction are not formally verified in this public repository.",
+      "record_type": "Research update",
+      "lean_coverage": "A separate development Lean module proves the screen decision and global-safe-capture equivalence to the residual. The asymptotic residual count, infinitude and witness-peak lower bound are written arguments with exact finite checks; they are not Lean theorems and their source modules are not included here."
+    },
+    {
+      "id": "UPDATE-PROOF-04",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "Directed two-stage A3 reductions in the W interface",
+      "evidence_status": "Development project reports Lean-proved directed inductions and independent signed-physical replays. Source modules are not included in this public release.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "Only specified infinite subfamilies are reduced; the A3 complement, unrestricted stage switching and the distinct single-B1 obligation remain open.",
+      "record_type": "Research update",
+      "lean_coverage": "Development project reports Lean-proved directed inductions and independent signed-physical replays. Source modules are not included in this public release."
+    },
+    {
+      "id": "UPDATE-PROOF-05",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "Directed two-stage N03 reductions in the W interface",
+      "evidence_status": "Development project reports Lean-proved directed inductions and independent signed-physical replays. Source modules are not included in this public release.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "Only a specified N03 subfamily is reduced; the N03 complement, unrestricted stage switching and the distinct single-B1 obligation remain open.",
+      "record_type": "Research update",
+      "lean_coverage": "Development project reports Lean-proved directed inductions and independent signed-physical replays. Source modules are not included in this public release."
+    },
+    {
+      "id": "UPDATE-CO-01-08",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "Selected-menu compiler and scoped B1 repayment compositions",
+      "evidence_status": "Abstract guarded composition and universal legal G/H repayment have Lean-checked counterparts in the development project. Menu compilation and physical adapters have exact exhaustive checks; some arithmetic guard, maximal-decoder and automata claims are written, not Lean-proved. Development Lean sources are not included in this public repository.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "Coverage remains partial. The selector can return unresolved, and the complete physical adapters are not a single Lean theorem. No all-seed capture follows.",
+      "record_type": "Research update",
+      "lean_coverage": "Abstract guarded composition and universal legal G/H repayment have Lean-checked counterparts in the development project. Menu compilation and physical adapters have exact exhaustive checks; some arithmetic guard, maximal-decoder and automata claims are written, not Lean-proved. Development Lean sources are not included in this public repository."
+    },
+    {
+      "id": "UPDATE-CERT-01-06",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "Independent frontier certificates, conditional theorem, and audit repairs",
+      "evidence_status": "Physical classifiers and audits use written derivations and exact replay. Some conditional global and elementary guard results have Lean proofs in the separate development project, whose source modules are absent from this release.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "Three B1/A3/N03 hypotheses and the partial-menu complements remain open. Audit repairs are integrity work, not capture theorems.",
+      "record_type": "Research update",
+      "lean_coverage": "Physical classifiers and audits use written derivations and exact replay. Some conditional global and elementary guard results have Lean proofs in the separate development project, whose source modules are absent from this release."
+    },
+    {
+      "id": "UPDATE-FC-17-20",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "Four unbounded paired reductions in the older S00-S03 frontier",
+      "evidence_status": "Written induction arguments supported by exact physical and CRT checkers; no new Lean formalization is claimed.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "Each rule covers a specified infinite subfamily only. S00-S03 whole-family obligations remain open; their labels cannot be transferred to the B1/A3/N03 or common-Q sections without a full rank and domain audit.",
+      "record_type": "Research update",
+      "lean_coverage": "Written induction arguments supported by exact physical and CRT checkers; no new Lean formalization is claimed."
+    },
+    {
+      "id": "DRAFT-70-ALT-01-11-14-15",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "Additional literature-transfer packages for the fixed seven-step map",
+      "evidence_status": "Written arguments and exact finite checker receipts; selected claims depend on imported analytical estimates. The source draft reports no Lean build or independent specialist acceptance. No Lean proof is claimed.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "The packages include conditional density, passage, landing, and operator criteria; finite checks do not prove the analytic transfers or asymptotic statements. ALT-15 lacks the actual-integer long-tail upper bound needed for its capture criterion. No package closes global capture.",
+      "record_type": "Research update",
+      "lean_coverage": "Written arguments and exact finite checker receipts; selected claims depend on imported analytical estimates. The source draft reports no Lean build or independent specialist acceptance. No Lean proof is claimed."
+    },
+    {
+      "id": "DRAFT-67-IFS-03-11",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "Sparse inverse families, unavoidable sets, cycle screens, and arithmetic obstructions",
+      "evidence_status": "Written mathematical arguments supported by exact finite checkers and interval/CRT calculations; no Lean build or independent specialist review is reported.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "These packages establish scoped sparsity, cycle exclusions, localization, and finite-window obstructions. The escape-specific relative-mass bridge, arbitrary-period cycle classification, and all-seed capture remain open. One quantitative comparison inherits an earlier lower bound.",
+      "record_type": "Research update",
+      "lean_coverage": "Written mathematical arguments supported by exact finite checkers and interval/CRT calculations; no Lean build or independent specialist review is reported."
+    },
+    {
+      "id": "DRAFT-69-PTC-07-08",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "Typical short-cycle estimate and exact finite-period cycle censuses",
+      "evidence_status": "PTC-07 depends on an inherited coupling package and is not independently regenerated; finite period-46 and period-65 all-phase counts use exact exhaustive checks for those words only.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "Finite word counts do not classify words or periods globally, and none proves capture for the fixed seven-step word.",
+      "record_type": "Research update",
+      "lean_coverage": "PTC-07 depends on an inherited coupling package and is not independently regenerated; finite period-46 and period-65 all-phase counts use exact exhaustive checks for those words only."
+    },
+    {
+      "id": "UPDATE-PPG-PBA-REGISTER",
+      "tex_label": "sec:perturbation-basin-register",
+      "title": "Perturbation-distance, perturbation-design, population, and basin algebra research register",
+      "evidence_status": "The register preserves the research ledger status for each item, including PERT-02 Lean-checked statements where reported, written arguments, conditional candidates, and exact finite checks. Full private derivations and checker sources are not bundled.",
+      "artifacts": [
+        "tex/perturbation_basin_register.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "Covers the named perturbation-design, perturbation-population (except external problem candidate and archive record), basin-algebra/nearby-trajectory, and perturbed-word ledger sections. Measure-typical, symbolic, selected-tree, and finite-family results do not classify all positive integer basins; global capture remains open.",
+      "record_type": "Research register",
+      "lean_coverage": "The register preserves the research ledger status for each item, including PERT-02 Lean-checked statements where reported, written arguments, conditional candidates, and exact finite checks. Full private derivations and checker sources are not bundled."
+    },
+    {
+      "id": "UPDATE-FULL-LEDGER-DIGEST",
+      "tex_label": "sec:full-research-ledger-digest",
+      "title": "Current research ledger theory digest beyond the focused perturbation register",
+      "evidence_status": "Reproduces ledger claims, evidence descriptions, and limits for 335 additional entries; preserves written, conditional, Lean, finite-certificate, and observational status as recorded. Not an independent proof audit.",
+      "artifacts": [
+        "tex/research_ledger_digest.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "Four explicit exclusions are non-theory/admin or separate external-question items. Full source derivations and checkers are not bundled; the digest does not independently verify all results or rerun all historical checks.",
+      "record_type": "Research register",
+      "lean_coverage": "Reproduces ledger claims, evidence descriptions, and limits for 335 additional entries; preserves written, conditional, Lean, finite-certificate, and observational status as recorded. Not an independent proof audit."
     }
   ],
   "literature_scope": "Citation keys resolve in tex/references.tex. Relationships identify attribution and limits, not a literature-wide priority certification."
