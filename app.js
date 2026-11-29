@@ -199,11 +199,47 @@ function resultLink(title, href) {
   return link;
 }
 
+const record = document.querySelector("#record");
+const saveButton = document.querySelector("#record-save");
+const savedOnly = document.querySelector("#saved-only");
+let saved = new Set();
+try {
+  saved = new Set(JSON.parse(localStorage.getItem("open-collatz-saved") || "[]"));
+} catch { /* Storage can be unavailable in private browsing. */ }
+let activeKey;
+function showRecord(row) {
+  activeKey = currentView + "/" + row.id;
+  document.querySelector("#record-id").textContent = views[currentView].label + "  /  " + row.id;
+  document.querySelector("#record-title").textContent = row.title;
+  const body = document.querySelector("#record-body");
+  body.replaceChildren();
+  if (row.details) {
+    for (const [label, value] of row.details) body.append(element("h3", label), element("p", value));
+    for (const path of row.artifacts || []) body.append(resultLink(path, sectionLink(path)));
+  } else {
+    body.append(element("p", row.searchText || "See the source for the full record."));
+  }
+  document.querySelector("#record-source").href = row.href;
+  saveButton.textContent = saved.has(activeKey) ? "Remove from saved" : "Save on this device";
+  record.showModal();
+}
+saveButton.addEventListener("click", () => {
+  if (saved.has(activeKey)) saved.delete(activeKey);
+  else saved.add(activeKey);
+  saveButton.textContent = saved.has(activeKey) ? "Remove from saved" : "Save on this device";
+  try { localStorage.setItem("open-collatz-saved", JSON.stringify([...saved])); }
+  catch { saveButton.textContent += " (session only)"; }
+});
+record.addEventListener("close", () => { if (savedOnly.checked) renderResults(); });
+savedOnly.addEventListener("change", () => { limit = batchSize; renderResults(); });
+
 function renderRow(row) {
   const li = element("li", null, "board-row");
   const id = element("span", row.id, "row-id");
   const main = element("div", null, "row-main");
-  const title = resultLink(row.title, row.href);
+  const title = element("button", row.title);
+  title.type = "button";
+  title.addEventListener("click", () => showRecord(row));
   title.className = "row-title";
   main.append(title);
   if (row.tags.length && !row.details) {
@@ -241,8 +277,14 @@ function renderResults() {
   const words = query.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
   const matches = rows.filter(row => {
     const searchText = [row.id, row.title, ...row.tags, row.searchText, row.details?.flat().join(" ")].join(" ").toLowerCase();
-    return (!filter.value || row.tags.includes(filter.value)) && words.every(word => searchText.includes(word));
+    return (!savedOnly.checked || saved.has(currentView + "/" + row.id)) && (!filter.value || row.tags.includes(filter.value)) && words.every(word => searchText.includes(word));
   });
+  const address = new URL(location.href);
+  for (const [key, value] of [["view", currentView], ["q", query.value], ["filter", filter.value]]) {
+    if (value) address.searchParams.set(key, value);
+    else address.searchParams.delete(key);
+  }
+  history.replaceState(null, "", address);
   const visible = matches.slice(0, limit);
   boardStatus.textContent = `Showing ${visible.length} of ${matches.length} matches · ${rows.length} loaded from GitHub`;
   results.replaceChildren(...visible.map(renderRow));
@@ -256,13 +298,14 @@ function renderResults() {
   }
 }
 
-async function selectView(name) {
+async function selectView(name, initial = new URLSearchParams()) {
   const request = ++selection;
   currentView = name;
   limit = batchSize;
   const view = views[name];
   for (const button of viewButtons) button.setAttribute("aria-pressed", String(button.dataset.view === name));
-  query.value = "";
+  query.value = initial.get("q") || "";
+  savedOnly.checked = false;
   query.placeholder = view.placeholder;
   filter.replaceChildren(new Option(view.all, ""));
   controls.hidden = true;
@@ -276,6 +319,7 @@ async function selectView(name) {
     if (selection !== request) return;
     const tags = [...new Set(rows.flatMap(row => row.tags))].sort((a, b) => a.localeCompare(b));
     filter.append(...tags.map(tag => new Option(tag.length > 82 ? `${tag.slice(0, 79)}…` : tag, tag)));
+    if (tags.includes(initial.get("filter"))) filter.value = initial.get("filter");
     filter.parentElement.hidden = tags.length === 0;
     controls.hidden = rows.length === 0;
     renderResults();
@@ -292,7 +336,7 @@ for (const control of [query, filter]) control.addEventListener("input", () => {
 showMore.addEventListener("click", () => {
   limit += batchSize;
   renderResults();
-  const firstNewRow = results.children[limit - batchSize]?.querySelector("a");
+  const firstNewRow = results.children[limit - batchSize]?.querySelector(".row-title");
   firstNewRow?.focus();
 });
 document.addEventListener("keydown", event => {
@@ -301,7 +345,8 @@ document.addEventListener("keydown", event => {
   event.preventDefault();
   query.focus();
 });
-selectView(currentView);
+const initial = new URLSearchParams(location.search);
+selectView(Object.hasOwn(views, initial.get("view")) ? initial.get("view") : currentView, initial);
 
 const selectedTask = document.querySelector("#agent-task");
 const copyBrief = document.querySelector("#copy-brief");
@@ -354,3 +399,30 @@ copyBrief.addEventListener("click", async () => {
 });
 selectedTask.addEventListener("change", updateBriefLink);
 updateBriefLink();
+
+const wheel = document.querySelector("#wheel");
+function drawWheel() {
+  const ctx = wheel.getContext("2d");
+  const w = wheel.clientWidth, h = wheel.clientHeight;
+  if (!ctx || !w || !h) return;
+  const scale = Math.min(devicePixelRatio || 1, 3);
+  wheel.width = Math.round(w * scale);
+  wheel.height = Math.round(h * scale);
+  ctx.scale(scale, scale);
+  const r = Math.min(w, h) * .46;
+  const point = i => {
+    const angle = i * Math.PI / 64 - Math.PI / 2;
+    return [w / 2 + r * Math.cos(angle), h / 2 + r * Math.sin(angle)];
+  };
+  for (let i = 0; i < 128; i++) {
+    const even = i % 2 === 0;
+    ctx.strokeStyle = even ? "rgba(224,252,131,.65)" : "rgba(130,214,195,.5)";
+    ctx.beginPath();
+    ctx.moveTo(...point(i));
+    ctx.lineTo(...point((even ? i / 2 : 3 * i + 1) % 128));
+    ctx.stroke();
+    ctx.fillStyle = "#edf5cd";
+    ctx.fillRect(...point(i), 1.8, 1.8);
+  }
+}
+new ResizeObserver(drawWheel).observe(wheel);

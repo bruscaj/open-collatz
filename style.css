@@ -160,3 +160,22 @@ figcaption { justify-content: space-between; font-size: .75rem; color: #465846; 
   .project-links { margin-bottom: 0; }
   .research-index { gap: 1.8rem; }
 }
+.masthead { display:grid;grid-template-columns:1.35fr 1fr;align-items:center;position:relative;overflow:hidden;background-color:#172620;background-image:linear-gradient(#c2e4b50b 1px,transparent 1px),linear-gradient(90deg,#c2e4b50b 1px,transparent 1px);background-size:28px 28px;color:#f3f5e9;padding:clamp(1.2rem,3.5vw,3.4rem);margin-top:1rem;border:0; }
+.masthead .kicker,.masthead h1 span {color:#daef96}
+.masthead h1 {font-size:clamp(3.5rem,7.7vw,7.5rem);letter-spacing:-.065em;margin:.5rem 0 .65rem}
+.mast-description {color:#d0dbce;font-size:clamp(1rem,1.5vw,1.3rem);max-width:37ch}
+.mast-action {display:inline-block;background:#d9ed9b;color:#193625;margin-top:1.25rem;padding:.55rem .85rem;text-decoration:none;font:650 .83rem/1.5 var(--mono)}
+.wheel {min-width:0;text-align:center}.wheel canvas {height:clamp(170px,16vw,245px);margin:0}.wheel figcaption {justify-content:center;color:#c7d5bb;font:.68rem/1.4 var(--mono)}
+.saved-filter {display:block;padding:.55rem 1rem;font:.77rem/1.4 var(--mono);color:var(--muted);border-bottom:1px solid var(--line)}
+.board-row:hover {background:#f4f7ee}
+button.row-title {background:none;border:0;padding:0;color:inherit;text-align:left;font:650 .98rem/1.45 var(--sans)}
+#record {margin:0 0 0 auto;height:100%;max-height:100%;width:min(39rem,100%);max-width:100%;box-sizing:border-box;border:0;border-left:1px solid var(--line);padding:clamp(1rem,3vw,2.5rem);background:#fbfcf6;color:var(--ink)}
+#record::backdrop {background:#14241bd0}
+#record form {text-align:right;margin-bottom:1rem}
+#record h2 {font-size:clamp(1.6rem,3vw,2.45rem);margin:.65rem 0 1.2rem;overflow-wrap:anywhere}
+#record-body {overflow-wrap:anywhere;color:var(--muted)}
+#record-body p {white-space:pre-wrap;margin-bottom:1rem}
+#record-body h3 {font:650 .82rem/1.5 var(--mono);margin-bottom:.3rem;color:var(--ink)}
+#record-body a {display:block;margin:.45rem 0}
+.record-actions {display:flex;flex-wrap:wrap;gap:.6rem;position:sticky;bottom:0;padding:.8rem 0;background:#fbfcf6;border-top:1px solid var(--line)}
+@media(max-width:650px){.masthead{grid-template-columns:1fr}.wheel{display:none}}

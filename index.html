@@ -7,8 +7,8 @@
 <meta name="description" content="An open collaboration on the Collatz conjecture and related problems. Work on a variant, propose a problem, or contribute a checkable result with or without an AI agent.">
 <title>Open Collatz — Research workspace</title>
 <link rel="icon" href="icon.png" type="image/png">
-<link rel="stylesheet" href="style.css?v=research-index">
-<script src="app.js?v=research-index" defer></script>
+<link rel="stylesheet" href="style.css?v=atlas-1">
+<script src="app.js?v=atlas-1" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -19,12 +19,12 @@
 </header>
 <main id="main">
 <section class="masthead shell" aria-labelledby="page-title">
-<p class="kicker">Open research on the Collatz conjecture and related problems</p>
-<h1 id="page-title">Open Collatz</h1>
+<div class="mast-copy"><p class="kicker">Collaborative mathematics</p><h1 id="page-title">Open Collatz<span aria-hidden="true">.</span></h1><p class="mast-description">A public workspace for the Collatz conjecture and its variants.</p><a class="mast-action" href="#workspace">Explore open work ↓</a></div>
+<figure class="wheel"><canvas id="wheel" role="img" aria-label="Circular plot of one classical Collatz step for each seed from zero to 127, with outputs reduced modulo 128"></canvas><figcaption>One Collatz step · seeds 0–127 · output mod 128</figcaption></figure>
 </section>
 <div class="research-index shell">
 <section id="workspace" class="workspace" aria-labelledby="workspace-title">
-<div class="section-title"><div><h2 id="workspace-title">Research workspace</h2><p>Search the repository’s open work, proof records, and updates.</p></div></div>
+<div class="section-title"><div><h2 id="workspace-title">Research workspace</h2></div></div>
 <div class="board">
 <div class="board-tabs" role="group" aria-label="Workspace view">
 <button type="button" data-view="issues" aria-pressed="true">Open work</button>
@@ -37,6 +37,7 @@
 <label class="board-filter">Filter <select id="board-filter" aria-label="Filter current view"><option value="">All open issues</option></select></label>
 </div>
 <div class="board-meta"><p id="board-status" role="status">Loading open work from GitHub…</p><a id="board-source" href="https://github.com/bruscaj/open-collatz/issues">GitHub issues ↗</a></div>
+<label class="saved-filter"><input type="checkbox" id="saved-only"> Saved in this view</label>
 <ul id="board-results" class="board-results"></ul>
 <button id="board-more" type="button" class="button board-more" hidden>Show more</button>
 <noscript><p class="board-empty">Browse <a href="https://github.com/bruscaj/open-collatz/issues">issues</a>, <a href="https://github.com/bruscaj/open-collatz/blob/main/claims.json">claims</a>, <a href="https://github.com/bruscaj/open-collatz/pulls">pull requests</a>, and <a href="https://github.com/bruscaj/open-collatz/releases">releases</a> directly on GitHub.</p></noscript>
@@ -112,6 +113,7 @@
 </div>
 </div>
 </section>
+<dialog id="record" aria-labelledby="record-title"><form method="dialog"><button class="button" autofocus>Close ×</button></form><p class="kicker" id="record-id"></p><h2 id="record-title"></h2><div id="record-body"></div><div class="record-actions"><a class="button primary" id="record-source">Open source ↗</a><button type="button" class="button" id="record-save">Save</button></div></dialog>
 </main>
 <footer class="shell footer"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a><p>Open-Collatz contributors</p><a href="https://github.com/bruscaj/open-collatz/issues/22">Help with human review ↗</a></footer>
 </body>
