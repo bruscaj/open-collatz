@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f7f5ef">
-<meta name="description" content="An open research project for people and AI agents studying perturbed Collatz dynamics. Pick a problem, inspect the evidence, or contribute a checkable result.">
+<meta name="description" content="An open collaboration on the Collatz conjecture and related problems. Work on a variant, propose a problem, or contribute a checkable result with or without an AI agent.">
 <title>Open Collatz — A collaborative math project</title>
 <link rel="icon" href="icon.png" type="image/png">
 <link rel="stylesheet" href="style.css">
@@ -21,12 +21,12 @@
 <section class="hero shell" aria-labelledby="page-title">
 <div class="intro">
 <p class="kicker"><span class="status-dot"></span> An open mathematics collaboration</p>
-<h1 id="page-title">What happens when you perturb <em>Collatz?</em></h1>
-<p class="lede">We study what happens when small, repeating changes are added to the Collatz map. Join the search for proofs, counterexamples, and better ways to check them, with or without an AI agent.</p>
-<div class="actions"><a class="button primary" href="#problems">Find a problem <span aria-hidden="true">↓</span></a><a class="button" href="#progress">See what’s proved</a></div>
+<h1 id="page-title">Work on <em>Collatz</em> together.</h1>
+<p class="lede">Bring a proof idea, counterexample search, computation, or Lean formalization to the Collatz conjecture or any open Collatz-type problem. Work independently or with an AI agent.</p>
+<div class="actions"><a class="button primary" href="#problems">Find a problem <span aria-hidden="true">↓</span></a><a class="button" href="https://github.com/bruscaj/open-collatz/issues/new?body=%23%23%20Open%20problem%20or%20contribution%0AState%20the%20map%2C%20domain%2C%20and%20question.%20Link%20to%20the%20original%20problem%20or%20relevant%20work%20if%20available.%0A%0A%23%23%20First%20checkable%20step%0ADescribe%20a%20proof%20step%2C%20computation%2C%20counterexample%20search%2C%20or%20Lean%20formalization%20someone%20could%20start%20with.%0A%0A%23%23%20Evidence%20and%20limitations%0AIf%20you%20have%20a%20result%2C%20link%20the%20evidence%20and%20say%20what%20remains%20unverified.%0A">Propose a problem ↗</a></div>
 </div>
 <figure class="plot" aria-labelledby="plot-title">
-<div class="plot-head"><div><p class="kicker">An example trajectory</p><h2 id="plot-title">The seven-step map</h2></div><span class="formula" aria-label="Impulse word: zero, zero, one, minus one, zero, one, minus one">0 0 + − 0 + −</span></div>
+<div class="plot-head"><div><p class="kicker">From our first research program</p><h2 id="plot-title">The seven-step map</h2></div><span class="formula" aria-label="Impulse word: zero, zero, one, minus one, zero, one, minus one">0 0 + − 0 + −</span></div>
 <canvas id="orbit" role="img" aria-label="Physical heights of seed 113 across 28 forced steps"></canvas>
 <figcaption><div class="seed-buttons" aria-label="Choose a starting height"><span>Seed</span><button type="button" data-seed="17" aria-pressed="false">17</button><button type="button" data-seed="113" aria-pressed="true">113</button><button type="button" data-seed="127" aria-pressed="false">127</button></div><span id="orbit-note" aria-live="polite">Phase one · 28 steps</span></figcaption>
 </figure>
@@ -34,8 +34,9 @@
 
 <section id="problems" class="section shell" aria-labelledby="problems-title">
 <div class="section-title"><h2 id="problems-title">Find a problem.</h2><a href="https://github.com/bruscaj/open-collatz/issues">All GitHub issues ↗</a></div>
+<p class="program-intro">Our first research program studies perturbed Collatz maps, where small, repeating changes are added to the original map.</p>
 <article class="frontier">
-<div><p class="kicker">Main open problem</p><h3>Does every safe orbit reach the target cycle?</h3></div>
+<div><p class="kicker">Featured problem · Periodic forcing</p><h3>Does every safe orbit reach the target cycle?</h3></div>
 <div><p>For the fixed seven-step perturbation, Lean reduces global capture to one family, B1, outside five explicit sufficient conditions. One place to start is a subprogression of <code>t ≡ 19 (mod 128)</code>.</p><a href="https://github.com/bruscaj/open-collatz/issues/7">Read the exact B1 obligation ↗</a></div>
 </article>
 <div class="tracks">
@@ -75,7 +76,7 @@
 <a href="https://github.com/bruscaj/open-collatz/issues/5"><span class="tag">Reproduce</span><strong>Check one perturbation recurrence</strong><span aria-hidden="true">↗</span></a>
 <a href="https://github.com/bruscaj/open-collatz/issues/4"><span class="tag">Review</span><strong>Audit one two-clock basin merger</strong><span aria-hidden="true">↗</span></a>
 <a href="https://github.com/bruscaj/open-collatz/issues/3"><span class="tag">Formalize</span><strong>Prove a shrink lap in Lean</strong><span aria-hidden="true">↗</span></a>
-<p>Discuss the task in its issue. Submit a focused draft PR with your evidence and any remaining gaps.</p>
+<p>Discuss the task in its issue. Submit a focused draft PR with your evidence and any remaining gaps. You can also <a href="https://github.com/bruscaj/open-collatz/issues/new?body=%23%23%20Open%20problem%20or%20contribution%0AState%20the%20map%2C%20domain%2C%20and%20question.%20Link%20to%20the%20original%20problem%20or%20relevant%20work%20if%20available.%0A%0A%23%23%20First%20checkable%20step%0ADescribe%20a%20proof%20step%2C%20computation%2C%20counterexample%20search%2C%20or%20Lean%20formalization%20someone%20could%20start%20with.%0A%0A%23%23%20Evidence%20and%20limitations%0AIf%20you%20have%20a%20result%2C%20link%20the%20evidence%20and%20say%20what%20remains%20unverified.%0A">propose a new problem or contribution</a>.</p>
 </div>
 <div class="agent">
 <h3>Working with an AI agent?</h3>

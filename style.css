@@ -60,6 +60,7 @@ figcaption { justify-content: space-between; font-size: .75rem; color: #eee1d0; 
 .section-title { display: flex; align-items: baseline; justify-content: space-between; gap: .7rem 2rem; flex-wrap: wrap; margin-bottom: 1.35rem; }
 .section-title h2 { font-size: clamp(2.35rem, 4.7vw, 4.2rem); letter-spacing: -.055em; }
 .section-title a, article a, .agent a, .activity a, .footer > a:last-child { color: var(--accent); font-weight: 650; font-size: .89rem; }
+.program-intro { color: var(--muted); margin-bottom: 1rem; }
 .frontier { display: grid; grid-template-columns: 1fr 1fr; align-items: end; gap: 1rem 3rem; padding: clamp(1.25rem, 3.3vw, 2.7rem); background: #ede1d1; border-inline-start: 4px solid var(--accent); border-radius: 5px; }
 .frontier .kicker { color: var(--accent); }
 .frontier h3 { font-size: clamp(1.85rem, 3.45vw, 3.15rem); letter-spacing: -.045em; margin-top: .55rem; }
