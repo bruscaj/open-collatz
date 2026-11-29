@@ -225,3 +225,16 @@ button.row-title { font-weight:500; }
   .board-tabs button {flex:auto}
   .board-tabs button[aria-pressed="true"]::after {content:none}
 }
+
+.about-copy { max-width: 78ch; margin: .7rem 0; }
+#paths { margin: 1.6rem 0 .65rem; }
+.role-paths { display: grid; grid-template-columns: minmax(12rem, 23%) 1fr; margin: 0; }
+.role-paths dt, .role-paths dd { margin: 0; padding: .85rem 0; border-top: 1px solid var(--line); }
+.role-paths dt { font: 600 .87rem/1.55 var(--mono); }
+.role-paths dd { padding-right: 1rem; max-width: 84ch; }
+.role-paths a { color: var(--accent); }
+@media (max-width: 650px) {
+  .role-paths { display: block; }
+  .role-paths dt { padding-bottom: .2rem; }
+  .role-paths dd { padding-top: 0; border: 0; }
+}

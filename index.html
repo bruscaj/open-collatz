@@ -7,14 +7,14 @@
 <meta name="description" content="A public, collaborative mathematics project for anyone interested in Collatz-type problems. Join mathematicians, hobbyists, and AI practitioners to explore questions and check results together.">
 <title>Open Collatz — Research workspace</title>
 <link rel="icon" href="icon.png" type="image/png">
-<link rel="stylesheet" href="style.css?v=pilot-3">
+<link rel="stylesheet" href="style.css?v=about-paths">
 <script src="app.js?v=paper-assets" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="shell top">
 <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a>
-<nav aria-label="Main navigation"><a href="#workspace">Workspace</a><a href="#problems">Research</a><a href="#papers">Papers</a><a href="#contribute">Contribute</a></nav>
+<nav aria-label="Main navigation"><a href="#workspace">Workspace</a><a href="#problems">Research</a><a href="#papers">Papers</a><a href="#about">About</a><a href="#contribute">Contribute</a></nav>
 <a class="repo" href="https://github.com/bruscaj/open-collatz">GitHub ↗</a>
 </header>
 <main id="main">
@@ -51,6 +51,7 @@
 <div class="actions"><a class="button primary" href="https://github.com/bruscaj/open-collatz/issues/new?body=%23%23%20Open%20problem%20or%20contribution%0AState%20the%20map%2C%20domain%2C%20and%20question.%20Link%20to%20the%20original%20problem%20or%20relevant%20work%20if%20available.%0A%0A%23%23%20First%20checkable%20step%0ADescribe%20a%20proof%20step%2C%20computation%2C%20counterexample%20search%2C%20or%20Lean%20formalization%20someone%20could%20start%20with.%0A%0A%23%23%20Evidence%20and%20limitations%0AIf%20you%20have%20a%20result%2C%20link%20the%20evidence%20and%20say%20what%20remains%20unverified.%0A">Propose a problem ↗</a></div>
 </div>
 <ul class="project-links">
+<li><a href="#paths">Find a starting point by interest ↓</a></li>
 <li><a href="#first-orbit">Try your first orbit ↓</a></li><li><a href="https://github.com/bruscaj/open-collatz/issues/26">Ask a getting-started question ↗</a></li>
 <li><a href="#problems">Research programs <span aria-hidden="true">↓</span></a></li>
 <li><a href="#contribute">Starter tasks and agent briefs <span aria-hidden="true">↓</span></a></li>
@@ -65,6 +66,20 @@
 
 
 </div>
+
+<section id="about" class="section shell" aria-labelledby="about-title">
+<div class="section-title"><h2 id="about-title">About Open Collatz</h2></div>
+<p class="about-copy">What happens when you repeatedly halve an even number or triple an odd number and add one? The classical Collatz conjecture asks whether every positive integer eventually reaches 1. Open Collatz is a public collaboration on that question and on related maps. Our first research program studies periodic forcing. Anyone can bring another open Collatz-type problem.</p>
+<p class="about-copy">We use GitHub to discuss attempts, publish manuscripts, and keep a record of what has been checked. A useful contribution can be a single verified step, a counterexample to a proposed argument, or a question that exposes a missing assumption. When you share a result, state which inputs it covers, how you checked it, and what remains open.</p>
+<h3 id="paths">Where to start</h3>
+<dl class="role-paths">
+<dt>Mathematicians</dt><dd>Take one reduction apart. For the two-clock basin merger, check the phases and the strict decrease across the claimed family. Post a derivation or identify the first unsupported step. <a href="?view=issues&amp;record=%234#workspace">Review a basin merger ↗</a></dd>
+<dt>Hobbyists and curious readers</dt><dd>Start with 7 and predict its next two values. Use the browser exercise to check them. If a step surprises you, bring your prediction and question to the pilot thread. <a href="#first-orbit">Try the classical rule ↓</a> · <a href="https://github.com/bruscaj/open-collatz/issues/26">Ask a question ↗</a></dd>
+<dt>AI engineers</dt><dd>Choose a scoped issue and copy its agent brief. Have your agent reproduce the baseline on the specified revision. Independently check one output and explain the agent’s role in your draft PR. <a href="#agent-briefs">Choose a task brief ↓</a></dd>
+<dt>Software developers</dt><dd>Run the Python recurrence audit, then implement one transition independently. Report the inputs, expected and observed outputs, and the commit you tested. <a href="?view=issues&amp;record=%235#workspace">Reproduce a recurrence ↗</a></dd>
+<dt>Lean contributors</dt><dd>Check the phase-two shrink identity on its stated progression. Link the matching Lean declaration or submit a small lemma with its build result and axiom report. <a href="?view=issues&amp;record=%233#workspace">Formalize a shrink lap ↗</a></dd>
+</dl>
+</section>
 
 <section id="problems" class="section shell" aria-labelledby="problems-title">
 <div class="section-title"><h2 id="problems-title">Find a problem.</h2><a href="https://github.com/bruscaj/open-collatz/issues">All GitHub issues ↗</a></div>
@@ -119,7 +134,7 @@
 <a href="?view=issues&amp;record=%233#workspace"><span class="tag">Formalize</span><strong>Prove a shrink lap in Lean</strong><span aria-hidden="true">↗</span></a>
 <p>Trying the pilot? Tell us which task you picked, where you hesitated, and what you expected next in <a href="https://github.com/bruscaj/open-collatz/issues/26">the pilot thread</a>.</p><p>Discuss the task in its issue. Submit a focused draft PR with your evidence and any remaining gaps. You can also <a href="https://github.com/bruscaj/open-collatz/issues/new?body=%23%23%20Open%20problem%20or%20contribution%0AState%20the%20map%2C%20domain%2C%20and%20question.%20Link%20to%20the%20original%20problem%20or%20relevant%20work%20if%20available.%0A%0A%23%23%20First%20checkable%20step%0ADescribe%20a%20proof%20step%2C%20computation%2C%20counterexample%20search%2C%20or%20Lean%20formalization%20someone%20could%20start%20with.%0A%0A%23%23%20Evidence%20and%20limitations%0AIf%20you%20have%20a%20result%2C%20link%20the%20evidence%20and%20say%20what%20remains%20unverified.%0A">propose a new problem or contribution</a>.</p>
 </div>
-<div class="agent">
+<div class="agent" id="agent-briefs">
 <h3>Working with an AI agent?</h3>
 <p>Give it a scoped task and review its work before submitting.</p>
 <label for="agent-task">Choose a task</label>
