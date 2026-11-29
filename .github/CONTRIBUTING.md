@@ -1,10 +1,10 @@
-# Contributing to the perturbed Collatz research
+# Contributing to Open Collatz
 
 We welcome proof reviews, counterexamples, reproducible experiments, Lean formalizations, and documentation corrections. Start with the [open research tasks](https://github.com/bruscaj/perturbed_collatz/issues?q=is%3Aissue%20is%3Aopen) or open an issue describing the question you want to investigate. Small, well-scoped contributions are welcome.
 
 ## From a research question to a pull request
 
-1. Pick an [open task](https://github.com/bruscaj/perturbed_collatz/issues?q=is%3Aissue%20is%3Aopen) or find a result in the [research roadmap](RESEARCH_ROADMAP.md), [claim catalogue](../claims.json), or [paper](../paper.pdf). Comment on the task if you are starting it. For a new result or substantial revision, open an issue with the question and proposed scope. Small corrections can go straight to a pull request.
+1. Pick an [open task](https://github.com/bruscaj/perturbed_collatz/issues?q=is%3Aissue%20is%3Aopen) or find a result in the [research roadmap](../docs/roadmap.md), [claim catalogue](../claims.json), or [paper](../paper.pdf). Comment on the task if you are starting it. For a new result or substantial revision, open an issue with the question and proposed scope. Small corrections can go straight to a pull request.
 2. On GitHub, select **Fork**. Clone your fork and create a branch for one question or correction. Keep the proof notes, checker, and manuscript or catalogue edits together when they depend on each other.
 3. Run the relevant checks below, commit your changes, and push your branch to your fork.
 4. Open [a pull request](https://github.com/bruscaj/perturbed_collatz/compare) with `bruscaj/perturbed_collatz:main` as the base and your fork branch as the head. Choose **compare across forks** if needed. Link the issue and claim ID or paper section. Fill in the PR template with the evidence, commands, results, and limits. A draft PR is welcome if you want early feedback.
@@ -17,6 +17,12 @@ We welcome proof reviews, counterexamples, reproducible experiments, Lean formal
 - For a certificate or experiment, specify what you enumerated, the bounds, the command, and the output. Say whether the check is exact or numerical, and whether it is exhaustive or sampled.
 - For Lean, give the file, declaration, toolchain, and relevant build or axiom audit. State exactly which part of the mathematical claim is formalized.
 - Report a failed approach with its exact obstruction, counterexample, or search limit. Include enough information for another contributor to pick up where you stopped.
+
+## Credit and review
+
+Link the contributions you build on, including issue comments, proof notes, computations, reviews, and counterexamples. When incorporating someone’s work, preserve attribution in the relevant note or manuscript. Discuss authorship with the people involved before a manuscript submission.
+
+Use the [open questions](../docs/open-questions.md) to record the state of a question. When a PR adds evidence, give its kind and exact scope in the [claim catalogue](../claims.json) as applicable. If you used AI assistance, describe its role and report the checks you performed.
 
 ## Verify a pull request
 

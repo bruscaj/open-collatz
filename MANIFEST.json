@@ -4,18 +4,18 @@
   "files": [
     {
       "path": ".github/CONTRIBUTING.md",
-      "bytes": 3512,
-      "sha256": "8ec818fc7e4e55fbade853f12e702ff79a13cfa6f99137e4cb719243bea23c50"
+      "bytes": 4087,
+      "sha256": "a5306cafa85d0ed84046ced0af9ddad37ed8b7a16074ca16bdb87d64820f28c2"
     },
     {
       "path": ".github/OPEN_RESEARCH_QUESTIONS.md",
-      "bytes": 11068,
-      "sha256": "0f67cf5838d5fd85804fa72f0a39636293337c9905dbf1d2785fc1c8896468d6"
+      "bytes": 79,
+      "sha256": "662abc2132cc911884f95faf8ebc2e27e17ff8ed76edd427dd8e611a8b4d5fda"
     },
     {
       "path": ".github/RESEARCH_ROADMAP.md",
-      "bytes": 4560,
-      "sha256": "74a41f724533df5444858198c96b876fabf5e168bc08de689afe5200c5fdc59a"
+      "bytes": 72,
+      "sha256": "2576c2287fff7ac5232ffa1a103c77da2dc598c18e147ce78329ca0e9fc14986"
     },
     {
       "path": ".github/pull_request_template.md",
@@ -44,8 +44,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 21740,
-      "sha256": "2896b7e4517c1f5f5324e2af5165d2b1055c18f4baeee9975016c77b3c924e3e"
+      "bytes": 21906,
+      "sha256": "3de09427274bb56ddb7c5833759cf225467fc652cfc032f4f68f1a9b25868eb4"
     },
     {
       "path": "certificates/exposition/examples.json",
@@ -696,6 +696,56 @@
       "path": "claims.json",
       "bytes": 70999,
       "sha256": "50c09408482bb92e25e6ca11406e4ae1288e00e4f400758c4ceab4061c5f3cd4"
+    },
+    {
+      "path": "docs/README.md",
+      "bytes": 1269,
+      "sha256": "574d03db0aee674a8e373899e79b825a47b659950784cb4edf123b92b207c4fb"
+    },
+    {
+      "path": "docs/blueprints/seven-step-capture.md",
+      "bytes": 2170,
+      "sha256": "0b6d712bb330e3e2af5406b5c7ebe98f5693a6a8a47e0375061a253cd6078f39"
+    },
+    {
+      "path": "docs/open-questions.md",
+      "bytes": 12183,
+      "sha256": "ab7f3ab4d900c0592c60694042c0eb57e5ed4890316f539d7510b9398bf0134a"
+    },
+    {
+      "path": "docs/roadmap.md",
+      "bytes": 4681,
+      "sha256": "7695121c8ae59616b0e4f39e5c317d2564d0198b1fc8d707e0fbff9642f7b39c"
+    },
+    {
+      "path": "docs/tracks/basin-algebra.md",
+      "bytes": 636,
+      "sha256": "c326f8f8269492eab5d6d700e92370981cfb5e86f77beeab762c696ace1a6638"
+    },
+    {
+      "path": "docs/tracks/forcing-words.md",
+      "bytes": 600,
+      "sha256": "2404008b306451794f5ceec3cb6834b5fa7d0d5e7e361d1c82fc54409dff385e"
+    },
+    {
+      "path": "docs/tracks/inverse-dynamics.md",
+      "bytes": 716,
+      "sha256": "da722364f9dfbc85d2b55cf8ed99ccd1d7a8661b325c1e78a70d798cc369661a"
+    },
+    {
+      "path": "docs/tracks/perturbation-distance.md",
+      "bytes": 703,
+      "sha256": "bb144da61ec3d0d09d7ff6404efb3c5f0b31bfcae700d71c9efb806db8a836a5"
+    },
+    {
+      "path": "docs/tracks/related-problems.md",
+      "bytes": 694,
+      "sha256": "7649c066cec932733dc24c74a272b1e7b2f29fffe7fa22297e0b05ff4446c1b9"
+    },
+    {
+      "path": "docs/tracks/seven-step.md",
+      "bytes": 929,
+      "sha256": "96de049e84cb705f391062f3d0287af8b79d9d4593e8b69d3c72e28736474374"
     },
     {
       "path": "figures/README.md",
@@ -3349,8 +3399,8 @@
     },
     {
       "path": "scripts/refresh_manifest.py",
-      "bytes": 1686,
-      "sha256": "0249a567f5539278dcb3d52d122febea0cb7b6a510fd868e4040c308310c09fa"
+      "bytes": 1694,
+      "sha256": "847ee67df115ffeb2d9979c905279db90bb5855f5b65057649ba4a452938b3ea"
     },
     {
       "path": "scripts/render_figures.py",
