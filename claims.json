@@ -1323,6 +1323,28 @@
       ],
       "lean_declarations": [],
       "limitations": "The packages include conditional density, passage, landing, and operator criteria; finite checks do not prove the analytic transfers or asymptotic statements. ALT-15 lacks the actual-integer long-tail upper bound needed for its capture criterion. No package closes global capture."
+    },
+    {
+      "id": "DRAFT-67-IFS-03-11",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "Sparse inverse families, unavoidable sets, cycle screens, and arithmetic obstructions",
+      "evidence_status": "Written mathematical arguments supported by exact finite checkers and interval/CRT calculations; no Lean build or independent specialist review is reported.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "These packages establish scoped sparsity, cycle exclusions, localization, and finite-window obstructions. The escape-specific relative-mass bridge, arbitrary-period cycle classification, and all-seed capture remain open. One quantitative comparison inherits an earlier lower bound."
+    },
+    {
+      "id": "DRAFT-69-PTC-07-08",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "Typical short-cycle estimate and exact finite-period cycle censuses",
+      "evidence_status": "PTC-07 depends on an inherited coupling package and is not independently regenerated; finite period-46 and period-65 all-phase counts use exact exhaustive checks for those words only.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "Finite word counts do not classify words or periods globally, and none proves capture for the fixed seven-step word."
     }
   ],
   "literature_scope": "Citation keys resolve in tex/references.tex. Relationships identify attribution and limits, not a literature-wide priority certification."
