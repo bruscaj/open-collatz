@@ -8,9 +8,14 @@
       "sha256": "8ec818fc7e4e55fbade853f12e702ff79a13cfa6f99137e4cb719243bea23c50"
     },
     {
+      "path": ".github/OPEN_RESEARCH_QUESTIONS.md",
+      "bytes": 11068,
+      "sha256": "0f67cf5838d5fd85804fa72f0a39636293337c9905dbf1d2785fc1c8896468d6"
+    },
+    {
       "path": ".github/RESEARCH_ROADMAP.md",
-      "bytes": 4379,
-      "sha256": "4b91d1c27fba4b5eb2fbd3b8e9636a0e8fb6fee2801b132bc73f53df91330573"
+      "bytes": 4560,
+      "sha256": "74a41f724533df5444858198c96b876fabf5e168bc08de689afe5200c5fdc59a"
     },
     {
       "path": ".github/pull_request_template.md",
@@ -39,8 +44,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 21619,
-      "sha256": "73ac7444b10a4d2c80e2ffcbf706e12e893d40e2ed259062f9f65043089d59b9"
+      "bytes": 21740,
+      "sha256": "2896b7e4517c1f5f5324e2af5165d2b1055c18f4baeee9975016c77b3c924e3e"
     },
     {
       "path": "certificates/exposition/examples.json",

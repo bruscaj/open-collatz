@@ -2,6 +2,8 @@
 
 We study how fixed periodic impulses change the shortcut Collatz map. The concrete proof target is capture for the fixed seven-step word `(0,0,1,-1,0,1,-1)`. Perturbation distance and basin algebra are also research goals in their own right. They ask how nearby trajectories separate or meet, and what exact arithmetic can establish about the basins of a forced map.
 
+The [open research catalogue](OPEN_RESEARCH_QUESTIONS.md) lists individual proof targets and reviews within each track, with links to the issues where contributors can coordinate.
+
 ## Capture for the seven-step word
 
 The public Lean reduction leaves one explicit obligation on the B1 parameters outside five sufficient guards. Work on this direction can establish a new guard, show precisely what the guard adds to a named existing cover, or prove a limitation of a proposed rule. Start with one residual family and look for a phase-correct common future with a smaller original B1 parameter. The long-term milestone is a proof that covers every parameter in the exact complement. [Manuscript](../tex/frontier.tex) · [Lean obligation](../lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean) · [B1 proof task #7](https://github.com/bruscaj/perturbed_collatz/issues/7)
