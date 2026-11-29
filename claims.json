@@ -1312,6 +1312,17 @@
       ],
       "lean_declarations": [],
       "limitations": "Each rule covers a specified infinite subfamily only. S00-S03 whole-family obligations remain open; their labels cannot be transferred to the B1/A3/N03 or common-Q sections without a full rank and domain audit."
+    },
+    {
+      "id": "DRAFT-70-ALT-01-11-14-15",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "Additional literature-transfer packages for the fixed seven-step map",
+      "evidence_status": "Written arguments and exact finite checker receipts; selected claims depend on imported analytical estimates. The source draft reports no Lean build or independent specialist acceptance. No Lean proof is claimed.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "The packages include conditional density, passage, landing, and operator criteria; finite checks do not prove the analytic transfers or asymptotic statements. ALT-15 lacks the actual-integer long-tail upper bound needed for its capture criterion. No package closes global capture."
     }
   ],
   "literature_scope": "Citation keys resolve in tex/references.tex. Relationships identify attribution and limits, not a literature-wide priority certification."
