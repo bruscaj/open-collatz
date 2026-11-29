@@ -34,3 +34,5 @@ These issues stay open as indexes. Link individual tasks and PRs to the relevant
 Browse [starter tasks](https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22), [open proof targets](https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22open%20proof%22), or [research tracks](https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22research%20track%22).
 
 The [flagship paper](../paper.pdf) gives the model and results. The [papers index](../papers/README.md) links related manuscripts. Use the [claim catalogue](../claims.json) to find statement-specific evidence and limits. Each research track links to the manuscript, runnable evidence, or formal declarations relevant to its questions.
+
+<!-- Temporary CI probe. -->
