@@ -3389,13 +3389,13 @@
     },
     {
       "path": "paper.pdf",
-      "bytes": 1278935,
-      "sha256": "7bdc5e1753884fde6e689ef555504d796b43d810a64dc1c22ecf838a19a2489f"
+      "bytes": 1278820,
+      "sha256": "9ef5cad297b19585ca3c3155ca9b9f6903b175d7c3f414ebe951d2a659cd142c"
     },
     {
       "path": "paper.tex",
-      "bytes": 5164,
-      "sha256": "6db786d6a803437978c2d7989c80a742a6ccbe1160be4a4f9a14b1df5ec6e403"
+      "bytes": 5231,
+      "sha256": "9bd3e09c2159a090a8b5e32763c8f6496864db2d5f648c013a3f7c00d2d3a919"
     },
     {
       "path": "papers/README.md",
