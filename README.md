@@ -4,7 +4,7 @@
 
 > **Personal project · work in progress.** I am not an expert in this field. I am exploring these ideas for fun and to learn, and this is still a work in progress. Corrections, counterexamples, and suggestions are welcome.
 
-**Public research draft, 26 November 2026.** Read [*Periodic forcing of the shortcut Collatz map* (PDF)](paper.pdf), [its TeX source](paper.tex), or the compact [claim-to-evidence map](claims.json). **Authors: Open-Collatz contributors.** The project was founded by [Jake S. Brusca](https://github.com/bruscaj). OpenAI’s ChatGPT assisted with exploring proof ideas, writing and revising the manuscript, preparing code and Lean proofs, and reviewing this release. Reuse terms remain pending.
+**Public research draft, updated 29 November 2026 (original snapshot: 26 November 2026).** Read [*Periodic forcing of the shortcut Collatz map* (PDF)](paper.pdf), [its TeX source](paper.tex), or the compact [claim-to-evidence map](claims.json). **Authors: Open-Collatz contributors.** The project was founded by [Jake S. Brusca](https://github.com/bruscaj). OpenAI’s ChatGPT assisted with exploring proof ideas, writing and revising the manuscript, preparing code and Lean proofs, and reviewing this release. Reuse terms remain pending.
 
 This repository studies the shortcut Collatz map with fixed periodic integer impulses and an explicit forcing phase. The dynamics continue through zero. It contains a self-contained manuscript, the selected Lean proof projects, and exact arithmetic certificates with their reproduction programs.
 
@@ -21,6 +21,21 @@ The [documentation hub](docs/README.md) connects the main research, individual p
 Every safe phased state is captured **if and only if** each positive B1 launch outside five explicit guards is captured. Here B1 means starting at physical height `6t−1` in phase one. The Lean proof verifies the equivalence, including a whole progression outside the guards. Proving capture on that complement remains open. [The exact Lean theorem](lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean) · [Manuscript section](tex/frontier.tex)
 
 Almost every B1 parameter in each fixed progression merges with its smaller neighbor. The parameters for which the argument gives no merger still matter for universal capture. A separate theorem puts an ancestor of each target inside every sufficiently large interval of fixed relative width. The release also includes regular-domain entry, signed phase comparisons, an alternative phase-two criterion, complete two-clock examples, and the independently replayable proof supplements. [Research update and evidence](certificates/frontier/README.md)
+
+## Perturbation distance and basin algebra
+
+The PDF now includes a ledger-based register of perturbation-design, perturbation-population, basin-algebra, nearby-trajectory, and related perturbed-word results, with each result ID, claim, evidence type, and remaining limit. The register distinguishes symbolic histories, selected inverse trees, typical-target statements, and actual positive-integer basin claims, and preserves Lean status where the ledger reports it (including PERT-02). Full derivations and private checker sources are not bundled; these summaries do not establish all-seed capture.
+
+## Research update
+
+The PDF now includes a separate update with the latest B1 residual and two-stage A3/N03 reductions, followed by scoped candidate results from several unmerged development drafts. The update distinguishes results with a Lean-checked counterpart in the development project from results with no Lean proof. The newer Lean source modules, draft checkers, and complete source papers are not included in this public repository; only the mathematical statements, evidence tier, and limitations are recorded here.
+
+The bounded-grow inverse sieve, many-cycle schedule constructions, schedule-uniform descent, and B1 first-meeting law have **no Lean proof reported** for those draft packages. The two-stage W reductions and B1 screen equivalence have Lean-checked counterparts in a separate development project, but cannot be replayed from this repository. Capture of every complementary obligation remains open. Adjacent scaled-mirror research is screened out because no transfer to this physical map is established. The separate external-problem papers are unchanged. See [the manuscript update](tex/research_updates.tex) and [updated claim map](claims.json).
+
+
+## Full research ledger digest
+
+The PDF now appends claim/evidence/limit summaries for the remaining in-scope theory entries in the current research ledger. Taken together with the focused perturbation and basin register and the open-PR update, the PDF indexes every ledger result except two external-question candidates and two artifact-recovery records, which are explicitly identified as out of scope or non-theory. The digest preserves the ledger's evidence labels and does not independently verify every proof or rerun every archived checker.
 
 ## Results and limits
 
@@ -59,7 +74,7 @@ gives the proposed rung entropy argument behind R9; its main asymptotic argument
 
 The paper now includes **51 cited references** and a detailed related-work discussion, with attribution beside the relevant results. Classical parity coding, the translated companion map `U = P T P⁻¹`, arithmetic-progression sufficiency, inverse counting, synchronization, and continuous Collatz extensions are distinguished from the specific forced statements proved here. The general integer-cycle attraction result is explicitly presented as an application of an earlier generalized-map theorem after a checked coordinate and derivative comparison.
 
-Every entry in [claims.json](claims.json) includes its literature relationship and the limit of any proposed transfer. Almost-all results, single-state control, and results for a different analytic interpolation do not remove the paper's open hypotheses. Source versions and limited-access comparisons are identified in the manuscript; precise priority for the forced results remains under review. The bibliography is selective and makes no claim to exhaust the Collatz literature.
+The [claim map](claims.json) records evidence and transfer limits. Entries that cite prior scholarship identify their literature relationship; the new update entries identify their source tier and state their limits. Almost-all results, single-state control, and results for a different analytic interpolation do not remove the paper's open hypotheses. Source versions and limited-access comparisons are identified in the manuscript; precise priority for the forced results remains under review. The bibliography is selective and makes no claim to exhaust the Collatz literature.
 
 ## Lean coverage
 
@@ -113,7 +128,7 @@ Integer samples are labeled by exact finite replay. Complex raster colors are fl
 
 ## Layout and integrity
 
-`paper.tex` and `tex/` form the complete manuscript. `paper.pdf` is compiled from those sources. `lean/` contains pinned projects and the theorem inventory. `certificates/` contains exact data, checkers, and independent replays. `scripts/` supplies the unified entry points. `MANIFEST.json` lists every released file except itself with its size and SHA-256 hash. Hashes detect mismatches; they do not establish mathematical correctness.
+`paper.tex` and `tex/` form the complete manuscript. `paper.pdf` is compiled from those sources. `lean/` contains pinned projects and the theorem inventory. `certificates/` contains exact data, checkers, and independent replays. `scripts/` supplies the unified entry points. `MANIFEST.json` lists every released file except itself with its size and SHA-256 hash. Hashes detect mismatches; they do not establish mathematical correctness. In `--mode all`, the release verifier rebuilds the manuscript with a fixed source timestamp and requires the generated PDF to match the checked-in `paper.pdf` byte for byte; CI preserves the generated PDF artifact for diagnosis.
 
 The workflow in `.github/workflows/verify.yml` runs the all-mode command when this payload is placed at a GitHub repository root. The quick/all gates also run85 assurance metadata/hash/coverage mutations in normal and optimized Python, preserving the earlier regression checks; these are separate from the Lean proof hostile controls. Each result is traceable through [claims.json](claims.json), and material release changes belong in [CHANGELOG.md](CHANGELOG.md). The README and manuscript identify the author and describe ChatGPT’s assistance.
 

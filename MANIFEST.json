@@ -24,8 +24,8 @@
     },
     {
       "path": ".github/workflows/verify.yml",
-      "bytes": 21787,
-      "sha256": "36b4539dace58dfba44d5bdc0556147b57c62c6649c2d9633ec8b5918cffd5df"
+      "bytes": 21914,
+      "sha256": "54f4e3b5612f2179cbb5cd7ba1ad88dbb7429f0a34848edfa67c60b6f724122f"
     },
     {
       "path": ".gitignore",
@@ -39,8 +39,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 14121,
-      "sha256": "37e28c61500b225e059f99bfef5d4b1c79ec5887fa48c9783a6c6f9deb4d6b6e"
+      "bytes": 15340,
+      "sha256": "cbe1f85a91c7a27143f4cfecaa4a676b7c9f75ecdc09ef92dc0166e06ab34de9"
     },
     {
       "path": "Makefile",
@@ -49,8 +49,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 22246,
-      "sha256": "4080513f1d29684bf23a3357731c28f15fa22c819131c3fe73316b6f690fad61"
+      "bytes": 24943,
+      "sha256": "a5ffb30b3ba11773c9c40d53fb2748ec6ebadc171eb6e8a1832db7c68342468f"
     },
     {
       "path": "certificates/exposition/examples.json",
@@ -699,8 +699,8 @@
     },
     {
       "path": "claims.json",
-      "bytes": 70999,
-      "sha256": "50c09408482bb92e25e6ca11406e4ae1288e00e4f400758c4ceab4061c5f3cd4"
+      "bytes": 81747,
+      "sha256": "b9a4465010525293182411e78af53921e96b4bbce079886687996559d853b5d9"
     },
     {
       "path": "docs/README.md",
@@ -3389,13 +3389,13 @@
     },
     {
       "path": "paper.pdf",
-      "bytes": 886005,
-      "sha256": "067b2f2d430ce266a8761da9badf9f794de8e924e097a47b027a2878b70ecbb5"
+      "bytes": 1278935,
+      "sha256": "7bdc5e1753884fde6e689ef555504d796b43d810a64dc1c22ecf838a19a2489f"
     },
     {
       "path": "paper.tex",
-      "bytes": 4911,
-      "sha256": "ddcfb801b5a3c0e6d5dd30f9c02c3959ad348a2f22703e842483a394a6a0c8eb"
+      "bytes": 5164,
+      "sha256": "6db786d6a803437978c2d7989c80a742a6ccbe1160be4a4f9a14b1df5ec6e403"
     },
     {
       "path": "papers/README.md",
@@ -3459,8 +3459,8 @@
     },
     {
       "path": "scripts/build_paper.py",
-      "bytes": 2044,
-      "sha256": "7231688f10c9a3696d2970f01c069822007bd70ec608282e5757185dad541396"
+      "bytes": 2024,
+      "sha256": "0909b97f5f855bc5be3a70a42ff64dd6163df8a0460985cd651c59dd6af6a681"
     },
     {
       "path": "scripts/refresh_manifest.py",
@@ -3474,8 +3474,8 @@
     },
     {
       "path": "scripts/verify.py",
-      "bytes": 13223,
-      "sha256": "5c7856bb86fde0016912f791812b2b63d31be1866eb8ae3de345949fdb397989"
+      "bytes": 14492,
+      "sha256": "1f9e1fa1b8b81b2b9adadc4726812fd53862d1ebb07bfba340c042bc55ecd743"
     },
     {
       "path": "tex/foundations.tex",
@@ -3503,6 +3503,11 @@
       "sha256": "fa90af3efb6a4767365d4560dda989e47ed21f10ade9cfdbf7916a8da365068c"
     },
     {
+      "path": "tex/perturbation_basin_register.tex",
+      "bytes": 45395,
+      "sha256": "cc61a11b9052f8f99d19c731addb43d118d55900e21e13a36aed930e3b5f1026"
+    },
+    {
       "path": "tex/references.tex",
       "bytes": 13133,
       "sha256": "e41464f2a3c4c34a4502ef92b4431b9e092c7c014b8d8546112454dd5f9dfb6f"
@@ -3511,6 +3516,16 @@
       "path": "tex/related_work.tex",
       "bytes": 9349,
       "sha256": "649cdb8e7b21819977ea628f92e2ba2585aa0ce4609fa2eac0f834727a7eb641"
+    },
+    {
+      "path": "tex/research_ledger_digest.tex",
+      "bytes": 321682,
+      "sha256": "bca2a080f7097c35b9563230b4ed2988e43d09cfcbc0142385e85c0af649cde9"
+    },
+    {
+      "path": "tex/research_updates.tex",
+      "bytes": 19485,
+      "sha256": "2c9c910a778d9c631d8162b3be342f27e9aaf316722d27874fa669c1f03a84ef"
     },
     {
       "path": "tex/scope.tex",
