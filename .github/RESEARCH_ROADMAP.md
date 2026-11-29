@@ -4,7 +4,9 @@ We study how fixed periodic impulses change the shortcut Collatz map. The concre
 
 ## Capture for the seven-step word
 
-The public Lean reduction leaves one explicit obligation on the B1 parameters outside five sufficient guards. Work on this direction can establish a new guard, show precisely what the guard adds to a named existing cover, or prove a limitation of a proposed rule. Start with one residual family and look for a phase-correct common future with a smaller original B1 parameter. The long-term milestone is a proof that covers every parameter in the exact complement. [Manuscript](../tex/frontier.tex) · [Lean obligation](../lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean)
+The public Lean reduction leaves one explicit obligation on the B1 parameters outside five sufficient guards. Work on this direction can establish a new guard, show precisely what the guard adds to a named existing cover, or prove a limitation of a proposed rule. Start with one residual family and look for a phase-correct common future with a smaller original B1 parameter. The long-term milestone is a proof that covers every parameter in the exact complement. [Manuscript](../tex/frontier.tex) · [Lean obligation](../lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean) · [B1 proof task #7](https://github.com/bruscaj/perturbed_collatz/issues/7)
+
+The manuscript gives several ways to approach the same capture question. Each issue records the implication to check and a bounded first task. [Phase-two affine criterion #13](https://github.com/bruscaj/perturbed_collatz/issues/13) · [Interval, digit-language, and restricted-sign criteria #8](https://github.com/bruscaj/perturbed_collatz/issues/8)
 
 ## Perturbation distance and nearby trajectories
 
@@ -17,6 +19,15 @@ Build reusable rules for composing affine branches, finding common futures at un
 ## Other established directions
 
 The manuscript also develops inverse counts in arithmetic progressions, synchronization of finite seed sets, and sharp bounds at small impulse support. Contributors can independently replay a certificate or test which hypotheses carry over to a new forcing word. [Manuscript](../paper.pdf) · [Claim and evidence map](../claims.json)
+
+## Independent review of public open-problem work
+
+The public register identifies three draft candidates and a separate machine-checked package that would benefit from human source review. Each review issue names the claim, its current evidence, and a specific piece of argument or reproduction to check. [Public source register](../papers/external_problems/README.md)
+
+- Check the rung entropy bounds, variational formula, and computability for M4. [Issue #11](https://github.com/bruscaj/perturbed_collatz/issues/11)
+- Audit pressure convergence and critical differentiability for R8. [Issue #10](https://github.com/bruscaj/perturbed_collatz/issues/10)
+- Check the order of limits, proposed coefficient, and error estimates for R9. [Issue #12](https://github.com/bruscaj/perturbed_collatz/issues/12)
+- Compare the O3′ source requests with the formal package and independently reproduce one result. [Issue #9](https://github.com/bruscaj/perturbed_collatz/issues/9)
 
 ## Reproduction and formalization
 
