@@ -1279,6 +1279,39 @@
       ],
       "lean_declarations": [],
       "limitations": "Only a specified N03 subfamily is reduced; the N03 complement, unrestricted stage switching and the distinct single-B1 obligation remain open."
+    },
+    {
+      "id": "UPDATE-CO-01-08",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "Selected-menu compiler and scoped B1 repayment compositions",
+      "evidence_status": "Abstract guarded composition and universal legal G/H repayment have Lean-checked counterparts in the development project. Menu compilation and physical adapters have exact exhaustive checks; some arithmetic guard, maximal-decoder and automata claims are written, not Lean-proved. Development Lean sources are not included in this public repository.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "Coverage remains partial. The selector can return unresolved, and the complete physical adapters are not a single Lean theorem. No all-seed capture follows."
+    },
+    {
+      "id": "UPDATE-CERT-01-06",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "Independent frontier certificates, conditional theorem, and audit repairs",
+      "evidence_status": "Physical classifiers and audits use written derivations and exact replay. Some conditional global and elementary guard results have Lean proofs in the separate development project, whose source modules are absent from this release.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "Three B1/A3/N03 hypotheses and the partial-menu complements remain open. Audit repairs are integrity work, not capture theorems."
+    },
+    {
+      "id": "UPDATE-FC-17-20",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "Four unbounded paired reductions in the older S00-S03 frontier",
+      "evidence_status": "Written induction arguments supported by exact physical and CRT checkers; no new Lean formalization is claimed.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "Each rule covers a specified infinite subfamily only. S00-S03 whole-family obligations remain open; their labels cannot be transferred to the B1/A3/N03 or common-Q sections without a full rank and domain audit."
     }
   ],
   "literature_scope": "Citation keys resolve in tex/references.tex. Relationships identify attribution and limits, not a literature-wide priority certification."
