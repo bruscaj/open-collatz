@@ -14,7 +14,7 @@ Our concrete proof goal is to settle the remaining capture obligation for the fi
 
 Pick an [open research task](https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20is%3Aopen) or propose one. The [contributor guide](.github/CONTRIBUTING.md) walks through choosing a claim, preparing evidence, and opening a pull request.
 
-Start with the [research tracks](docs/README.md) for the evidence and open issues in each area. The [standing issues](docs/README.md#standing-work) track Lean formalization, smaller Lean modules, and independent human review.
+The [documentation hub](docs/README.md) connects the main research, individual problem attempts, theory development, and Lean progress. See the [AI contributor guide](docs/ai-contributors.md) for help navigating the repo or carrying a scoped task through to review. The [standing issues](docs/README.md#standing-work) track Lean formalization, smaller Lean modules, and independent human review.
 
 ## The current seven-step result
 

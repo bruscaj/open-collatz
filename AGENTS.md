@@ -1,0 +1,24 @@
+# Working on Open Collatz
+
+Start at [the documentation hub](docs/README.md). It links the [main research](docs/general/README.md), [problem attempts](docs/problems/README.md), [theory and studies](docs/theory/README.md), and [Lean progress](docs/formalization/README.md). Use [claims.json](claims.json) and the linked public sources for the exact claim, hypotheses, evidence, and limits. Read the [contributor guide](.github/CONTRIBUTING.md) before editing.
+
+## Navigation and contribution
+
+- For a navigation request, give the exact claim ID, public file or declaration, current scope, and relevant issue. Read the source behind the index before reporting what it proves.
+- For a contribution, work on one scoped task from the [open catalogue](docs/open-questions.md) or an issue the contributor named. Check existing issues and attempts for overlap. If asked to pick a task, prefer a starter issue with an exact acceptance criterion and public inputs.
+- Work on a separate branch or worktree and preserve existing changes. Continue through the investigation, scoped edits, and relevant verification within the permission and time the contributor granted. For a substantial change, leave a reproducible local commit or a review-ready diff.
+- Publish branches, open PRs, or post issue updates only when the contributor authorizes those actions. Use their fork for outside contributions and leave merges to the maintainers.
+- Use public sources and files for public contributions. Discuss a dependency on unavailable evidence in the handoff as a gap.
+
+## Mathematical evidence
+
+- Fix the model before calculating. State the map, forcing word, domain, phase, clock, rank, and sampling measure where they matter. For a merger, check both clocks and the common phased state, and compare the partner with the original rank where applicable.
+- Record whether a result is a conjecture, written argument, exact finite check, numerical observation, conditional theorem, or Lean-checked statement. Record human review separately. Preserve existing claim IDs, assumptions, and scope.
+- For Lean, use the pinned toolchain and name the exact declaration and axioms. Preserve checked theorem coverage and note interface changes when splitting a module. Track formalization and module work through the [standing issues](docs/README.md#standing-work).
+- A useful attempt can end with a counterexample, a failed proof step, or a reproducible bound. Use the [attempt template](docs/problems/attempt-template.md) for a substantial attempt. Include attribution and disclose AI assistance in the PR.
+
+## Verify and hand off
+
+Use the smallest existing check that covers the change. The [reproduction guide](README.md#reproduce) lists scoped commands and the full suite. Use `make check` for the quick release gate when feasible, `make paper` for manuscript changes, and the relevant pinned build and audit for Lean. Run `python3 scripts/refresh_manifest.py` after changes to public payload files. Preserve source-pinned receipts and report checks that ran, failed, or are still pending.
+
+End with the issue or claim, result or obstruction, changed paths, exact commands and outcomes, and the next unresolved step. Stop when the chosen task is complete or the stated budget is reached. A scoped handoff is useful even when the larger theorem remains open.

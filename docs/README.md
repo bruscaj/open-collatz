@@ -1,6 +1,16 @@
-# Research tracks
+# Open Collatz documentation
 
 The [roadmap](roadmap.md) describes the current priorities. The [open research catalogue](open-questions.md) gives scoped questions and first tasks. The [contributor guide](../.github/CONTRIBUTING.md) explains how to coordinate work and submit it for review.
+
+| What you want to do | Where to begin |
+| --- | --- |
+| Understand the main research and reproduce results | [Main research](general/README.md) |
+| Pick a problem or continue a proof attempt | [Open problems and attempts](problems/README.md) |
+| Develop reusable mathematical tools | [Theory and studies](theory/README.md) |
+| Check Lean coverage or take on a formalization task | [Formalization progress](formalization/README.md) |
+| Use an AI assistant to navigate or contribute | [AI contributor guide](ai-contributors.md) |
+
+## Research tracks
 
 | Track | Start here |
 | --- | --- |

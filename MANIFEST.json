@@ -4,8 +4,8 @@
   "files": [
     {
       "path": ".github/CONTRIBUTING.md",
-      "bytes": 4503,
-      "sha256": "7c9071e72223785ae7db60fdaa2f41ec360b1236d3bbc73ad375cb1b9076937e"
+      "bytes": 4727,
+      "sha256": "755346b8f234bcfaa88761d66bfc0a082badc2c5b5438b5534fe1bf4c4ed3bc1"
     },
     {
       "path": ".github/OPEN_RESEARCH_QUESTIONS.md",
@@ -33,6 +33,11 @@
       "sha256": "8c8399a41593fae5296dd6310e2a59836380f10063993a844b8cc66c11afeeb0"
     },
     {
+      "path": "AGENTS.md",
+      "bytes": 3333,
+      "sha256": "4bcd8ae9879008a4166a4f250563a9b54175da64f8ad704c796f48d7e67072f8"
+    },
+    {
       "path": "CHANGELOG.md",
       "bytes": 14121,
       "sha256": "37e28c61500b225e059f99bfef5d4b1c79ec5887fa48c9783a6c6f9deb4d6b6e"
@@ -44,8 +49,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 22031,
-      "sha256": "c51cec2d1f3d2c0eeeed862da61f8112046d363d968b130a7fdd44a581d9a7c4"
+      "bytes": 22201,
+      "sha256": "054325ebca0733501a4fcf6b18c8f21b3abc9b906186b8e9c0138d5a875d5cfe"
     },
     {
       "path": "certificates/exposition/examples.json",
@@ -699,8 +704,13 @@
     },
     {
       "path": "docs/README.md",
-      "bytes": 2675,
-      "sha256": "edfcbfc3f15a78bf79204c2e1a3c0e6a65d997e4257e5f8189ab973e5081f833"
+      "bytes": 3236,
+      "sha256": "0bcd79b4c837d1ab54fef8c018294fc60c6112441ba07d2ab5d28792a9c87714"
+    },
+    {
+      "path": "docs/ai-contributors.md",
+      "bytes": 1513,
+      "sha256": "6026843c3d20eb55181be44019880d45b4a4cff6642aee55b1e2f70996161c6a"
     },
     {
       "path": "docs/blueprints/seven-step-capture.md",
@@ -708,14 +718,69 @@
       "sha256": "b307531453806a861a05676a3e2a5c8fb66a6b65fb9a3652daea5ac5fa26ad03"
     },
     {
+      "path": "docs/formalization/README.md",
+      "bytes": 1977,
+      "sha256": "d6d49fc33973b19473765e95f1963e968e246327007318e9601490802c418e88"
+    },
+    {
+      "path": "docs/general/README.md",
+      "bytes": 882,
+      "sha256": "38aa6ac1d629403a960be6724c554e22517bb1d06ce89ed26b18fffa28326d2e"
+    },
+    {
       "path": "docs/open-questions.md",
       "bytes": 12083,
       "sha256": "fe291e207c07b2189bd8aa5b0894c0c24c200917bd37362e75eba5581a9cfa21"
     },
     {
+      "path": "docs/problems/README.md",
+      "bytes": 1221,
+      "sha256": "3be1964ac16de7bd9e6e9a6ed9baa048c2f4757bb2eb0d883e711e293a8805a9"
+    },
+    {
+      "path": "docs/problems/attempt-template.md",
+      "bytes": 792,
+      "sha256": "63d91b620e6be49641364861206b24e1fc6b9b00a814470b5c64ef940c2a29e4"
+    },
+    {
+      "path": "docs/problems/b1-capture.md",
+      "bytes": 609,
+      "sha256": "05bc117ce79ebab66a71049747ed91d079513e2a20c76f6ea016c9ac82b3f76e"
+    },
+    {
+      "path": "docs/problems/capture-alternatives.md",
+      "bytes": 713,
+      "sha256": "3d89ab58a3fb46d5317d6e10b732e45159b95ae23850a573ad64c48cfd65ebcd"
+    },
+    {
+      "path": "docs/problems/m4.md",
+      "bytes": 637,
+      "sha256": "b3292b79c5c25694918fcf50eedab5eac78e41fd4beba2df54fa6f17b1f61293"
+    },
+    {
+      "path": "docs/problems/o3-prime.md",
+      "bytes": 631,
+      "sha256": "9906b4a8617f29ed7e189cce0f838b7a3bbef0f38a4aa65aaf62e44341f04d70"
+    },
+    {
+      "path": "docs/problems/r8.md",
+      "bytes": 635,
+      "sha256": "a93374bba8b6eda7a8a96adc5ff82583219fee90bc6ef717985bdd85c4de7132"
+    },
+    {
+      "path": "docs/problems/r9.md",
+      "bytes": 553,
+      "sha256": "5a4f177450dad498b84b2c94683de8f21daade9a4b554a5049ea2985350ef16f"
+    },
+    {
       "path": "docs/roadmap.md",
       "bytes": 4951,
       "sha256": "ba76c67ff21fb6f741249c14c0905041516b53889ff66070e62a76dcfb2a7c3b"
+    },
+    {
+      "path": "docs/theory/README.md",
+      "bytes": 1256,
+      "sha256": "33144d1aebcf84ae913dc20eef5bdba9455b5f86ef9a3e9047240e32f99047c4"
     },
     {
       "path": "docs/tracks/basin-algebra.md",
@@ -3399,8 +3464,8 @@
     },
     {
       "path": "scripts/refresh_manifest.py",
-      "bytes": 1694,
-      "sha256": "847ee67df115ffeb2d9979c905279db90bb5855f5b65057649ba4a452938b3ea"
+      "bytes": 1707,
+      "sha256": "53b13dbeaf2ad9f69321b84cd2600dc237080c3eb422a5ee4e07325404c7ec79"
     },
     {
       "path": "scripts/render_figures.py",
