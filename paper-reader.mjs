@@ -157,7 +157,14 @@ async function renderPage(sheet) {
           const dest = typeof annotation.dest === "string" ? await doc.getDestination(annotation.dest) : annotation.dest;
           if (!dest) return;
           const index = typeof dest[0] === "number" ? dest[0] : await doc.getPageIndex(dest[0]);
-          if (doc === pdf && active.get(sheet) === job) jump(index + 1);
+          const target = await doc.getPage(index + 1);
+          const view = target.getViewport({scale:1});
+          const top = dest[1]?.name === "XYZ" ? dest[3]
+            : ["FitH", "FitBH"].includes(dest[1]?.name) ? dest[2] : null;
+          const fraction = Number.isFinite(top)
+            ? Math.max(0, Math.min(1, view.convertToViewportPoint(0, top)[1] / view.height))
+            : 0;
+          if (doc === pdf && active.get(sheet) === job) jump(index + 1, fraction);
         };
       }
       const [x1,y1,x2,y2] = viewport.convertToViewportRectangle(annotation.rect);

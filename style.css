@@ -253,7 +253,6 @@ button.row-title { font-weight:500; }
 #paper-reader {position:fixed;z-index:8;inset:0 0 0 auto;width:52vw;background:var(--paper);border-left:1px solid var(--line);display:flex;flex-direction:column}
 #paper-reader header {display:flex;gap:.75rem;align-items:center;flex-wrap:wrap;padding:.65rem;border-bottom:1px solid var(--line);font:.85rem/1.4 var(--mono)}
 #paper-reader strong {flex:1}
-#paper-frame {width:100%;flex:1;border:0}
 body.reading {padding-right:52vw}
 body.reading .shell {width:94%}
 body.reading .research-index,body.reading .tracks {display:block}
@@ -277,7 +276,7 @@ body.reading .wheel {display:none}
 .reader-tools {padding:.55rem 1rem;border-bottom:1px solid var(--line);flex-wrap:wrap;}
 .reader-tools label {display:flex;align-items:center;gap:.35rem;}
 .reader-tools input {width:4em;}
-#paper-reader :is(button,select,input) {border:1px solid var(--line);border-radius:2px;background:#fff;color:var(--ink);font:inherit;padding:.28rem .42rem;}
+#paper-reader :is(.reader-head,.reader-tools) :is(button,select,input) {border:1px solid var(--line);border-radius:2px;background:#fff;color:var(--ink);font:inherit;padding:.28rem .42rem;}
 #paper-reader button:disabled {opacity:.4;}
 #paper-tab {margin-left:auto;color:var(--accent);}
 #paper-surface {min-height:0;flex:1;overflow:auto;padding:16px;background:#e9eae7;scrollbar-gutter:stable;}
