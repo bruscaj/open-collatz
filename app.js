@@ -301,6 +301,7 @@ function renderResults() {
 async function selectView(name, initial = new URLSearchParams()) {
   const request = ++selection;
   currentView = name;
+  document.querySelector("#workspace-title").textContent = viewButtons.find(button => button.dataset.view === name).textContent;
   limit = batchSize;
   const view = views[name];
   for (const button of viewButtons) button.setAttribute("aria-pressed", String(button.dataset.view === name));
@@ -416,12 +417,12 @@ function drawWheel() {
   };
   for (let i = 0; i < 128; i++) {
     const even = i % 2 === 0;
-    ctx.strokeStyle = even ? "rgba(224,252,131,.65)" : "rgba(130,214,195,.5)";
+    ctx.strokeStyle = even ? "rgba(25,43,55,.55)" : "rgba(51,85,178,.48)";
     ctx.beginPath();
     ctx.moveTo(...point(i));
     ctx.lineTo(...point((even ? i / 2 : 3 * i + 1) % 128));
     ctx.stroke();
-    ctx.fillStyle = "#edf5cd";
+    ctx.fillStyle = "#2c4569";
     ctx.fillRect(...point(i), 1.8, 1.8);
   }
 }
