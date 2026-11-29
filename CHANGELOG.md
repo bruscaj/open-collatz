@@ -2,6 +2,8 @@
 
 ## Research update — 29 November 2026
 
+- Added a ledger-wide theory digest for 335 additional in-scope entries, preserving each claim, evidence description, and limit.
+
 - Added a ledger-based public register for perturbation-population and basin-algebra theory, preserving result IDs, evidence types, and open limits.
 
 - Added a separate manuscript section with the newer B1 witness-search residual and directed two-stage A3/N03 reductions, followed by scoped results from unmerged development drafts OPR-67, OPR-69, OPR-70 and OPR-71.

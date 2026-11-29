@@ -1356,6 +1356,17 @@
       ],
       "lean_declarations": [],
       "limitations": "Covers the named perturbation-design, perturbation-population (except external problem candidate and archive record), basin-algebra/nearby-trajectory, and perturbed-word ledger sections. Measure-typical, symbolic, selected-tree, and finite-family results do not classify all positive integer basins; global capture remains open."
+    },
+    {
+      "id": "UPDATE-FULL-LEDGER-DIGEST",
+      "tex_label": "sec:full-research-ledger-digest",
+      "title": "Current research ledger theory digest beyond the focused perturbation register",
+      "evidence_status": "Reproduces ledger claims, evidence descriptions, and limits for 335 additional entries; preserves written, conditional, Lean, finite-certificate, and observational status as recorded. Not an independent proof audit.",
+      "artifacts": [
+        "tex/research_ledger_digest.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "Four explicit exclusions are non-theory/admin or separate external-question items. Full source derivations and checkers are not bundled; the digest does not independently verify all results or rerun all historical checks."
     }
   ],
   "literature_scope": "Citation keys resolve in tex/references.tex. Relationships identify attribution and limits, not a literature-wide priority certification."

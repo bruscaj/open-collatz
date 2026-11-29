@@ -23,6 +23,10 @@ The PDF now includes a separate update with the latest B1 residual and two-stage
 The bounded-grow inverse sieve, many-cycle schedule constructions, schedule-uniform descent, and B1 first-meeting law have **no Lean proof reported** for those draft packages. The two-stage W reductions and B1 screen equivalence have Lean-checked counterparts in a separate development project, but cannot be replayed from this repository. Capture of every complementary obligation remains open. Adjacent scaled-mirror research is screened out because no transfer to this physical map is established. The separate external-problem papers are unchanged. See [the manuscript update](tex/research_updates.tex) and [updated claim map](claims.json).
 
 
+## Full research ledger digest
+
+The PDF now appends claim/evidence/limit summaries for the remaining in-scope theory entries in the current research ledger. Taken together with the focused perturbation and basin register and the open-PR update, the PDF indexes every ledger result except two external-question candidates and two artifact-recovery records, which are explicitly identified as out of scope or non-theory. The digest preserves the ledger's evidence labels and does not independently verify every proof or rerun every archived checker.
+
 ## Results and limits
 
 The [external-problem research register](papers/external_problems/README.md)
