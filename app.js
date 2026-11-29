@@ -136,18 +136,7 @@ const starterTasks = {
   ]
 };
 const views = {
-  sprint: {
-    url: `${api}/issues?milestone=1&state=open&per_page=100`,
-    source: `${repo}/milestone/1`,
-    label: "Contributor pilot",
-    all: "All tasks",
-    placeholder: "",
-    map: data => data.filter(item => !item.pull_request).map(item => ({
-      id: "#" + item.number, title: item.title, href: repo + "/issues/" + item.number,
-      owners: item.assignees.map(person => "@" + person.login),
-      review: item.labels.some(label => label.name === "ready for review")
-    }))
-  },
+  activity: { source: repo, label: "Repository", all: "", placeholder: "" },
   issues: {
     url: `${api}/issues?state=open&sort=updated&per_page=100`,
     source: `${repo}/issues`,
@@ -157,6 +146,7 @@ const views = {
     map: data => data.filter(item => !item.pull_request && Number.isSafeInteger(item.number)).map(item => ({
       id: `#${item.number}`, title: item.title, href: `${repo}/issues/${item.number}`,
       tags: (item.labels ?? []).map(label => label.name).filter(Boolean),
+      people: item.assignees.map(person => person.login), updated: item.updated_at,
       searchText: item.body, meta: dateLabel(item.updated_at),
     })),
   },
@@ -192,7 +182,7 @@ const views = {
     placeholder: "Title, PR number, or keyword",
     map: data => data.filter(item => Number.isSafeInteger(item.number) && !item.head?.ref?.startsWith("ci/probe-")).map(item => ({
       id: `#${item.number}`, title: item.title, href: `${repo}/pull/${item.number}`,
-      tags: [pullState(item)], searchText: item.body, meta: dateLabel(item.updated_at),
+      people: item.user ? [item.user.login] : [], updated: item.updated_at, merged: item.merged_at, tags: [pullState(item)], searchText: item.body, meta: dateLabel(item.updated_at),
     })),
   },
   releases: {
@@ -204,7 +194,7 @@ const views = {
     map: data => data.filter(item => !item.draft && typeof item.tag_name === "string").map(item => ({
       id: item.tag_name, title: item.name || item.tag_name,
       href: `${repo}/releases/tag/${encodeURIComponent(item.tag_name)}`,
-      tags: [item.prerelease ? "Prerelease" : "Release"],
+      published: item.published_at, people: item.author ? [item.author.login] : [], tags: [item.prerelease ? "Prerelease" : "Release"],
       pdfs: (item.assets || []).filter(asset => asset.name.toLowerCase().endsWith(".pdf")).map(asset => ({
         title: asset.label || asset.name, href: `${repo}/releases/download/${encodeURIComponent(item.tag_name)}/${encodeURIComponent(asset.name)}`
       })),
@@ -213,7 +203,7 @@ const views = {
   },
 };
 
-let currentView = "sprint";
+let currentView = "activity";
 let limit = batchSize;
 let selection = 0;
 const loaded = new Map();
@@ -365,24 +355,41 @@ function renderResults() {
   }
 }
 
-function renderSprint(rows) {
-  const board = document.querySelector("#sprint-board");
-  const groups = [[], [], []];
-  for (const row of rows) groups[row.review ? 2 : row.owners.length ? 1 : 0].push(row);
-  board.replaceChildren();
-  ["Ready to pick up", "In progress", "Needs review"].forEach((name, i) => {
-    const column = element("section");
-    column.append(element("h3", name + " · " + groups[i].length));
-    for (const row of groups[i]) {
-      const card = element("article");
-      card.append(resultLink(row.id + " " + row.title, row.href), element("small", row.owners.join(", ") || "Unassigned"));
-      column.append(card);
+async function showActivity(request) {
+  const feeds = await Promise.allSettled(["issues", "pulls", "releases"].map(loadView));
+  if (selection !== request) return;
+  const [issues, pulls, releases] = feeds.map(feed => feed.status === "fulfilled" ? feed.value : []);
+  const ongoing = [
+    ...issues.filter(row => row.people.length).map(row => ({row, type: "Assigned issue", date: row.updated})),
+    ...pulls.filter(row => ["Open", "Draft"].includes(row.tags[0])).map(row => ({row, type: row.tags[0] + " PR", date: row.updated}))
+  ];
+  const outcomes = [
+    ...pulls.filter(row => row.merged).map(row => ({row, type: "Merged PR", date: row.merged})),
+    ...releases.map(row => ({row, type: row.tags[0], date: row.published}))
+  ];
+  const feed = document.querySelector("#activity-feed");
+  feed.replaceChildren();
+  for (const [heading, entries] of [["Work underway", ongoing], ["Recent outcomes", outcomes]]) {
+    const section = element("section");
+    section.append(element("h3", heading));
+    const list = element("ul");
+    for (const {row, type, date} of entries.sort((a,b) => Date.parse(b.date) - Date.parse(a.date)).slice(0, 6)) {
+      const item = element("li");
+      item.append(element("small", type + " · " + dateLabel(date)), resultLink(row.title, row.href));
+      const byline = element("div", null, "byline");
+      for (const login of row.people) byline.append(resultLink("@" + login, "https://github.com/" + encodeURIComponent(login)));
+      item.append(byline);
+      list.append(item);
     }
-    if (!groups[i].length) column.append(element("small", "No tasks here."));
-    board.append(column);
-  });
-  board.hidden = false;
-  boardStatus.textContent = "Comment on a task to take it. Assignees show ownership. Add the ready for review label when evidence is ready.";
+    if (entries.length) section.append(list);
+    else section.append(element("p", "No entries in the available feeds."));
+    feed.append(section);
+  }
+  feed.append(resultLink("Explore mathematical results and proof status →", "?view=claims#workspace"));
+  feed.hidden = false;
+  boardStatus.textContent = feeds.every(f => f.status === "fulfilled")
+    ? "From GitHub · issue assignees, PR authors and release publishers"
+    : "Some GitHub feeds are unavailable. Showing the activity we could load.";
 }
 
 async function selectView(name, initial = new URLSearchParams()) {
@@ -391,8 +398,8 @@ async function selectView(name, initial = new URLSearchParams()) {
   document.querySelector("#workspace-title").textContent = viewButtons.find(button => button.dataset.view === name).textContent;
   limit = batchSize;
   const view = views[name];
-  document.querySelector("#sprint-board").hidden = true;
-  savedOnly.parentElement.hidden = name === "sprint";
+  document.querySelector("#activity-feed").hidden = true;
+  savedOnly.parentElement.hidden = name === "activity";
   for (const button of viewButtons) button.setAttribute("aria-pressed", String(button.dataset.view === name));
   query.value = initial.get("q") || "";
   savedOnly.checked = false;
@@ -405,16 +412,16 @@ async function selectView(name, initial = new URLSearchParams()) {
   boardSource.textContent = `${view.label} ↗`;
   boardStatus.textContent = "Loading from GitHub…";
   try {
-    const rows = await loadView(name);
-    if (selection !== request) return;
-    if (name === "sprint") {
+    if (name === "activity") {
       const address = new URL(location.href);
       for (const key of ["filter", "q", "record"]) address.searchParams.delete(key);
       address.searchParams.set("view", name);
       history.replaceState(null, "", address);
-      renderSprint(rows);
+      await showActivity(request);
       return;
     }
+    const rows = await loadView(name);
+    if (selection !== request) return;
     const tags = [...new Set(rows.flatMap(row => row.tags))].sort((a, b) => a.localeCompare(b));
     filter.append(...tags.map(tag => new Option(tag.length > 82 ? `${tag.slice(0, 79)}…` : tag, tag)));
     if (tags.includes(initial.get("filter"))) filter.value = initial.get("filter");
