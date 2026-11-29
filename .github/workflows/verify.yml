@@ -492,13 +492,16 @@ jobs:
           elan toolchain install leanprover/lean4:v4.19.0
           elan toolchain install leanprover/lean4:v4.24.0
       - name: Check every certificate, Lean project, and manuscript
-        run: python3 scripts/verify.py --mode all --report /tmp/verification.json
+        run: python3 scripts/verify.py --mode all --report /tmp/verification.json --paper-build-output /tmp/release-paper.pdf
       - name: Preserve release receipt
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: release-verification-${{ github.sha }}
-          path: /tmp/verification.json
+          path: |
+            /tmp/verification.json
+            /tmp/release-paper.pdf
+          if-no-files-found: warn
   verification:
     # Keep the existing required check name during the rollout.
     name: evidence
