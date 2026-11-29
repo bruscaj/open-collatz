@@ -48,6 +48,8 @@ def main():
     parser.add_argument("--mode", choices=("quick", "full", "all"), default="quick")
     parser.add_argument("--workers", type=int, default=4)
     parser.add_argument("--report", type=Path)
+    parser.add_argument("--paper-build-output", type=Path,
+                        help="preserve the all-mode PDF build and compare it with paper.pdf")
     parser.add_argument("--toolchain-419", type=Path)
     parser.add_argument("--toolchain-424", type=Path)
     args = parser.parse_args()
@@ -191,7 +193,23 @@ def main():
                     if value:
                         cmd.extend((option,value.resolve()))
                 run("all pinned Lean projects and full theorem axiom inventory", cmd)
-                run("clean manuscript compilation", [py, "scripts/build_paper.py", "--output", tmp / "paper.pdf"])
+                paper_output = args.paper_build_output.resolve() if args.paper_build_output else tmp / "paper.pdf"
+                if paper_output == (ROOT / "paper.pdf").resolve():
+                    raise ValueError("paper build output must not overwrite the checked-in PDF")
+                run("clean manuscript compilation", [py, "scripts/build_paper.py", "--output", paper_output])
+                generated_pdf_sha = hashlib.sha256(paper_output.read_bytes()).hexdigest()
+                committed_pdf_sha = hashlib.sha256((ROOT / "paper.pdf").read_bytes()).hexdigest()
+                report["paper_pdf_comparison"] = {
+                    "generated_sha256": generated_pdf_sha,
+                    "committed_sha256": committed_pdf_sha,
+                    "byte_identical": generated_pdf_sha == committed_pdf_sha,
+                }
+                if generated_pdf_sha != committed_pdf_sha:
+                    raise ValueError(
+                        "Clean TeX build does not match checked-in paper.pdf; "
+                        "download the preserved build artifact and update paper.pdf/MANIFEST.json"
+                    )
+                print("PASS checked-in paper.pdf matches the clean TeX build", flush=True)
                 run("clean external draft compilations", [py, "papers/build.py", "--output-dir", tmp / "external-papers"])
             report["status"] = "passed"
         except Exception as error:

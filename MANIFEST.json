@@ -4,8 +4,8 @@
   "files": [
     {
       "path": ".github/workflows/verify.yml",
-      "bytes": 21787,
-      "sha256": "36b4539dace58dfba44d5bdc0556147b57c62c6649c2d9633ec8b5918cffd5df"
+      "bytes": 21915,
+      "sha256": "2c934c138e1c25afc23d38bce0051012f545c77dbf10f2a9904dfe4c2b60977e"
     },
     {
       "path": ".gitignore",
@@ -24,8 +24,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 23432,
-      "sha256": "4926437b9027a296544fb092e9be02adc81c929c0fb4d5b7f55d4399571111ef"
+      "bytes": 23662,
+      "sha256": "0f65101ecb882c8a02371c0e842dbd167cf4b2e791bb10039ee49b7a8771a6e3"
     },
     {
       "path": "certificates/exposition/examples.json",
@@ -3324,8 +3324,8 @@
     },
     {
       "path": "scripts/build_paper.py",
-      "bytes": 2044,
-      "sha256": "7231688f10c9a3696d2970f01c069822007bd70ec608282e5757185dad541396"
+      "bytes": 2025,
+      "sha256": "9385befd374167735fa44549abf9acb13e75e641111f6d29031667dcd264dee5"
     },
     {
       "path": "scripts/refresh_manifest.py",
@@ -3339,8 +3339,8 @@
     },
     {
       "path": "scripts/verify.py",
-      "bytes": 13223,
-      "sha256": "5c7856bb86fde0016912f791812b2b63d31be1866eb8ae3de345949fdb397989"
+      "bytes": 14493,
+      "sha256": "d6440d474fe9168488cdf75ef64c21d0008f0a1a56aff284cbdc8cdf6b2c16a9"
     },
     {
       "path": "tex/foundations.tex",
