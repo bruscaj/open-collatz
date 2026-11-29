@@ -1,6 +1,6 @@
 # Research roadmap
 
-We study how fixed periodic impulses change the shortcut Collatz map. The concrete proof target is capture for the fixed seven-step word `(0,0,1,-1,0,1,-1)`. Perturbation distance and basin algebra are also research goals in their own right. They ask how nearby trajectories separate or meet, and what exact arithmetic can establish about the basins of a forced map.
+Open Collatz welcomes work on the original Collatz conjecture and other open Collatz-type problems. Our first research program studies how fixed periodic impulses change the shortcut Collatz map. Its concrete proof target is capture for the fixed seven-step word `(0,0,1,-1,0,1,-1)`. Perturbation distance and basin algebra are also research goals in their own right. They ask how nearby trajectories separate or meet, and what exact arithmetic can establish about the basins of a forced map.
 
 The [research track index](README.md) brings together the papers, certificates, and contribution issues for each area. The [open research catalogue](open-questions.md) lists individual proof targets and reviews within each track, with links to the issues where contributors can coordinate.
 

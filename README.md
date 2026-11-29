@@ -1,16 +1,18 @@
 # Open Collatz
 
-**Collaborative research on Collatz dynamics, periodic forcing, and basin structure.**
+**An open collaboration on the Collatz conjecture and related problems.**
+
+[Browse problems, progress, and starter tasks on the project site.](https://bruscaj.github.io/open-collatz/)
 
 **New here?** Start with [three small contributor tasks](docs/start.md) or join the [contributor pilot](https://github.com/bruscaj/open-collatz/issues/26). You can reproduce an exact check, review a proof, or formalize a Lean lemma.
 
 **Public research draft.** Read [*Periodic forcing of the shortcut Collatz map* (PDF)](paper.pdf), [its TeX source](paper.tex), or the [claim-to-evidence map](claims.json). **Authors: Open-Collatz contributors.** [Jake S. Brusca](https://github.com/bruscaj) founded the project. OpenAI’s ChatGPT assisted with proof ideas, writing, code, Lean proofs, and review. See [reuse and credit](docs/reuse-and-credit.md) and [citation metadata](CITATION.cff).
 
-This repository studies the shortcut Collatz map with fixed periodic integer impulses and an explicit forcing phase. The dynamics continue through zero. It contains a self-contained manuscript, the selected Lean proof projects, and exact arithmetic certificates with their reproduction programs.
+Our first research program studies the shortcut Collatz map with fixed periodic integer impulses and an explicit forcing phase. The dynamics continue through zero. It contains a self-contained manuscript, the selected Lean proof projects, and exact arithmetic certificates with their reproduction programs.
 
 ## Research goals and contributions
 
-Our concrete proof goal is to settle the remaining capture obligation for the fixed seven-step forcing. Two parallel directions study how nearby trajectories separate or merge and how affine branches compose to describe their basins. The [research roadmap](docs/roadmap.md) gives the current milestones, starting references, and suggested first steps. The [open research catalogue](docs/open-questions.md) lists specific theorem targets and verification tasks.
+We welcome work on any open Collatz-type problem, including the original conjecture, variants, and related dynamics. One current proof goal is to settle the remaining capture obligation for the fixed seven-step forcing. Two parallel directions study how nearby trajectories separate or merge and how affine branches compose to describe their basins. The [research roadmap](docs/roadmap.md) gives the current milestones, starting references, and suggested first steps. The [open research catalogue](docs/open-questions.md) lists specific theorem targets and verification tasks.
 
 Pick an [open research task](https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20is%3Aopen) or propose one. The [contributor guide](.github/CONTRIBUTING.md) walks through choosing a claim, preparing evidence, and opening a pull request.
 
