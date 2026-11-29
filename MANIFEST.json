@@ -3,6 +3,16 @@
   "scope": "Exact public payload; excludes this manifest and generated build files.",
   "files": [
     {
+      "path": ".github/CONTRIBUTING.md",
+      "bytes": 2668,
+      "sha256": "16f2e6cab7045b7ff15bf86a2d1e5c0d165b4aa22b37c18437e2b613571ea603"
+    },
+    {
+      "path": ".github/pull_request_template.md",
+      "bytes": 446,
+      "sha256": "6ec146859a08cabe3c1dbd489a891a541fa9da31d026982e3e9588ec960212c1"
+    },
+    {
       "path": ".github/workflows/verify.yml",
       "bytes": 21787,
       "sha256": "36b4539dace58dfba44d5bdc0556147b57c62c6649c2d9633ec8b5918cffd5df"
@@ -24,8 +34,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 20964,
-      "sha256": "c14a60a83369d5639b3a2dd57b4f14597ed1bc7aa60f1f85e97f76f3c6f6591b"
+      "bytes": 21250,
+      "sha256": "a84d6a14025758e3885cc288cd8ae654fa5c3801b88d3fcd7ab13b82eb19e16c"
     },
     {
       "path": "certificates/exposition/examples.json",

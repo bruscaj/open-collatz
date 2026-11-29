@@ -6,6 +6,10 @@
 
 This repository studies the shortcut Collatz map with fixed periodic integer impulses and an explicit forcing phase. The dynamics continue through zero. It contains a self-contained manuscript, the selected Lean proof projects, and exact arithmetic certificates with their reproduction programs.
 
+## Contribute
+
+Help reproduce an estimate, review a proof, build a small Lean formalization, or document a counterexample. See the [contributor guide](.github/CONTRIBUTING.md) and the [open research tasks](https://github.com/bruscaj/perturbed_collatz/issues?q=is%3Aissue%20is%3Aopen).
+
 ## The current seven-step result
 
 Every safe phased state is captured **if and only if** each positive B1 launch outside five explicit guards is captured. Here B1 means starting at physical height `6t−1` in phase one. The Lean proof verifies the equivalence, including a whole progression outside the guards. Proving capture on that complement remains open. [The exact Lean theorem](lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean) · [Manuscript section](tex/frontier.tex)
