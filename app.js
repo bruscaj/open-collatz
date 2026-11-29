@@ -612,7 +612,7 @@ document.addEventListener("click", event => {
   document.querySelector("#paper-tab").href = link.href;
   const session = ++readerSession;
   document.querySelector("#paper-status").textContent = "Loading manuscript…";
-  import("./paper-reader.mjs").then(module => {
+  import("./paper-reader.mjs?v=continuous-1").then(module => {
     if (session !== readerSession) return;
     paperModule = module;
     module.openPaper(link.href);
