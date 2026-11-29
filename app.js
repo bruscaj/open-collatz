@@ -573,7 +573,8 @@ document.querySelector("#orbit-reset").addEventListener("click", () => {
 });
 
 const reader = document.querySelector("#paper-reader");
-const frame = document.querySelector("#paper-frame");
+let paperModule;
+let readerSession = 0;
 let paperOpener;
 const mobilePaper = matchMedia("(max-width:850px)");
 function syncReaderAccess() {
@@ -585,7 +586,8 @@ mobilePaper.addEventListener("change", syncReaderAccess);
 function closePaper() {
   reader.hidden = true;
   document.body.classList.remove("reading");
-  frame.removeAttribute("src");
+  readerSession++;
+  paperModule?.clear();
   syncReaderAccess();
   paperOpener?.focus();
 }
@@ -604,8 +606,18 @@ document.addEventListener("click", event => {
   reader.hidden = false;
   document.body.classList.add("reading");
   syncReaderAccess();
-  document.querySelector("#paper-name").textContent = link.closest("article")?.querySelector("h3")?.textContent || "Research paper";
+  const card = [...document.querySelectorAll(".manuscript-card")].find(card => [...card.querySelectorAll("a")].some(a => a.href === link.href));
+  document.querySelector("#paper-name").textContent = card?.querySelector("h3").textContent || "Research paper";
+  document.querySelector("#paper-edition").textContent = link.textContent.includes("Citable") ? "Citable release · November 2026" : "Working draft · November 2026";
   document.querySelector("#paper-tab").href = link.href;
-  frame.src = link.href;
+  const session = ++readerSession;
+  document.querySelector("#paper-status").textContent = "Loading manuscript…";
+  import("./paper-reader.mjs").then(module => {
+    if (session !== readerSession) return;
+    paperModule = module;
+    module.openPaper(link.href);
+  }).catch(() => {
+    if (session === readerSession) document.querySelector("#paper-status").textContent = "The reader could not load. Use Open PDF above.";
+  });
   document.querySelector("#close-paper").focus();
 });

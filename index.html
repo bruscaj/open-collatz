@@ -7,8 +7,9 @@
 <meta name="description" content="A public, collaborative mathematics project for anyone interested in Collatz-type problems. Join mathematicians, hobbyists, and AI practitioners to explore questions and check results together.">
 <title>Open Collatz — Research workspace</title>
 <link rel="icon" href="icon.png" type="image/png">
-<link rel="stylesheet" href="style.css?v=card-reader-5">
-<script src="app.js?v=card-reader-5" defer></script>
+<link rel="stylesheet" href="vendor/pdfjs/text-layer.css">
+<link rel="stylesheet" href="style.css?v=folio-reader-6">
+<script src="app.js?v=folio-reader-6" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -144,7 +145,9 @@
 </main>
 <footer class="shell footer"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a><p>Open-Collatz contributors · <a href="https://github.com/bruscaj/open-collatz/pull/6">Proposed onboarding and licensing (PR #6)</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/.github/CONTRIBUTING.md">Contributor guide draft</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/reuse-and-credit.md">Reuse and credit draft</a></p><a href="https://github.com/bruscaj/open-collatz/issues/22">Help with human review ↗</a></footer>
 <aside id="paper-reader" aria-label="Paper reader" hidden>
-<header><strong id="paper-name"></strong><a id="paper-tab" target="_blank" rel="noopener">New tab ↗</a><button type="button" id="close-paper">Close ×</button></header>
-<iframe id="paper-frame" title="Paper PDF"></iframe></aside>
+<header class="reader-head"><div class="reader-meta"><span id="paper-edition">Manuscript</span><button type="button" id="close-paper">Close ×</button></div><h2 id="paper-name"></h2></header>
+<div class="reader-tools"><label>Page <input id="paper-page" type="number" min="1" value="1" disabled></label><span id="paper-total"></span><button id="paper-prev" aria-label="Previous page" disabled>←</button><button id="paper-next" aria-label="Next page" disabled>→</button><label class="reader-zoom">Zoom <select id="paper-zoom"><option value="1">Fit width</option><option value="1.25">125%</option><option value="1.5">150%</option><option value="2">200%</option></select></label><a id="paper-tab" target="_blank" rel="noopener">Open PDF ↗</a></div>
+<div id="paper-surface" tabindex="0" aria-label="Manuscript page"><div id="paper-sheet"></div></div>
+<p id="paper-status" role="status"></p></aside>
 </body>
 </html>
