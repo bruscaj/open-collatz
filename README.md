@@ -12,6 +12,10 @@ Every safe phased state is captured **if and only if** each positive B1 launch o
 
 Almost every B1 parameter in each fixed progression merges with its smaller neighbor. The parameters for which the argument gives no merger still matter for universal capture. A separate theorem puts an ancestor of each target inside every sufficiently large interval of fixed relative width. The release also includes regular-domain entry, signed phase comparisons, an alternative phase-two criterion, complete two-clock examples, and the independently replayable proof supplements. [Research update and evidence](certificates/frontier/README.md)
 
+## Perturbation distance and basin algebra
+
+The PDF now includes a ledger-based register of perturbation-design, perturbation-population, basin-algebra, nearby-trajectory, and related perturbed-word results, with each result ID, claim, evidence type, and remaining limit. The register distinguishes symbolic histories, selected inverse trees, typical-target statements, and actual positive-integer basin claims, and preserves Lean status where the ledger reports it (including PERT-02). Full derivations and private checker sources are not bundled; these summaries do not establish all-seed capture.
+
 ## Research update
 
 The PDF now includes a separate update with the latest B1 residual and two-stage A3/N03 reductions, followed by scoped candidate results from several unmerged development drafts. The update distinguishes results with a Lean-checked counterpart in the development project from results with no Lean proof. The newer Lean source modules, draft checkers, and complete source papers are not included in this public repository; only the mathematical statements, evidence tier, and limitations are recorded here.

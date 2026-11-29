@@ -1345,6 +1345,17 @@
       ],
       "lean_declarations": [],
       "limitations": "Finite word counts do not classify words or periods globally, and none proves capture for the fixed seven-step word."
+    },
+    {
+      "id": "UPDATE-PPG-PBA-REGISTER",
+      "tex_label": "sec:perturbation-basin-register",
+      "title": "Perturbation-distance, perturbation-design, population, and basin algebra research register",
+      "evidence_status": "The register preserves the research ledger status for each item, including PERT-02 Lean-checked statements where reported, written arguments, conditional candidates, and exact finite checks. Full private derivations and checker sources are not bundled.",
+      "artifacts": [
+        "tex/perturbation_basin_register.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "Covers the named perturbation-design, perturbation-population (except external problem candidate and archive record), basin-algebra/nearby-trajectory, and perturbed-word ledger sections. Measure-typical, symbolic, selected-tree, and finite-family results do not classify all positive integer basins; global capture remains open."
     }
   ],
   "literature_scope": "Citation keys resolve in tex/references.tex. Relationships identify attribution and limits, not a literature-wide priority certification."
