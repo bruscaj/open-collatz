@@ -8,8 +8,8 @@
 <title>Open Collatz — Research workspace</title>
 <link rel="icon" href="icon.png" type="image/png">
 <link rel="stylesheet" href="vendor/pdfjs/text-layer.css">
-<link rel="stylesheet" href="style.css?v=continuous-toc-2">
-<script src="app.js?v=continuous-toc-2" defer></script>
+<link rel="stylesheet" href="style.css?v=orbit-examples-1">
+<script src="app.js?v=orbit-examples-1" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -21,7 +21,8 @@
 <main id="main">
 <section class="masthead shell" aria-labelledby="page-title">
 <div class="mast-copy"><h1 id="page-title">Open Collatz</h1><p class="mast-description">A public, collaborative mathematics project for mathematicians, hobbyists, AI researchers and builders, and anyone curious about the Collatz conjecture or its variants.</p><div class="quick-start"><a href="#first-orbit">Try an orbit ↓</a><a href="?view=issues&amp;record=%235">Reproduce one result ↗</a></div></div>
-<figure class="wheel"><canvas id="wheel" role="img" aria-label="Circular plot of one classical Collatz step for each seed from zero to 127, with outputs reduced modulo 128"></canvas><figcaption>One Collatz step · seeds 0–127 · output mod 128</figcaption></figure>
+<figure class="wheel" id="step-map"><canvas id="wheel" role="img" aria-label="Circular plot of one classical Collatz step for each seed from zero to 127, with outputs reduced modulo 128"></canvas><figcaption>One classical step · outputs modulo 128
+<label class="visual-control">Trace seed <input id="wheel-seed" aria-label="Trace classical seed" type="range" min="0" max="127" value="43"></label><output id="wheel-value" for="wheel-seed"></output></figcaption></figure>
 </section>
 <div class="research-index shell">
 <div class="view-rail"><p class="rail-label">Repository index</p><div class="board-tabs" role="group" aria-label="Workspace view">
@@ -60,10 +61,11 @@
 <li><a href="#contribute">Starter tasks and agent briefs <span aria-hidden="true">↓</span></a></li>
 <li><a href="pdf/periodic-forcing-6224a4b.pdf">Research PDF <span aria-hidden="true">↗</span></a></li>
 </ul>
-<figure class="plot" aria-labelledby="plot-title">
+<figure class="plot" id="trajectory-comparison" aria-labelledby="plot-title">
 <div class="plot-head"><div><p class="kicker">Periodic forcing</p><h2 id="plot-title">Seven-step orbit</h2></div><span class="formula" aria-label="Impulse word: zero, zero, one, minus one, zero, one, minus one">0 0 + − 0 + −</span></div>
 <canvas id="orbit" role="img" aria-label="Physical heights of seed 113 across 28 forced steps"></canvas>
-<figcaption><div class="seed-buttons" aria-label="Choose a starting height"><span>Seed</span><button type="button" data-seed="17" aria-pressed="false">17</button><button type="button" data-seed="113" aria-pressed="true">113</button><button type="button" data-seed="127" aria-pressed="false">127</button></div><span id="orbit-note" aria-live="polite">Phase one · 28 steps</span></figcaption>
+<figcaption><div class="seed-buttons" aria-label="Choose a starting height"><span>Seed</span><button type="button" data-seed="17" aria-pressed="false">17</button><button type="button" data-seed="113" aria-pressed="true">113</button><button type="button" data-seed="127" aria-pressed="false">127</button></div><label><input id="compare-orbit" type="checkbox"> Compare neighboring seed</label>
+<label class="visual-control">Inspect step <input id="orbit-step" type="range" min="0" max="28" value="0"></label><output id="orbit-note" for="orbit-step compare-orbit">Step 0 · height 113</output></figcaption>
 </figure>
 </aside>
 
@@ -93,7 +95,7 @@
 </article>
 <article class="frontier"><div><p class="kicker">Classical Syracuse dynamics · O3′</p><h3>How often must a potential fail to decrease?</h3></div><div><p>For a positive odd x, take its next odd Collatz iterate S(x). At depth one the potential is log(x) + f(v₂(x+1)). Find the infimum, over f, of the density of inputs where the potential fails to decrease. A first review task is to check that the paper uses the information allowed by the original question.</p><a href="https://github.com/bruscaj/open-collatz/issues/9">Review O3′ and its source ↗</a></div></article>
 <div class="tracks">
-<article><p class="kicker">Trajectory pairs</p><h3>Perturbation distance</h3><p>When do nearby starting values separate or merge under the same forcing schedule?</p><a href="https://github.com/bruscaj/open-collatz/issues/17">Explore the track ↗</a></article>
+<article><p class="kicker">Trajectory pairs</p><h3>Perturbation distance</h3><p>When do nearby starting values separate or merge under the same forcing schedule?</p><a href="#trajectory-comparison">Compare two starts ↑</a><a href="https://github.com/bruscaj/open-collatz/issues/17">Explore the track ↗</a></article>
 <article><p class="kicker">Affine branches</p><h3>Basin algebra</h3><p>Which trajectories reach the same phased state at different times, and which mergers give a smaller rank?</p><a href="https://github.com/bruscaj/open-collatz/issues/19">Explore the track ↗</a></article>
 <article><p class="kicker">Preimages</p><h3>Inverse dynamics</h3><p>How many ancestors does an integer target have, and how are they distributed across progressions?</p><a href="https://github.com/bruscaj/open-collatz/issues/21">Explore the track ↗</a></article>
 </div>

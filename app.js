@@ -18,11 +18,16 @@ const canvas = document.querySelector("#orbit");
 const ctx = canvas.getContext("2d");
 const note = document.querySelector("#orbit-note");
 let seed = 113;
+const compareOrbit = document.querySelector("#compare-orbit");
+const orbitStep = document.querySelector("#orbit-step");
+compareOrbit.addEventListener("change", drawOrbit);
+orbitStep.addEventListener("input", drawOrbit);
 
 function drawOrbit() {
   if (!ctx) return;
   const heights = forcedOrbit(seed);
-  const peak = Math.max(...heights);
+  const neighbor = compareOrbit.checked ? forcedOrbit(seed + 1) : [];
+  const peak = Math.max(...heights, ...neighbor);
   const stride = 10 ** Math.floor(Math.log10(peak));
   const cap = Math.ceil(peak / stride) * stride;
   const width = canvas.clientWidth;
@@ -59,21 +64,32 @@ function drawOrbit() {
     ctx.textAlign = tick === 28 ? "right" : "center";
     ctx.fillText(tick === 28 ? "28 steps" : String(tick), x(tick), bottom + 16);
   }
-  ctx.beginPath();
-  heights.forEach((n, i) => i === 0 ? ctx.moveTo(x(i), y(n)) : ctx.lineTo(x(i), y(n)));
-  ctx.strokeStyle = "#315b36";
-  ctx.lineWidth = 2.3;
-  ctx.lineJoin = "round";
-  ctx.stroke();
-  const crest = heights.indexOf(peak);
-  ctx.fillStyle = "#315b36";
-  for (const i of [0, crest, heights.length - 1]) {
+  const tick = Number(orbitStep.value);
+  function path(values, color, dash) {
     ctx.beginPath();
-    ctx.arc(x(i), y(heights[i]), 3.3, 0, Math.PI * 2);
+    ctx.setLineDash(dash);
+    values.forEach((n, i) => i === 0 ? ctx.moveTo(x(i), y(n)) : ctx.lineTo(x(i), y(n)));
+    ctx.strokeStyle = color;
+    ctx.lineWidth = 2;
+    ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.fillStyle = color;
+    ctx.beginPath();
+    ctx.arc(x(tick), y(values[tick]), 3.6, 0, 2 * Math.PI);
     ctx.fill();
   }
-  canvas.setAttribute("aria-label", `Physical heights for seed ${seed} at phase one over 28 steps, peak ${peak}`);
-  note.textContent = `Phase one · peak ${peak}`;
+  ctx.beginPath();
+  ctx.moveTo(x(tick), top);
+  ctx.lineTo(x(tick), bottom);
+  ctx.strokeStyle = "#777e83";
+  ctx.stroke();
+  path(heights, "#315b36", []);
+  if (neighbor.length) path(neighbor, "#485ba0", [4,3]);
+  const report = neighbor.length
+    ? `Step ${tick} · solid (seed ${seed}): ${heights[tick]} · dashed (seed ${seed + 1}): ${neighbor[tick]}`
+    : `Step ${tick} · height ${heights[tick]} · peak ${peak}`;
+  note.textContent = report;
+  canvas.setAttribute("aria-label", "28 steps from phase one. " + report);
 }
 
 document.querySelectorAll("[data-seed]").forEach(button => {
@@ -534,6 +550,15 @@ selectedTask.addEventListener("change", updateBriefLink);
 updateBriefLink();
 
 const wheel = document.querySelector("#wheel");
+const wheelSeed = document.querySelector("#wheel-seed");
+wheelSeed.addEventListener("input", drawWheel);
+const compactLayout = matchMedia("(max-width:760px)");
+function placeWheel() {
+  const parent = document.querySelector(compactLayout.matches ? "#first-orbit" : ".masthead");
+  parent.append(wheel.closest("figure"));
+}
+compactLayout.addEventListener("change", placeWheel);
+placeWheel();
 function drawWheel() {
   const ctx = wheel.getContext("2d");
   const w = wheel.clientWidth, h = wheel.clientHeight;
@@ -549,7 +574,7 @@ function drawWheel() {
   };
   for (let i = 0; i < 128; i++) {
     const even = i % 2 === 0;
-    ctx.strokeStyle = even ? "rgba(25,43,55,.55)" : "rgba(51,85,178,.48)";
+    ctx.strokeStyle = even ? "rgba(25,43,55,.25)" : "rgba(51,85,178,.26)";
     ctx.beginPath();
     ctx.moveTo(...point(i));
     ctx.lineTo(...point((even ? i / 2 : 3 * i + 1) % 128));
@@ -557,6 +582,25 @@ function drawWheel() {
     ctx.fillStyle = "#2c4569";
     ctx.fillRect(...point(i), 1.8, 1.8);
   }
+  const n = Number(wheelSeed.value);
+  const next = n % 2 ? 3*n + 1 : n/2;
+  const residue = next % 128;
+  const start = point(n), end = point(residue);
+  ctx.strokeStyle = "#244994";
+  ctx.lineWidth = 2.4;
+  ctx.beginPath();
+  ctx.moveTo(...start);
+  ctx.lineTo(...end);
+  ctx.stroke();
+  ctx.fillStyle = "#244994";
+  ctx.fillRect(start[0]-3,start[1]-3,6,6);
+  ctx.beginPath();
+  ctx.arc(...end, 3.5, 0, 2*Math.PI);
+  ctx.fill();
+  const calculation = (n % 2 ? `3 × ${n} + 1` : `${n} ÷ 2`) + ` = ${next}`;
+  const readout = next === residue ? calculation : calculation + ` ≡ ${residue} (mod 128)`;
+  document.querySelector("#wheel-value").textContent = readout;
+  wheel.setAttribute("aria-label", "Highlighted chord from seed " + n + " to residue " + residue + ". " + readout);
 }
 new ResizeObserver(drawWheel).observe(wheel);
 
