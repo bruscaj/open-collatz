@@ -261,6 +261,9 @@ function showRecord(row) {
   }
   document.querySelector("#record-source").href = row.href;
   saveButton.textContent = saved.has(activeKey) ? "Remove from saved" : "Save on this device";
+  const address = new URL(location.href);
+  address.searchParams.set("record", row.id);
+  history.replaceState(null, "", address);
   record.showModal();
 }
 saveButton.addEventListener("click", () => {
@@ -270,7 +273,12 @@ saveButton.addEventListener("click", () => {
   try { localStorage.setItem("open-collatz-saved", JSON.stringify([...saved])); }
   catch { saveButton.textContent += " (session only)"; }
 });
-record.addEventListener("close", () => { if (savedOnly.checked) renderResults(); });
+record.addEventListener("close", () => {
+  const address = new URL(location.href);
+  address.searchParams.delete("record");
+  history.replaceState(null, "", address);
+  if (savedOnly.checked) renderResults();
+});
 savedOnly.addEventListener("change", () => { limit = batchSize; renderResults(); });
 
 function renderRow(row) {
@@ -364,6 +372,9 @@ async function selectView(name, initial = new URLSearchParams()) {
     filter.parentElement.hidden = tags.length === 0;
     controls.hidden = rows.length === 0;
     renderResults();
+    const requested = initial.get("record");
+    const target = requested && rows.find(row => row.id === requested);
+    if (target) showRecord(target);
   } catch {
     if (selection === request) boardStatus.textContent = "Couldn’t load this view. Open the source on GitHub to continue.";
   }
