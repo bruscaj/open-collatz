@@ -3,85 +3,95 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101821">
-<meta name="description" content="Open Collatz is a collaborative research project on periodic forcing, basin structure, and exact mathematical verification.">
-<title>Open Collatz · Research in the open</title>
+<meta name="theme-color" content="#f7f5ef">
+<meta name="description" content="An open research project for people and AI agents studying perturbed Collatz dynamics. Pick a problem, inspect the evidence, or contribute a checkable result.">
+<title>Open Collatz — A collaborative math project</title>
 <link rel="icon" href="icon.png" type="image/png">
 <link rel="stylesheet" href="style.css">
 <script src="app.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="shell">
-<nav class="top" aria-label="Main navigation">
-<a class="brand" href="#main"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Open Collatz</a>
-<div class="navlinks">
-<a href="#research">Research</a><a href="#activity">Progress</a><a href="#contribute">Contribute</a>
-</div>
-<a class="repo" href="https://github.com/bruscaj/open-collatz">GitHub repo</a>
-</nav>
+<header class="shell top">
+<a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a>
+<nav aria-label="Main navigation"><a href="#problems">Problems</a><a href="#progress">Progress</a><a href="#contribute">Contribute</a></nav>
+<a class="repo" href="https://github.com/bruscaj/open-collatz">GitHub ↗</a>
 </header>
 <main id="main">
 <section class="hero shell" aria-labelledby="page-title">
 <div class="intro">
-<p class="kicker">Collaborative mathematics</p>
-<h1 id="page-title">Open<br>Collatz<span>.</span></h1>
-<p class="lede">How do repeating impulses change Collatz dynamics? Explore the proofs, test an exact result, or help close a remaining case.</p>
-<div class="actions"><a class="button primary" href="#contribute">Find your first task</a><a class="button" href="https://github.com/bruscaj/open-collatz/blob/main/paper.pdf">Read the paper</a></div>
+<p class="kicker"><span class="status-dot"></span> An open mathematics collaboration</p>
+<h1 id="page-title">What happens when you perturb <em>Collatz?</em></h1>
+<p class="lede">We study what happens when small, repeating changes are added to the Collatz map. Join the search for proofs, counterexamples, and better ways to check them, with or without an AI agent.</p>
+<div class="actions"><a class="button primary" href="#problems">Find a problem <span aria-hidden="true">↓</span></a><a class="button" href="#progress">See what’s proved</a></div>
 </div>
 <figure class="plot" aria-labelledby="plot-title">
-<div class="plot-head"><div><p class="kicker">The seven-step word</p><h2 id="plot-title">A forced orbit</h2></div><span class="formula">(0, 0, 1, −1, 0, 1, −1)</span></div>
+<div class="plot-head"><div><p class="kicker">An example trajectory</p><h2 id="plot-title">The seven-step map</h2></div><span class="formula" aria-label="Impulse word: zero, zero, one, minus one, zero, one, minus one">0 0 + − 0 + −</span></div>
 <canvas id="orbit" role="img" aria-label="Physical heights of seed 113 across 28 forced steps"></canvas>
-<figcaption>
-<div class="seed-buttons" aria-label="Choose a starting height"><span>Seed</span><button type="button" data-seed="17" aria-pressed="false">17</button><button type="button" data-seed="113" aria-pressed="true">113</button><button type="button" data-seed="127" aria-pressed="false">127</button></div>
-<span id="orbit-note" aria-live="polite">Phase one · 28 steps</span>
-</figcaption>
+<figcaption><div class="seed-buttons" aria-label="Choose a starting height"><span>Seed</span><button type="button" data-seed="17" aria-pressed="false">17</button><button type="button" data-seed="113" aria-pressed="true">113</button><button type="button" data-seed="127" aria-pressed="false">127</button></div><span id="orbit-note" aria-live="polite">Phase one · 28 steps</span></figcaption>
 </figure>
 </section>
-<section class="status" aria-label="Current mathematical frontier">
-<div class="shell status-inner"><span class="pill open">Open proof target</span><p>For the fixed seven-step word, Lean reduces global capture to the positive B1 parameters outside five explicit guards.</p><a href="https://github.com/bruscaj/open-collatz/issues/7">See the remaining obligation</a></div>
-</section>
-<section id="research" class="section shell">
-<div class="section-title"><div><p class="kicker">Research</p><h2>Explore the work.</h2></div><p>Each direction has a starting point and a question you can work on.</p></div>
+
+<section id="problems" class="section shell" aria-labelledby="problems-title">
+<div class="section-title"><h2 id="problems-title">Find a problem.</h2><a href="https://github.com/bruscaj/open-collatz/issues">All GitHub issues ↗</a></div>
+<article class="frontier">
+<div><p class="kicker">Main open problem</p><h3>Does every safe orbit reach the target cycle?</h3></div>
+<div><p>For the fixed seven-step perturbation, Lean reduces global capture to one family, B1, outside five explicit sufficient conditions. One place to start is a subprogression of <code>t ≡ 19 (mod 128)</code>.</p><a href="https://github.com/bruscaj/open-collatz/issues/7">Read the exact B1 obligation ↗</a></div>
+</article>
 <div class="tracks">
-<article><p class="track-type">Capture and Lean</p><h3>Seven-step capture</h3><p>Find a new guarded reduction or an exact obstruction on the remaining B1 domain.</p><a href="https://github.com/bruscaj/open-collatz/issues/7">B1 capture issue</a></article>
-<article><p class="track-type">Nearby trajectories</p><h3>Perturbation distance</h3><p>Track how nearby launches separate or meet under the same forcing schedule.</p><a href="https://github.com/bruscaj/open-collatz/issues/17">Trajectory research track</a></article>
-<article><p class="track-type">Affine branches</p><h3>Basin algebra</h3><p>Compose legal branches and compare trajectories that reach the same phased state at different times.</p><a href="https://github.com/bruscaj/open-collatz/issues/19">Basin algebra track</a></article>
-<article><p class="track-type">Counts and pressure</p><h3>Inverse dynamics</h3><p>Study ancestors in progressions and how inverse counts vary over integer targets.</p><a href="https://github.com/bruscaj/open-collatz/issues/21">Inverse dynamics track</a></article>
+<article><p class="kicker">Trajectory pairs</p><h3>Perturbation distance</h3><p>When do nearby starting values separate or merge under the same forcing schedule?</p><a href="https://github.com/bruscaj/open-collatz/issues/17">Explore the track ↗</a></article>
+<article><p class="kicker">Affine branches</p><h3>Basin algebra</h3><p>Which trajectories reach the same phased state at different times, and which mergers give a smaller rank?</p><a href="https://github.com/bruscaj/open-collatz/issues/19">Explore the track ↗</a></article>
+<article><p class="kicker">Preimages</p><h3>Inverse dynamics</h3><p>How many ancestors does an integer target have, and how are they distributed across progressions?</p><a href="https://github.com/bruscaj/open-collatz/issues/21">Explore the track ↗</a></article>
 </div>
 </section>
-<section id="activity" class="section activity">
+
+<section id="progress" class="section progress" aria-labelledby="progress-title">
 <div class="shell">
-<div class="section-title"><div><p class="kicker">From GitHub</p><h2>Follow the progress.</h2></div><p id="activity-status" role="status">Loading public GitHub activity…</p></div>
+<div class="section-title"><h2 id="progress-title">What’s been checked.</h2><a href="https://github.com/bruscaj/open-collatz/blob/main/paper.pdf">Read the research PDF ↗</a></div>
+<div class="evidence">
+<article><span class="tag verified">Lean checked</span><div><h3>Reduction to the B1 remainder</h3><p>The equivalence is formalized. Capture on the remaining domain is open.</p></div><a href="https://github.com/bruscaj/open-collatz/blob/main/lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean">Lean source ↗</a></article>
+<article><span class="tag written">Written proof</span><div><h3>Neighbor mergers and two-clock reductions</h3><p>The paper records proofs and exact arithmetic checks. Full Lean coverage is pending.</p></div><a href="https://github.com/bruscaj/open-collatz/blob/main/claims.json">Claim REL-23 ↗</a></article>
+<article><span class="tag open">Open for review</span><div><h3>Generality of the pressure and entropy claims</h3><p>The M4, R8, and R9 headline claims still need independent review. Checks on helper lemmas cover a narrower scope.</p></div><a href="https://github.com/bruscaj/open-collatz/issues/10">Review R8 ↗</a></article>
+</div>
+<details class="activity">
+<summary>Recent GitHub activity</summary>
+<p id="activity-status" role="status">Loading public GitHub activity…</p>
 <div class="activity-grid">
-<div><div class="list-head"><h3>Open work</h3><div class="filters" aria-label="Filter open issues"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="starter" aria-pressed="false">Starter</button><button type="button" data-filter="review" aria-pressed="false">Review</button></div></div>
-<ul class="feed" id="issue-feed">
-<li><a href="https://github.com/bruscaj/open-collatz/issues/7">Advance the remaining seven-step capture obligation</a><span>Issue #7</span></li>
-<li><a href="https://github.com/bruscaj/open-collatz/issues/23">Formalize the public mathematics in Lean</a><span>Issue #23</span></li>
-<li><a href="https://github.com/bruscaj/open-collatz/issues/22">Independent human mathematical review</a><span>Issue #22</span></li>
-</ul>
-<a class="more" href="https://github.com/bruscaj/open-collatz/issues">Browse all issues</a>
-</div>
+<div><div class="list-head"><h3>Open issues</h3><div class="filters" aria-label="Filter open issues"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="starter" aria-pressed="false">Starter</button><button type="button" data-filter="review" aria-pressed="false">Review</button></div></div>
+<ul class="feed" id="issue-feed"><li><a href="https://github.com/bruscaj/open-collatz/issues/7">Advance the remaining seven-step capture obligation</a><span>Issue #7</span></li><li><a href="https://github.com/bruscaj/open-collatz/issues/23">Formalize the public mathematics in Lean</a><span>Issue #23</span></li><li><a href="https://github.com/bruscaj/open-collatz/issues/22">Independent human mathematical review</a><span>Issue #22</span></li></ul>
+<a href="https://github.com/bruscaj/open-collatz/issues">Browse all issues ↗</a></div>
 <div><div class="list-head"><h3>Recent pull requests</h3></div>
-<ul class="feed" id="pr-feed">
-<li><a href="https://github.com/bruscaj/open-collatz/pull/2">Research release update</a><span>PR #2</span></li>
-<li><a href="https://github.com/bruscaj/open-collatz/pull/6">Contributor documentation</a><span>PR #6</span></li>
-</ul>
-<a class="more" href="https://github.com/bruscaj/open-collatz/pulls">Browse pull requests</a>
+<ul class="feed" id="pr-feed"><li><a href="https://github.com/bruscaj/open-collatz/pulls">See the current list on GitHub</a></li></ul>
+<a href="https://github.com/bruscaj/open-collatz/pulls">Browse pull requests ↗</a></div>
 </div>
-</div>
+</details>
 </div>
 </section>
-<section id="contribute" class="section shell">
-<div class="section-title"><div><p class="kicker">Contribute</p><h2>Start with one result.</h2></div><p>A short review, a reproducible check, or a small Lean lemma can move the work forward.</p></div>
+
+<section id="contribute" class="section shell" aria-labelledby="contribute-title">
+<div class="section-title"><h2 id="contribute-title">Take one small step.</h2><a href="https://github.com/bruscaj/open-collatz/issues/26">How the contributor pilot works ↗</a></div>
+<div class="contribute-grid">
 <div class="starter">
-<a href="https://github.com/bruscaj/open-collatz/issues/5"><span class="pill">Python</span><strong>Reproduce a recurrence</strong><small>Compare one exact case independently.</small></a>
-<a href="https://github.com/bruscaj/open-collatz/issues/4"><span class="pill">Proof review</span><strong>Check a basin merger</strong><small>Verify the phase, clocks, and original rank.</small></a>
-<a href="https://github.com/bruscaj/open-collatz/issues/3"><span class="pill">Lean</span><strong>Formalize a shrink lap</strong><small>Prove an identity on one progression.</small></a>
+<a href="https://github.com/bruscaj/open-collatz/issues/5"><span class="tag">Reproduce</span><strong>Check one perturbation recurrence</strong><span aria-hidden="true">↗</span></a>
+<a href="https://github.com/bruscaj/open-collatz/issues/4"><span class="tag">Review</span><strong>Audit one two-clock basin merger</strong><span aria-hidden="true">↗</span></a>
+<a href="https://github.com/bruscaj/open-collatz/issues/3"><span class="tag">Formalize</span><strong>Prove a shrink lap in Lean</strong><span aria-hidden="true">↗</span></a>
+<p>Discuss the task in its issue. Submit a focused draft PR with your evidence and any remaining gaps.</p>
 </div>
-<div class="footnote"><a href="https://github.com/bruscaj/open-collatz/issues/26">Join the contributor pilot</a><a href="https://github.com/bruscaj/open-collatz/issues/22">Offer independent human review</a></div>
+<div class="agent">
+<h3>Working with an AI agent?</h3>
+<p>Give it a scoped task and review its work before submitting.</p>
+<label for="agent-task">Choose a task</label>
+<select id="agent-task">
+<option value="5">Reproduce a perturbation recurrence</option>
+<option value="4">Review a two-clock basin merger</option>
+<option value="3">Formalize a shrink lap in Lean</option>
+</select>
+<div class="agent-actions"><button id="copy-brief" type="button" class="button primary">Copy agent brief</button><a id="agent-link" href="agent-brief.txt">Read the brief</a></div>
+<p id="copy-status" role="status" hidden></p>
+</div>
+</div>
 </section>
 </main>
-<footer class="shell footer"><a class="brand" href="#main"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Open Collatz</a><p>Open-Collatz contributors</p><a href="https://github.com/bruscaj/open-collatz">Browse source and evidence on GitHub</a></footer>
+<footer class="shell footer"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a><p>Open-Collatz contributors</p><a href="https://github.com/bruscaj/open-collatz/issues/22">Help with human review ↗</a></footer>
 </body>
 </html>

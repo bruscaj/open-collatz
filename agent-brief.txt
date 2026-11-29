@@ -1,0 +1,4 @@
+Work on one starter task for Open Collatz: https://github.com/bruscaj/open-collatz/issues/5
+Read the issue, the repository README, and the linked source material before choosing an exact case.
+Use public source and record the commit, exact hypotheses, checks run, and unresolved gaps. Keep written reasoning, finite tests, and Lean-checked statements distinct.
+Return a concise summary and a focused diff or reproducible evidence for human review. Describe any AI assistance and identify which checks the contributor should reproduce independently. Leave GitHub posting and submission to the contributor.
