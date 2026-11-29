@@ -1,0 +1,178 @@
+\section{Research updates beyond the earlier release snapshot}
+\label{sec:open-pr-research-update}
+
+\paragraph{Status of this section.}
+These notes record recent mathematical developments with their current scope
+and evidence. Some formal reductions have Lean-checked counterparts in a
+separate development project, but their Lean source modules are not included
+in this public release and cannot be replayed from its formal inventory.
+Other results below are written proof candidates supported by exact finite
+checks, with no Lean proof reported. The distinction is stated at each result.
+These additions do not change the status of the universal capture obligations.
+This update does not revise the separate external-problem results.
+
+\subsection{Two searches give an exact, power-sparse B1 residual}
+
+Let $\mathcal J$ be the five formal guards in
+Section~\ref{sec:b1-complement}. Two further decidable searches test for a
+smaller B1 parameter with a common phased future and bounded peak. The first
+starts after the mandatory grow, examines every prefix through
+$\lfloor\log_2 t\rfloor$, and attaches the exact 189-row entry bank. The
+second takes five descent blocks before using that bank and also requires the
+alternate parameter $u$ to satisfy $u^2\le t$. Both searches replay the two
+physical paths and require their combined peak $Q$ to satisfy
+$Q^{10}\le(6t)^{11}$.
+
+Define $E$ to be the positive parameters outside $\mathcal J$ rejected by
+both searches. A Lean-checked decision module in the development project
+proves that capture of every safe phased physical state is equivalent to
+capture of $B(t)$ for every $t\in E$. Its source is not included in the Lean
+projects shipped here. A separate written ballot argument proves
+\[
+  \#(E\cap[1,X])
+  =O\!\left(\frac{X^{H_2(\log_3 2)}}{(1+\log X)^{3/2}}\right),
+  \qquad H_2(\log_3 2)\approx0.949956.
+\]
+An exact arithmetic investigation proves that $E$ is infinite. Thus the
+formal reduction gives a smaller, precisely testable obligation, but does
+not close it. The asymptotic count and infinitude are written arguments,
+not Lean theorems; the finite verifier checks sample guards, repayment
+depths, first-exit families, and ballot counts but does not establish the
+asymptotic claim.
+
+For a parameter outside the five formal guards, let $P(t)$ be the least
+peak among any finite capture witness or any common-future witness with a
+smaller B1 parameter, and put $P(t)=\infty$ if none exists. The written
+first-exit argument gives
+\[
+ \limsup_{\substack{t\to\infty\\t\notin\mathcal J}}
+ \frac{P(t)}{t^{\log_2 3}}>0.
+\]
+Consequently, a proof that handles the entire formal complement cannot
+require all witness peaks to be $o(t^{\log_2 3})$. This is a lower bound on
+the necessary witness size, not a divergence or noncapture result.
+
+\subsection{Directed two-stage reductions in the separate W interface}
+
+The development project also proves additional recursive reductions for the
+separate three-family W interface. In a specified A3 family, a difference-two
+stage can switch once to a ratio-three stage. For arbitrary depths $H,J$, the
+two clocks are $7H+14J+12$ and $7H+14J+10$, with strict decrease in the
+original W rank. For a specified N03 family, a difference-three stage can
+switch once to a ratio-three stage, with clocks $7H+14J+19$ and
+$7H+14J+16$ and strict original-rank gap $28s+6$.
+
+The development project reports Lean proofs of the directed inductions and
+independent signed-physical replays. The source modules are not included in
+this release. These results cover specified infinite subfamilies, not the
+whole A3 or N03 complements. They do not allow unrestricted switching between
+stages, and the formal guards use predicates different from broader
+computational menus. They also do not discharge the single B1 complement:
+the W-based and B1-based obligations have different ranks and guard
+definitions.
+
+\subsection{A bounded-grow inverse sieve for the seven-step word}
+
+Development draft OPR-67 studies the same physical forcing word as the main
+seven-step result, $(0,0,+1,-1,0,+1,-1)$, in normalized height coordinates.
+For each fixed number of grow inverse steps, it gives an exact representation
+of rooted ancestor families, a complete membership procedure, and a pairwise
+test for whether two such families intersect. It proves clock and height
+bounds that make these fixed-budget procedures complete. A general finite
+automaton for the proposed regular-language representation is described but
+has not been implemented.
+
+The finite accelerated sieve reports 9,615 covered roots among
+$1,\ldots,10{,}000$ after 50 grow-budget rounds, with 9,569 connected to the
+known cycle. These are finite counts. The proof gives a single-family upper
+bound
+\[
+  X^{2H_2(1/12)+o(1)}=X^{0.8276337\ldots+o(1)}
+\]
+when the grow budget is $\lfloor\log_2(X)/6\rfloor$. Combined with the
+inherited $X^{17/20}$ inverse lower bound, this says that this budget accounts
+for a vanishing fraction of that predecessor population; the comparison
+inherits that lower bound. It does not control the union over unbounded grow
+budgets and does not prove capture or divergence. The source draft reports
+written arguments and exact BigInt checker execution; no Lean proof,
+standalone Node run, full repository gate, independent specialist review,
+or novelty audit is reported.
+
+\subsection{Periodic forcing words with many synchronized cycles}
+
+Development draft OPR-69 gives constructions in the periodic binary height
+model. For every period $p=16m$ with $m\ge4$, its explicit word has at least
+eight distinct synchronized positive cycles. For periods $p=48m$, it
+constructs exponentially many distinct primitive forcing families with at
+least eight such cycles. A harmonic packing argument also bounds the number
+of cycles whose lap periods are below a fixed cutoff.
+
+These are results about constructed forcing words, not a classification of
+all cycles and not a new capture theorem for the fixed seven-step word. The
+typical-word estimate for one short cycle depends on an earlier coupling
+package and was not independently regenerated in that draft. The source
+reports written arguments and exact rational finite verifiers, but no Lean
+build, full repository gate, independent specialist review, or comprehensive
+novelty audit.
+
+\subsection{Descent for every prescribed binary schedule}
+
+Development draft OPR-70 records a written schedule-uniform descent argument
+for the normalized height map. The schedule is fixed independently of the
+initial seed, so the stated scope includes every phase of each fixed periodic
+forcing word in this paper. Set
+\[
+  \kappa=1-H_2(\log_3 2),\qquad A_*=\frac{1}{2\kappa}\approx9.9911.
+\]
+For every fixed $A>A_*$, the argument says that all but
+$O\!\left(X/(\log X)^q\right)$ positive seeds up to $X$ reach a height
+bounded by a constant multiple of $(\log z)^A$, where
+\[
+  q=\kappa A-\frac12>0.
+\]
+The first such descent occurs after
+\[
+  \frac{2\log z}{\log(4/3)}
+  +O\!\left(\sqrt{\log z\,\log\log z}\right)
+\]
+physical steps. This is a density-one descent to a growing height threshold.
+It does not establish density-one capture, convergence to a particular cycle,
+or a conclusion for each exceptional seed. The source supplies a written
+proof and exact finite checker receipts, but no Lean build, full repository
+gate, or independent specialist acceptance.
+
+\subsection{A B1 first-meeting law and its limits}
+
+The same development draft gives a written survival law for the smaller-B1
+common-future clock. Let $H_B$ be its first-meeting time and $N_X(n)$ the
+number of starts $t\le X$ with $H_B>n$. Its limiting survival tail satisfies
+\[
+  d_n\asymp\frac{\rho^n}{(n+1)^{3/2}},\qquad 0<\rho<1.
+\]
+The draft also reports a finite-source approximation
+\[
+  \left|N_X(n)/X-d_n\right|=O(X^{-1/1000})
+\]
+uniformly only in the stated growing window
+\[
+  0\le n\le
+  \left\lfloor\frac{\lfloor\log_2(X)/8\rfloor}{1000}\right\rfloor.
+\]
+A separate sparse-landing analysis leaves complete-component mass
+unbounded. These statements do not discharge the all-seed B1 capture
+obligation. Their evidence is a written argument with exact finite checks;
+they have no Lean proof or independent specialist acceptance in the source
+draft.
+
+\subsection{Adjacent research not transferred here}
+
+Development draft OPR-71 contains work on separate open-problem questions and
+a scaled real mirror model. Its closeout explicitly does not claim ordinary
+or forced Collatz capture. No transfer to the exact periodic-impulse map in
+this paper is established, so those results are not presented here as
+forced-map theorems.
+
+\paragraph{Interpretation.}
+These updates record scoped mathematical claims and proof directions for
+review. The newly formalized reductions remain conditional on the explicit
+complementary obligations, and the unformalized drafts do not close them.

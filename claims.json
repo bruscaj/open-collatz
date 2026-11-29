@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scope": "Selected manuscript results. Exact Lean types are in lean/inventory.json; supporting names do not certify the complete manuscript claim.",
+  "scope": "Selected manuscript results plus later research updates. Development-project proof status and unformalized draft results are distinguished; new additions do not enlarge the Lean source inventory in this release.",
   "claims": [
     {
       "id": "REL-01",
@@ -1202,6 +1202,83 @@
         "ExternalBridgePressureSupportChallenge.word_zeroVolumeConvention"
       ],
       "limitations": "30WORD+34analytic helper meanings only. Auxiliary x1 differs from physical phase0. Arbitrary source closing tracks variable tilt. No full canonical48 model/entropy/critical/effectivity/table or M4/R8/R9 acceptance. Raw77model entries preserve17null current values; historical legacy metadata is separate. No capture, novelty or human expert refereeing."
+    },
+    {
+      "id": "DRAFT-67-IFS",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "Fixed-grow inverse-family sieve for the seven-step word",
+      "evidence_status": "Open-PR written arguments and exact BigInt finite checker; not Lean-certified or independently specialist-reviewed.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "The bounded-grow family union does not cover the unbounded grow-budget problem. Finite sieve coverage and the sparsity bound do not imply universal capture or divergence."
+    },
+    {
+      "id": "DRAFT-69-CYCLES",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "Constructed periodic words with many synchronized cycles",
+      "evidence_status": "Open-PR written arguments with exact rational finite verifiers; no Lean build, full repository gate, independent specialist review, or comprehensive novelty audit.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "The construction concerns new schedules, not a complete cycle classification or capture result for the fixed seven-step word. The typical short-cycle estimate inherits an earlier coupling package."
+    },
+    {
+      "id": "DRAFT-70-DESCENT",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "Schedule-uniform polylogarithmic descent",
+      "evidence_status": "Open-PR written proof candidate with exact finite checker receipts; no Lean build, full repository gate, independent specialist acceptance, or capture proof.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "Density-one descent to a growing height threshold does not imply capture, convergence to a particular cycle, or a result for every seed. Transfer uses the paper\u2019s phase and height conjugacy."
+    },
+    {
+      "id": "DRAFT-70-B1",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "B1 first-meeting and sparse-landing candidates",
+      "evidence_status": "Open-PR written arguments with exact finite checker receipts; no Lean proof or independent specialist acceptance.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "The finite-source clock window is bounded, sparse landings do not control complete-component mass, and the universal B1 capture obligation remains open."
+    },
+    {
+      "id": "UPDATE-PEAK-01",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "Two executable B1 witness searches and an infinite power-sparse residual",
+      "evidence_status": "A separate development Lean module proves the screen decision and global-safe-capture equivalence to the residual. The asymptotic residual count, infinitude and witness-peak lower bound are written arguments with exact finite checks; they are not Lean theorems and their source modules are not included here.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "Capture of the infinite residual remains open. The ballot bound and peak obstruction are not formally verified in this public repository."
+    },
+    {
+      "id": "UPDATE-PROOF-04",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "Directed two-stage A3 reductions in the W interface",
+      "evidence_status": "Development project reports Lean-proved directed inductions and independent signed-physical replays. Source modules are not included in this public release.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "Only specified infinite subfamilies are reduced; the A3 complement, unrestricted stage switching and the distinct single-B1 obligation remain open."
+    },
+    {
+      "id": "UPDATE-PROOF-05",
+      "tex_label": "sec:open-pr-research-update",
+      "title": "Directed two-stage N03 reductions in the W interface",
+      "evidence_status": "Development project reports Lean-proved directed inductions and independent signed-physical replays. Source modules are not included in this public release.",
+      "artifacts": [
+        "tex/research_updates.tex"
+      ],
+      "lean_declarations": [],
+      "limitations": "Only a specified N03 subfamily is reduced; the N03 complement, unrestricted stage switching and the distinct single-B1 obligation remain open."
     }
   ],
   "literature_scope": "Citation keys resolve in tex/references.tex. Relationships identify attribution and limits, not a literature-wide priority certification."
