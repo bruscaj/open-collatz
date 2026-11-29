@@ -193,6 +193,9 @@ const views = {
       id: item.tag_name, title: item.name || item.tag_name,
       href: `${repo}/releases/tag/${encodeURIComponent(item.tag_name)}`,
       tags: [item.prerelease ? "Prerelease" : "Release"],
+      pdfs: (item.assets || []).filter(asset => asset.name.toLowerCase().endsWith(".pdf")).map(asset => ({
+        title: asset.label || asset.name, href: `${repo}/releases/download/${encodeURIComponent(item.tag_name)}/${encodeURIComponent(asset.name)}`
+      })),
       searchText: item.body, meta: dateLabel(item.published_at),
     })),
   },
@@ -249,6 +252,10 @@ function showRecord(row) {
   document.querySelector("#record-title").textContent = row.title;
   const body = document.querySelector("#record-body");
   body.replaceChildren();
+  if (row.pdfs?.length) {
+    body.append(element("h3", "Download papers"));
+    for (const pdf of row.pdfs) body.append(resultLink(pdf.title, pdf.href));
+  }
   const task = currentView === "issues" && starterTasks[row.id.slice(1)];
   if (task) {
     body.append(element("h3", "Reproduce this task"),element("p", task[0]),element("code", task[1]),element("p", task[2]),element("p", task[3]),resultLink("Baseline source ↗", repo + "/tree/" + baselineRevision));
