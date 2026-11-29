@@ -2,6 +2,6 @@
 
 This branch contains the static GitHub Pages site. The research source, claims, issues, and pull requests live in the main Open Collatz repository.
 
-The evidence section links to the public claims ledger and the exact Lean source. The activity panel reads public issues and pull requests directly from GitHub without credentials when opened. Its fallback links work if GitHub limits anonymous requests. The orbit sampler illustrates the fixed seven-step map on specific seeds and a fixed time window. Edit `agent-brief.txt` to update the starter brief used by the task selector.
+The evidence section links to the public claims ledger and the exact Lean source. The research workspace reads public issues, pull requests, and releases from the GitHub API and loads the claims ledger from the default branch. Each view fetches its data when first opened and caches it for the page session. Search and filters apply to the loaded results (up to 100 records per GitHub listing). Its fallback links work if GitHub limits anonymous requests. The orbit sampler illustrates the fixed seven-step map on specific seeds and a fixed time window. Edit `agent-brief.txt` to update the starter brief used by the task selector.
 
 Preview this folder with a static HTTP server. Edit this branch for site changes.

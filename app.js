@@ -36,8 +36,8 @@ function drawOrbit() {
   const x = i => left + i * (right - left) / (heights.length - 1);
   const y = n => bottom - n * (bottom - top) / cap;
   ctx.font = "12px ui-monospace, monospace";
-  ctx.fillStyle = "#d1c4ae";
-  ctx.strokeStyle = "#504f45";
+  ctx.fillStyle = "#aab8d2";
+  ctx.strokeStyle = "#31405b";
   ctx.lineWidth = 1;
   ctx.textAlign = "right";
   ctx.textBaseline = "middle";
@@ -61,12 +61,12 @@ function drawOrbit() {
   }
   ctx.beginPath();
   heights.forEach((n, i) => i === 0 ? ctx.moveTo(x(i), y(n)) : ctx.lineTo(x(i), y(n)));
-  ctx.strokeStyle = "#f1b184";
+  ctx.strokeStyle = "#86acf9";
   ctx.lineWidth = 2.3;
   ctx.lineJoin = "round";
   ctx.stroke();
   const crest = heights.indexOf(peak);
-  ctx.fillStyle = "#f1b184";
+  ctx.fillStyle = "#86acf9";
   for (const i of [0, crest, heights.length - 1]) {
     ctx.beginPath();
     ctx.arc(x(i), y(heights[i]), 3.3, 0, Math.PI * 2);
@@ -86,91 +86,216 @@ document.querySelectorAll("[data-seed]").forEach(button => {
 new ResizeObserver(drawOrbit).observe(canvas);
 drawOrbit();
 
-const filterButtons = [...document.querySelectorAll("[data-filter]")];
-const issueFeed = document.querySelector("#issue-feed");
-const prFeed = document.querySelector("#pr-feed");
-const status = document.querySelector("#activity-status");
-let issues = null;
-let selectedFilter = "all";
-for (const button of filterButtons) button.disabled = true;
+const publicMain = `${repo}/blob/main`;
+const viewButtons = [...document.querySelectorAll("[data-view]")];
+const query = document.querySelector("#board-query");
+const filter = document.querySelector("#board-filter");
+const controls = document.querySelector("#board-controls");
+const boardStatus = document.querySelector("#board-status");
+const boardSource = document.querySelector("#board-source");
+const results = document.querySelector("#board-results");
+const showMore = document.querySelector("#board-more");
+const batchSize = 10;
 
-function labelNames(issue) {
-  return issue.labels.map(label => typeof label === "string" ? label : label.name);
+function pullState(item) {
+  if (item.merged_at) return "Merged";
+  if (item.state === "closed") return "Closed";
+  return item.draft ? "Draft" : "Open";
 }
 
-function feedRow(item, kind) {
-  const li = document.createElement("li");
-  const a = document.createElement("a");
-  a.href = `${repo}/${kind === "PR" ? "pull" : "issues"}/${item.number}`;
-  a.textContent = item.title;
-  const detail = document.createElement("span");
-  const prState = item.merged_at ? "Merged" : item.draft ? "Draft" : item.state === "open" ? "Open" : "Closed";
-  detail.textContent = kind === "PR" ? `#${item.number} · ${prState}` : `Issue #${item.number}`;
-  li.append(a, detail);
+function dateLabel(value) {
+  const date = new Date(value);
+  return value && !Number.isNaN(date.valueOf())
+    ? date.toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric", timeZone: "UTC" })
+    : "";
+}
+
+function sectionLink(path) {
+  return `${publicMain}/${path.split("/").map(encodeURIComponent).join("/")}`;
+}
+
+const views = {
+  issues: {
+    url: `${api}/issues?state=open&sort=updated&per_page=100`,
+    source: `${repo}/issues`,
+    label: "GitHub issues",
+    all: "All open issues",
+    placeholder: "Title, issue number, or keyword",
+    map: data => data.filter(item => !item.pull_request && Number.isSafeInteger(item.number)).map(item => ({
+      id: `#${item.number}`, title: item.title, href: `${repo}/issues/${item.number}`,
+      tags: (item.labels ?? []).map(label => label.name).filter(Boolean),
+      searchText: item.body, meta: dateLabel(item.updated_at),
+    })),
+  },
+  claims: {
+    url: "https://raw.githubusercontent.com/bruscaj/open-collatz/main/claims.json",
+    source: `${publicMain}/claims.json`,
+    label: "claims.json",
+    all: "All evidence statuses",
+    placeholder: "Claim ID, result, or Lean declaration",
+    map: data => data.claims.map(item => ({
+      id: item.id, title: item.title, tags: [item.evidence_status].filter(Boolean),
+      href: item.manuscript ? sectionLink(item.manuscript) : `${publicMain}/claims.json`,
+      details: [
+        ["Evidence", item.evidence_status],
+        ["Lean coverage", item.lean_coverage || "Coverage is unspecified in the ledger."],
+        ["Scope and limits", item.limitations],
+        ["Lean declarations", item.lean_declarations?.join(", ")],
+      ].filter(([, value]) => value),
+      artifacts: item.artifacts,
+    })),
+  },
+  pulls: {
+    url: `${api}/pulls?state=all&sort=updated&per_page=100`,
+    source: `${repo}/pulls`,
+    label: "GitHub pull requests",
+    all: "All PR states",
+    placeholder: "Title, PR number, or keyword",
+    map: data => data.filter(item => Number.isSafeInteger(item.number) && !item.head?.ref?.startsWith("ci/probe-")).map(item => ({
+      id: `#${item.number}`, title: item.title, href: `${repo}/pull/${item.number}`,
+      tags: [pullState(item)], searchText: item.body, meta: dateLabel(item.updated_at),
+    })),
+  },
+  releases: {
+    url: `${api}/releases?per_page=100`,
+    source: `${repo}/releases`,
+    label: "GitHub releases",
+    all: "All releases",
+    placeholder: "Release name or tag",
+    map: data => data.filter(item => !item.draft && typeof item.tag_name === "string").map(item => ({
+      id: item.tag_name, title: item.name || item.tag_name,
+      href: `${repo}/releases/tag/${encodeURIComponent(item.tag_name)}`,
+      tags: [item.prerelease ? "Prerelease" : "Release"],
+      searchText: item.body, meta: dateLabel(item.published_at),
+    })),
+  },
+};
+
+let currentView = "issues";
+let limit = batchSize;
+let selection = 0;
+const loaded = new Map();
+
+async function loadView(name) {
+  if (loaded.has(name)) return loaded.get(name);
+  const view = views[name];
+  const response = await fetch(view.url, { signal: AbortSignal.timeout(8500) });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const rows = view.map(await response.json()).filter(row => typeof row.title === "string");
+  loaded.set(name, rows);
+  return rows;
+}
+
+function element(tag, value, className) {
+  const node = document.createElement(tag);
+  if (value) node.textContent = value;
+  if (className) node.className = className;
+  return node;
+}
+
+function resultLink(title, href) {
+  const link = element("a", title);
+  link.href = href;
+  return link;
+}
+
+function renderRow(row) {
+  const li = element("li", null, "board-row");
+  const id = element("span", row.id, "row-id");
+  const main = element("div", null, "row-main");
+  const title = resultLink(row.title, row.href);
+  title.className = "row-title";
+  main.append(title);
+  if (row.tags.length && !row.details) {
+    const tags = element("div", null, "row-tags");
+    tags.append(...row.tags.map(tag => element("span", tag, "row-tag")));
+    main.append(tags);
+  }
+  if (row.details) {
+    const details = element("details", null, "claim-details");
+    details.append(element("summary", "Evidence and Lean coverage"));
+    const fields = element("dl");
+    for (const [label, value] of row.details) {
+      fields.append(element("dt", label), element("dd", value));
+    }
+    details.append(fields);
+    if (Array.isArray(row.artifacts) && row.artifacts.length) {
+      const artifacts = element("ul", null, "claim-artifacts");
+      for (const path of row.artifacts) {
+        const artifact = element("li");
+        artifact.append(resultLink(path, sectionLink(path)));
+        artifacts.append(artifact);
+      }
+      details.append(artifacts);
+    }
+    main.append(details);
+  }
+  li.append(id, main);
+  if (row.meta) li.append(element("span", row.meta, "row-date"));
   return li;
 }
 
-function renderIssues() {
-  if (!issues) return;
-  const filtered = issues.filter(issue => {
-    const labels = labelNames(issue);
-    if (selectedFilter === "starter") return labels.includes("good first issue");
-    if (selectedFilter === "review") return labels.includes("human review");
-    return true;
-  }).slice(0, 5);
-  issueFeed.replaceChildren(...filtered.map(issue => feedRow(issue, "Issue")));
-  if (!filtered.length) {
-    const empty = document.createElement("li");
-    empty.textContent = "No matching issues in the current feed.";
-    issueFeed.append(empty);
+function renderResults() {
+  const rows = loaded.get(currentView);
+  if (!rows) return;
+  const words = query.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+  const matches = rows.filter(row => {
+    const searchText = [row.id, row.title, ...row.tags, row.searchText, row.details?.flat().join(" ")].join(" ").toLowerCase();
+    return (!filter.value || row.tags.includes(filter.value)) && words.every(word => searchText.includes(word));
+  });
+  const visible = matches.slice(0, limit);
+  boardStatus.textContent = `Showing ${visible.length} of ${matches.length} matches · ${rows.length} loaded from GitHub`;
+  results.replaceChildren(...visible.map(renderRow));
+  showMore.hidden = matches.length <= limit;
+  if (!matches.length) {
+    const empty = element("li", rows.length ? "No entries match these filters." : "No entries have been published in this view.", "board-empty");
+    if (currentView === "releases" && !rows.length) {
+      empty.append(" ", resultLink("Read the repository changelog ↗", `${publicMain}/CHANGELOG.md`));
+    }
+    results.append(empty);
   }
 }
 
-filterButtons.forEach(button => {
-  button.addEventListener("click", () => {
-    selectedFilter = button.dataset.filter;
-    filterButtons.forEach(other => other.setAttribute("aria-pressed", String(other === button)));
-    renderIssues();
-  });
+async function selectView(name) {
+  const request = ++selection;
+  currentView = name;
+  limit = batchSize;
+  const view = views[name];
+  for (const button of viewButtons) button.setAttribute("aria-pressed", String(button.dataset.view === name));
+  query.value = "";
+  query.placeholder = view.placeholder;
+  filter.replaceChildren(new Option(view.all, ""));
+  controls.hidden = true;
+  showMore.hidden = true;
+  results.replaceChildren();
+  boardSource.href = view.source;
+  boardSource.textContent = `${view.label} ↗`;
+  boardStatus.textContent = "Loading from GitHub…";
+  try {
+    const rows = await loadView(name);
+    if (selection !== request) return;
+    const tags = [...new Set(rows.flatMap(row => row.tags))].sort((a, b) => a.localeCompare(b));
+    filter.append(...tags.map(tag => new Option(tag.length > 82 ? `${tag.slice(0, 79)}…` : tag, tag)));
+    filter.parentElement.hidden = tags.length === 0;
+    controls.hidden = rows.length === 0;
+    renderResults();
+  } catch {
+    if (selection === request) boardStatus.textContent = "Couldn’t load this view. Open the source on GitHub to continue.";
+  }
+}
+
+for (const button of viewButtons) button.addEventListener("click", () => selectView(button.dataset.view));
+for (const control of [query, filter]) control.addEventListener("input", () => {
+  limit = batchSize;
+  renderResults();
 });
-
-async function load(endpoint) {
-  const response = await fetch(`${api}/${endpoint}`, {
-    headers: { Accept: "application/vnd.github+json" },
-    signal: AbortSignal.timeout(8500),
-  });
-  if (!response.ok) throw new Error(`GitHub HTTP ${response.status}`);
-  const data = await response.json();
-  if (!Array.isArray(data)) throw new Error("Expected a list");
-  return data.filter(item => Number.isSafeInteger(item.number) && item.number > 0 && typeof item.title === "string");
-}
-
-async function updateActivity() {
-  const [open, recent] = await Promise.allSettled([
-    load("issues?state=open&sort=updated&direction=desc&per_page=60"),
-    load("pulls?state=all&sort=updated&direction=desc&per_page=25"),
-  ]);
-  if (open.status === "fulfilled") {
-    issues = open.value.filter(item => !item.pull_request && Array.isArray(item.labels));
-    for (const button of filterButtons) button.disabled = false;
-    renderIssues();
-  }
-  if (recent.status === "fulfilled") {
-    const pulls = recent.value.filter(item => !item.head?.ref?.startsWith("ci/probe-")).slice(0, 5);
-    if (pulls.length) prFeed.replaceChildren(...pulls.map(item => feedRow(item, "PR")));
-  }
-  status.textContent = open.status === "fulfilled" && recent.status === "fulfilled"
-    ? "Live from GitHub. Browse the full lists for all work."
-    : "Some live activity is unavailable. The GitHub links below still work.";
-}
-const activity = document.querySelector(".activity");
-function loadActivityOnOpen() {
-  if (!activity.open) return;
-  activity.removeEventListener("toggle", loadActivityOnOpen);
-  updateActivity();
-}
-activity.addEventListener("toggle", loadActivityOnOpen);
-loadActivityOnOpen();
+showMore.addEventListener("click", () => {
+  limit += batchSize;
+  renderResults();
+  const firstNewRow = results.children[limit - batchSize]?.querySelector("a");
+  firstNewRow?.focus();
+});
+selectView(currentView);
 
 const selectedTask = document.querySelector("#agent-task");
 const copyBrief = document.querySelector("#copy-brief");
