@@ -2,6 +2,10 @@
 
 Pick one task and leave a note on its issue about the part you want to check. Jake S. Brusca is the initial triage contact. Use the [pilot thread](https://github.com/bruscaj/open-collatz/issues/26) for setup questions and feedback. Estimates below assume you already have the relevant tools installed.
 
+## Try the classical map in your browser
+
+Start at 7. For an odd value, multiply by 3 and add 1. For an even value, divide by 2. Predict the next two values, then check your answer in the [interactive exercise](https://bruscaj.github.io/open-collatz/#first-orbit). This example uses the classical map. The paired recurrence below studies a different, periodically forced map.
+
 ## Reproduce one exact recurrence case
 
 **About 15–30 minutes.** The existing checker provides a baseline, so an independent implementation of even one case is useful. In the repo root, use Python 3.10 or later:
@@ -10,7 +14,7 @@ Pick one task and leave a note on its issue about the part you want to check. Ja
 python3 -c "import runpy; print(runpy.run_path('certificates/frontier/paired_recurrence/verify.py')['transition_audit']())"
 ```
 
-Expect `12166` exact transition cases in the public baseline. Choose one phase and a negative offset or arm swap. Derive the two physical updates independently and compare them with the recurrence. Report the inputs, outputs, and any discrepancy. [Issue #5](https://github.com/bruscaj/open-collatz/issues/5)
+Expect `12166` exact transition cases in the public baseline. Choose one phase and a negative offset or arm swap. Derive the two physical updates independently and compare them with the recurrence. For a concrete case, use the seven-phase schedule in the checker, phase 0, exponent 1, offset −2, and parity 0. Both multipliers are 3. The same-exponent formula gives twice the next offset as 3 × (−2) = −6, so the predicted next state is (1, 1, −3). Check that prediction independently. Post your inputs, derivation, observed result and any discrepancy on the issue. Questions about getting started belong in the pilot thread. [Issue #5](https://github.com/bruscaj/open-collatz/issues/5)
 
 ## Review one basin-algebra merger
 

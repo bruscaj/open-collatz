@@ -4,8 +4,8 @@
   "files": [
     {
       "path": ".github/CONTRIBUTING.md",
-      "bytes": 4837,
-      "sha256": "ab76a7d88be1934eef1a91061d1307319205f830ccc950400126f769c96df33e"
+      "bytes": 5072,
+      "sha256": "f0b536243ac8298afbe435ca87e9d6bb3555233020b2e857bf9b5ed8d5424eaa"
     },
     {
       "path": ".github/OPEN_RESEARCH_QUESTIONS.md",
@@ -59,8 +59,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 22215,
-      "sha256": "725b6f69ffaf874f78d60a134406a8543ce7f01b53af934c158edfb4633eb74b"
+      "bytes": 22439,
+      "sha256": "967e0e90bfa5077315efb726f3d4bb91438b16ab5daa82399ea3e36b58a436e1"
     },
     {
       "path": "certificates/exposition/examples.json",
@@ -789,18 +789,18 @@
     },
     {
       "path": "docs/review.md",
-      "bytes": 1229,
-      "sha256": "4c55d51d2a457db559ed34d173d00a6f31e4a7513dfc6ba2ce478e5fdc0fd283"
+      "bytes": 1704,
+      "sha256": "de943224f1f1009e184f356084bad06569cd90bf5226b5c242ba7a12bd2d8d66"
     },
     {
       "path": "docs/roadmap.md",
-      "bytes": 4951,
-      "sha256": "ba76c67ff21fb6f741249c14c0905041516b53889ff66070e62a76dcfb2a7c3b"
+      "bytes": 5077,
+      "sha256": "6a2f0d0ba00184586ebc088236f94bed4bb11838ca113cb910a82aba0bbd6c3e"
     },
     {
       "path": "docs/start.md",
-      "bytes": 2407,
-      "sha256": "38b804c6372d74406af38b12ffa2c5034051abdfbb99503a0ad8fc43d94bf8af"
+      "bytes": 3172,
+      "sha256": "50874d765ebd430914beb31f341e9643fef090f328b88353c7f2fc2656395b7f"
     },
     {
       "path": "docs/theory/README.md",

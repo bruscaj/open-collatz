@@ -10,3 +10,5 @@ A human review report should record:
 - Any gaps, counterexamples, or steps still awaiting review.
 
 Attach the report to the corresponding issue or PR. Link it from the relevant public claim or problem page when the report changes its status. Record the reviewer by name or handle with consent. Keep human review, CI, Lean checking, and AI assistance as separate evidence fields. Use [standing issue #22](https://github.com/bruscaj/open-collatz/issues/22) to find or offer independent review.
+
+When a claim changes, attach a review record to its catalogue entry once the reviewer consents. Use a `human_reviews` array with one object per review containing `reviewer`, `revision` (the source commit examined), `scope`, `outcome`, and `url` (the public report). A later revision can link an earlier report with its original scope. An entry without a report displays “Awaiting a recorded independent review.” CI and Lean receipts belong in their own evidence fields.
