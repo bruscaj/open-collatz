@@ -4,8 +4,8 @@
   "files": [
     {
       "path": ".github/workflows/verify.yml",
-      "bytes": 21787,
-      "sha256": "36b4539dace58dfba44d5bdc0556147b57c62c6649c2d9633ec8b5918cffd5df"
+      "bytes": 25536,
+      "sha256": "5341ac60a5de376c6580ad5f383784d3d983f17287a7a855964a05ea553db4b9"
     },
     {
       "path": ".gitignore",
@@ -24,8 +24,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 20964,
-      "sha256": "c14a60a83369d5639b3a2dd57b4f14597ed1bc7aa60f1f85e97f76f3c6f6591b"
+      "bytes": 21483,
+      "sha256": "aa089409395d9f63a2bad5eaa17415767395600240eafb4ce101d344b6fbacf8"
     },
     {
       "path": "certificates/exposition/examples.json",
@@ -3336,6 +3336,11 @@
       "path": "scripts/render_figures.py",
       "bytes": 42322,
       "sha256": "0e0f129b40f50c3d20388b5b719b8de091785e12268ee3456e35e84466b10d27"
+    },
+    {
+      "path": "scripts/scoped_ci.py",
+      "bytes": 4916,
+      "sha256": "1707387b94ae74fa8d810a7fbd3a1660c0d8b655169705bca820032f7e1c0730"
     },
     {
       "path": "scripts/verify.py",

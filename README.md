@@ -63,6 +63,15 @@ Read the scope table before reusing an older theorem: one older module makes zer
 
 ## Reproduce
 
+GitHub Actions selects the verification scope from the complete PR diff. Changes
+limited to known Markdown paths run the manifest and local documentation link
+checks. Changes to the flagship manuscript source also rebuild and compare the
+committed PDF. Changes to mathematical inputs, scripts, or CI, as well as an
+uncertain diff, use the full suite. Pushes to `main` and manual dispatches also
+run the full suite. The required `evidence` check reports the selected scope
+and confirms that every selected job passed.
+
+
 Run commands from this repository's root. Requirements are Python 3.10 or later, Node.js 18 or later for the rational-shadow checker, a C++17 compiler for the exhaustive impulse censuses, Lean via elan with both pinned versions for formal checks, and a working TeX installation with `latexmk`, Latin Modern, AMS, geometry, microtype, graphicx, placeins, hyperref, cleveref, booktabs, and enumitem for the paper. Mathematical verification uses the Python standard library and does not download mathematical data. Building the paper uses the committed figure PDFs.
 
 ```sh

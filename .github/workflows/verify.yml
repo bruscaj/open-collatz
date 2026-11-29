@@ -11,7 +11,64 @@ concurrency:
   # Preserve running evidence jobs when a reviewed checkpoint is pushed.
   cancel-in-progress: false
 jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      scope: ${{ steps.select.outputs.scope }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - name: Select verification scope
+        id: select
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          scope=$(python3 scripts/scoped_ci.py plan "$EVENT_NAME" "$BASE_SHA" "$HEAD_SHA")
+          echo "scope=$scope" >> "$GITHUB_OUTPUT"
+          echo "Selected verification scope: $scope" >> "$GITHUB_STEP_SUMMARY"
+  documentation:
+    needs: plan
+    if: needs.plan.outputs.scope == 'docs' || needs.plan.outputs.scope == 'manuscript'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - run: python3 scripts/scoped_ci.py docs
+  manuscript:
+    needs: plan
+    if: needs.plan.outputs.scope == 'manuscript'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - name: Install manuscript tools
+        run: sudo apt-get update && sudo apt-get install -y latexmk texlive-latex-extra texlive-fonts-recommended
+      - name: Clean build and compare with checked-in PDF
+        run: |
+          python3 scripts/build_paper.py --output "$RUNNER_TEMP/release-paper.pdf"
+          cmp paper.pdf "$RUNNER_TEMP/release-paper.pdf"
+      - name: Preserve clean build
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: manuscript-${{ github.sha }}
+          path: ${{ runner.temp }}/release-paper.pdf
+          if-no-files-found: warn
   external-support:
+    needs: plan
+    if: needs.plan.outputs.scope == 'full'
     runs-on: ubuntu-22.04
     timeout-minutes: 30
     steps:
@@ -46,6 +103,8 @@ jobs:
             /tmp/external-support.json
             /tmp/external-mutations.json
   external-analysis-h1:
+    needs: plan
+    if: needs.plan.outputs.scope == 'full'
     runs-on: ubuntu-22.04
     timeout-minutes: 60
     env:
@@ -90,6 +149,8 @@ jobs:
             /tmp/external-analysis-mutations.json
             /tmp/external-analysis-mutations-logs/
   external-population:
+    needs: plan
+    if: needs.plan.outputs.scope == 'full'
     runs-on: ubuntu-22.04
     timeout-minutes: 60
     env:
@@ -134,6 +195,8 @@ jobs:
             /tmp/external-population-mutations.json
             /tmp/external-population-mutations-logs/
   external-rate:
+    needs: plan
+    if: needs.plan.outputs.scope == 'full'
     runs-on: ubuntu-22.04
     timeout-minutes: 60
     env:
@@ -178,6 +241,8 @@ jobs:
             /tmp/external-rate-mutations.json
             /tmp/external-rate-mutations-logs/
   external-bridge:
+    needs: plan
+    if: needs.plan.outputs.scope == 'full'
     runs-on: ubuntu-22.04
     timeout-minutes: 60
     env:
@@ -222,6 +287,8 @@ jobs:
             /tmp/external-bridge-mutations.json
             /tmp/external-bridge-mutations-logs/
   external-optimization:
+    needs: plan
+    if: needs.plan.outputs.scope == 'full'
     runs-on: ubuntu-22.04
     timeout-minutes: 60
     env:
@@ -267,6 +334,8 @@ jobs:
             /tmp/external-optimization-mutations.json
             /tmp/external-optimization-mutations-logs/
   external-unrestricted:
+    needs: plan
+    if: needs.plan.outputs.scope == 'full'
     runs-on: ubuntu-22.04
     timeout-minutes: 60
     env:
@@ -312,6 +381,8 @@ jobs:
             /tmp/external-unrestricted-mutations.json
             /tmp/external-unrestricted-mutations-logs/
   external-critical:
+    needs: plan
+    if: needs.plan.outputs.scope == 'full'
     runs-on: ubuntu-22.04
     timeout-minutes: 60
     env:
@@ -357,6 +428,8 @@ jobs:
             /tmp/external-critical-mutations.json
             /tmp/external-critical-mutations-logs/
   external-pressure:
+    needs: plan
+    if: needs.plan.outputs.scope == 'full'
     runs-on: ubuntu-22.04
     timeout-minutes: 120
     env:
@@ -401,7 +474,9 @@ jobs:
             /tmp/external-pressure.logs/
             /tmp/external-pressure-mutations.json
             /tmp/external-pressure-mutations-logs/
-  evidence:
+  full-evidence:
+    needs: plan
+    if: needs.plan.outputs.scope == 'full'
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     steps:
@@ -424,3 +499,32 @@ jobs:
         with:
           name: release-verification-${{ github.sha }}
           path: /tmp/verification.json
+  verification:
+    # Keep the existing required check name during the rollout.
+    name: evidence
+    if: always()
+    needs:
+      - plan
+      - documentation
+      - manuscript
+      - external-support
+      - external-analysis-h1
+      - external-population
+      - external-rate
+      - external-bridge
+      - external-optimization
+      - external-unrestricted
+      - external-critical
+      - external-pressure
+      - full-evidence
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - name: Confirm every selected job passed
+        env:
+          JOB_RESULTS: ${{ toJSON(needs) }}
+        run: python3 scripts/scoped_ci.py gate <<< "$JOB_RESULTS"
