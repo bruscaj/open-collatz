@@ -2,9 +2,9 @@
 
 **Collaborative research on Collatz dynamics, periodic forcing, and basin structure.**
 
-> **Personal project · work in progress.** I am not an expert in this field. I am exploring these ideas for fun and to learn, and this is still a work in progress. Corrections, counterexamples, and suggestions are welcome.
+**New here?** Start with [three small contributor tasks](docs/start.md) or join the [contributor pilot](https://github.com/bruscaj/open-collatz/issues/26). You can reproduce an exact check, review a proof, or formalize a Lean lemma.
 
-**Public research draft, 26 November 2026.** Read [*Periodic forcing of the shortcut Collatz map* (PDF)](paper.pdf), [its TeX source](paper.tex), or the compact [claim-to-evidence map](claims.json). **Authors: Open-Collatz contributors.** The project was founded by [Jake S. Brusca](https://github.com/bruscaj). OpenAI’s ChatGPT assisted with exploring proof ideas, writing and revising the manuscript, preparing code and Lean proofs, and reviewing this release. Reuse terms remain pending.
+**Public research draft.** Read [*Periodic forcing of the shortcut Collatz map* (PDF)](paper.pdf), [its TeX source](paper.tex), or the [claim-to-evidence map](claims.json). **Authors: Open-Collatz contributors.** [Jake S. Brusca](https://github.com/bruscaj) founded the project. OpenAI’s ChatGPT assisted with proof ideas, writing, code, Lean proofs, and review. See [reuse and credit](docs/reuse-and-credit.md) and [citation metadata](CITATION.cff).
 
 This repository studies the shortcut Collatz map with fixed periodic integer impulses and an explicit forcing phase. The dynamics continue through zero. It contains a self-contained manuscript, the selected Lean proof projects, and exact arithmetic certificates with their reproduction programs.
 

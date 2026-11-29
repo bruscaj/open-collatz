@@ -4,8 +4,8 @@
   "files": [
     {
       "path": ".github/CONTRIBUTING.md",
-      "bytes": 4727,
-      "sha256": "755346b8f234bcfaa88761d66bfc0a082badc2c5b5438b5534fe1bf4c4ed3bc1"
+      "bytes": 4837,
+      "sha256": "ab76a7d88be1934eef1a91061d1307319205f830ccc950400126f769c96df33e"
     },
     {
       "path": ".github/OPEN_RESEARCH_QUESTIONS.md",
@@ -19,8 +19,8 @@
     },
     {
       "path": ".github/pull_request_template.md",
-      "bytes": 446,
-      "sha256": "6ec146859a08cabe3c1dbd489a891a541fa9da31d026982e3e9588ec960212c1"
+      "bytes": 791,
+      "sha256": "1f381187d34a637cc058b2e44ab14fb7f24a76950668af392684cd3cd5ac6917"
     },
     {
       "path": ".github/workflows/verify.yml",
@@ -43,14 +43,24 @@
       "sha256": "37e28c61500b225e059f99bfef5d4b1c79ec5887fa48c9783a6c6f9deb4d6b6e"
     },
     {
+      "path": "CITATION.cff",
+      "bytes": 323,
+      "sha256": "7e8d1bb07a1d5ac129cc5698c1d306a85dc59f4a4626d3a2469eb58b3c9931d0"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1101,
+      "sha256": "8051e9e5fc630aa6d3f24b9d11b71db7f3b36f9dd1ab1bd895bcac7489f44d6b"
+    },
+    {
       "path": "Makefile",
       "bytes": 328,
       "sha256": "989ec9491a86665db3373e9c7782402d5334f17d59491cc190265dcae2ff535f"
     },
     {
       "path": "README.md",
-      "bytes": 22246,
-      "sha256": "4080513f1d29684bf23a3357731c28f15fa22c819131c3fe73316b6f690fad61"
+      "bytes": 22215,
+      "sha256": "725b6f69ffaf874f78d60a134406a8543ce7f01b53af934c158edfb4633eb74b"
     },
     {
       "path": "certificates/exposition/examples.json",
@@ -704,8 +714,8 @@
     },
     {
       "path": "docs/README.md",
-      "bytes": 3236,
-      "sha256": "0bcd79b4c837d1ab54fef8c018294fc60c6112441ba07d2ab5d28792a9c87714"
+      "bytes": 3312,
+      "sha256": "d904cc28712ed0eeced74975cb3eb2395a2ce33ab3369d490f75f1350f71bd95"
     },
     {
       "path": "docs/ai-contributors.md",
@@ -773,9 +783,24 @@
       "sha256": "5a4f177450dad498b84b2c94683de8f21daade9a4b554a5049ea2985350ef16f"
     },
     {
+      "path": "docs/reuse-and-credit.md",
+      "bytes": 1413,
+      "sha256": "4fb58c8657b36b07e3cc99facec4f7df0d1c5fe1024f478fc8f448380d16dfda"
+    },
+    {
+      "path": "docs/review.md",
+      "bytes": 1229,
+      "sha256": "4c55d51d2a457db559ed34d173d00a6f31e4a7513dfc6ba2ce478e5fdc0fd283"
+    },
+    {
       "path": "docs/roadmap.md",
       "bytes": 4951,
       "sha256": "ba76c67ff21fb6f741249c14c0905041516b53889ff66070e62a76dcfb2a7c3b"
+    },
+    {
+      "path": "docs/start.md",
+      "bytes": 2407,
+      "sha256": "38b804c6372d74406af38b12ffa2c5034051abdfbb99503a0ad8fc43d94bf8af"
     },
     {
       "path": "docs/theory/README.md",
@@ -3399,8 +3424,8 @@
     },
     {
       "path": "papers/README.md",
-      "bytes": 3263,
-      "sha256": "05df0792a224bc3efc0036a59e41ef3d9253a27c299240237d6c8732b9ad49fa"
+      "bytes": 3454,
+      "sha256": "e5b1fb0ad5af85314682e6f5abe7055b0014afda5fdb5c3c501812534197af1a"
     },
     {
       "path": "papers/arithmetic_bridge_pressure/README.md",
@@ -3464,8 +3489,8 @@
     },
     {
       "path": "scripts/refresh_manifest.py",
-      "bytes": 1707,
-      "sha256": "53b13dbeaf2ad9f69321b84cd2600dc237080c3eb422a5ee4e07325404c7ec79"
+      "bytes": 1734,
+      "sha256": "b682ad06a1d0f986ee1086bd6962d95d1eadd4642faa1a46d48f4ea348974811"
     },
     {
       "path": "scripts/render_figures.py",

@@ -9,3 +9,11 @@
 ## Limits and review
 
 <!-- State what remains open, any bounds on the result, and which checks or parts of the argument need review. -->
+
+## Checks and AI assistance
+
+<!-- List exact commands and results, including failed or pending checks. State whether you used AI and what you checked independently. -->
+
+## Human mathematical review requested
+
+<!-- Name the exact statement or proof step to review. If a review is already available, link it and state its scope and outcome. -->
