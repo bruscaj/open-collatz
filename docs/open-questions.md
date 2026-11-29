@@ -2,7 +2,7 @@
 
 This catalogue expands the [research roadmap](roadmap.md) into specific proof targets and review tasks. Choose one row and use its linked issue to coordinate. A complete proof, a scoped partial result, a reproducible audit, or an explicit obstruction can all move a question forward. See the [contributor guide](../.github/CONTRIBUTING.md) for evidence and PR requirements.
 
-The catalogue draws from several longer planning inventories with overlapping targets. Each row states a distinct public question or review task at a useful level of detail. The supporting claim summaries for newer work are in the [public manuscript update under review](https://github.com/bruscaj/perturbed_collatz/pull/2).
+The catalogue draws from several longer planning inventories with overlapping targets. Each row states a distinct public question or review task at a useful level of detail. The supporting claim summaries for newer work are in the [public manuscript update under review](https://github.com/bruscaj/open-collatz/pull/2).
 
 ## How to read the catalogue
 
@@ -10,14 +10,14 @@ Question status describes the remaining task. Evidence describes what has been e
 
 | Issue | Question status | Starting evidence |
 | --- | --- | --- |
-| [#7](https://github.com/bruscaj/perturbed_collatz/issues/7) | Open proof obligation | Lean equivalence and five guarded reductions. [Blueprint](blueprints/seven-step-capture.md) |
-| [#17](https://github.com/bruscaj/perturbed_collatz/issues/17) | Open extensions and reproduction | Written pair recurrence and exact checks. [Track](tracks/perturbation-distance.md) |
-| [#19](https://github.com/bruscaj/perturbed_collatz/issues/19) | Open composition targets | Formal cover algebra and exact examples of unequal clocks. [Track](tracks/basin-algebra.md) |
-| [#9](https://github.com/bruscaj/perturbed_collatz/issues/9) | Independent human review open | Source-pinned machine verification for the stated O3′ scope. [Source map](../papers/external_problems/O3_SOURCE_MAP.md) |
+| [#7](https://github.com/bruscaj/open-collatz/issues/7) | Open proof obligation | Lean equivalence and five guarded reductions. [Blueprint](blueprints/seven-step-capture.md) |
+| [#17](https://github.com/bruscaj/open-collatz/issues/17) | Open extensions and reproduction | Written pair recurrence and exact checks. [Track](tracks/perturbation-distance.md) |
+| [#19](https://github.com/bruscaj/open-collatz/issues/19) | Open composition targets | Formal cover algebra and exact examples of unequal clocks. [Track](tracks/basin-algebra.md) |
+| [#9](https://github.com/bruscaj/open-collatz/issues/9) | Independent human review open | Source-pinned machine verification for the stated O3′ scope. [Source map](../papers/external_problems/O3_SOURCE_MAP.md) |
 
 ## Perturbation distance and populations
 
-Coordinate in [#17](https://github.com/bruscaj/perturbed_collatz/issues/17). The [pair recurrence](../certificates/frontier/paired_recurrence/PROOF.md) is a worked starting point. The manuscript update records PPG-01–04 and NPR-01/11.
+Coordinate in [#17](https://github.com/bruscaj/open-collatz/issues/17). The [pair recurrence](../certificates/frontier/paired_recurrence/PROOF.md) is a worked starting point. The manuscript update records PPG-01–04 and NPR-01/11.
 
 | Question | A concrete first result |
 | --- | --- |
@@ -30,7 +30,7 @@ Coordinate in [#17](https://github.com/bruscaj/perturbed_collatz/issues/17). The
 
 ## Basin algebra and composition
 
-Coordinate in [#19](https://github.com/bruscaj/perturbed_collatz/issues/19). Start from the [two-clock basin examples](../certificates/frontier/basin_frontier/PROOF.md) and the PBA summaries in the manuscript update.
+Coordinate in [#19](https://github.com/bruscaj/open-collatz/issues/19). Start from the [two-clock basin examples](../certificates/frontier/basin_frontier/PROOF.md) and the PBA summaries in the manuscript update.
 
 | Question | A concrete first result |
 | --- | --- |
@@ -43,7 +43,7 @@ Coordinate in [#19](https://github.com/bruscaj/perturbed_collatz/issues/19). Sta
 
 ## Inverse pressure and integer fibers
 
-Coordinate in [#21](https://github.com/bruscaj/perturbed_collatz/issues/21). See PBA-40/43/46/56/57 and PPG-14 in the manuscript update.
+Coordinate in [#21](https://github.com/bruscaj/open-collatz/issues/21). See PBA-40/43/46/56/57 and PPG-14 in the manuscript update.
 
 | Question | A concrete first result |
 | --- | --- |
@@ -56,7 +56,7 @@ Coordinate in [#21](https://github.com/bruscaj/perturbed_collatz/issues/21). See
 
 ## Arithmetic bridges and critical behavior
 
-Coordinate in [#20](https://github.com/bruscaj/perturbed_collatz/issues/20). See PPG-06–10 and PPG-13/14 in the manuscript update.
+Coordinate in [#20](https://github.com/bruscaj/open-collatz/issues/20). See PPG-06–10 and PPG-13/14 in the manuscript update.
 
 | Question | A concrete first result |
 | --- | --- |
@@ -68,7 +68,7 @@ Coordinate in [#20](https://github.com/bruscaj/perturbed_collatz/issues/20). See
 
 ## Word edits, cycles, and denominators
 
-Coordinate in [#14](https://github.com/bruscaj/perturbed_collatz/issues/14). See PPG-10/12/15 and the GT cycle and denominator entries in the manuscript update.
+Coordinate in [#14](https://github.com/bruscaj/open-collatz/issues/14). See PPG-10/12/15 and the GT cycle and denominator entries in the manuscript update.
 
 | Question | A concrete first result |
 | --- | --- |
@@ -80,7 +80,7 @@ Coordinate in [#14](https://github.com/bruscaj/perturbed_collatz/issues/14). See
 
 ## Synchronization and protected control
 
-Coordinate in [#16](https://github.com/bruscaj/perturbed_collatz/issues/16) and use the [synchronization proof](../tex/synchronization.tex).
+Coordinate in [#16](https://github.com/bruscaj/open-collatz/issues/16) and use the [synchronization proof](../tex/synchronization.tex).
 
 | Question | A concrete first result |
 | --- | --- |
@@ -91,7 +91,7 @@ Coordinate in [#16](https://github.com/bruscaj/perturbed_collatz/issues/16) and 
 
 ## Capture, repayment, and proof limits
 
-Coordinate proof grammar work in [#15](https://github.com/bruscaj/perturbed_collatz/issues/15) and the full seven-step obligation in [#7](https://github.com/bruscaj/perturbed_collatz/issues/7). The alternative routes are tracked in [#8](https://github.com/bruscaj/perturbed_collatz/issues/8) and [#13](https://github.com/bruscaj/perturbed_collatz/issues/13).
+Coordinate proof grammar work in [#15](https://github.com/bruscaj/open-collatz/issues/15) and the full seven-step obligation in [#7](https://github.com/bruscaj/open-collatz/issues/7). The alternative routes are tracked in [#8](https://github.com/bruscaj/open-collatz/issues/8) and [#13](https://github.com/bruscaj/open-collatz/issues/13).
 
 | Question | A concrete first result |
 | --- | --- |
@@ -103,7 +103,7 @@ Coordinate proof grammar work in [#15](https://github.com/bruscaj/perturbed_coll
 
 ## Inverse progressions, basin prediction, and broader dynamics
 
-Coordinate inverse and prediction work in [#18](https://github.com/bruscaj/perturbed_collatz/issues/18). The [inverse proof](../tex/inverse.tex), [support bounds](../tex/impulses.tex), and [basin geometry](../tex/geometry.tex) give public starting points.
+Coordinate inverse and prediction work in [#18](https://github.com/bruscaj/open-collatz/issues/18). The [inverse proof](../tex/inverse.tex), [support bounds](../tex/impulses.tex), and [basin geometry](../tex/geometry.tex) give public starting points.
 
 | Question | A concrete first result |
 | --- | --- |
@@ -119,7 +119,7 @@ Coordinate inverse and prediction work in [#18](https://github.com/bruscaj/pertu
 
 | Task | Starting issue |
 | --- | --- |
-| M4 draft candidate. Check the rung domain, variational characterization, and computability. | [#11](https://github.com/bruscaj/perturbed_collatz/issues/11) |
-| R8 draft candidate. Audit the pressure limit and the critical differentiability step. | [#10](https://github.com/bruscaj/perturbed_collatz/issues/10) |
-| R9 draft candidate. Check the coefficient, limit order, and uniformity of the error. | [#12](https://github.com/bruscaj/perturbed_collatz/issues/12) |
-| O3′ public machine-checked package. Compare the formal scope with the source and reproduce one package. | [#9](https://github.com/bruscaj/perturbed_collatz/issues/9) |
+| M4 draft candidate. Check the rung domain, variational characterization, and computability. | [#11](https://github.com/bruscaj/open-collatz/issues/11) |
+| R8 draft candidate. Audit the pressure limit and the critical differentiability step. | [#10](https://github.com/bruscaj/open-collatz/issues/10) |
+| R9 draft candidate. Check the coefficient, limit order, and uniformity of the error. | [#12](https://github.com/bruscaj/open-collatz/issues/12) |
+| O3′ public machine-checked package. Compare the formal scope with the source and reproduce one package. | [#9](https://github.com/bruscaj/open-collatz/issues/9) |

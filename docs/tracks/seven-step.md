@@ -6,4 +6,4 @@ The current Lean equivalence leaves capture on the exact complement of five B1 g
 
 - [Proof blueprint with prerequisites and the open step](../blueprints/seven-step-capture.md)
 - [Manuscript](../../tex/frontier.tex) and [certificate guide](../../certificates/frontier/README.md)
-- [B1 capture #7](https://github.com/bruscaj/perturbed_collatz/issues/7), [repayment grammar #15](https://github.com/bruscaj/perturbed_collatz/issues/15), [alternate criteria #8](https://github.com/bruscaj/perturbed_collatz/issues/8), and [phase-two criterion #13](https://github.com/bruscaj/perturbed_collatz/issues/13)
+- [B1 capture #7](https://github.com/bruscaj/open-collatz/issues/7), [repayment grammar #15](https://github.com/bruscaj/open-collatz/issues/15), [alternate criteria #8](https://github.com/bruscaj/open-collatz/issues/8), and [phase-two criterion #13](https://github.com/bruscaj/open-collatz/issues/13)

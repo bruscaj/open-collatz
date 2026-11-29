@@ -1,13 +1,13 @@
 # Contributing to Open Collatz
 
-We welcome proof reviews, counterexamples, reproducible experiments, Lean formalizations, and documentation corrections. Start with the [open research tasks](https://github.com/bruscaj/perturbed_collatz/issues?q=is%3Aissue%20is%3Aopen) or open an issue describing the question you want to investigate. Small, well-scoped contributions are welcome.
+We welcome proof reviews, counterexamples, reproducible experiments, Lean formalizations, and documentation corrections. Start with the [open research tasks](https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20is%3Aopen) or open an issue describing the question you want to investigate. Small, well-scoped contributions are welcome.
 
 ## From a research question to a pull request
 
-1. Pick an [open task](https://github.com/bruscaj/perturbed_collatz/issues?q=is%3Aissue%20is%3Aopen) or find a result in the [research roadmap](../docs/roadmap.md), [claim catalogue](../claims.json), or [paper](../paper.pdf). Comment on the task if you are starting it. For a new result or substantial revision, open an issue with the question and proposed scope. Small corrections can go straight to a pull request.
+1. Pick an [open task](https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20is%3Aopen) or find a result in the [research roadmap](../docs/roadmap.md), [claim catalogue](../claims.json), or [paper](../paper.pdf). Comment on the task if you are starting it. For a new result or substantial revision, open an issue with the question and proposed scope. Small corrections can go straight to a pull request.
 2. On GitHub, select **Fork**. Clone your fork and create a branch for one question or correction. Keep the proof notes, checker, and manuscript or catalogue edits together when they depend on each other.
 3. Run the relevant checks below, commit your changes, and push your branch to your fork.
-4. Open [a pull request](https://github.com/bruscaj/perturbed_collatz/compare) with `bruscaj/perturbed_collatz:main` as the base and your fork branch as the head. Choose **compare across forks** if needed. Link the issue and claim ID or paper section. Fill in the PR template with the evidence, commands, results, and limits. A draft PR is welcome if you want early feedback.
+4. Open [a pull request](https://github.com/bruscaj/open-collatz/compare) with `bruscaj/open-collatz:main` as the base and your fork branch as the head. Choose **compare across forks** if needed. Link the issue and claim ID or paper section. Fill in the PR template with the evidence, commands, results, and limits. A draft PR is welcome if you want early feedback.
 5. Respond to review on the same PR and push any revisions to the same branch. A maintainer reviews the mathematical scope and evidence before merging. GitHub requires the verification checks to pass and review threads to be resolved.
 
 ## Record the evidence

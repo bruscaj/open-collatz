@@ -12,7 +12,7 @@ This repository studies the shortcut Collatz map with fixed periodic integer imp
 
 Our concrete proof goal is to settle the remaining capture obligation for the fixed seven-step forcing. Two parallel directions study how nearby trajectories separate or merge and how affine branches compose to describe their basins. The [research roadmap](docs/roadmap.md) gives the current milestones, starting references, and suggested first steps. The [open research catalogue](docs/open-questions.md) lists specific theorem targets and verification tasks.
 
-Pick an [open research task](https://github.com/bruscaj/perturbed_collatz/issues?q=is%3Aissue%20is%3Aopen) or propose one. The [contributor guide](.github/CONTRIBUTING.md) walks through choosing a claim, preparing evidence, and opening a pull request.
+Pick an [open research task](https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20is%3Aopen) or propose one. The [contributor guide](.github/CONTRIBUTING.md) walks through choosing a claim, preparing evidence, and opening a pull request.
 
 Start with the [research tracks](docs/README.md) for the evidence and open issues in each area.
 
