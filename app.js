@@ -36,8 +36,8 @@ function drawOrbit() {
   const x = i => left + i * (right - left) / (heights.length - 1);
   const y = n => bottom - n * (bottom - top) / cap;
   ctx.font = "12px ui-monospace, monospace";
-  ctx.fillStyle = "#aab8d2";
-  ctx.strokeStyle = "#31405b";
+  ctx.fillStyle = "#56634e";
+  ctx.strokeStyle = "#c4ccbc";
   ctx.lineWidth = 1;
   ctx.textAlign = "right";
   ctx.textBaseline = "middle";
@@ -61,12 +61,12 @@ function drawOrbit() {
   }
   ctx.beginPath();
   heights.forEach((n, i) => i === 0 ? ctx.moveTo(x(i), y(n)) : ctx.lineTo(x(i), y(n)));
-  ctx.strokeStyle = "#86acf9";
+  ctx.strokeStyle = "#315b36";
   ctx.lineWidth = 2.3;
   ctx.lineJoin = "round";
   ctx.stroke();
   const crest = heights.indexOf(peak);
-  ctx.fillStyle = "#86acf9";
+  ctx.fillStyle = "#315b36";
   for (const i of [0, crest, heights.length - 1]) {
     ctx.beginPath();
     ctx.arc(x(i), y(heights[i]), 3.3, 0, Math.PI * 2);
@@ -294,6 +294,12 @@ showMore.addEventListener("click", () => {
   renderResults();
   const firstNewRow = results.children[limit - batchSize]?.querySelector("a");
   firstNewRow?.focus();
+});
+document.addEventListener("keydown", event => {
+  const editable = event.target.closest("input, textarea, select, [contenteditable]");
+  if (event.key !== "/" || event.ctrlKey || event.altKey || event.metaKey || editable || controls.hidden) return;
+  event.preventDefault();
+  query.focus();
 });
 selectView(currentView);
 

@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f6f8fb">
+<meta name="theme-color" content="#f3f3ed">
 <meta name="description" content="An open collaboration on the Collatz conjecture and related problems. Work on a variant, propose a problem, or contribute a checkable result with or without an AI agent.">
 <title>Open Collatz — Research workspace</title>
 <link rel="icon" href="icon.png" type="image/png">
-<link rel="stylesheet" href="style.css?v=workspace">
-<script src="app.js?v=workspace" defer></script>
+<link rel="stylesheet" href="style.css?v=research-index">
+<script src="app.js?v=research-index" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -18,22 +18,13 @@
 <a class="repo" href="https://github.com/bruscaj/open-collatz">GitHub ↗</a>
 </header>
 <main id="main">
-<section class="hero shell" aria-labelledby="page-title">
-<div class="intro">
-<p class="kicker"><span class="status-dot"></span> An open mathematics collaboration</p>
-<h1 id="page-title">Work on <em>Collatz</em> together.</h1>
-<p class="lede">Bring a proof idea, counterexample search, computation, or Lean formalization to the Collatz conjecture or any open Collatz-type problem. Work independently or with an AI agent.</p>
-<div class="actions"><a class="button primary" href="#workspace">Browse open work <span aria-hidden="true">↓</span></a><a class="button" href="https://github.com/bruscaj/open-collatz/issues/new?body=%23%23%20Open%20problem%20or%20contribution%0AState%20the%20map%2C%20domain%2C%20and%20question.%20Link%20to%20the%20original%20problem%20or%20relevant%20work%20if%20available.%0A%0A%23%23%20First%20checkable%20step%0ADescribe%20a%20proof%20step%2C%20computation%2C%20counterexample%20search%2C%20or%20Lean%20formalization%20someone%20could%20start%20with.%0A%0A%23%23%20Evidence%20and%20limitations%0AIf%20you%20have%20a%20result%2C%20link%20the%20evidence%20and%20say%20what%20remains%20unverified.%0A">Propose a problem ↗</a></div>
-</div>
-<figure class="plot" aria-labelledby="plot-title">
-<div class="plot-head"><div><p class="kicker">From our first research program</p><h2 id="plot-title">The seven-step map</h2></div><span class="formula" aria-label="Impulse word: zero, zero, one, minus one, zero, one, minus one">0 0 + − 0 + −</span></div>
-<canvas id="orbit" role="img" aria-label="Physical heights of seed 113 across 28 forced steps"></canvas>
-<figcaption><div class="seed-buttons" aria-label="Choose a starting height"><span>Seed</span><button type="button" data-seed="17" aria-pressed="false">17</button><button type="button" data-seed="113" aria-pressed="true">113</button><button type="button" data-seed="127" aria-pressed="false">127</button></div><span id="orbit-note" aria-live="polite">Phase one · 28 steps</span></figcaption>
-</figure>
+<section class="masthead shell" aria-labelledby="page-title">
+<p class="kicker">Open research on the Collatz conjecture and related problems</p>
+<h1 id="page-title">Open Collatz</h1>
 </section>
-
-<section id="workspace" class="section shell" aria-labelledby="workspace-title">
-<div class="section-title"><div><h2 id="workspace-title">Research workspace</h2><p>Find an open task, inspect the evidence for a claim, or follow changes from GitHub.</p></div></div>
+<div class="research-index shell">
+<section id="workspace" class="workspace" aria-labelledby="workspace-title">
+<div class="section-title"><div><h2 id="workspace-title">Research workspace</h2><p>Search the repository’s open work, proof records, and updates.</p></div></div>
 <div class="board">
 <div class="board-tabs" role="group" aria-label="Workspace view">
 <button type="button" data-view="issues" aria-pressed="true">Open work</button>
@@ -42,7 +33,7 @@
 <button type="button" data-view="releases" aria-pressed="false">Releases</button>
 </div>
 <div class="board-controls" id="board-controls">
-<label class="board-search">Search <input id="board-query" type="search" placeholder="Title, issue number, or keyword"></label>
+<label class="board-search">Search <kbd aria-hidden="true">/</kbd><input id="board-query" type="search" aria-keyshortcuts="/" placeholder="Title, issue number, or keyword"></label>
 <label class="board-filter">Filter <select id="board-filter" aria-label="Filter current view"><option value="">All open issues</option></select></label>
 </div>
 <div class="board-meta"><p id="board-status" role="status">Loading open work from GitHub…</p><a id="board-source" href="https://github.com/bruscaj/open-collatz/issues">GitHub issues ↗</a></div>
@@ -51,6 +42,26 @@
 <noscript><p class="board-empty">Browse <a href="https://github.com/bruscaj/open-collatz/issues">issues</a>, <a href="https://github.com/bruscaj/open-collatz/blob/main/claims.json">claims</a>, <a href="https://github.com/bruscaj/open-collatz/pulls">pull requests</a>, and <a href="https://github.com/bruscaj/open-collatz/releases">releases</a> directly on GitHub.</p></noscript>
 </div>
 </section>
+<aside class="project-rail" aria-labelledby="project-title">
+<div class="intro">
+<h2 id="project-title">About the project</h2>
+<p class="lede">Bring a proof idea, counterexample search, computation, or Lean formalization to the Collatz conjecture or any open Collatz-type problem. Work independently or with an AI agent.</p>
+<div class="actions"><a class="button primary" href="https://github.com/bruscaj/open-collatz/issues/new?body=%23%23%20Open%20problem%20or%20contribution%0AState%20the%20map%2C%20domain%2C%20and%20question.%20Link%20to%20the%20original%20problem%20or%20relevant%20work%20if%20available.%0A%0A%23%23%20First%20checkable%20step%0ADescribe%20a%20proof%20step%2C%20computation%2C%20counterexample%20search%2C%20or%20Lean%20formalization%20someone%20could%20start%20with.%0A%0A%23%23%20Evidence%20and%20limitations%0AIf%20you%20have%20a%20result%2C%20link%20the%20evidence%20and%20say%20what%20remains%20unverified.%0A">Propose a problem ↗</a></div>
+</div>
+<ul class="project-links">
+<li><a href="#problems">Research programs <span aria-hidden="true">↓</span></a></li>
+<li><a href="#contribute">Starter tasks and agent briefs <span aria-hidden="true">↓</span></a></li>
+<li><a href="https://github.com/bruscaj/open-collatz/blob/main/paper.pdf">Research PDF <span aria-hidden="true">↗</span></a></li>
+</ul>
+<figure class="plot" aria-labelledby="plot-title">
+<div class="plot-head"><div><p class="kicker">Periodic forcing</p><h2 id="plot-title">Seven-step orbit</h2></div><span class="formula" aria-label="Impulse word: zero, zero, one, minus one, zero, one, minus one">0 0 + − 0 + −</span></div>
+<canvas id="orbit" role="img" aria-label="Physical heights of seed 113 across 28 forced steps"></canvas>
+<figcaption><div class="seed-buttons" aria-label="Choose a starting height"><span>Seed</span><button type="button" data-seed="17" aria-pressed="false">17</button><button type="button" data-seed="113" aria-pressed="true">113</button><button type="button" data-seed="127" aria-pressed="false">127</button></div><span id="orbit-note" aria-live="polite">Phase one · 28 steps</span></figcaption>
+</figure>
+</aside>
+
+
+</div>
 
 <section id="problems" class="section shell" aria-labelledby="problems-title">
 <div class="section-title"><h2 id="problems-title">Find a problem.</h2><a href="https://github.com/bruscaj/open-collatz/issues">All GitHub issues ↗</a></div>
