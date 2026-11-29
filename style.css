@@ -238,3 +238,10 @@ button.row-title { font-weight:500; }
   .role-paths dt { padding-bottom: .2rem; }
   .role-paths dd { padding-top: 0; border: 0; }
 }
+
+#sprint-board { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.85rem; padding-block:1rem; }
+#sprint-board section { min-width:0; }
+#sprint-board h3 { font:600 .83rem/1.45 var(--mono); padding-bottom:.5rem; border-bottom:2px solid var(--line); }
+#sprint-board article { padding:.7rem 0; border-bottom:1px solid var(--line); }
+#sprint-board small { display:block; color:var(--muted); margin-top:.35rem; }
+@media(max-width:650px) { #sprint-board {grid-template-columns:1fr} }

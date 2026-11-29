@@ -136,6 +136,18 @@ const starterTasks = {
   ]
 };
 const views = {
+  sprint: {
+    url: `${api}/issues?milestone=1&state=open&per_page=100`,
+    source: `${repo}/milestone/1`,
+    label: "Contributor pilot",
+    all: "All tasks",
+    placeholder: "",
+    map: data => data.filter(item => !item.pull_request).map(item => ({
+      id: "#" + item.number, title: item.title, href: repo + "/issues/" + item.number,
+      owners: item.assignees.map(person => "@" + person.login),
+      review: item.labels.some(label => label.name === "ready for review")
+    }))
+  },
   issues: {
     url: `${api}/issues?state=open&sort=updated&per_page=100`,
     source: `${repo}/issues`,
@@ -201,7 +213,7 @@ const views = {
   },
 };
 
-let currentView = "issues";
+let currentView = "sprint";
 let limit = batchSize;
 let selection = 0;
 const loaded = new Map();
@@ -353,12 +365,34 @@ function renderResults() {
   }
 }
 
+function renderSprint(rows) {
+  const board = document.querySelector("#sprint-board");
+  const groups = [[], [], []];
+  for (const row of rows) groups[row.review ? 2 : row.owners.length ? 1 : 0].push(row);
+  board.replaceChildren();
+  ["Ready to pick up", "In progress", "Needs review"].forEach((name, i) => {
+    const column = element("section");
+    column.append(element("h3", name + " · " + groups[i].length));
+    for (const row of groups[i]) {
+      const card = element("article");
+      card.append(resultLink(row.id + " " + row.title, row.href), element("small", row.owners.join(", ") || "Unassigned"));
+      column.append(card);
+    }
+    if (!groups[i].length) column.append(element("small", "No tasks here."));
+    board.append(column);
+  });
+  board.hidden = false;
+  boardStatus.textContent = "Comment on a task to take it. Assignees show ownership. Add the ready for review label when evidence is ready.";
+}
+
 async function selectView(name, initial = new URLSearchParams()) {
   const request = ++selection;
   currentView = name;
   document.querySelector("#workspace-title").textContent = viewButtons.find(button => button.dataset.view === name).textContent;
   limit = batchSize;
   const view = views[name];
+  document.querySelector("#sprint-board").hidden = true;
+  savedOnly.parentElement.hidden = name === "sprint";
   for (const button of viewButtons) button.setAttribute("aria-pressed", String(button.dataset.view === name));
   query.value = initial.get("q") || "";
   savedOnly.checked = false;
@@ -373,6 +407,14 @@ async function selectView(name, initial = new URLSearchParams()) {
   try {
     const rows = await loadView(name);
     if (selection !== request) return;
+    if (name === "sprint") {
+      const address = new URL(location.href);
+      for (const key of ["filter", "q", "record"]) address.searchParams.delete(key);
+      address.searchParams.set("view", name);
+      history.replaceState(null, "", address);
+      renderSprint(rows);
+      return;
+    }
     const tags = [...new Set(rows.flatMap(row => row.tags))].sort((a, b) => a.localeCompare(b));
     filter.append(...tags.map(tag => new Option(tag.length > 82 ? `${tag.slice(0, 79)}…` : tag, tag)));
     if (tags.includes(initial.get("filter"))) filter.value = initial.get("filter");

@@ -7,8 +7,8 @@
 <meta name="description" content="A public, collaborative mathematics project for anyone interested in Collatz-type problems. Join mathematicians, hobbyists, and AI practitioners to explore questions and check results together.">
 <title>Open Collatz — Research workspace</title>
 <link rel="icon" href="icon.png" type="image/png">
-<link rel="stylesheet" href="style.css?v=about-paths">
-<script src="app.js?v=paper-assets" defer></script>
+<link rel="stylesheet" href="style.css?v=sprint-1">
+<script src="app.js?v=sprint-1" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -24,13 +24,14 @@
 </section>
 <div class="research-index shell">
 <div class="view-rail"><p class="rail-label">Repository index</p><div class="board-tabs" role="group" aria-label="Workspace view">
-<button type="button" data-view="issues" aria-pressed="true">Open work</button>
+<button type="button" data-view="sprint" aria-pressed="true">Current sprint</button>
+<button type="button" data-view="issues" aria-pressed="false">All open work</button>
 <button type="button" data-view="claims" aria-pressed="false">Claims</button>
 <button type="button" data-view="pulls" aria-pressed="false">Pull requests</button>
 <button type="button" data-view="releases" aria-pressed="false">Releases</button>
 </div></div>
 <section id="workspace" class="workspace" aria-labelledby="workspace-title">
-<div class="section-title"><div><h2 id="workspace-title">Open work</h2></div></div>
+<div class="section-title"><div><h2 id="workspace-title">Current sprint</h2></div></div>
 <div class="board">
 
 <div class="board-controls" id="board-controls">
@@ -38,6 +39,7 @@
 <label class="board-filter">Filter <select id="board-filter" aria-label="Filter current view"><option value="">All open issues</option></select></label>
 </div>
 <div class="board-meta"><p id="board-status" role="status">Loading open work from GitHub…</p><a id="board-source" href="https://github.com/bruscaj/open-collatz/issues">GitHub issues ↗</a></div>
+<div id="sprint-board" hidden></div>
 <label class="saved-filter"><input type="checkbox" id="saved-only"> Saved in this view</label>
 <ul id="board-results" class="board-results"></ul>
 <button id="board-more" type="button" class="button board-more" hidden>Show more</button>
