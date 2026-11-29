@@ -263,3 +263,9 @@ body.reading .top {flex-wrap:wrap}
 body.reading .masthead {grid-template-columns:1fr}
 body.reading .wheel {display:none}
 #activity-feed > p {grid-column:1/-1;font-size:.85rem;color:var(--muted)}
+
+.manuscript-card { position:relative; }
+.manuscript-card:hover,.manuscript-card:focus-within { border-color:var(--accent); }
+.manuscript-card .paper-open::after { content:"";position:absolute;inset:0;cursor:pointer; }
+.manuscript-card a:not(.paper-open) { position:relative;z-index:1;align-self:flex-start; }
+.manuscript-card small { color:var(--muted);font: .72rem/1.45 var(--mono); }

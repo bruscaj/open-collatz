@@ -469,7 +469,7 @@ showMore.addEventListener("click", () => {
 });
 document.addEventListener("keydown", event => {
   const editable = event.target.closest("input, textarea, select, [contenteditable]");
-  if (event.key !== "/" || event.ctrlKey || event.altKey || event.metaKey || editable || controls.hidden) return;
+  if (document.body.classList.contains("reading") || record.open || event.key !== "/" || event.ctrlKey || event.altKey || event.metaKey || editable || controls.hidden) return;
   event.preventDefault();
   query.focus();
 });
@@ -575,10 +575,18 @@ document.querySelector("#orbit-reset").addEventListener("click", () => {
 const reader = document.querySelector("#paper-reader");
 const frame = document.querySelector("#paper-frame");
 let paperOpener;
+const mobilePaper = matchMedia("(max-width:850px)");
+function syncReaderAccess() {
+  for (const node of document.querySelectorAll("body > header, body > main, body > footer, body > .skip")) {
+    node.inert = !reader.hidden && mobilePaper.matches;
+  }
+}
+mobilePaper.addEventListener("change", syncReaderAccess);
 function closePaper() {
   reader.hidden = true;
   document.body.classList.remove("reading");
   frame.removeAttribute("src");
+  syncReaderAccess();
   paperOpener?.focus();
 }
 document.querySelector("#close-paper").addEventListener("click", closePaper);
@@ -595,6 +603,7 @@ document.addEventListener("click", event => {
   paperOpener = link;
   reader.hidden = false;
   document.body.classList.add("reading");
+  syncReaderAccess();
   document.querySelector("#paper-name").textContent = link.closest("article")?.querySelector("h3")?.textContent || "Research paper";
   document.querySelector("#paper-tab").href = link.href;
   frame.src = link.href;
