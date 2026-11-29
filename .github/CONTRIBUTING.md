@@ -10,6 +10,8 @@ We welcome proof reviews, counterexamples, reproducible experiments, Lean formal
 4. Open [a pull request](https://github.com/bruscaj/open-collatz/compare) with `bruscaj/open-collatz:main` as the base and your fork branch as the head. Choose **compare across forks** if needed. Link the issue and claim ID or paper section. Fill in the PR template with the evidence, commands, results, and limits. A draft PR is welcome if you want early feedback.
 5. Respond to review on the same PR and push any revisions to the same branch. A maintainer reviews the mathematical scope and evidence before merging. GitHub requires the verification checks to pass and review threads to be resolved.
 
+For ongoing priorities, see the [standing work](../docs/README.md#standing-work). Lean coverage is a project goal. Written arguments and exact computations can be contributed now with their scope and formalization status recorded. When splitting a Lean module, preserve public statements and verification coverage and report import changes. For a review report, identify the claim and version you checked and the scope of your review.
+
 ## Record the evidence
 
 - State the map, forcing word, initial phase, domain, and clock convention when they affect the claim. For a merger, identify both clocks and the common phased state. For a rank reduction, compare the partner with the original launch.

@@ -31,8 +31,10 @@ The public register identifies three draft candidates and a separate machine-che
 - Check the order of limits, proposed coefficient, and error estimates for R9. [Issue #12](https://github.com/bruscaj/open-collatz/issues/12)
 - Compare the O3′ source requests with the formal package and independently reproduce one result. [Issue #9](https://github.com/bruscaj/open-collatz/issues/9)
 
-## Reproduction and formalization
+## Standing priorities
 
-Independent replays, counterexamples to proposed rules, and small Lean proofs advance each direction. A useful first formalization task is to check the one-lap affine identity behind a published phase-two comparison. [Starter task #3](https://github.com/bruscaj/open-collatz/issues/3) · [Current claim and evidence map](../claims.json)
+- Formalize established public results in Lean. For conjectures, state the precise proposition and formalize supporting lemmas while tracking the open proof. [Standing issue #23](https://github.com/bruscaj/open-collatz/issues/23)
+- Split large Lean files along mathematical boundaries. Preserve declaration statements and verification coverage, and document any import changes. [Standing issue #24](https://github.com/bruscaj/open-collatz/issues/24)
+- Invite independent human review of claims, assumptions, and evidence. Record the reviewed version and findings alongside the appropriate claim. [Standing issue #22](https://github.com/bruscaj/open-collatz/issues/22)
 
 Use the [contributor guide](../.github/CONTRIBUTING.md) to take on a task or propose a new one.

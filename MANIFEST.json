@@ -4,8 +4,8 @@
   "files": [
     {
       "path": ".github/CONTRIBUTING.md",
-      "bytes": 4067,
-      "sha256": "2b172c02a581f35bd71964527ca766f2713c9b9eb48a1ad2e27da13a7f904d41"
+      "bytes": 4503,
+      "sha256": "7c9071e72223785ae7db60fdaa2f41ec360b1236d3bbc73ad375cb1b9076937e"
     },
     {
       "path": ".github/OPEN_RESEARCH_QUESTIONS.md",
@@ -44,8 +44,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 21901,
-      "sha256": "6b08136504f4eccf6ad05df4c6ff61ef4e6d0d01b29d706da81930be09c3e308"
+      "bytes": 22031,
+      "sha256": "c51cec2d1f3d2c0eeeed862da61f8112046d363d968b130a7fdd44a581d9a7c4"
     },
     {
       "path": "certificates/exposition/examples.json",
@@ -699,8 +699,8 @@
     },
     {
       "path": "docs/README.md",
-      "bytes": 1269,
-      "sha256": "574d03db0aee674a8e373899e79b825a47b659950784cb4edf123b92b207c4fb"
+      "bytes": 2675,
+      "sha256": "edfcbfc3f15a78bf79204c2e1a3c0e6a65d997e4257e5f8189ab973e5081f833"
     },
     {
       "path": "docs/blueprints/seven-step-capture.md",
@@ -714,8 +714,8 @@
     },
     {
       "path": "docs/roadmap.md",
-      "bytes": 4631,
-      "sha256": "6ba6ab605eed92f7fb4e9d73bf0a2eab1cb77ade15f7ffd417d5567d41d61656"
+      "bytes": 4951,
+      "sha256": "ba76c67ff21fb6f741249c14c0905041516b53889ff66070e62a76dcfb2a7c3b"
     },
     {
       "path": "docs/tracks/basin-algebra.md",
