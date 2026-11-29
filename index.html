@@ -7,8 +7,8 @@
 <meta name="description" content="A public, collaborative mathematics project for anyone interested in Collatz-type problems. Join mathematicians, hobbyists, and AI practitioners to explore questions and check results together.">
 <title>Open Collatz — Research workspace</title>
 <link rel="icon" href="icon.png" type="image/png">
-<link rel="stylesheet" href="style.css?v=activity-1">
-<script src="app.js?v=activity-1" defer></script>
+<link rel="stylesheet" href="style.css?v=reader-4">
+<script src="app.js?v=reader-4" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -19,7 +19,7 @@
 </header>
 <main id="main">
 <section class="masthead shell" aria-labelledby="page-title">
-<div class="mast-copy"><h1 id="page-title">Open Collatz</h1><p class="mast-description">A public, collaborative mathematics project for mathematicians, hobbyists, AI researchers and builders, and anyone curious about the Collatz conjecture or its variants.</p></div>
+<div class="mast-copy"><h1 id="page-title">Open Collatz</h1><p class="mast-description">A public, collaborative mathematics project for mathematicians, hobbyists, AI researchers and builders, and anyone curious about the Collatz conjecture or its variants.</p><div class="quick-start"><a href="#first-orbit">Try an orbit ↓</a><a href="?view=issues&amp;record=%235">Reproduce one result ↗</a></div></div>
 <figure class="wheel"><canvas id="wheel" role="img" aria-label="Circular plot of one classical Collatz step for each seed from zero to 127, with outputs reduced modulo 128"></canvas><figcaption>One Collatz step · seeds 0–127 · output mod 128</figcaption></figure>
 </section>
 <div class="research-index shell">
@@ -49,15 +49,15 @@
 <aside class="project-rail" aria-labelledby="project-title">
 <div class="intro">
 <h2 id="project-title">About the project</h2>
-<p class="lede">We work together on open Collatz-type problems. Try an orbit by hand, reproduce a computation, review a proof, or use an AI agent to explore a question. If you’re new to the project, pick a starter task or bring a question of your own.</p>
+<p class="lede"><a href="#paths">Find your starting point by interest ↓</a></p>
 <div class="actions"><a class="button primary" href="https://github.com/bruscaj/open-collatz/issues/new?body=%23%23%20Open%20problem%20or%20contribution%0AState%20the%20map%2C%20domain%2C%20and%20question.%20Link%20to%20the%20original%20problem%20or%20relevant%20work%20if%20available.%0A%0A%23%23%20First%20checkable%20step%0ADescribe%20a%20proof%20step%2C%20computation%2C%20counterexample%20search%2C%20or%20Lean%20formalization%20someone%20could%20start%20with.%0A%0A%23%23%20Evidence%20and%20limitations%0AIf%20you%20have%20a%20result%2C%20link%20the%20evidence%20and%20say%20what%20remains%20unverified.%0A">Propose a problem ↗</a></div>
 </div>
 <ul class="project-links">
-<li><a href="#paths">Find a starting point by interest ↓</a></li>
+
 <li><a href="#first-orbit">Try your first orbit ↓</a></li><li><a href="https://github.com/bruscaj/open-collatz/issues/26">Ask a getting-started question ↗</a></li>
 <li><a href="#problems">Research programs <span aria-hidden="true">↓</span></a></li>
 <li><a href="#contribute">Starter tasks and agent briefs <span aria-hidden="true">↓</span></a></li>
-<li><a href="https://github.com/bruscaj/open-collatz/blob/main/paper.pdf">Research PDF <span aria-hidden="true">↗</span></a></li>
+<li><a href="pdf/periodic-forcing-6224a4b.pdf">Research PDF <span aria-hidden="true">↗</span></a></li>
 </ul>
 <figure class="plot" aria-labelledby="plot-title">
 <div class="plot-head"><div><p class="kicker">Periodic forcing</p><h2 id="plot-title">Seven-step orbit</h2></div><span class="formula" aria-label="Impulse word: zero, zero, one, minus one, zero, one, minus one">0 0 + − 0 + −</span></div>
@@ -102,29 +102,19 @@
 <div class="section-title"><h2 id="papers-title">Papers &amp; research</h2><a href="https://github.com/bruscaj/open-collatz/tree/main/papers">Browse manuscript sources ↗</a></div>
 <h3>Project manuscripts</h3><p><a href="?view=releases&amp;record=papers-2026-11-29#workspace">Download the November 2026 paper release (three PDFs)</a></p>
 <div class="tracks">
-<article><p class="kicker">Research draft</p><h3>Periodic forcing of the shortcut Collatz map</h3><p>Start here for forcing words, basin structure, and the seven-step capture question. The claims ledger identifies the Lean coverage of individual results.</p><a href="https://bruscaj.github.io/open-collatz/?view=claims">Inspect the claims</a><a href="https://raw.githubusercontent.com/bruscaj/open-collatz/main/paper.pdf">Read manuscript (PDF) ↗</a></article>
-<article><p class="kicker">Depth-one results formalized</p><h3>Finite-information Syracuse potentials</h3><p>How often does a potential based on run length fail to decrease? The paper covers finite depths. Its Lean package verifies the frozen depth-one targets.</p><a href="https://github.com/bruscaj/open-collatz/issues/9">Join the O3′ review</a><a href="https://raw.githubusercontent.com/bruscaj/open-collatz/main/papers/finite_information_lyapunov/paper.pdf">Read manuscript (PDF) ↗</a></article>
-<article><p class="kicker">Candidate argument</p><h3>A near-extremal entropy argument for admissible Collatz words</h3><p>The draft proposes an asymptotic estimate for rung entropy. Its main argument awaits full Lean formalization and independent human review.</p><a href="https://github.com/bruscaj/open-collatz/issues/12">Join the R9 review</a><a href="https://raw.githubusercontent.com/bruscaj/open-collatz/main/papers/arithmetic_bridge_pressure/paper.pdf">Read manuscript (PDF) ↗</a></article>
+<article><p class="kicker">Research draft</p><h3>Periodic forcing of the shortcut Collatz map</h3><p>Start here for forcing words, basin structure, and the seven-step capture question. The claims ledger identifies the Lean coverage of individual results.</p><a href="https://bruscaj.github.io/open-collatz/?view=claims">Inspect the claims</a><a href="pdf/periodic-forcing-6224a4b.pdf">Working draft · Nov 29 · 6224a4b</a><a href="pdf/periodic-forcing-bc757b0.pdf">Citable release · Nov 29 · bc757b0</a></article>
+<article><p class="kicker">Depth-one results formalized</p><h3>Finite-information Syracuse potentials</h3><p>How often does a potential based on run length fail to decrease? The paper covers finite depths. Its Lean package verifies the frozen depth-one targets.</p><a href="https://github.com/bruscaj/open-collatz/issues/9">Join the O3′ review</a><a href="pdf/finite-information-syracuse.pdf">Working draft · Nov 29 · 6224a4b</a><a href="pdf/finite-information-syracuse.pdf">Citable release · Nov 29 · bc757b0</a></article>
+<article><p class="kicker">Candidate argument</p><h3>A near-extremal entropy argument for admissible Collatz words</h3><p>The draft proposes an asymptotic estimate for rung entropy. Its main argument awaits full Lean formalization and independent human review.</p><a href="https://github.com/bruscaj/open-collatz/issues/12">Join the R9 review</a><a href="pdf/near-extremal-entropy.pdf">Working draft · Nov 29 · 6224a4b</a><a href="pdf/near-extremal-entropy.pdf">Citable release · Nov 29 · bc757b0</a></article>
 </div>
 <h3 style="margin-top:2rem">External reading</h3>
 <div class="tracks">
-<article><p class="kicker">Jeffrey C. Lagarias</p><h3>The 3x+1 problem: An annotated bibliography (1963–1999)</h3><p>A starting point for finding earlier work on a proposed idea. The annotations explain what each paper contributes.</p><a href="https://arxiv.org/abs/math/0309224">Read the bibliography ↗</a></article>
-<article><p class="kicker">Terence Tao</p><h3>Almost all orbits of the Collatz map attain almost bounded values</h3><p>For any bound that grows to infinity with the starting value, almost every classical orbit in logarithmic density reaches a value below or equal to that bound.</p><a href="https://arxiv.org/abs/1909.03562">Read the paper ↗</a></article>
-<article><p class="kicker">Polson &amp; Sokolov</p><h3>On the Collatz Conjecture</h3><p>The authors’ chapter index gives the original problem numbers and statements. Use it to check the scope of the project’s M4, R8, R9, and O3′ work.</p><a href="https://vsokolov.org/books/collatz/results.html">Browse results by chapter ↗</a></article>
+<article><p class="kicker">Jeffrey C. Lagarias</p><h3>The 3x+1 problem: An annotated bibliography (1963–1999)</h3><p>A starting point for finding earlier work on a proposed idea. The annotations explain what each paper contributes.</p><a target="_blank" rel="noopener" href="https://arxiv.org/abs/math/0309224">Read the bibliography ↗</a></article>
+<article><p class="kicker">Terence Tao</p><h3>Almost all orbits of the Collatz map attain almost bounded values</h3><p>For any bound that grows to infinity with the starting value, almost every classical orbit in logarithmic density reaches a value below or equal to that bound.</p><a target="_blank" rel="noopener" href="https://arxiv.org/abs/1909.03562">Read the paper ↗</a></article>
+<article><p class="kicker">Polson &amp; Sokolov</p><h3>On the Collatz Conjecture</h3><p>The authors’ chapter index gives the original problem numbers and statements. Use it to check the scope of the project’s M4, R8, R9, and O3′ work.</p><a target="_blank" rel="noopener" href="https://vsokolov.org/books/collatz/results.html">Browse results by chapter ↗</a></article>
 </div>
 </section>
 
-<section id="progress" class="section progress" aria-labelledby="progress-title">
-<div class="shell">
-<div class="section-title"><h2 id="progress-title">What’s been checked.</h2><a href="https://github.com/bruscaj/open-collatz/blob/main/paper.pdf">Read the research PDF ↗</a></div>
-<div class="evidence">
-<article><span class="tag verified">Lean checked</span><div><h3>Reduction to the B1 remainder</h3><p>The equivalence is formalized. Capture on the remaining domain is open.</p></div><a href="https://github.com/bruscaj/open-collatz/blob/main/lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean">Lean source ↗</a></article>
-<article><span class="tag written">Written proof</span><div><h3>Neighbor mergers and two-clock reductions</h3><p>The paper records proofs and exact arithmetic checks. Full Lean coverage is pending.</p></div><a href="https://github.com/bruscaj/open-collatz/blob/main/claims.json">Claim REL-23 ↗</a></article>
-<article><span class="tag open">Open for review</span><div><h3>Generality of the pressure and entropy claims</h3><p>The M4, R8, and R9 headline claims still need independent review. For R8, check whether the proposed limiting pressure converges and is differentiable at criticality. Checks on helper lemmas cover a narrower scope.</p></div><a href="https://github.com/bruscaj/open-collatz/issues/10">Review R8 ↗</a></article>
-</div>
 
-</div>
-</section>
 
 <section id="contribute" class="section shell" aria-labelledby="contribute-title">
 <div class="section-title"><h2 id="contribute-title">Take one small step.</h2><a href="https://github.com/bruscaj/open-collatz/issues/26">Ask a question or give pilot feedback ↗</a></div>
@@ -153,5 +143,8 @@
 <dialog id="record" aria-labelledby="record-title"><form method="dialog"><button class="button" autofocus>Close ×</button></form><p class="kicker" id="record-id"></p><h2 id="record-title"></h2><div id="record-body"></div><div class="record-actions"><a class="button primary" id="record-source">Open source ↗</a><button type="button" class="button" id="record-save">Save</button></div></dialog>
 </main>
 <footer class="shell footer"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a><p>Open-Collatz contributors · <a href="https://github.com/bruscaj/open-collatz/pull/6">Proposed onboarding and licensing (PR #6)</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/.github/CONTRIBUTING.md">Contributor guide draft</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/reuse-and-credit.md">Reuse and credit draft</a></p><a href="https://github.com/bruscaj/open-collatz/issues/22">Help with human review ↗</a></footer>
+<aside id="paper-reader" aria-label="Paper reader" hidden>
+<header><strong id="paper-name"></strong><a id="paper-tab" target="_blank" rel="noopener">New tab ↗</a><button type="button" id="close-paper">Close ×</button></header>
+<iframe id="paper-frame" title="Paper PDF"></iframe></aside>
 </body>
 </html>

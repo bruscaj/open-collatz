@@ -160,6 +160,7 @@ const views = {
       id: item.id, title: item.title, tags: [item.evidence_status].filter(Boolean),
       revision, href: sectionLink(item.manuscript || "claims.json", revision),
       details: [
+        ["Record type", item.record_type],
         ["Statement", item.statement || ({
           "REL-21": "For the fixed seven-step word, every safe phased state is captured if and only if every positive B1 launch (height 6t−1, phase one) outside the five sufficient guards is captured. Universal capture of that remainder is open.",
           "REL-23": "In every fixed arithmetic progression of t ≥ 2, the parameters for which B(t) and B(t−1) reach the same state after equally many updates have relative natural density one."
@@ -167,7 +168,7 @@ const views = {
         ["Source revision", revision],
         ["Evidence", item.evidence_status],
         ["Independent human review", item.human_reviews?.length ? item.human_reviews.map(r => [r.reviewer,r.revision,r.scope,r.outcome,r.url].join(" · ")).join("\n") : "Awaiting a recorded independent review."],
-        ["Lean coverage", item.lean_coverage || "Coverage is unspecified in the ledger."],
+        ["Lean coverage", item.lean_coverage || item.evidence_status || "Coverage is unspecified in the ledger."],
         ["Scope and limits", item.limitations],
         ["Lean declarations", item.lean_declarations?.join(", ")],
       ].filter(([, value]) => value),
@@ -356,10 +357,23 @@ function renderResults() {
 }
 
 async function showActivity(request) {
-  const feeds = await Promise.allSettled(["issues", "pulls", "releases"].map(loadView));
+  const feeds = await Promise.allSettled([
+    ...["issues", "pulls", "releases"].map(loadView),
+    fetch(api + "/issues/comments?sort=created&direction=desc&per_page=100", {signal:AbortSignal.timeout(8500)}).then(async response => {
+      if (!response.ok) throw new Error("Comments unavailable");
+      return response.json();
+    })
+  ]);
   if (selection !== request) return;
-  const [issues, pulls, releases] = feeds.map(feed => feed.status === "fulfilled" ? feed.value : []);
+  const [issues, pulls, releases, comments] = feeds.map(feed => feed.status === "fulfilled" ? feed.value : []);
+  const attempts = comments.flatMap(comment => {
+    const issue = issues.find(row => row.id === "#" + comment.issue_url.split("/").pop());
+    const match = /^Attempt:\s*(.+)/i.exec(comment.body?.trim());
+    if (!issue || !match || !comment.user) return [];
+    return [{row:{title: issue.id + " · " + match[1].slice(0,220), href:comment.html_url, people:[comment.user.login]}, type:"Attempt update", date:comment.created_at}];
+  });
   const ongoing = [
+    ...attempts,
     ...issues.filter(row => row.people.length).map(row => ({row, type: "Assigned issue", date: row.updated})),
     ...pulls.filter(row => ["Open", "Draft"].includes(row.tags[0])).map(row => ({row, type: row.tags[0] + " PR", date: row.updated}))
   ];
@@ -385,10 +399,12 @@ async function showActivity(request) {
     else section.append(element("p", "No entries in the available feeds."));
     feed.append(section);
   }
+  const guidance = element("p", "Working on a case? Start an issue comment with “Attempt:” and describe the case and latest evidence.");
+  feed.append(guidance);
   feed.append(resultLink("Explore mathematical results and proof status →", "?view=claims#workspace"));
   feed.hidden = false;
   boardStatus.textContent = feeds.every(f => f.status === "fulfilled")
-    ? "From GitHub · issue assignees, PR authors and release publishers"
+    ? "From GitHub · public attempt notes, assignees, PR authors and release publishers"
     : "Some GitHub feeds are unavailable. Showing the activity we could load.";
 }
 
@@ -431,6 +447,10 @@ async function selectView(name, initial = new URLSearchParams()) {
     const requested = initial.get("record");
     const target = requested && rows.find(row => row.id === requested);
     if (target) showRecord(target);
+    else if (requested) {
+      boardStatus.textContent = "This record is outside the current list.";
+      if (name === "issues" && /^#\d+$/.test(requested)) boardStatus.append(" ", resultLink("Open issue " + requested + " on GitHub ↗", repo + "/issues/" + requested.slice(1)));
+    }
   } catch {
     if (selection === request) boardStatus.textContent = "Couldn’t load this view. Open the source on GitHub to continue.";
   }
@@ -550,4 +570,33 @@ document.querySelector("#orbit-reset").addEventListener("click", () => {
   classicalValue = 7;
   document.querySelector("#classical-trace").textContent = "7";
   document.querySelector("#orbit-next").disabled = false;
+});
+
+const reader = document.querySelector("#paper-reader");
+const frame = document.querySelector("#paper-frame");
+let paperOpener;
+function closePaper() {
+  reader.hidden = true;
+  document.body.classList.remove("reading");
+  frame.removeAttribute("src");
+  paperOpener?.focus();
+}
+document.querySelector("#close-paper").addEventListener("click", closePaper);
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && !reader.hidden && !record.open) closePaper();
+});
+document.addEventListener("click", event => {
+  const link = event.target.closest("a[href]");
+  if (!link || link.id === "paper-tab" || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  const url = new URL(link.href);
+  const directory = new URL("./pdf/", location.href);
+  if (url.origin !== directory.origin || !url.pathname.startsWith(directory.pathname) || !url.pathname.endsWith(".pdf")) return;
+  event.preventDefault();
+  paperOpener = link;
+  reader.hidden = false;
+  document.body.classList.add("reading");
+  document.querySelector("#paper-name").textContent = link.closest("article")?.querySelector("h3")?.textContent || "Research paper";
+  document.querySelector("#paper-tab").href = link.href;
+  frame.src = link.href;
+  document.querySelector("#close-paper").focus();
 });
