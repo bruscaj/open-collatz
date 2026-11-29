@@ -110,10 +110,31 @@ function dateLabel(value) {
     : "";
 }
 
-function sectionLink(path) {
-  return `${publicMain}/${path.split("/").map(encodeURIComponent).join("/")}`;
+function sectionLink(path, revision = "main") {
+  return `${repo}/blob/${revision}/${path.split("/").map(encodeURIComponent).join("/")}`;
 }
 
+const baselineRevision = "bc757b01e18151e5c9705d54b478d9c2c0b62f3d";
+const starterTasks = {
+  "5": [
+    "Python 3.10+ · 15–30 minutes",
+    "python3 -c \"import runpy; print(runpy.run_path('certificates/frontier/paired_recurrence/verify.py')['transition_audit']())\"",
+    "Expect 12166 exact baseline transitions. On the seven-phase schedule try phase 0, exponent 1, offset −2 and parity 0. Predict the next state before comparing with (1, 1, −3).",
+    "Derive both updates independently. Report inputs, predicted and observed outputs, and any discrepancy on issue #5."
+  ],
+  "4": [
+    "Python 3.10+ · 30–60 minutes",
+    "python3 certificates/frontier/basin_frontier/two_clock.py",
+    "At lift v = 0, B1 parameters 19 and 16 reach normalized height 183 in phase one after 28 and 7 steps respectively.",
+    "Check the affine identities, parity conditions, common phase, and strict decrease for all lifts v ≥ 0. Report your derivation or the first gap on issue #4."
+  ],
+  "3": [
+    "Lean 4.24.0 · 1–2 hours with Lean experience",
+    "cd lean/frontier && lake build",
+    "At q = 0 the phase-two trace is 19 → 10 → 5 → 3 → 2 → 1 → 1 → 1.",
+    "Find or prove the exact seven-shrink identity for z = 128q + 19, ending at q + 1 in phase two. Report the declaration, build and #print axioms output on issue #3."
+  ]
+};
 const views = {
   issues: {
     url: `${api}/issues?state=open&sort=updated&per_page=100`,
@@ -133,11 +154,17 @@ const views = {
     label: "claims.json",
     all: "All evidence statuses",
     placeholder: "Claim ID, result, or Lean declaration",
-    map: data => data.claims.map(item => ({
+    map: (data, revision) => data.claims.map(item => ({
       id: item.id, title: item.title, tags: [item.evidence_status].filter(Boolean),
-      href: item.manuscript ? sectionLink(item.manuscript) : `${publicMain}/claims.json`,
+      revision, href: sectionLink(item.manuscript || "claims.json", revision),
       details: [
+        ["Statement", item.statement || ({
+          "REL-21": "For the fixed seven-step word, every safe phased state is captured if and only if every positive B1 launch (height 6t−1, phase one) outside the five sufficient guards is captured. Universal capture of that remainder is open.",
+          "REL-23": "In every fixed arithmetic progression of t ≥ 2, the parameters for which B(t) and B(t−1) reach the same state after equally many updates have relative natural density one."
+        })[item.id]],
+        ["Source revision", revision],
         ["Evidence", item.evidence_status],
+        ["Independent human review", item.human_reviews?.length ? item.human_reviews.map(r => [r.reviewer,r.revision,r.scope,r.outcome,r.url].join(" · ")).join("\n") : "Awaiting a recorded independent review."],
         ["Lean coverage", item.lean_coverage || "Coverage is unspecified in the ledger."],
         ["Scope and limits", item.limitations],
         ["Lean declarations", item.lean_declarations?.join(", ")],
@@ -179,9 +206,18 @@ const loaded = new Map();
 async function loadView(name) {
   if (loaded.has(name)) return loaded.get(name);
   const view = views[name];
-  const response = await fetch(view.url, { signal: AbortSignal.timeout(8500) });
+  let revision;
+  let url = view.url;
+  if (name === "claims") {
+    const head = await fetch(api + "/commits/main", {signal: AbortSignal.timeout(8500)});
+    if (!head.ok) throw new Error("Source revision unavailable");
+    revision = (await head.json()).sha;
+    if (!/^[0-9a-f]{40}$/.test(revision)) throw new Error("Invalid Git revision");
+    url = url.replace("/main/claims.json", "/" + revision + "/claims.json");
+  }
+  const response = await fetch(url, { signal: AbortSignal.timeout(8500) });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
-  const rows = view.map(await response.json()).filter(row => typeof row.title === "string");
+  const rows = view.map(await response.json(), revision).filter(row => typeof row.title === "string");
   loaded.set(name, rows);
   return rows;
 }
@@ -213,9 +249,13 @@ function showRecord(row) {
   document.querySelector("#record-title").textContent = row.title;
   const body = document.querySelector("#record-body");
   body.replaceChildren();
+  const task = currentView === "issues" && starterTasks[row.id.slice(1)];
+  if (task) {
+    body.append(element("h3", "Reproduce this task"),element("p", task[0]),element("code", task[1]),element("p", task[2]),element("p", task[3]),resultLink("Baseline source ↗", repo + "/tree/" + baselineRevision));
+  }
   if (row.details) {
     for (const [label, value] of row.details) body.append(element("h3", label), element("p", value));
-    for (const path of row.artifacts || []) body.append(resultLink(path, sectionLink(path)));
+    for (const path of row.artifacts || []) body.append(resultLink(path, sectionLink(path, row.revision)));
   } else {
     body.append(element("p", row.searchText || "See the source for the full record."));
   }
@@ -259,7 +299,7 @@ function renderRow(row) {
       const artifacts = element("ul", null, "claim-artifacts");
       for (const path of row.artifacts) {
         const artifact = element("li");
-        artifact.append(resultLink(path, sectionLink(path)));
+        artifact.append(resultLink(path, sectionLink(path, row.revision)));
         artifacts.append(artifact);
       }
       details.append(artifacts);
@@ -364,7 +404,12 @@ function getBrief(task) {
     briefRequest = undefined;
     throw error;
   });
-  return briefRequest.then(brief => brief.replace(`${repo}/issues/5`, `${repo}/issues/${task}`));
+  return briefRequest.then(brief => [
+    brief.replace(`${repo}/issues/5`, `${repo}/issues/${task}`),
+    "Baseline checkout: " + repo + "/tree/" + baselineRevision,
+    ...starterTasks[task],
+    "Check the issue for existing attempts. If a check fails, record the command, input, actual output and first unresolved step."
+  ].join("\n\n"));
 }
 
 function updateBriefLink() {
@@ -427,3 +472,15 @@ function drawWheel() {
   }
 }
 new ResizeObserver(drawWheel).observe(wheel);
+
+let classicalValue = 7;
+document.querySelector("#orbit-next").addEventListener("click", () => {
+  classicalValue = classicalValue % 2 ? 3 * classicalValue + 1 : classicalValue / 2;
+  document.querySelector("#classical-trace").append(" → " + classicalValue);
+  document.querySelector("#orbit-next").disabled = classicalValue === 1;
+});
+document.querySelector("#orbit-reset").addEventListener("click", () => {
+  classicalValue = 7;
+  document.querySelector("#classical-trace").textContent = "7";
+  document.querySelector("#orbit-next").disabled = false;
+});
