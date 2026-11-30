@@ -24,6 +24,7 @@ snapshot = {
         "claims": json.loads(base64.b64decode(claims["content"])),
     },
     "comments": api(REPO + "/issues/comments?sort=created&direction=desc&per_page=100"),
+    "contributors": api(REPO + "/contributors?per_page=100"),
 }
 target = ROOT / "site-data.json"
 temporary = target.with_suffix(".tmp")

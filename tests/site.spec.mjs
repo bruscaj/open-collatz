@@ -225,3 +225,26 @@ test('quickstarts and the plain brief remain usable without JavaScript', async (
   await expect(page.locator('body')).toContainText('Keep the work local');
   await context.close();
 });
+
+test('contributors show GitHub accounts and fall back to the saved snapshot', async ({page}) => {
+  await page.route('https://api.github.com/repos/bruscaj/open-collatz/contributors?per_page=100', route => route.fulfill({json:[{login:'example-user',type:'User'},{login:'automation',type:'Bot'},{login:'bad/name',type:'User'}]}));
+  await page.goto('index.html');
+  await expect(page.locator('#contributors-list a')).toHaveCount(1);
+  await expect(page.locator('#contributors-list a')).toHaveText('@example-user');
+  await expect(page.locator('#contributors-list a')).toHaveAttribute('href','https://github.com/example-user');
+  await page.unrouteAll({behavior:'wait'});
+  await page.route('https://api.github.com/repos/bruscaj/open-collatz/contributors?per_page=100', route => route.abort());
+  await page.reload();
+  await expect(page.locator('#contributors-status')).toContainText('Saved GitHub snapshot');
+  await expect(page.locator('#contributors-list a').first()).toBeVisible();
+  await page.setViewportSize({width:390,height:844});
+  expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)).toBe(false);
+});
+
+test('contributors retain a GitHub link without JavaScript', async ({browser, baseURL}) => {
+  const context = await browser.newContext({javaScriptEnabled:false});
+  const page = await context.newPage();
+  await page.goto(new URL('index.html', baseURL).href);
+  await expect(page.locator('#contributors-list a')).toHaveAttribute('href', 'https://github.com/bruscaj/open-collatz/graphs/contributors');
+  await context.close();
+});

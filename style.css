@@ -449,3 +449,10 @@ button.row-title { font-size:1rem; line-height:1.5; }
 .quickstart-paths a:hover strong, .quickstart-paths a:focus-visible strong { text-decoration:underline; text-underline-offset:.2em; }
 .quickstart-note { max-width:72ch; color:var(--muted); font-size:.875rem; }
 @media(max-width:650px) { .quickstart-paths { grid-template-columns:1fr; } }
+
+.contributor-section { border-top:1px solid var(--line); padding-block:2.5rem; }
+.contributor-section h2 { font-size:1.7rem; font-weight:400; margin:0 0 .6rem; }
+.contributor-section p { max-width:70ch; color:var(--muted); }
+.contributors-list { display:flex; flex-wrap:wrap; gap:.6rem; padding:0; list-style:none; }
+.contributors-list a { display:block; border:1px solid var(--line); padding:.55rem .8rem; color:var(--ink); font-family:var(--mono); }
+#contributors-status { font-size:.875rem; }
