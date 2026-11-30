@@ -394,3 +394,7 @@ button.row-title { font-size:1rem; line-height:1.5; }
 #record > form,#record > .kicker,#record > h2 { flex-shrink:0; }
 #record-body { min-height:0; overflow:auto; flex:1; padding-bottom:1rem; scrollbar-gutter:stable; }
 #record .record-actions { position:static; flex-shrink:0; margin-top:.5rem; }
+
+#wheel { cursor:pointer; }
+#wheel:focus-visible { outline:2px solid var(--accent, #244994); outline-offset:3px; }
+#wheel-pause { margin-top:.35rem; padding:.2rem .65rem; font:inherit; }
