@@ -366,3 +366,12 @@ body.reading .wheel {display:none}
   .board-tabs { gap:.3rem; }
   .board-tabs a { flex:1 1 auto; justify-content:center; border:1px solid var(--line); font-size:.82rem; padding:.5rem; }
 }
+button.row-title { font-size:1rem; line-height:1.5; }
+.row-tag { font-size:.8125rem; line-height:1.5; }
+.row-id,.row-date { font-size:.8125rem; }
+.claim-details { font-size:.9375rem; line-height:1.55; }
+.claim-details summary { min-height:32px; padding-block:.2rem; }
+#record-body h3 { font-size:.9375rem; }
+#contribute + .section { padding-top:0; }
+.manuscript-card .paper-open { font-size:1rem; margin-top:1rem; }
+.manuscript-card a + a { margin-top:.2rem; }
