@@ -43,7 +43,8 @@ def commands(task):
         return ['python3', '-c', code]
     if task['runner'] == 'lean-release':
         return ['python3', 'lean/verify.py', '--check-inventory', 'lean/inventory.json',
-                '--output', '/output/lean-report.json']
+                '--output', '/output/lean-report.json',
+                '--toolchain-419', '/opt/lean419', '--toolchain-424', '/opt/lean424']
     raise ValueError('Agent tasks export a brief; they are not automatically executed.')
 
 

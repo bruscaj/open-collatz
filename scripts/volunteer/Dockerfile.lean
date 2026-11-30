@@ -7,3 +7,7 @@ ENV ELAN_HOME=/opt/elan
 RUN elan toolchain install leanprover/lean4:v4.19.0 \
     && elan toolchain install leanprover/lean4:v4.24.0 \
     && chmod -R a+rX /opt/elan
+# Run distributions directly: elan itself may try to update settings at runtime.
+RUN ln -s /opt/elan/toolchains/leanprover--lean4---v4.19.0 /opt/lean419 \
+    && ln -s /opt/elan/toolchains/leanprover--lean4---v4.24.0 /opt/lean424 \
+    && test -x /opt/lean419/bin/lake && test -x /opt/lean424/bin/lake

@@ -83,7 +83,9 @@ checker needs Python 3.12+ and GNU `timeout` (provided by the tested Debian-base
 official Python image). Lean needs an image containing Python plus the
 pinned 4.19.0 and 4.24.0 toolchains already installed; the worker is offline and
 will not download them. Toolchains must be readable by a non-root user, such as
-an installation under `/opt/elan` with `ELAN_HOME` and `PATH` set in the image. Follow [Lean reproduction](../lean/README.md) when preparing
+the prepared image exposes distribution roots at `/opt/lean419` and `/opt/lean424`.
+The verifier uses these directly so elan does not try to update settings during
+the read-only run. Follow [Lean reproduction](../lean/README.md) when preparing
 that image. Image setup is a contributor decision; the client never pulls implicitly.
 
 ```sh

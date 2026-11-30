@@ -874,8 +874,8 @@
     },
     {
       "path": "docs/volunteer-compute.md",
-      "bytes": 13112,
-      "sha256": "325835f1bc6cd000d5fc4a2b7250b62ed6b063ed6c87992d1ff09054f5ea7c82"
+      "bytes": 13215,
+      "sha256": "94d1667a52d9bb61b4e1b9bd60a5627cd8e3e468481a777fff577ef6d7b2266f"
     },
     {
       "path": "docs/volunteer-pilot-progress.md",
@@ -3574,13 +3574,13 @@
     },
     {
       "path": "scripts/volunteer/Dockerfile.lean",
-      "bytes": 541,
-      "sha256": "62615da7098a5dd8c757c89c3d49c9a34d7714574a715b47a9063e1354fced6b"
+      "bytes": 843,
+      "sha256": "49269b2eb154ace00c36fab81e8c13b5cf744021674dfac91390bd1645a387f4"
     },
     {
       "path": "scripts/volunteer/client.py",
-      "bytes": 10545,
-      "sha256": "abc8b79d911160c3a6e5e0db3d7948b08a82190450dd663d2e2f1e8e1dd90ebc"
+      "bytes": 10631,
+      "sha256": "bfe2ba75f8575bbae99fce4df383974cd84c6e73ab901b361b53aad089553824"
     },
     {
       "path": "scripts/volunteer/github_queue.py",
