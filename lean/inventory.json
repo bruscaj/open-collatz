@@ -8112,7 +8112,7 @@
             "Quot.sound"
           ],
           "declaration": "FamilyCoverTheory.phase_two_all_shrink_lap",
-          "statement": "∀ (q : Int),\n  0 ≤ q →\n    FamilyCoverTheory.run (FamilyCoverTheory.Phase.p2, 128 * q + 18) 7 =\n        (FamilyCoverTheory.Phase.p2, q) ∧\n      ∀ (k : Nat),\n        FamilyCoverTheory.Safe\n          (FamilyCoverTheory.run (FamilyCoverTheory.Phase.p2, 128 * q + 18) k)",
+          "statement": "∀ (q : Int),\n  0 ≤ q →\n    FamilyCoverTheory.run (FamilyCoverTheory.Phase.p2, 128 * q + 18) 7 = (FamilyCoverTheory.Phase.p2, q) ∧\n      ∀ (k : Nat), FamilyCoverTheory.Safe (FamilyCoverTheory.run (FamilyCoverTheory.Phase.p2, 128 * q + 18) k)",
           "source": "FamilyCoverTheory.lean",
           "line": 410
         },
