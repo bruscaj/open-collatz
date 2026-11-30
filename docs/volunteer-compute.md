@@ -126,7 +126,9 @@ also attempts to remove its named container; after a host
 crash, inspect Docker for a leftover `oc-volunteer-*` container and remove it.
 
 For agent tasks, use `run --task TASK --output /path/to/new-attempt --memory-mb 1024` to print the
-brief. This does not start a model or enforce the model's budget. Use the
+brief to the terminal; it does not create the supplied output directory. Save
+the text yourself if you want a file. Printing a brief does not reserve the task,
+start a model or enforce the model's budget. Use the
 [agent guide](agent-tools.md) and your tool/provider's own limits. Keep publication
 local-only until you authorize a submission. A disconnected agent must save a
 handoff and stop at lease expiry; the coordinator cannot kill someone else's agent.
