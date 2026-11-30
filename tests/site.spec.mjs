@@ -156,6 +156,14 @@ test('agent briefs preserve the selected task, budget, and publication boundary'
   await expect(preview).toHaveValue(/needs public baseline/);
   await expect(preview).not.toHaveValue(/Historical reproduction baseline/);
   await expect(preview).toHaveValue(/not independent human review/);
+  await page.selectOption('#agent-task', 'program');
+  await expect(preview).toHaveValue(/Explore one Collatz-type question/);
+  await expect(preview).toHaveValue(/does not need a fabricated executable baseline/);
+  await expect(preview).toHaveValue(/Do not invent citations/);
+  await expect(preview).not.toHaveValue(/Historical reproduction baseline/);
+  await expect(preview).toHaveValue(/one DRAFT pull request/);
+  await page.selectOption('#agent-submission', 'local');
+  await expect(preview).toHaveValue(/Do not push, open a PR, comment, or close an issue/);
 });
 
 test('agent brief remains copyable when clipboard access fails', async ({page}) => {
@@ -189,6 +197,24 @@ test('task links select the brief without granting publication permission', asyn
   await expect(page.locator('#agent-task')).toHaveValue('5');
 });
 
+
+test('broader research and program proposals are discoverable', async ({page}) => {
+  await page.setViewportSize({width: 320, height: 800});
+  await page.goto('/research.html');
+  await expect(page.getByRole('heading', {name: 'Does every orbit reach 1?'})).toBeVisible();
+  await expect(page.getByRole('link', {name: 'Propose a research program'})).toHaveAttribute('href', /docs\/propose-program\.md$/);
+  await expect(page.getByRole('link', {name: 'browse program proposals on GitHub'})).toHaveAttribute('href', /issues\?q=/);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await page.goto('/contribute.html');
+  await expect(page.getByRole('link', {name: 'other Collatz questions'})).toHaveAttribute('href', /docs\/research-directions\.md$/);
+  await expect(page.getByRole('link', {name: 'propose a research program'})).toBeVisible();
+  await page.getByRole('link', {name: 'Make a program brief for an agent'}).click();
+  await expect(page.locator('#agent-task')).toBeVisible();
+  await expect(page.locator('#agent-task')).toHaveValue('program');
+  await expect(page.locator('#agent-preview')).toHaveValue(/Explore one Collatz-type question/);
+  await page.goto('/issues.html');
+  await expect(page.getByText('Anyone can submit an issue', {exact: false})).toBeVisible();
+});
 
 test('quickstart routes are distinct and the existing-agent route works by keyboard', async ({page}) => {
   await page.goto('contribute.html');

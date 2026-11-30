@@ -9,7 +9,7 @@
 <meta name="description" content="Open research on the Collatz conjecture and related problems. Papers, experiments, proof attempts, and Lean formalizations.">
 <title>Research · Open Collatz</title>
 <link rel="icon" href="favicon-v3.png" type="image/png">
-<link rel="stylesheet" href="style.css?v=agent-1">
+<link rel="stylesheet" href="style.css?v=research-programs-1">
 <script src="research.js?v=review-1" defer></script>
 <script src="navigation.js?v=keyboard-1" defer></script>
 </head>
@@ -23,8 +23,21 @@
 <main id="main">
 <section id="problems" class="section shell" aria-labelledby="problems-title">
 <div class="section-title"><h1 id="problems-title">Research questions</h1><a href="https://github.com/bruscaj/open-collatz/issues">All GitHub issues ↗</a></div>
-<p class="program-intro">Current problems and research notes. The linked issues contain the full statements, existing work, and unresolved questions.</p>
-<p class="about-copy">Much of the work so far concerns periodic forcing: a repeating sequence of integer adjustments to the shortcut Collatz map. Whether every safe orbit reaches the target cycle remains open. <a href="papers.html">Read the papers</a> or <a href="claims.html">check the evidence for individual results</a>.</p>
+<p class="program-intro">Explore the original conjecture, related maps, and the questions people are investigating. Have another direction in mind? <a href="https://github.com/bruscaj/open-collatz/blob/main/docs/propose-program.md">Propose a research program</a> or <a href="https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20label%3A%22program%20proposal%22">browse program proposals on GitHub</a>.</p>
+<article class="frontier">
+<div><p class="kicker">Classical Collatz · open</p><h2>Does every orbit reach 1?</h2></div>
+<div><p>Apply 3n + 1 to odd numbers and n/2 to even numbers. The conjecture asks whether every positive starting value eventually reaches 1. Related questions concern cycles, stopping times, and the size of exceptional sets.</p><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/research-directions.md#classical-3n--1-dynamics">Explore classical questions ↗</a> · <a href="https://arxiv.org/abs/2111.02635">Read a survey by Lagarias ↗</a></div>
+</article>
+<article class="frontier">
+<div><p class="kicker">Stopping times · open</p><h2>When does an orbit first drop?</h2></div>
+<div><p>Terras's coefficient stopping-time conjecture compares first descent under the shortcut map with the first time its multiplicative factors have product below one. It is a separate, precisely stated question about classical dynamics.</p><a href="https://arxiv.org/abs/2502.00948">Read the research context ↗</a> · <a href="https://github.com/bruscaj/open-collatz/blob/main/docs/research-directions.md#classical-3n--1-dynamics">Find more questions ↗</a></div>
+</article>
+<article class="frontier">
+<div><p class="kicker">A related map · open question</p><h2>Can a 5n + 1 orbit diverge?</h2></div>
+<div><p>For odd n use (5n + 1)/2; for even n use n/2. Lagarias's survey asks whether a positive integer orbit tends to infinity. Predictions from random models do not prove it.</p><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/research-directions.md#other-collatz-type-systems">Explore related maps ↗</a> · <a href="https://arxiv.org/abs/2111.02635">Read the survey ↗</a></div>
+</article>
+<h2 class="subheading">Work in this repository</h2>
+<p class="about-copy">The records below describe work already represented here. Browse the <a href="https://github.com/bruscaj/open-collatz/blob/main/docs/general/README.md">program index</a>, <a href="papers.html">papers</a>, or <a href="claims.html">evidence for individual results</a>. A research question or proposal is not a proof.</p>
 <article class="frontier">
 <div><p class="kicker">Periodic forcing</p><h3>Does every safe orbit reach the target cycle?</h3></div>
 <div><p>For the fixed seven-step perturbation, a Lean proof reduces the capture question to the B1 launches outside five explicit guards. Capture on this remainder is unproved. Current work includes subprogressions of <code>t ≡ 19 (mod 128)</code>.</p><a href="https://github.com/bruscaj/open-collatz/issues/7">Read the exact B1 obligation ↗</a></div>

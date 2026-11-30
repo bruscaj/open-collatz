@@ -59,7 +59,7 @@ figcaption { justify-content: space-between; font-size: .75rem; color: #465846; 
 .program-intro { color: var(--muted); margin-bottom: 1rem; }
 .frontier { display: grid; grid-template-columns: 1fr 1fr; align-items: end; gap: 1rem 3rem; padding: clamp(1.25rem, 3.3vw, 2.7rem); background: #e5ebdd; border-inline-start: 4px solid var(--accent); border-radius: 5px; }
 .frontier .kicker { color: var(--accent); }
-.frontier h3 { font-size: clamp(1.85rem, 3.45vw, 3.15rem); letter-spacing: -.045em; margin-top: .55rem; }
+.frontier h2, .frontier h3 { font-size: clamp(1.85rem, 3.45vw, 3.15rem); letter-spacing: -.045em; margin-top: .55rem; }
 .frontier a { display: inline-block; margin-top: .7rem; }
 .tracks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1rem; }
 .tracks article { display: flex; flex-direction: column; gap: .65rem; padding: 1.25rem; background: #fff; border: 1px solid var(--line); border-radius: 5px; }
@@ -203,7 +203,7 @@ body { background:var(--paper); }
 .board-tabs a { text-align:left; min-height:37px; border:0; border-bottom:1px solid var(--line); font-weight:400; padding:.45rem .55rem; }
 .board-tabs a[aria-current="page"] { background:#252832; color:white; }
 .board-tabs a[aria-current="page"]::after { content:"→"; float:right; }
-.workspace .section-title h2,.section-title h2,.frontier h3 { font-weight:400; letter-spacing:-.045em; }
+.workspace .section-title h2,.section-title h2,.frontier h2,.frontier h3 { font-weight:400; letter-spacing:-.045em; }
 .board,.plot,.tracks article,.frontier,.agent,.progress { border-radius:0; box-shadow:none; background:transparent; }
 .board { border:0; border-top:1px solid #90929c; }
 .board-controls { background:transparent; padding:.7rem 0; }
@@ -343,7 +343,7 @@ body.reading .wheel {display:none}
 .board-meta,#activity-feed small,.byline,.kicker { font-size:.8rem; }
 .board-search,.board-filter,.saved-filter { font-size:.875rem; }
 .frontier { gap:1.5rem; padding:1.5rem; margin-top:1rem; align-items:start; }
-.frontier h3 { font-size:clamp(1.6rem,3vw,2.2rem); line-height:1.2; }
+.frontier h2,.frontier h3 { font-size:clamp(1.6rem,3vw,2.2rem); line-height:1.2; }
 .subheading { font-size:1.5rem; margin-block:2rem 1rem; }
 .contribute-grid { grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); }
 .starter > a { grid-template-columns:1fr auto; padding-block:1rem; gap:.35rem; }
@@ -418,8 +418,8 @@ button.row-title { font-size:1rem; line-height:1.5; }
 .board-tabs a[aria-current="page"] { background:#eceef1; color:var(--ink); border-left:2px solid var(--ink); }
 .board-row:hover { background:#f0f2f4; }
 .row-tag,.tag { background:transparent; border:1px solid var(--line); font-weight:400; }
-.frontier h3,.subheading { font-family:var(--mono); letter-spacing:-.035em; }
-.frontier h3 { font-size:clamp(1.3rem,2.3vw,1.7rem); }
+.frontier h2,.frontier h3,.subheading { font-family:var(--mono); letter-spacing:-.035em; }
+.frontier h2,.frontier h3 { font-size:clamp(1.3rem,2.3vw,1.7rem); }
 #record,.record-actions,#paper-reader { background:var(--paper); box-shadow:none; }
 #activity-feed li::before { border-radius:0; width:.3rem; height:.3rem; left:-1.18rem; }
 .wheel canvas { height:9rem; }
