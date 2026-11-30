@@ -3259,8 +3259,8 @@
     },
     {
       "path": "lean/verify.py",
-      "bytes": 11356,
-      "sha256": "8fe057c4152744deb153366698234d83176ecb32079e4207df5cbccf29d275fb"
+      "bytes": 11748,
+      "sha256": "47e01ff8450d0df3fb78883749a8cd0f0b6ea14024137beb3aacc7eb5e45fe7a"
     },
     {
       "path": "paper.pdf",
