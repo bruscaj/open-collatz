@@ -3064,8 +3064,8 @@
     },
     {
       "path": "lean/inventory.json",
-      "bytes": 710143,
-      "sha256": "626eed79c45a8d6464fa1c64515a70170c8fa882d938ac7138ac8f9f6096715f"
+      "bytes": 695924,
+      "sha256": "93650c1aedc8ab529337aed2fcd4eabcbe83c95799ef6432e1c03340c5af61ec"
     },
     {
       "path": "lean/inverse/Audit.lean",
