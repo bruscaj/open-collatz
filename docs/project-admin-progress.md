@@ -13,6 +13,13 @@ Started 30 November 2026. This tracks a five-hour maintenance pass, not mathemat
 
 Keep proof status and source pins intact. A successful CI run or volunteer replay does not establish an unverified mathematical theorem or substitute for human review. Record important findings and checks below as work proceeds.
 
+## Handoff
+
+- The volunteer queue is disabled with an empty roster. An opt-in roster and a real claim, execution, submission and review cycle are still needed before activation.
+- The [overview PDF](https://github.com/bruscaj/open-collatz/issues/36), real Safari and assistive-technology testing, and local Lean/tool-provider validation remain open.
+- Private vulnerability reporting is enabled. The public security-guide [draft #68](https://github.com/bruscaj/open-collatz/pull/68) remains unmerged; a conduct policy also needs a monitored private reporting contact.
+- The `gh-pages` browser check is required by an active ruleset, and a protected merge deployed successfully. GitHub Pages serves the site; its custom-domain response did not advertise HSTS when checked.
+
 ## Log
 
 - Started the administration pass. The volunteer coordination documentation describes a proposed pilot; activation and a real end-to-end session still need verification against the current deployment.
