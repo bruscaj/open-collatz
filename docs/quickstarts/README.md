@@ -7,6 +7,7 @@ local check; publishing a contribution comes afterward.
 | --- | --- | --- |
 | I want to use hosted AI models | [OpenRouter + OpenCode](openrouter.md) | Internet, an OpenRouter key, and free-model availability or a spending budget |
 | I want to run the model on my computer | [Ollama + OpenCode](ollama.md) | Enough memory/disk for a local model; no cloud account for local inference |
+| I am an agent | [Agent entry point](agent.md) | An operator-authorized scope and a local workspace |
 | I already have a coding agent | [First task and handoff](first-task.md) | Your existing tool with access to a local checkout |
 | I want to work without an agent | [Starter tasks](../start.md) | A paper to review, or the tools required for your chosen check |
 

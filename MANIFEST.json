@@ -819,8 +819,13 @@
     },
     {
       "path": "docs/quickstarts/README.md",
-      "bytes": 1253,
-      "sha256": "78ff95531a867f7447cfab2a4def09a7be0eaec4b12a699a032e279e07f7e9d5"
+      "bytes": 1356,
+      "sha256": "a69979d5bfcb53b38649a952434368b54e31fbd56f48243b931841dc632a016c"
+    },
+    {
+      "path": "docs/quickstarts/agent.md",
+      "bytes": 2454,
+      "sha256": "471bd8920dd9979811abf280d7adc3aa3d196085ddf3a1f4e0aa306fb53f722e"
     },
     {
       "path": "docs/quickstarts/first-task.md",
