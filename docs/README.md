@@ -5,6 +5,7 @@ The [roadmap](roadmap.md) describes the current priorities. The [open research c
 | What you want to do | Where to begin |
 | --- | --- |
 | Make a first contribution | [Three small tasks and the pilot](start.md) |
+| Plan or review the project-wide overview | [Staged research overview outline](research-overview-outline.md) and [issue #36](https://github.com/bruscaj/open-collatz/issues/36) |
 | Find research programs and reproduce results | [Research programs](general/README.md) |
 | Pick a problem or continue a proof attempt | [Open problems and attempts](problems/README.md) |
 | Develop reusable mathematical tools | [Theory and studies](theory/README.md) |
