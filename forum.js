@@ -37,11 +37,19 @@
 
   async function loadForum() {
     try {
-      // The published snapshot is available even when GitHub requests are blocked.
-      const response = await fetch("forum.json",
-        { signal: AbortSignal.timeout(10000) });
-      if (!response.ok) throw new Error("Forum unavailable");
-      const items = await response.json();
+      let items;
+      try {
+        // Workflow commits are readable here without a separate Pages deployment.
+        const response = await fetch("https://raw.githubusercontent.com/bruscaj/open-collatz/gh-pages/forum.json",
+          {signal: AbortSignal.timeout(4000)});
+        if (!response.ok) throw new Error("Latest snapshot unavailable");
+        items = await response.json();
+        if (!Array.isArray(items)) throw new Error("Invalid snapshot");
+      } catch {
+        const response = await fetch("forum.json", {signal: AbortSignal.timeout(5000)});
+        if (!response.ok) throw new Error("Published snapshot unavailable");
+        items = await response.json();
+      }
       threads.replaceChildren(...items.map(thread));
       status.textContent = items.length
         ? "Discussion snapshot · Open a thread to read saved posts and replies. Check GitHub for the latest conversation."
