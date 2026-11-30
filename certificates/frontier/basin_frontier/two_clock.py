@@ -73,7 +73,52 @@ def query(t,source_cap=112,partner_cap=14):
                     if w:return w
     return dict(status='unresolved_through_caps',t=str(t),source_cap=source_cap,partner_cap=partner_cap)
 
+def independent_signed_ray_replay():
+    """Independently check issue #4's second affine ray in signed coordinates.
+
+    This deliberately does not call tick(), physical(), inverse(), or witness().
+    It propagates n(v)=a*v+b directly through signedT(n)+impulse[phase].
+    """
+    height = (0, 0, 0, 1, 0, 0, 1)
+    impulse = (0, 0, 1, -1, 0, 1, -1)
+
+    def need(condition, message):
+        if not condition:
+            raise ValueError(message)
+
+    def replay(parameter, clock):
+        a = 6 * parameter[0]
+        b = 6 * parameter[1] - 1
+        phase = 1
+        grows = 0
+        for step in range(clock):
+            need(a >= 0 and b >= height[phase],
+                 f"unsafe affine source at step {step}, phase {phase}")
+            need(a % 2 == 0,
+                 f"parity varies across the ray at step {step}, phase {phase}")
+            if b % 2:
+                a, b = 3 * a // 2, (3 * b + 1) // 2
+                grows += 1
+            else:
+                a, b = a // 2, b // 2
+            b += impulse[phase]
+            phase = (phase + 1) % 7
+        return a, b, phase, grows
+
+    source = replay((268435456, 19), 28)
+    partner = replay((204073344, 16), 7)
+    need(source[:3] == partner[:3] == (2324522934, 182, 1),
+         "the signed affine rays do not meet at the reported endpoint")
+    need(source[3] == 18 and partner[3] == 5,
+         "the affine growth counts differ from the reported clocks")
+    need(268435456 - 204073344 > 0 and 19 - 16 > 0,
+         "the source parameter is not larger for every v >= 0")
+    need(source[1] + 1 - height[source[2]] == 183,
+         "the signed-to-normalized endpoint conversion is incorrect")
+
+
 def check():
+    independent_signed_ray_replay()
     n=0
     # Exhaustively compare minimum-positive ancestor queries to literal signed
     # backward branches, including boundaries with zero/negative affine u.
