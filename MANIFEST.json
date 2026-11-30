@@ -23,6 +23,11 @@
       "sha256": "8c8399a41593fae5296dd6310e2a59836380f10063993a844b8cc66c11afeeb0"
     },
     {
+      "path": "certificates/frontier/paired_recurrence/independent_transition_check.py",
+      "bytes": 4488,
+      "sha256": "7af72a2cde1ddf1a77d0ae25cccb10b1e77211150bc59f7e82db60703935c4e1"
+    },
+    {
       "path": "CHANGELOG.md",
       "bytes": 15340,
       "sha256": "cbe1f85a91c7a27143f4cfecaa4a676b7c9f75ecdc09ef92dc0166e06ab34de9"
