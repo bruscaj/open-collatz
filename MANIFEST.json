@@ -914,8 +914,8 @@
     },
     {
       "path": "docs/research-programs-progress.md",
-      "bytes": 5262,
-      "sha256": "653369b01925aaab4b8ffd550fab64dd78063b8a44586c1f138cceb85fd5713e"
+      "bytes": 5570,
+      "sha256": "4f08df06fdbde4f4725137da7edad55cf431230421a931f06226b62f96529ea4"
     },
     {
       "path": "docs/reuse-and-credit.md",
@@ -924,8 +924,8 @@
     },
     {
       "path": "docs/review.md",
-      "bytes": 3370,
-      "sha256": "5a3c020867e6b30dad6e85927181975840eb883f2290991d58d57a0de9e3958c"
+      "bytes": 4216,
+      "sha256": "febeb2ea293a6cbdb38bdc0c39a02a50687654c20da4d0d8401b19678bd78259"
     },
     {
       "path": "docs/roadmap.md",
