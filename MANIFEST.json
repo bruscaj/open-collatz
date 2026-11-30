@@ -3014,8 +3014,8 @@
     },
     {
       "path": "lean/frontier/FamilyCoverTheory.lean",
-      "bytes": 33220,
-      "sha256": "450512e372bd03aff278ca74252fde0f8d1f843c7c0741ca3821d131f1a96d58"
+      "bytes": 34663,
+      "sha256": "9ba03008cdd2da4169b3a9b4c9e7ab70993263cc6d21f301885a2927d7c52669"
     },
     {
       "path": "lean/frontier/FrontierAdversarial.lean",
@@ -3029,8 +3029,8 @@
     },
     {
       "path": "lean/frontier/Inventory.lean",
-      "bytes": 36254,
-      "sha256": "3ab5060fbbd135d0701ecc7b9f5d37347e0332db747af13b47ae9f4132bab07c"
+      "bytes": 36304,
+      "sha256": "ac86d6c7fa91c9f67646cdd9bd8021b2b951e4919860edf763877c4045ad780a"
     },
     {
       "path": "lean/frontier/PeriodComposition.lean",
