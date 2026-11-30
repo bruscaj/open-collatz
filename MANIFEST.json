@@ -784,13 +784,18 @@
     },
     {
       "path": "docs/general/README.md",
-      "bytes": 1085,
-      "sha256": "c91f62e2624f994ff606d4bdc81e1ac59869c97e8e6fdcc3ba66e594edf4560d"
+      "bytes": 1082,
+      "sha256": "9a2836552d1119847d465db1761d8a0c872d36653e25ab11a00b4b7f78d5f4fe"
     },
     {
       "path": "docs/general/periodic-forcing.md",
-      "bytes": 11297,
-      "sha256": "fa8e85a4c89259f83e6e60ae113474da613139dcbcfdc261f618ffca96cfa88a"
+      "bytes": 9794,
+      "sha256": "9e290d88e7db70f852f849a47e5fdcbd12eae40d990cf64ae60a222db2da5ba6"
+    },
+    {
+      "path": "docs/general/related-problems.md",
+      "bytes": 1942,
+      "sha256": "112c31abf75644dd37bea9f749251b4b611c508e7c95be4e2ae8edcd0bb8bedd"
     },
     {
       "path": "docs/open-questions.md",
