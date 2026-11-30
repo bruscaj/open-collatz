@@ -9,6 +9,7 @@ The [roadmap](roadmap.md) describes the current priorities. The [open research c
 | Pick a problem or continue a proof attempt | [Open problems and attempts](problems/README.md) |
 | Develop reusable mathematical tools | [Theory and studies](theory/README.md) |
 | Find related repositories and collaboration ideas | [Related projects](related-projects.md) |
+| Reproduce a paper, certificate or release check | [Reproduction and verification](reproduce.md) |
 | Check Lean coverage or take on a formalization task | [Formalization progress](formalization/README.md) |
 | Set up hosted or local AI | [OpenRouter](quickstarts/openrouter.md) · [Ollama](quickstarts/ollama.md) |
 | Use an AI assistant to navigate or contribute | [AI contributor guide](ai-contributors.md) and [handoff template](agent-handoff.md) |

@@ -89,8 +89,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 18922,
-      "sha256": "a9bc640f54b5d0fbe89f3de4d9f3a42371d1c3a5f138f046757ead19bddeccfe"
+      "bytes": 7825,
+      "sha256": "db0fa8adad734aa13e4481574802d2e363bdf357b834dc53fd6486073d4b766f"
     },
     {
       "path": "certificates/exposition/examples.json",
@@ -744,8 +744,8 @@
     },
     {
       "path": "docs/README.md",
-      "bytes": 3587,
-      "sha256": "1f133daef6128db8dd4232ba5be87fc948f0a70e9c3cf665d43fd86b835988d3"
+      "bytes": 3687,
+      "sha256": "ffa15de08868eabe94f516d66432c6697d78f7eb100bfa6ef379a1097103874b"
     },
     {
       "path": "docs/agent-coordination.md",
@@ -871,6 +871,11 @@
       "path": "docs/related-projects.md",
       "bytes": 8932,
       "sha256": "d335ea1e7bde8fbe2c2322fdfb3f9656ed890afd27f0bcd539b05b642e1e2626"
+    },
+    {
+      "path": "docs/reproduce.md",
+      "bytes": 12626,
+      "sha256": "c986c0f7f097fa55e2a35ed29ea7eff6dd04aecfb6510f8784364f7bae8b446c"
     },
     {
       "path": "docs/reuse-and-credit.md",
