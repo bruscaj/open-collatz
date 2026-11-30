@@ -33,6 +33,16 @@
       "sha256": "8fa1ba5625b441b67714b58e78de5b3f91a4d3f1ce4b94a4b4a8646ebae31b17"
     },
     {
+      "path": ".github/workflows/volunteer-queue.yml",
+      "bytes": 1146,
+      "sha256": "02b288ebf7b519e2af722eea87bdd209725165a582e02fa8bd284617375c5723"
+    },
+    {
+      "path": ".github/workflows/volunteer-tests.yml",
+      "bytes": 751,
+      "sha256": "761b734ce1cbc96373f41a61216cc72c54cd3e61ada62aee941b2a753bf7fb38"
+    },
+    {
       "path": ".gitignore",
       "bytes": 101,
       "sha256": "8c8399a41593fae5296dd6310e2a59836380f10063993a844b8cc66c11afeeb0"
@@ -724,8 +734,8 @@
     },
     {
       "path": "docs/agent-coordination.md",
-      "bytes": 3283,
-      "sha256": "3bb4d3b6bbeb3116b9ea61b45531fa06afdf985138326a2ea19f05950f84cd33"
+      "bytes": 3497,
+      "sha256": "6a8457ee68060fb5e8f1280b858f0178a5c4b76ea9899ed2f26b2274a229ae96"
     },
     {
       "path": "docs/agent-handoff.md",
@@ -744,8 +754,8 @@
     },
     {
       "path": "docs/ai-contributors.md",
-      "bytes": 7521,
-      "sha256": "12bf51c9a11f152895bb71a5c6067f08542a5b8190e993ce99351bf6f7796034"
+      "bytes": 7735,
+      "sha256": "dd43a51b6ef5472214d2e510d2ee85d44c776aacf328457af09bb08a24e91861"
     },
     {
       "path": "docs/blueprints/seven-step-capture.md",
@@ -861,6 +871,11 @@
       "path": "docs/tracks/seven-step.md",
       "bytes": 909,
       "sha256": "40d66bd5a7aac34cb96d84abdd9e8e96156a6d3b5c5f1585f7c70ddad47f3562"
+    },
+    {
+      "path": "docs/volunteer-compute.md",
+      "bytes": 11807,
+      "sha256": "a9bc95d9e450ad8833bc483b03a59e032e76cdc31105be6d38aa15faf8671f4d"
     },
     {
       "path": "figures/README.md",
@@ -3551,6 +3566,41 @@
       "path": "scripts/verify.py",
       "bytes": 14492,
       "sha256": "1f9e1fa1b8b81b2b9adadc4726812fd53862d1ebb07bfba340c042bc55ecd743"
+    },
+    {
+      "path": "scripts/volunteer/client.py",
+      "bytes": 9742,
+      "sha256": "ee7ec38c2f4e1f37a7081cbb7988ec614ee414324ec1bbde8e0b3c221e5196dc"
+    },
+    {
+      "path": "scripts/volunteer/github_queue.py",
+      "bytes": 3328,
+      "sha256": "a92d4c3b1f7c9f39214b25d381683ffeabdd0a531a61e602c514c62d477017e7"
+    },
+    {
+      "path": "scripts/volunteer/initialize.py",
+      "bytes": 1400,
+      "sha256": "ddbec3109f6913bb1ad52b3ec60194278a1edd3730ea76ba978d634e6fea3a2b"
+    },
+    {
+      "path": "scripts/volunteer/policy.py",
+      "bytes": 8609,
+      "sha256": "51c9cc974c8fa0c71c1a0a64234dfedc6cc14eb3c64cba3a367fc00aa096ae46"
+    },
+    {
+      "path": "scripts/volunteer/tasks.json",
+      "bytes": 3374,
+      "sha256": "c6e8e7d2b301aedf69ee1bbd46b31bf2f07938f91c0e826608a3874bedb353b0"
+    },
+    {
+      "path": "scripts/volunteer/test_client.py",
+      "bytes": 2333,
+      "sha256": "a23e7422cba2fc48317337aabb2a8271f99c2b1ad5935d5bb5f95966e6c16585"
+    },
+    {
+      "path": "scripts/volunteer/test_queue.py",
+      "bytes": 5803,
+      "sha256": "00ea3c63c7a60e6cea0fb8bbd2ea31b7cccde6040d565c3823ac6bafe5b655d3"
     },
     {
       "path": "tex/foundations.tex",

@@ -4,6 +4,10 @@ GitHub issues and draft PRs are the shared record. Contributors can use differen
 agents or work without AI. There is no central agent service and no requirement to
 buy a subscription. Our own workers follow the same process.
 
+For coordinated volunteer machines and agents, see the proposed
+[distributed contribution pilot](volunteer-compute.md). It adds temporary task
+reservations; ordinary contributions can still use the process below.
+
 ## Prepare and select work
 
 Use the **Bounded contribution task** issue form and the

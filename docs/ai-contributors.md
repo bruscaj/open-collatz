@@ -12,6 +12,10 @@ run agents or need access to your account. The standard [AGENTS.md](../AGENTS.md
 file supplies repository instructions for tools that support it; other tools can
 read it as ordinary text. This uses GitHub's usual fork/branch/PR workflow.
 
+For coordinated volunteer machines and agents, see the proposed
+[distributed contribution pilot](volunteer-compute.md). It adds temporary task
+reservations; ordinary contributions can still use the process below.
+
 ## Tools and shared work
 
 You can use [OpenCode with OpenRouter or local Ollama models](agent-tools.md)
