@@ -161,6 +161,9 @@ test('agent briefs preserve the selected task, budget, and publication boundary'
   await expect(preview).toHaveValue(/does not need a fabricated executable baseline/);
   await expect(preview).toHaveValue(/Do not invent citations/);
   await expect(preview).not.toHaveValue(/Historical reproduction baseline/);
+  await expect(preview).toHaveValue(/one DRAFT pull request/);
+  await page.selectOption('#agent-submission', 'local');
+  await expect(preview).toHaveValue(/Do not push, open a PR, comment, or close an issue/);
 });
 
 test('agent brief remains copyable when clipboard access fails', async ({page}) => {
