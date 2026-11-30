@@ -198,6 +198,15 @@ def main() -> None:
                         if field == "module_audit":
                             key = "theorem_constants_including_private_and_generated"
                             detail = f" (saved theorem constants {expected[key]}, actual {actual[key]})"
+                        elif field == "declarations":
+                            for saved_decl, actual_decl in zip(expected, actual):
+                                if saved_decl != actual_decl:
+                                    differing = [key for key in saved_decl
+                                                 if saved_decl.get(key) != actual_decl.get(key)]
+                                    detail = (f" (first difference {actual_decl['declaration']}: "
+                                              f"fields {differing}; saved {saved_decl}, "
+                                              f"actual {actual_decl})")
+                                    break
                         raise RuntimeError(
                             f"{project}: saved inventory differs in {field}{detail}")
             print("Saved inventory matches current sources, checked statements, and axiom dependencies")
