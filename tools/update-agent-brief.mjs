@@ -5,6 +5,8 @@ const context = vm.createContext({});
 for (const name of ['tasks.js', 'agent-brief.js']) {
   vm.runInContext(await readFile(new URL(name, root), 'utf8'), context, {filename:name});
 }
-const brief = vm.runInContext('buildAgentBrief("5", "30", "local")', context);
-await writeFile(new URL('agent-brief.txt', root), brief);
+for (const [file, task] of [['agent-brief.txt', '5'], ['agent-brief-lean.txt', '3']]) {
+  const brief = vm.runInContext(`buildAgentBrief("${task}", "30", "local")`, context);
+  await writeFile(new URL(file, root), brief);
+}
 console.log('Updated the no-JavaScript example brief from the shared builder');

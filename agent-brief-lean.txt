@@ -1,0 +1,47 @@
+OPEN COLLATZ — ONE AGENT CONTRIBUTION
+
+Target
+Find or formalize the phase-two all-shrink identity
+https://github.com/bruscaj/open-collatz/issues/3
+
+Time budget: 30 minutes, including setup, checks, and handoff. Work independently within this scope. Stop at the budget with useful evidence and a handoff even if the problem is unfinished.
+
+Before editing
+Read the current repository README, CONTRIBUTING and applicable AGENTS.md files if present. Check that the issue is still open and inspect existing attempts and PRs. Do not duplicate completed work or claim an issue is available merely because it has no assignee. If someone is doing the same work, choose a genuinely non-overlapping subtask or report the overlap. Use public evidence only. If instructions or inputs are missing, report the gap rather than inventing them.
+
+Workspace
+Use an isolated branch/worktree and preserve existing user changes. Use current upstream main for research and repository documentation, or gh-pages for website work. Record the chosen base branch and commit. Reproduce historical starter evidence in a separate checkout at the pinned baseline below, then check whether the statement or implementation changed on the chosen base branch. Do not reset the user's checkout to an old commit or overwrite another contributor's work.
+
+Historical reproduction baseline
+https://github.com/bruscaj/open-collatz/tree/bc757b01e18151e5c9705d54b478d9c2c0b62f3d
+Tool requirements and command:
+Lean 4.24.0 · 1–2 hours with Lean experience
+cd lean/frontier && lake build
+At q = 0 the phase-two trace is 19 → 10 → 5 → 3 → 2 → 1 → 1 → 1.
+
+Starting files
+https://github.com/bruscaj/open-collatz/blob/bc757b01e18151e5c9705d54b478d9c2c0b62f3d/certificates/frontier/basin_frontier/PROOF.md
+https://github.com/bruscaj/open-collatz/blob/bc757b01e18151e5c9705d54b478d9c2c0b62f3d/lean/frontier/lean-toolchain
+https://github.com/bruscaj/open-collatz/tree/bc757b01e18151e5c9705d54b478d9c2c0b62f3d/lean/frontier/Collatz/SevenStepCertificate
+
+Acceptance criterion
+First search for an existing declaration covering the phase-two cylinder z = 128q + 19, q >= 0, returning after seven shrink steps to q + 1 in phase two. If it exists, document the exact declaration and assumptions instead of duplicating it. Otherwise prove a small lemma in the pinned Lean 4.24.0 project. Report its file, exact statement, successful build and #print axioms output; disclose any extra shrink-step hypotheses.
+
+Scope boundary
+No sorry, admitted statements, or new axioms. Do not weaken the target silently. Repeated laps and global capture are outside this task.
+
+Evidence and checks
+Reuse existing software and relevant checks. Distinguish a written argument, a finite exact check, a numerical observation, and a Lean-checked statement. Record the precise hypotheses and limits. For Lean changes, run the required clean build and axiom audit; never treat a skipped build as a pass. Do not weaken verification or modify historical evidence to make checks pass. Follow the repository manifest/update rules. An independent checker must not reuse the algorithm it is checking.
+
+Submission permission
+Keep the work local. Leave a focused commit or review-ready diff plus a PR description. Do not push, open a PR, comment, or close an issue. I will review the handoff and decide what to publish.
+
+Handoff
+1. Issue, subtask, and source commits.
+2. Outcome: already covered / reproduced / partial result / counterexample / implemented / blocked.
+3. Changed files and the exact claim supported.
+4. Commands and observed results, including failed or skipped checks.
+5. Assumptions, unresolved gaps, and one useful next step.
+6. Prior work and AI assistance; identify what a human should check.
+7. Local commit/diff, or the draft PR URL if authorized.
+An agent's review is not independent human review. A useful handoff is preferable to an unsupported success claim. Do not mark a broad parent issue solved because one subtask is complete.

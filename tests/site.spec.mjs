@@ -173,6 +173,9 @@ test('agent brief fallback file matches the default builder', async ({page, requ
   await page.goto('contribute.html#agent-briefs');
   const file = await request.get('agent-brief.txt');
   expect(await file.text()).toBe(await page.locator('#agent-preview').inputValue());
+  await page.selectOption('#agent-task', '3');
+  const leanFile = await request.get('agent-brief-lean.txt');
+  expect(await leanFile.text()).toBe(await page.locator('#agent-preview').inputValue());
 });
 
 
