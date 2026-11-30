@@ -2,11 +2,11 @@
 
 This branch contains the static GitHub Pages site. The research source, claims, issues, and pull requests live in the main Open Collatz repository.
 
-The evidence section links to the public claims ledger and the exact Lean source. The research workspace reads public issues, pull requests, and releases from the GitHub API and loads the claims ledger from the default branch. Each view fetches its data when first opened and caches it for the page session. Search and filters apply to the loaded results (up to 100 records per GitHub listing). Its fallback links work if GitHub limits anonymous requests. The orbit sampler illustrates the fixed seven-step map on specific seeds and a fixed time window. Edit `agent-brief.txt` to update the starter brief used by the task selector.
+The evidence section links to the public claims ledger and the exact Lean source. The research workspace reads public issues, pull requests, and releases from the GitHub API and loads the claims ledger from the default branch. Each view fetches its data when first opened and caches it for the page session. Search and filters apply to the loaded results (up to 100 records per GitHub listing). Its fallback links work if GitHub limits anonymous requests. The orbit sampler illustrates the fixed seven-step map on specific seeds and a fixed time window. The agent brief is generated from `agent-brief.js` and `tasks.js`; see the instructions below.
 
 Preview this folder with a static HTTP server. Edit this branch for site changes.
 
-Before publishing, run `python3 tools/update-site-data.py` with GitHub CLI authentication. This refreshes the dated public fallback in `site-data.json`, including a pinned claims revision. Browser requests use live GitHub data when available and show this saved copy with its capture time when GitHub fails. Refresh this file with each release so fallback data remains useful.
+The site prefers live GitHub data and falls back to the newest valid dated snapshot from the `site-data` branch or bundled `site-data.json`. The data-branch snapshot is refreshed by a scheduled workflow. To refresh the bundled fallback for a release, run `python3 tools/update-site-data.py` with GitHub CLI authentication; it includes a pinned claims revision.
 
 ## Maintenance
 
@@ -41,8 +41,7 @@ and scope boundary. Keep the historical baseline distinct from the current branc
 on which a contribution is made. Do not label a broad research track as completed
 by a single agent attempt.
 
-Website changes on `gh-pages` and PRs targeting that branch run the read-only
-`Website checks` workflow. It checks generated-file consistency and runs Playwright
-with failure traces. It does not merge PRs or deploy changes itself. GitHub Pages
-still has its own deployment workflow; this check is not yet a required branch
-protection gate. Documentation-only changes outside the workflow's paths skip it.
+Every PR targeting `gh-pages` runs the read-only `Website checks` workflow. It
+checks generated-file consistency and runs Playwright with failure traces,
+including for documentation-only changes. It does not merge PRs or deploy the
+site; GitHub Pages has a separate deployment workflow.
