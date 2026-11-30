@@ -372,3 +372,20 @@ test('manuscript table of contents opens the selected page', async ({page}) => {
   await expect(page.locator('#paper-page')).toHaveValue('3');
   await expect(page.locator('.paper-sheet[data-page="3"] canvas')).toBeVisible();
 });
+
+test('continuous paper scrolling and zoom retain the current page', async ({page}) => {
+  await page.setViewportSize({width:390,height:844});
+  await page.goto('papers.html');
+  await page.locator('.paper-open').first().click();
+  const second = page.locator('.paper-sheet[data-page="2"]');
+  await second.waitFor();
+  await page.locator('#paper-surface').evaluate((surface, target) => {
+    const sheet = surface.querySelector(`.paper-sheet[data-page="${target}"]`);
+    surface.scrollTop += sheet.getBoundingClientRect().top - surface.getBoundingClientRect().top - 16;
+  }, 2);
+  await expect(page.locator('#paper-page')).toHaveValue('2');
+  await expect(second.locator('canvas')).toBeVisible();
+  await page.locator('#paper-zoom').selectOption('2');
+  await expect(page.locator('#paper-page')).toHaveValue('2');
+  await expect.poll(() => page.locator('#paper-surface').evaluate(element => element.scrollWidth > element.clientWidth)).toBe(true);
+});
