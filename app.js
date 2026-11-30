@@ -244,7 +244,7 @@ function showRecord(row) {
     for (const [label, value] of row.details) body.append(element("h3", label), element("p", value));
     for (const path of row.artifacts || []) body.append(resultLink(path, sectionLink(path, row.revision)));
   } else {
-    body.append(renderRecordText(row.searchText || "See the source for the full record."));
+    body.append(renderRecordText(row.searchText || "See the source for the full record.", row.href));
   }
   document.querySelector("#record-source").href = row.href;
   document.querySelector("#record-source").textContent = {issues:"Discuss this issue on GitHub", pulls:"Review this change on GitHub", claims:"Read the source evidence", releases:"Open this release on GitHub"}[currentView];

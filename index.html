@@ -13,7 +13,8 @@
 <link rel="stylesheet" href="style.css?v=readable-1">
 <script src="legacy-links.js"></script>
 <script src="tasks.js?v=review-1" defer></script>
-<script src="record-text.js?v=1" defer></script>
+<script src="vendor/markdown-it/markdown-it.min.js?v=15.0.3" defer></script>
+<script src="record-text.js?v=markdown-it-1" defer></script>
 <script src="app.js?v=readable-1" defer></script>
 <script src="wheel.js?v=modulus-1" defer></script>
 <script src="reader.js?v=review-1" defer></script>
@@ -28,7 +29,7 @@
 </header>
 <main id="main">
 <section class="masthead shell" aria-labelledby="page-title">
-<div class="mast-copy"><h1 id="page-title">Open Collatz</h1><p class="mast-description">We work on the Collatz conjecture and related problems in public. Papers, code, proof attempts, and Lean formalizations are collected here. Anyone interested is welcome to <a href="contribute.html">take part</a>.</p><div class="quick-start"><a class="button primary" href="research.html">Open problems</a><a class="button" href="contribute.html">How to contribute</a></div></div>
+<div class="mast-copy"><h1 id="page-title">Open Collatz</h1><p class="mast-description">We work on the Collatz conjecture and related problems in public. Papers, code, proof attempts, and Lean formalizations are collected here. Curious? You’re welcome to <a href="contribute.html">join in</a>.</p><div class="quick-start"><a class="button primary" href="research.html">Open problems</a><a class="button" href="contribute.html">How to contribute</a></div></div>
 <figure class="wheel" id="step-map"><canvas id="wheel" role="button" tabindex="0" aria-label="Change modulus randomly. Currently modulo 128" title="Click to change modulus"></canvas><figcaption>One classical step · outputs modulo <span id="wheel-modulus">128</span> · Click circle to shuffle
 <button id="wheel-pause" type="button">Pause</button></figcaption></figure>
 </section>

@@ -17,8 +17,11 @@ styles. Fonts and images may use local/data/blob resources needed by PDF renderi
 This exception does not permit inline JavaScript. PDF.js is explicitly initialized
 with `isEvalSupported: false`.
 
-GitHub records and discussion bodies are rendered using text nodes. Record links
-accept HTTP(S) URLs; other Markdown URL protocols remain literal text. PDF outline
+GitHub record Markdown is rendered by the pinned markdown-it library with source
+HTML and images disabled. Discussion bodies use text nodes. Record links accept
+HTTP(S) URLs without credentials; other protocols remain literal text. Relative
+file links resolve against the public repository, and fragment links against the
+source issue or PR. PDF outline
 links are protocol-checked. These controls complement the CSP.
 
 ## Hosting boundaries

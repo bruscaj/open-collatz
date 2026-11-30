@@ -61,7 +61,7 @@ HTML report. `npm test` runs the existing 25-case GitHub fallback matrix and hos
 content checks, plus all-page loading and desktop/mobile manuscript checks.
 This replaces ad hoc invocation of those checks. CI integration and broader
 cross-browser coverage remain follow-up work; a local runner is not an enforced
-merge gate. The custom Markdown parser has not yet been replaced.
+merge gate. The custom Markdown parser has now been replaced as described below.
 
 Additional primary references:
 
@@ -70,3 +70,17 @@ Additional primary references:
 - [Eleventy layouts](https://www.11ty.dev/docs/layouts/)
 - [lychee](https://github.com/lycheeverse/lychee)
 - [Dependabot version updates](https://docs.github.com/en/code-security/dependabot/dependabot-version-updates/configuring-dependabot-version-updates)
+
+### Markdown migration
+
+`record-text.js` now delegates parsing to pinned **markdown-it 15.0.3**. The adapter
+keeps raw HTML and images disabled, limits links to HTTP(S) without credentials,
+and resolves repository-relative files and source-record fragments explicitly.
+Nested lists, emphasis, tables, fenced code, and reference links use the maintained
+parser. Tests cover those structures plus hostile HTML, script/data URLs, encoded
+schemes, and credential-bearing links. The existing CSP remains in force.
+
+The unchanged browser bundle is served locally. `npm run vendor:markdown`
+reproduces it from the lockfile-installed dependency, including license notices.
+See [the vendor record](../vendor/markdown-it/README.md). This removes the custom
+Markdown grammar without adding a client framework or a runtime CDN dependency.

@@ -3,9 +3,16 @@
   "private": true,
   "scripts": {
     "test": "playwright test",
-    "test:ui": "playwright test --ui"
+    "test:ui": "playwright test --ui",
+    "vendor:markdown": "python3 tools/vendor-markdown.py"
   },
   "devDependencies": {
     "@playwright/test": "1.65.1"
+  },
+  "dependencies": {
+    "markdown-it": "15.0.3"
+  },
+  "engines": {
+    "node": ">=22"
   }
 }

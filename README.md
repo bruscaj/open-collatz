@@ -24,3 +24,5 @@ failure fallbacks, security controls, page loading, and desktop/mobile paper rea
 Failure traces and the HTML report are saved locally and ignored by Git. Open the
 report with `npx playwright show-report`. The site remains buildless; Node is only
 needed for development checks. See the audit for coverage limits and CI follow-up.
+
+Markdown rendering uses a pinned local markdown-it bundle. See the [vendor record](vendor/markdown-it/README.md) for licenses and the reproducible update command.
