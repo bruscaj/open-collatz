@@ -346,3 +346,19 @@ test('clicking the body of a manuscript card opens its paper', async ({page}) =>
   await expect(page.locator('#paper-reader')).toBeVisible();
   await expect(page.locator('#paper-stack canvas').first()).toBeVisible();
 });
+
+test('long forum posts can be scrolled by keyboard', async ({page}) => {
+  const item = {number:1,title:'Example discussion',bodyText:'A line of discussion.\n'.repeat(150),
+    author:{login:'contributor'},category:{name:'General'},comments:{totalCount:1,nodes:[{author:{login:'reviewer'},bodyText:'A line of reply.\n'.repeat(150),replies:{nodes:[]}}]}};
+  await page.route('https://raw.githubusercontent.com/bruscaj/open-collatz/gh-pages/forum.json', route => route.fulfill({json:[item]}));
+  await page.goto('forum.html');
+  await page.locator('#forum-threads summary').click();
+  const bodies = page.locator('#forum-threads .forum-body');
+  await expect(bodies).toHaveCount(2);
+  for (const body of await bodies.all()) {
+    await body.focus();
+    await expect(body).toBeFocused();
+    await page.keyboard.press('PageDown');
+    await expect.poll(() => body.evaluate(element => element.scrollTop)).toBeGreaterThan(0);
+  }
+});

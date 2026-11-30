@@ -10,10 +10,16 @@
     return node;
   }
 
+  function body(text) {
+    const paragraph = element("p", text, "forum-body");
+    paragraph.tabIndex = 0;
+    return paragraph;
+  }
+
   function comment(entry, nested = false) {
     const block = element("blockquote", "", nested ? "forum-reply" : "");
     block.append(element("small", entry.author?.login || "Former contributor"),
-      element("p", entry.bodyText || "(See attachment on GitHub.)", "forum-body"));
+      body(entry.bodyText || "(See attachment on GitHub.)"));
     return block;
   }
 
@@ -24,7 +30,7 @@
     summary.append(element("strong", item.title), element("small",
       item.category.name + " · " + count + (count === 1 ? " comment" : " comments")));
     details.append(summary, element("small", "Opened by " + (item.author?.login || "a former contributor")),
-      element("p", item.bodyText || "(See full post on GitHub.)", "forum-body"));
+      body(item.bodyText || "(See full post on GitHub.)"));
     for (const entry of item.comments.nodes) {
       details.append(comment(entry));
       for (const reply of entry.replies.nodes) details.append(comment(reply, true));
