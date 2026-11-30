@@ -248,3 +248,22 @@ test('contributors retain a GitHub link without JavaScript', async ({browser, ba
   await expect(page.locator('#contributors-list a')).toHaveAttribute('href', 'https://github.com/bruscaj/open-collatz/graphs/contributors');
   await context.close();
 });
+
+
+test('newest valid public snapshot wins and the bundled copy remains a fallback', async ({page}) => {
+  const makeSnapshot = (capturedAt, login) => ({capturedAt, revision:'a'.repeat(40),
+    views:{issues:[], pulls:[], releases:[], claims:{claims:[]}}, comments:[], contributors:[{login,type:'User'}]});
+  const remote = 'https://raw.githubusercontent.com/bruscaj/open-collatz/site-data/site-data.json';
+  let candidate = makeSnapshot('2026-11-30T10:00:00Z', 'fresh-user');
+  await page.route(remote, route => route.fulfill({json:candidate}));
+  await page.route('**/site-data.json', route => route.request().url() === remote ? route.fallback() : route.fulfill({json:makeSnapshot('2026-11-30T09:00:00Z', 'bundled-user')}));
+  await page.route('https://api.github.com/**', route => route.abort());
+  await page.goto('index.html');
+  await expect(page.locator('#contributors-list')).toContainText('@fresh-user');
+  candidate = makeSnapshot('2026-11-30T08:00:00Z', 'stale-user');
+  await page.reload();
+  await expect(page.locator('#contributors-list')).toContainText('@bundled-user');
+  candidate = {capturedAt:'2026-11-30T11:00:00Z', revision:'a'.repeat(40), views:{}};
+  await page.reload();
+  await expect(page.locator('#contributors-list')).toContainText('@bundled-user');
+});
