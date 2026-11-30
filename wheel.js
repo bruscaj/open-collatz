@@ -1,7 +1,6 @@
 "use strict";
 
 const wheel = document.querySelector("#wheel");
-let seed = 43;
 const modulusLabel = document.querySelector("#wheel-modulus");
 const pauseButton = document.querySelector("#wheel-pause");
 const motionPreference = matchMedia("(prefers-reduced-motion: reduce)");
@@ -19,7 +18,6 @@ function changeModulus() {
   const choices = moduli.filter(value => value !== modulus);
   modulus = choices[Math.floor(Math.random() * choices.length)];
   modulusLabel.textContent = modulus;
-  seed = Math.floor(Math.random() * modulus);
   progress = 0;
   drawWheel();
 }
@@ -51,19 +49,7 @@ function drawWheel() {
     ctx.fillStyle = "#2c4569";
     ctx.fillRect(...point(i), 1.8, 1.8);
   }
-  const n = seed;
-  const next = n % 2 ? 3*n + 1 : n/2;
-  const residue = next % modulus;
-  const start = point(n), end = point(residue);
-  ctx.strokeStyle = "#244994";
-  ctx.lineWidth = 2.4;
-  ctx.beginPath();
-  ctx.moveTo(...start);
-  ctx.lineTo(...end);
-  ctx.stroke();
-  const calculation = (n % 2 ? `3 × ${n} + 1` : `${n} ÷ 2`) + ` = ${next}`;
-  const readout = next === residue ? calculation : calculation + ` ≡ ${residue} (mod ${modulus})`;
-  document.querySelector("#wheel-value").textContent = readout;
+  modulusLabel.textContent = modulus;
   wheel.setAttribute("aria-label", "Change modulus randomly. Currently modulo " + modulus);
 }
 new ResizeObserver(drawWheel).observe(wheel);
@@ -72,10 +58,10 @@ function animate(time) {
   const elapsed = previousTime ? Math.min(time - previousTime, 100) : 0;
   previousTime = time;
   if (running && !document.hidden && wheel.getClientRects().length) {
-    progress += elapsed / 1100;
+    progress += elapsed / 1500;
     if (progress >= 1) {
       progress %= 1;
-      seed = (seed + 1) % modulus;
+      modulus = modulus >= 256 ? 16 : modulus + 1;
       drawWheel();
     }
   }
