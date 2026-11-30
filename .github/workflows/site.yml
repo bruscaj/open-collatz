@@ -5,7 +5,6 @@ on:
     paths: ['**.html', '**.js', '**.mjs', '**.css', '**.json', 'tools/**', 'vendor/**', '.github/workflows/site.yml']
   pull_request:
     branches: [gh-pages]
-    paths: ['**.html', '**.js', '**.mjs', '**.css', '**.json', 'tools/**', 'vendor/**', '.github/workflows/site.yml']
   workflow_dispatch:
 permissions:
   contents: read
