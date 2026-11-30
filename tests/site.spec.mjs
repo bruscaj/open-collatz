@@ -315,3 +315,34 @@ test('rendered code blocks can be scrolled by keyboard', async ({page}) => {
   await page.keyboard.press('ArrowRight');
   await expect.poll(() => code.evaluate(element => element.scrollLeft)).toBeGreaterThan(0);
 });
+
+test('local page and paper links resolve to existing files and anchors', async ({page, baseURL}) => {
+  await page.route('https://api.github.com/**', route => route.abort());
+  await page.route('https://raw.githubusercontent.com/**', route => route.abort());
+  const files = ['index', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases'];
+  const anchors = new Map(), links = [];
+  for (const file of files) {
+    await page.goto(file + '.html', {waitUntil:'networkidle'});
+    anchors.set('/' + file + '.html', new Set(await page.locator('[id]').evaluateAll(nodes => nodes.map(node => node.id))));
+    links.push(...await page.locator('a[href]').evaluateAll(nodes => nodes.map(node => node.href)));
+  }
+  anchors.set('/', anchors.get('/index.html'));
+  const local = [...new Set(links)].map(link => new URL(link)).filter(url => url.origin === new URL(baseURL).origin);
+  const paths = [...new Set(local.map(url => url.pathname))];
+  expect(local.length).toBeGreaterThan(0);
+  expect(paths.length).toBeGreaterThan(5);
+  for (const path of paths) expect((await page.request.head(path)).ok(), path).toBeTruthy();
+  for (const url of local) {
+    if (url.hash && anchors.has(url.pathname)) {
+      expect(anchors.get(url.pathname).has(decodeURIComponent(url.hash.slice(1))), url.href).toBeTruthy();
+    }
+  }
+});
+
+test('clicking the body of a manuscript card opens its paper', async ({page}) => {
+  await page.goto('papers.html');
+  const card = page.locator('.manuscript-card').first();
+  await card.click({position:{x:8,y:8}});
+  await expect(page.locator('#paper-reader')).toBeVisible();
+  await expect(page.locator('#paper-stack canvas').first()).toBeVisible();
+});
