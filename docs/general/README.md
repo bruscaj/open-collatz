@@ -2,6 +2,8 @@
 
 Open Collatz studies the original conjecture, Collatz-type systems, and tools that connect them. The project welcomes additional directions; these are the programs currently represented in the public repository.
 
+The [project-wide overview](../../papers/overview/overview.pdf) introduces the programs and selected evidence; it links to the full subject papers and records.
+
 Explore [other Collatz questions and directions](../research-directions.md), or [propose a research program](../propose-program.md) with a small first task.
 
 - [Periodic forcing and basin structure](periodic-forcing.md): the shortcut map with a fixed periodic impulse word, including perturbation distance, basin algebra, and the seven-step capture question. Its [paper](../../paper.pdf) is a paper about this program, not a project-wide survey.
