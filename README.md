@@ -24,7 +24,7 @@ The [documentation hub](docs/README.md) connects these areas. The [standing work
 ## Find your way in
 
 - **Mathematicians:** review an argument, contribute a lemma, identify a missing hypothesis, or propose a problem in the [research catalogue](docs/open-questions.md).
-- **Hobbyists and curious newcomers:** start with [a small reproducible task](docs/start.md), explore an example, or improve an explanation. You do not need a proof of a major conjecture to contribute.
+- **Hobbyists and curious newcomers:** start with [a small task](docs/start.md), find a useful reference, explore an example, or improve an explanation. You do not need a proof of a major conjecture to contribute.
 - **Programmers and Lean contributors:** improve a checker, reproduce a result, or formalize a precisely scoped statement in the [formalization guide](docs/formalization/README.md).
 - **AI researchers and agent users:** use the [AI contributor guide](docs/ai-contributors.md) and [agent instructions](AGENTS.md) to investigate one scoped task, preserve the evidence, and submit work for review. Disclose AI assistance and verify generated claims.
 
