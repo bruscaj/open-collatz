@@ -874,8 +874,8 @@
     },
     {
       "path": "docs/volunteer-compute.md",
-      "bytes": 11998,
-      "sha256": "df8d5628e519d05d2841c4dd411007fcc69d11985373cdb2288d2f67c86b8203"
+      "bytes": 12215,
+      "sha256": "000ad4ca6d33ce7bc5ebb25b9ceb42fc4d85b454daddb57407b18a0624f804ce"
     },
     {
       "path": "figures/README.md",
@@ -3569,8 +3569,8 @@
     },
     {
       "path": "scripts/volunteer/client.py",
-      "bytes": 9818,
-      "sha256": "5346f85f446fcef2818796fb064ae6de7432dc07bbeb41c3133a30f0d5064020"
+      "bytes": 10540,
+      "sha256": "aa4934fb830343d9b85b7cf4c1f5ed9e736a6c446d812db7c2312b34e97c636e"
     },
     {
       "path": "scripts/volunteer/github_queue.py",
@@ -3599,13 +3599,18 @@
     },
     {
       "path": "scripts/volunteer/test_container.py",
-      "bytes": 3093,
-      "sha256": "89c75f4db3c8b50e521f1ca75da8ae61e8071520b773a4adc061807ce63f63e4"
+      "bytes": 3851,
+      "sha256": "b6e4c368a26a02db9d9ebc998d9986986f687092f8e374aac990eb47a5a48f92"
     },
     {
       "path": "scripts/volunteer/test_queue.py",
       "bytes": 5790,
       "sha256": "70ff87e084eaead198cf6013dc998c4e5fab53ddf172839ac255d3e670b6f781"
+    },
+    {
+      "path": "scripts/volunteer/test_transport.py",
+      "bytes": 2182,
+      "sha256": "14a72a06650f0f4f54d506fea9736569bffd106133beec8b102edd722560737c"
     },
     {
       "path": "tex/foundations.tex",

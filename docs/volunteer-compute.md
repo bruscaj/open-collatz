@@ -78,7 +78,8 @@ Do not start competing work based on an empty response.
 
 For computation, install Docker and explicitly pull/review a suitable image. Use
 `docker image inspect` to find its immutable RepoDigest. The basic recurrence
-checker needs only Python 3.12+. Lean needs an image containing Python plus the
+checker needs Python 3.12+ and GNU `timeout` (provided by the tested Debian-based
+official Python image). Lean needs an image containing Python plus the
 pinned 4.19.0 and 4.24.0 toolchains already installed; the worker is offline and
 will not download them. Toolchains must be readable by a non-root user, such as
 an installation under `/opt/elan` with `ELAN_HOME` and `PATH` set in the image. Follow [Lean reproduction](../lean/README.md) when preparing
@@ -100,7 +101,9 @@ directory is writable. The host writes its receipt and captured stdout log outsi
 that mounted directory, so task code cannot overwrite them. No host home, credential store or Docker socket is mounted.
 The container runs as your numeric user/group, with no network, no extra Linux capabilities, a read-only root, and
 CPU/RAM/process limits. A patched Docker installation is still part of the trust
-boundary. Stopping the client attempts to remove its named container; after a host
+boundary. GNU `timeout` runs inside the container, so the computation deadline survives a
+client crash, with up to ten seconds of termination grace. Stopping the client
+also attempts to remove its named container; after a host
 crash, inspect Docker for a leftover `oc-volunteer-*` container and remove it.
 
 For agent tasks, use `run --task TASK --output /path/to/new-attempt --memory-mb 1024` to print the

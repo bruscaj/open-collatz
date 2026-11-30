@@ -57,7 +57,7 @@ def prepare_snapshot(repo, source, destination):
         data.extractall(destination, filter='data')
 
 
-def docker_command(task, image, source, output, cpus, memory, name):
+def docker_command(task, image, source, output, cpus, memory, name, seconds=1800):
     if not re.fullmatch(r'[a-zA-Z0-9./:_-]+@sha256:[a-f0-9]{64}', image):
         raise ValueError('Use a reviewed, locally available image pinned by sha256 digest')
     return ['docker', 'run', '--rm', '--pull', 'never', '--name', name,
@@ -69,7 +69,7 @@ def docker_command(task, image, source, output, cpus, memory, name):
             '--mount', f'type=bind,src={source},dst=/work,readonly',
             '--mount', f'type=bind,src={output},dst=/output',
             '--workdir', '/work', '--env', 'PYTHONDONTWRITEBYTECODE=1', '--env', 'HOME=/tmp',
-            image, *commands(task)]
+            image, 'timeout', '--signal=TERM', '--kill-after=10s', f'{max(1, int(seconds))}s', *commands(task)]
 
 
 def run_task(args, catalog):
@@ -89,7 +89,7 @@ def run_task(args, catalog):
         print('Read AGENTS.md and the live issue first. Reproduce this historical baseline separately; base new research edits on current main. Use your chosen agent in local-only mode, save a handoff and stop at your budget or lease expiry. Agent review is not human review.')
         return
     command = docker_command(task, args.image or '', output / 'source', output / 'results',
-                             args.cpus, args.memory_mb, 'oc-volunteer-' + uuid.uuid4().hex[:16])
+                             args.cpus, args.memory_mb, 'oc-volunteer-' + uuid.uuid4().hex[:16], args.minutes * 60)
     print(json.dumps(dict(task=task['id'], source=task['source'], acceptance=task['acceptance'],
                          command=command, minutes=args.minutes), indent=2))
     if not args.execute:
@@ -111,6 +111,8 @@ def run_task(args, catalog):
     timeout = min(args.minutes * 60, record['expires'] - started - 60)
     if timeout <= 0:
         raise ValueError('Reservation is expiring; renew before executing')
+    command = docker_command(task, args.image, output / 'source', results, args.cpus,
+                             args.memory_mb, command[command.index('--name') + 1], timeout)
     receipt = dict(schema=1, task=task['id'], task_digest=task_digest(task), source=task['source'],
                    owner=owner, lease=args.lease, image=args.image, command=command,
                    started=started, status='interrupted', cpu_limit=args.cpus,
@@ -120,9 +122,10 @@ def run_task(args, catalog):
     receipt_path.write_text(json.dumps(receipt, indent=2) + '\n')
     try:
         with (output / 'output.log').open('wb') as log:
-            result = subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, timeout=timeout)
+            result = subprocess.run(command, stdout=log, stderr=subprocess.STDOUT, timeout=timeout + 15)
         receipt.update(exit_code=result.returncode,
-                       status='check-passed-unreviewed' if result.returncode == 0 else 'check-failed')
+                       status=('check-passed-unreviewed' if result.returncode == 0 else
+                               'timed-out' if result.returncode == 124 else 'check-failed'))
     except subprocess.TimeoutExpired:
         receipt['status'] = 'timed-out'
     finally:
@@ -183,4 +186,9 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    try:
+        main()
+    except (ValueError, StopIteration) as error:
+        raise SystemExit(str(error) or 'Unknown task ID; refresh the reviewed catalogue.')
+    except (subprocess.CalledProcessError, FileNotFoundError):
+        raise SystemExit('Required tool, image or GitHub state unavailable. Check setup and pilot activation; no result was accepted.')
