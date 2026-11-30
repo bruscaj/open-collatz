@@ -39,8 +39,8 @@
     },
     {
       "path": ".github/workflows/forum.yml",
-      "bytes": 1327,
-      "sha256": "7d27afffc9912aae0f22dcd2dbb0052b5f6d7db381e5240e6c3ede6ad641066f"
+      "bytes": 1329,
+      "sha256": "50c943164031268d6072f8be779855b6050611cf2f16f48852d576a5fa422e05"
     },
     {
       "path": ".github/workflows/site-snapshot.yml",
@@ -899,8 +899,8 @@
     },
     {
       "path": "docs/site-data-refresh.md",
-      "bytes": 1772,
-      "sha256": "b1f6ee8835062778bf6e5694fb25546a38284343e65ae73281b87be4ee737809"
+      "bytes": 2072,
+      "sha256": "9a593cb41914bf50901d456c32e76aae29370c75f2d841687e3ff462e58289a5"
     },
     {
       "path": "docs/start.md",
