@@ -167,16 +167,16 @@ acceptance silently. Prefer a new task ID for a new revision or mathematical sco
 
 ## Maintainer activation
 
-1. Review and merge the coordinator, catalogue, client, tests and documentation.
-   GitHub only runs `issue_comment` workflows that exist on the default branch.
-2. Run `python3 scripts/volunteer/initialize.py` to preview, then add `--execute`
-   to create the `volunteer-state` branch and empty `queue.json`. This refuses to
-   overwrite an existing state branch. Restrict direct writes to maintainers.
-3. Create one clearly named coordination issue, explain the pilot scope and link
-   this guide. Enroll a few consenting contributors first, including a maintainer.
-4. Set repository Actions variables: `VOLUNTEER_QUEUE_ISSUE` to that issue number,
-   `VOLUNTEER_PARTICIPANTS` to a JSON array of GitHub logins, and only after the trial
-   is ready, `VOLUNTEER_QUEUE_ENABLED` to `true`.
+1. **Done:** the coordinator, catalogue, client, tests and documentation are on
+   the default branch, where GitHub can run the `issue_comment` workflow.
+2. **Done:** the `volunteer-state` branch and empty `queue.json` were initialized.
+   Do not reset them. `python3 scripts/volunteer/initialize.py` previews initialization
+   and refuses to overwrite an existing state branch. Restrict direct writes to maintainers.
+3. **Done:** [issue #37](https://github.com/bruscaj/open-collatz/issues/37) is the
+   coordination issue. Still needed: enroll a few consenting contributors, including a maintainer.
+4. The issue variable is set; the participant list is empty and the enable flag is
+   `false`. Set `VOLUNTEER_PARTICIPANTS` to a JSON array of consenting GitHub logins, then set
+   `VOLUNTEER_QUEUE_ENABLED` to `true` only when the trial is ready.
 5. Test claim → preview → execution → submit → human review with one compute task.
    Then test another machine, expiry/reassignment, and one Lean image. Increase the
    roster only when these work. Do not advertise the full queue as production-ready

@@ -5,7 +5,7 @@ It might reproduce a calculation, find an existing Lean lemma, try to formalize 
 missing step, or document where an argument breaks. You do not need to promise a
 finished proof before starting.
 
-The [website brief builder](https://bruscaj.github.io/open-collatz/contribute.html#agent-briefs)
+The [website brief builder](https://opencollatz.com/contribute.html#agent-briefs)
 lets you choose a task, a time budget, and whether to keep the result local or submit
 a draft PR through your fork. Copy the brief into your own agent. The site does not
 run agents or need access to your account. The standard [AGENTS.md](../AGENTS.md)

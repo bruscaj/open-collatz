@@ -4,8 +4,8 @@
   "files": [
     {
       "path": ".github/CONTRIBUTING.md",
-      "bytes": 5072,
-      "sha256": "f0b536243ac8298afbe435ca87e9d6bb3555233020b2e857bf9b5ed8d5424eaa"
+      "bytes": 5086,
+      "sha256": "9286d9851e51b77f22d0f4d510102ac3cd0e9424bd613680da5abfc6f40002b3"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/agent-task.yml",
@@ -38,6 +38,11 @@
       "sha256": "24274451ad5cb6bed9851c91c8cc987c82b635fe228197c4523c7126726f45d6"
     },
     {
+      "path": ".github/workflows/site-snapshot.yml",
+      "bytes": 1252,
+      "sha256": "ee3ee372957bd6d449c7b7b3918f494da71ed62e101b03c9862cc1da92428912"
+    },
+    {
       "path": ".github/workflows/verify.yml",
       "bytes": 25663,
       "sha256": "8fa1ba5625b441b67714b58e78de5b3f91a4d3f1ce4b94a4b4a8646ebae31b17"
@@ -59,8 +64,8 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 5344,
-      "sha256": "7ab42a5d020b9cfd1e65507b24effea36fdf9e2a334337727ded737dd352bdb2"
+      "bytes": 5348,
+      "sha256": "ad919d8fa5105a7f25c1ffddbd60150aa9cc4c23f834203b770fb7ad46cce22d"
     },
     {
       "path": "CHANGELOG.md",
@@ -84,8 +89,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 28833,
-      "sha256": "b34e086c6f0470436021bc077b1d4aed68efeeb64ac3c7bf5760d64c6d313f86"
+      "bytes": 7795,
+      "sha256": "2121d85a457fdd36548a591c2fdd807d89bc33da1ba0cd63bd2456ccc203ff52"
     },
     {
       "path": "certificates/exposition/examples.json",
@@ -739,8 +744,8 @@
     },
     {
       "path": "docs/README.md",
-      "bytes": 3556,
-      "sha256": "2cd1c4ac39ad33209f4b049e6d9cef01df246c341b27ded38d8bf0fe4b9cd377"
+      "bytes": 3687,
+      "sha256": "ffa15de08868eabe94f516d66432c6697d78f7eb100bfa6ef379a1097103874b"
     },
     {
       "path": "docs/agent-coordination.md",
@@ -764,8 +769,8 @@
     },
     {
       "path": "docs/ai-contributors.md",
-      "bytes": 7855,
-      "sha256": "6cf4e098a45364366e6a52179e504144980383d8fb9ebac4b6d0e4c5a8efd0ff"
+      "bytes": 7840,
+      "sha256": "d9a66fb5fd7eceea57e85b387041791d10bb465495840236c4f1a162225f6924"
     },
     {
       "path": "docs/blueprints/seven-step-capture.md",
@@ -779,13 +784,23 @@
     },
     {
       "path": "docs/general/README.md",
-      "bytes": 882,
-      "sha256": "38aa6ac1d629403a960be6724c554e22517bb1d06ce89ed26b18fffa28326d2e"
+      "bytes": 1082,
+      "sha256": "9a2836552d1119847d465db1761d8a0c872d36653e25ab11a00b4b7f78d5f4fe"
+    },
+    {
+      "path": "docs/general/periodic-forcing.md",
+      "bytes": 9794,
+      "sha256": "9e290d88e7db70f852f849a47e5fdcbd12eae40d990cf64ae60a222db2da5ba6"
+    },
+    {
+      "path": "docs/general/related-problems.md",
+      "bytes": 1942,
+      "sha256": "112c31abf75644dd37bea9f749251b4b611c508e7c95be4e2ae8edcd0bb8bedd"
     },
     {
       "path": "docs/open-questions.md",
-      "bytes": 12083,
-      "sha256": "fe291e207c07b2189bd8aa5b0894c0c24c200917bd37362e75eba5581a9cfa21"
+      "bytes": 12136,
+      "sha256": "7338255d30c1c34fe929d3aeee28a18d03b57ce7cec950f68d922b79a69066b6"
     },
     {
       "path": "docs/problems/README.md",
@@ -863,6 +878,11 @@
       "sha256": "d335ea1e7bde8fbe2c2322fdfb3f9656ed890afd27f0bcd539b05b642e1e2626"
     },
     {
+      "path": "docs/reproduce.md",
+      "bytes": 12626,
+      "sha256": "c986c0f7f097fa55e2a35ed29ea7eff6dd04aecfb6510f8784364f7bae8b446c"
+    },
+    {
       "path": "docs/reuse-and-credit.md",
       "bytes": 1413,
       "sha256": "4fb58c8657b36b07e3cc99facec4f7df0d1c5fe1024f478fc8f448380d16dfda"
@@ -878,9 +898,14 @@
       "sha256": "6a2f0d0ba00184586ebc088236f94bed4bb11838ca113cb910a82aba0bbd6c3e"
     },
     {
+      "path": "docs/site-data-refresh.md",
+      "bytes": 1772,
+      "sha256": "b1f6ee8835062778bf6e5694fb25546a38284343e65ae73281b87be4ee737809"
+    },
+    {
       "path": "docs/start.md",
-      "bytes": 4037,
-      "sha256": "61869d7b12ba84fe4456d1a653569aad4c90d30252d360349f01e9dd04f61c5b"
+      "bytes": 4022,
+      "sha256": "ea2ac13b1a527bc19c3b59f7aa4562f48a7f5c61965998d7f6ff388f5d7865cf"
     },
     {
       "path": "docs/theory/README.md",
@@ -904,8 +929,8 @@
     },
     {
       "path": "docs/tracks/perturbation-distance.md",
-      "bytes": 688,
-      "sha256": "6149cc2aa15f410098feb0dc319b2b4c2da3a7267c585eadfb3b450c7e485a25"
+      "bytes": 686,
+      "sha256": "66ae381434e3075f4bcd92aa526ab19f6e4f55a6decbc942026f8a88a720ce12"
     },
     {
       "path": "docs/tracks/related-problems.md",
@@ -919,8 +944,8 @@
     },
     {
       "path": "docs/volunteer-compute.md",
-      "bytes": 13840,
-      "sha256": "b0e47e596718ee3c18d10bdc991d691aba417b1ce4b3fb75b72dafcc57413ef0"
+      "bytes": 13900,
+      "sha256": "5435ea1025cbf4859c1c813ca09ad6a9ff3c34ba26f490ec456d9f11e52b6a6e"
     },
     {
       "path": "docs/volunteer-pilot-progress.md",
@@ -3504,33 +3529,33 @@
     },
     {
       "path": "paper.pdf",
-      "bytes": 1278820,
-      "sha256": "9ef5cad297b19585ca3c3155ca9b9f6903b175d7c3f414ebe951d2a659cd142c"
+      "bytes": 1278726,
+      "sha256": "85e86626e22b4f30909385f65e521b5766325685d4ac620ea1df65767c8d3a6a"
     },
     {
       "path": "paper.tex",
-      "bytes": 5231,
-      "sha256": "9bd3e09c2159a090a8b5e32763c8f6496864db2d5f648c013a3f7c00d2d3a919"
+      "bytes": 5168,
+      "sha256": "11762decf37f151709388dd8797a5427d6c650ffaf0d54169facae9ed236a74b"
     },
     {
       "path": "papers/README.md",
-      "bytes": 3454,
-      "sha256": "e5b1fb0ad5af85314682e6f5abe7055b0014afda5fdb5c3c501812534197af1a"
+      "bytes": 3604,
+      "sha256": "eccae7defee680c81de6d52d7ea98c3a43cb4b23dd4d72ed4069a17f07fcab2f"
     },
     {
       "path": "papers/arithmetic_bridge_pressure/README.md",
-      "bytes": 18967,
-      "sha256": "19fa828514f65fced0a464f024c34902d5b2e6a1952ea5052efa99a5775e9a8c"
+      "bytes": 18978,
+      "sha256": "3afc102b6588c5a17ce8986654f9e2771b4432f42923ec81acbbddc27ef93727"
     },
     {
       "path": "papers/arithmetic_bridge_pressure/paper.pdf",
-      "bytes": 318022,
-      "sha256": "d5b23caa92e2904d60cd2868d9dc761434e3ac497f2bda1818b6473c5fad58f7"
+      "bytes": 317500,
+      "sha256": "d0e50398d4a6aca83ebe620270f316b00afd86924d2e5e010dd1a24ba6f82c85"
     },
     {
       "path": "papers/arithmetic_bridge_pressure/paper.tex",
-      "bytes": 31080,
-      "sha256": "cfe7b19475643e968083d0db6dea6e08cbb1fbb1dff13e1b4f54219444a113bb"
+      "bytes": 31014,
+      "sha256": "1d4d8c6e947cb0dfc96b78ef16fcf5ea5317d8469120e0aa9bdfc2e504107e23"
     },
     {
       "path": "papers/build.py",
@@ -3544,8 +3569,8 @@
     },
     {
       "path": "papers/external_problems/README.md",
-      "bytes": 10667,
-      "sha256": "db696e5ab259d9cc6ac36322e5c734b9dbfd0f4fc3009012cba24be77c457627"
+      "bytes": 10683,
+      "sha256": "437fb0c098699dfa1c5237c561225dd24cae3b0596bee76aeb8351e8fa592e84"
     },
     {
       "path": "papers/external_problems/status.json",
@@ -3554,18 +3579,18 @@
     },
     {
       "path": "papers/finite_information_lyapunov/README.md",
-      "bytes": 10022,
-      "sha256": "07095b0a9e9ca49febc0c1d65e7ef2ebb8fa32f65389d36d19c312dae718d6d3"
+      "bytes": 10033,
+      "sha256": "f7b940d336f3903cc8a8324df54c4918dad7ca6088c11ee5fd2a25fd42693dd0"
     },
     {
       "path": "papers/finite_information_lyapunov/paper.pdf",
-      "bytes": 393655,
-      "sha256": "d6206c4a1f70719d2b10a1344c110270a56733184ca36aaefbd34421e3b13e62"
+      "bytes": 392340,
+      "sha256": "33342195b60181acb3f040eb5cf3c858fd55f566939eb9a2401ab17f3132907a"
     },
     {
       "path": "papers/finite_information_lyapunov/paper.tex",
-      "bytes": 43425,
-      "sha256": "025e14cb3e28a1b2088a827d7f14e39da6656604c37dc682a87e4c990a73e161"
+      "bytes": 43359,
+      "sha256": "c3c00814e7cc52c9ac53fb02e95f58d9d6a38fe9000b57166cc3748185e164aa"
     },
     {
       "path": "requirements-figures.txt",
@@ -3598,6 +3623,11 @@
       "sha256": "0909b97f5f855bc5be3a70a42ff64dd6163df8a0460985cd651c59dd6af6a681"
     },
     {
+      "path": "scripts/refresh-site-snapshot.py",
+      "bytes": 2961,
+      "sha256": "e93ff86d5793ee922310a3b895d5819fa7030e0df49defd4e4b5eeca68913e7c"
+    },
+    {
       "path": "scripts/refresh_manifest.py",
       "bytes": 1734,
       "sha256": "b682ad06a1d0f986ee1086bd6962d95d1eadd4642faa1a46d48f4ea348974811"
@@ -3611,6 +3641,11 @@
       "path": "scripts/scoped_ci.py",
       "bytes": 4916,
       "sha256": "1707387b94ae74fa8d810a7fbd3a1660c0d8b655169705bca820032f7e1c0730"
+    },
+    {
+      "path": "scripts/test_refresh_site_snapshot.py",
+      "bytes": 2633,
+      "sha256": "d258e38a2650847d08553521dca86cfde3c7befaf4ece11d349460433e1d61cb"
     },
     {
       "path": "scripts/verify.py",

@@ -1,7 +1,8 @@
-# Main research
+# Research programs
 
-Start with [the flagship paper](../../paper.pdf) for the definitions, the forcing convention, and the main results. The [research roadmap](../roadmap.md) gives the priorities, and the [track index](../README.md#research-tracks) connects each subject to its evidence and issues.
+Open Collatz studies the original conjecture, Collatz-type systems, and tools that connect them. The project welcomes additional directions; these are the programs currently represented in the public repository.
 
-The central proof target is [seven-step capture](../blueprints/seven-step-capture.md). For a precise statement, start with [the claim catalogue](../../claims.json). The [reproduction guide](../../README.md#reproduce) gives commands for the manuscript, certificates, and Lean projects. The [papers index](../../papers/README.md) gives the other manuscripts and their scope.
+- [Periodic forcing and basin structure](periodic-forcing.md): the shortcut map with a fixed periodic impulse word, including perturbation distance, basin algebra, and the seven-step capture question. Its [paper](../../paper.pdf) is a paper about this program, not a project-wide survey.
+- [Classical Syracuse potentials and admissible words](related-problems.md): manuscripts and evidence for related open problems, with separate scopes and verification status.
 
-For a particular conjecture or proof route, use the [problem and attempt index](../problems/README.md). For reusable definitions and lemmas across several problems, use [theory and studies](../theory/README.md).
+Use the [problem index](../problems/README.md) for individual attempts, [theory and studies](../theory/README.md) for reusable tools, and [formalization progress](../formalization/README.md) for Lean work. The [claim catalogue](../../claims.json) links individual statements to their evidence and limits. The [reproduction guide](../../README.md#reproduce) lists the existing checks.

@@ -2,7 +2,7 @@
 
 This catalogue expands the [research roadmap](roadmap.md) into specific proof targets and review tasks. Choose one row and use its linked issue to coordinate. A complete proof, a scoped partial result, a reproducible audit, or an explicit obstruction can all move a question forward. See the [contributor guide](../.github/CONTRIBUTING.md) for evidence and PR requirements.
 
-The catalogue draws from several longer planning inventories with overlapping targets. Each row states a distinct public question or review task at a useful level of detail. The supporting claim summaries for newer work are in the [public manuscript update under review](https://github.com/bruscaj/open-collatz/pull/2).
+The catalogue draws from several longer planning inventories with overlapping targets. Each row states a distinct public question or review task at a useful level of detail. The supporting claim summaries for newer work are in the [published manuscript update](../tex/research_updates.tex) and the [perturbation and basin register](../tex/perturbation_basin_register.tex).
 
 ## How to read the catalogue
 
