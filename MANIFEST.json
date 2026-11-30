@@ -3,6 +3,16 @@
   "scope": "Exact public payload; excludes this manifest and generated build files.",
   "files": [
     {
+      "path": ".github/forum/feed.graphql",
+      "bytes": 503,
+      "sha256": "f95b96f658825fbcd57044362b3a665f21ca7cbd8fddff0c367c5552f9235c88"
+    },
+    {
+      "path": ".github/workflows/forum.yml",
+      "bytes": 1257,
+      "sha256": "24274451ad5cb6bed9851c91c8cc987c82b635fe228197c4523c7126726f45d6"
+    },
+    {
       "path": ".github/workflows/verify.yml",
       "bytes": 25663,
       "sha256": "8fa1ba5625b441b67714b58e78de5b3f91a4d3f1ce4b94a4b4a8646ebae31b17"
