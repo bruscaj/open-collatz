@@ -208,6 +208,10 @@ test('broader research and program proposals are discoverable', async ({page}) =
   await page.goto('/contribute.html');
   await expect(page.getByRole('link', {name: 'other Collatz questions'})).toHaveAttribute('href', /docs\/research-directions\.md$/);
   await expect(page.getByRole('link', {name: 'propose a research program'})).toBeVisible();
+  await page.getByRole('link', {name: 'Make a program brief for an agent'}).click();
+  await expect(page.locator('#agent-task')).toBeVisible();
+  await expect(page.locator('#agent-task')).toHaveValue('program');
+  await expect(page.locator('#agent-preview')).toHaveValue(/Explore one Collatz-type question/);
   await page.goto('/issues.html');
   await expect(page.getByText('Anyone can submit an issue', {exact: false})).toBeVisible();
 });
