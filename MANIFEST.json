@@ -749,8 +749,8 @@
     },
     {
       "path": "claims.json",
-      "bytes": 86127,
-      "sha256": "38525cfd09bc14baea854ff562b55128bfa40283570dbf6ee8f4ac4f70e4aa65"
+      "bytes": 88529,
+      "sha256": "3b802af145cacf232422aaccf7701071bb6434dc6c01caf2aa620e63161be662"
     },
     {
       "path": "docs/README.md",
