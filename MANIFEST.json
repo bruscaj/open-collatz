@@ -829,8 +829,8 @@
     },
     {
       "path": "docs/project-admin-progress.md",
-      "bytes": 2903,
-      "sha256": "4331c227a65f986880e98a7c28b30a811f13d76dfac502b70f3200cfbbf904dd"
+      "bytes": 3062,
+      "sha256": "31aec49bc4ba71f9368e8e836dd52656499bd470eba54109e6b4b1ea4bb5b3e0"
     },
     {
       "path": "docs/quickstarts/README.md",
@@ -919,13 +919,13 @@
     },
     {
       "path": "docs/volunteer-compute.md",
-      "bytes": 13753,
-      "sha256": "7d47ec22af26d670e497c7e89b9af8ffe6e3c9bb8acdc65f33d1fe49c6ca441e"
+      "bytes": 13840,
+      "sha256": "b0e47e596718ee3c18d10bdc991d691aba417b1ce4b3fb75b72dafcc57413ef0"
     },
     {
       "path": "docs/volunteer-pilot-progress.md",
-      "bytes": 2977,
-      "sha256": "8c30c2a1a965b65060c23ee4e4f8ad6bac6aec40f4537af729020404e5fddf21"
+      "bytes": 3567,
+      "sha256": "be24a53bd3de55dd1c0ed3189536e3ac0fbe4640032b52973cfc34c5e4c198b6"
     },
     {
       "path": "figures/README.md",

@@ -35,12 +35,14 @@
 
 ## Activation still needed
 
-Merge the reviewed code; initialize the state branch without overwriting existing
-state; create the coordination issue; enroll a small consenting roster; then enable
-it and run a real claim → execution → submitted result → human review cycle.
+Enroll a small consenting roster, then enable the pilot and run a real claim → execution → submitted result → human review cycle. The coordinator and empty state are now present; see the dated initialization note below.
 Nothing currently registers volunteers' computers as public self-hosted runners.
 No central agent/model service, recurring worker, or auto-merge is enabled.
 
 The client supports one explicit session at a time. Agent executors retain their
 own permissions and spend limits; a queue reservation cannot remotely control them.
 The pilot's small catalogue is not a claim that fifteen useful tasks are ready now.
+
+## Disabled initialization — 30 November 2026
+
+The coordinator is on main. The empty `volunteer-state` branch and [coordination issue #37](https://github.com/bruscaj/open-collatz/issues/37) now exist. Actions variables point to that issue with `VOLUNTEER_QUEUE_ENABLED=false` and `VOLUNTEER_PARTICIPANTS=[]`. The client status command returned an empty task map. No volunteer is enrolled and no deployed claim or real volunteer session has been tested; the pilot remains disabled. The activation sequence above is historical for setup; enrollment, opt-in enablement and end-to-end validation remain necessary.

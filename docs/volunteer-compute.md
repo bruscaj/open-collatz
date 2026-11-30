@@ -4,8 +4,10 @@ This pilot coordinates people who want to lend a machine or an agent to a small
 piece of Open Collatz. You choose the kind of work and your limits. Maintainers
 choose priorities and dependencies; they do not get control of your computer.
 
-**Status: proposed pilot, not yet enabled.** The coordinator must be merged onto
-GitHub's default branch and explicitly enabled by a maintainer. The Python and full legacy Lean container replays, output boundaries and deadline
+**Status: disabled pilot.** The coordinator is on the default branch; its empty
+state and [coordination issue #37](https://github.com/bruscaj/open-collatz/issues/37)
+are initialized, but the enable flag is false and the participant roster is empty.
+The Python and full legacy Lean container replays, output boundaries and deadline
 cleanup have passed GitHub-hosted CI. The deployed coordination workflow and a real
 volunteer session remain activation checks. The
 current catalogue is deliberately small; the concurrency tests use synthetic
@@ -58,16 +60,16 @@ computers, never in that privileged coordination job.
 Requirements: macOS, Linux or WSL; Python 3.12+, Git, and [GitHub CLI](https://cli.github.com/).
 Authenticate with `gh auth login`; use your normal account, not a maintainer token.
 Use a public clone containing the pilot scripts and the pinned source history.
-The examples below are inactive until a maintainer publishes a coordination issue. Until the queue state exists, `status` can exit with “Required tool, image or GitHub state unavailable”; it does not mean a reservation was made. Confirm activation before retrying.
+The examples below remain inactive until a maintainer enables the pilot and enrolls a consenting roster. The designated coordination issue is #37. Reading `status` does not reserve a task; confirm activation before requesting work.
 
 ```sh
 python3 scripts/volunteer/client.py list
 python3 scripts/volunteer/client.py status
 
-# Replace 123 with the project's designated coordination issue.
+# Issue 37 is the designated coordination issue; requests work only after activation.
 # Without --publish, this only previews the comment.
-python3 scripts/volunteer/client.py request '/oc claim compute 30 512' --issue 123
-python3 scripts/volunteer/client.py request '/oc claim compute 30 512' --issue 123 --publish
+python3 scripts/volunteer/client.py request '/oc claim compute 30 512' --issue 37
+python3 scripts/volunteer/client.py request '/oc claim compute 30 512' --issue 37 --publish
 
 # Use the request ID printed by the preceding command.
 python3 scripts/volunteer/client.py status --request 456
