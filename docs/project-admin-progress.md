@@ -16,3 +16,7 @@ Keep proof status and source pins intact. A successful CI run or volunteer repla
 ## Log
 
 - Started the administration pass. The volunteer coordination documentation describes a proposed pilot; activation and a real end-to-end session still need verification against the current deployment.
+- Browser suite: 15 Chromium tests passed locally on the website's `gh-pages` commit `2e1735a`. Visual inspection still pending. The deployed pages now reference `favicon-v3.png` and `/favicon.ico` returns 200.
+- HTTPS: `opencollatz.com`, `www.opencollatz.com`, and `collatz.jakebrusca.dev` returned HTTP 200 after redirects with curl certificate verification enabled; this does not prove every device's local trust state.
+- Volunteer tests: 19 tests ran successfully, four skipped because reviewed Docker images were not configured. The `volunteer-state` branch does not exist and no volunteer Actions variables were returned, so the queue is not initialized/enabled; do not describe it as operational.
+- Merged documentation-only [PR #34](https://github.com/bruscaj/open-collatz/pull/34) after its evidence checks passed. Research PRs #30–33 remain untouched. [PR #35](https://github.com/bruscaj/open-collatz/pull/35) remains a draft; its quick release gate passed locally and full CI was still running at the check.
