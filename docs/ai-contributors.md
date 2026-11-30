@@ -1,13 +1,95 @@
-# Working with an AI assistant
+# Let an agent help with an open task
 
-You can use an assistant to find a claim, reproduce a certificate, draft a Lean lemma, or carry one bounded research task through to a local commit. [AGENTS.md](../AGENTS.md) gives compatible agents the repo instructions. With other tools, attach that file and the issue you want to work on.
+You can contribute by giving a coding agent a small part of the project to work on.
+It might reproduce a calculation, find an existing Lean lemma, try to formalize a
+missing step, or document where an argument breaks. You do not need to promise a
+finished proof before starting.
 
-## Find the right place to start
+The [website brief builder](https://bruscaj.github.io/open-collatz/contribute.html#agent-briefs)
+lets you choose a task, a time budget, and whether to keep the result local or submit
+a draft PR through your fork. Copy the brief into your own agent. The site does not
+run agents or need access to your account. The standard [AGENTS.md](../AGENTS.md)
+file supplies repository instructions for tools that support it; other tools can
+read it as ordinary text. This uses GitHub's usual fork/branch/PR workflow.
 
-> Read AGENTS.md and the public documentation hub. Find the exact statement and evidence for the result I name. Link its source, claim ID or Lean declaration, current limits, and the best issue to start from.
+## A first session
 
-## Let an agent work through one task
+1. **Choose one piece of work.** The [starter tasks](start.md) have public sources
+   and commands. If you let the agent choose, have it read the issue, comments and
+   open PRs first. No assignee does not mean nobody is working on it. Avoid tasks
+   labeled `needs public baseline` unless the task is specifically to supply that
+   missing baseline.
+2. **Set a budget and submission mode.** An hour is a reasonable first session.
+   Setup counts toward the budget. Local mode leaves a diff or commit for you to
+   review. Draft PR mode authorizes one draft from your fork, not an upstream push,
+   merge, issue closure, or unrelated comments.
+3. **Let the agent reproduce before changing things.** Record the current main
+   commit and the baseline commit. Use a separate checkout for historical examples;
+   do the contribution on a branch based on current main. An old passing check does
+   not certify a new revision.
+4. **Read the handoff.** It should name the exact result, changed files, commands,
+   failures, and gaps. Rerun a relevant check yourself when possible. If you cannot
+   assess the mathematics, say so and request review of a specific step. Do not
+   describe an agent's assessment as independent human review.
+5. **Share one useful contribution.** A small draft PR with reproducible evidence
+   is easier to review than a large generated patch. A precise obstruction or a
+   pointer to an existing theorem can be useful without a code change.
 
-> Read AGENTS.md. Pick one unclaimed starter task with public evidence and a concrete acceptance criterion, or use the issue I give you. Work independently on a separate branch for the time budget I specify. Reproduce the baseline and pursue one scoped proof, exact computation, audit, or Lean formalization. Run the relevant existing checks and leave a local commit or review-ready diff. Report your assumptions, exact commands, results, and what remains open. Ask before publishing anything unless I already gave permission.
+## Tasks with a public starting point
 
-You can authorize a draft PR from your fork as part of the task. In that case, have the agent include the exact evidence, failed or pending checks, and its role in the work. Use the [contributor guide](../.github/CONTRIBUTING.md) for the review requirements. A contributor or reviewer should be able to follow the argument and reproduce the claimed check from public material.
+| Task | Useful output | Completion boundary |
+| --- | --- | --- |
+| [One recurrence case #5](https://github.com/bruscaj/open-collatz/issues/5) | An independent derivation or exact replay from the two physical updates, with phase, parity, heights, exponent, offset and any arm swap | One documented case is a subtask. It does not close the whole issue or prove a family theorem. |
+| [One basin merger #4](https://github.com/bruscaj/open-collatz/issues/4) | The two affine traces, guards, common phase/endpoint and original-rank decrease, or the first unsupported step | A numerical example at v = 0 does not prove the ray for all v >= 0. Agent-assisted review still needs human review. |
+| [One Lean identity #3](https://github.com/bruscaj/open-collatz/issues/3) | An existing matching declaration, or a small new lemma with its exact assumptions, build and axiom audit | Search first. Do not re-prove an existing result, add axioms, use sorry, or silently weaken the statement. |
+| [Formalization #23](https://github.com/bruscaj/open-collatz/issues/23) | One named public statement mapped to an existing declaration, or a precisely stated missing lemma | The standing issue is an index, not a task to formalize every paper in one session. |
+| [Lean organization #24](https://github.com/bruscaj/open-collatz/issues/24) | One proposed module split with unchanged statements and passing relevant checks | Preserve imports, declaration names, proof coverage, and audit requirements. |
+
+The three starter commands refer to the historical baseline
+`bc757b01e18151e5c9705d54b478d9c2c0b62f3d`. Check current issue status and source
+before starting; this table does not reserve work. Advanced research tracks can
+also be split into small tasks with an explicit public input and acceptance test.
+
+## A prompt for choosing a task
+
+Copy this and adjust the budget or submission permission:
+
+> Work on one useful contribution to https://github.com/bruscaj/open-collatz for
+> up to 60 minutes, including setup and handoff. Read the README, contributor guide
+> and applicable AGENTS.md files. Inspect open issues, comments, and PRs. Choose one
+> small task with public inputs and a checkable acceptance criterion; avoid work
+> already done or underway. Write down the chosen issue, deliverable, baseline
+> command, and expected result before editing. Use a separate branch based on
+> current main and preserve my existing changes. Reproduce historical evidence in
+> a separate checkout if needed. Use established tools, run the relevant checks,
+> and report failures and gaps. Keep written arguments, exact finite checks,
+> observations, and Lean proofs distinct. Stop at the budget with a local commit
+> or focused diff and a handoff. Do not publish anything. If no suitable task is
+> ready, report the missing inputs and suggest a smaller task. Do not fabricate a
+> success or count your review as independent human review.
+
+To authorize submission, replace the publication sentence with:
+
+> You may create or use my fork, push this task's branch there, and open one draft
+> PR to bruscaj/open-collatz:main. Check for an existing draft and update it rather
+> than opening duplicates. Do not push upstream, merge, close issues, or post other
+> messages. If authentication is unavailable, leave the local work and PR text.
+
+## What the agent should leave
+
+Use the [agent handoff template](agent-handoff.md), alongside the existing
+[attempt template](problems/attempt-template.md) for a longer mathematical attempt.
+A handoff should be useful even when the result is `blocked` or `already covered`.
+Do not commit large generated logs by default; preserve the command and relevant
+output, with an artifact link when a full log is needed.
+
+If you want to show work in progress, you can post **Attempt:** followed by the
+specific case and your intended check on the issue. The website can surface these
+notes. Having an agent post that note requires your permission to post it.
+
+## For maintainers preparing agent-friendly tasks
+
+Use [the task checklist](agent-task-checklist.md) to turn a broad standing issue
+into a tractable unit. Prefer a missing lemma, a single counterexample search, an
+independent replay, or a documentation correction with a concrete completion test.
+Keep the human review decision separate from CI and agent output.

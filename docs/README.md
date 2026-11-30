@@ -9,7 +9,7 @@ The [roadmap](roadmap.md) describes the current priorities. The [open research c
 | Pick a problem or continue a proof attempt | [Open problems and attempts](problems/README.md) |
 | Develop reusable mathematical tools | [Theory and studies](theory/README.md) |
 | Check Lean coverage or take on a formalization task | [Formalization progress](formalization/README.md) |
-| Use an AI assistant to navigate or contribute | [AI contributor guide](ai-contributors.md) |
+| Use an AI assistant to navigate or contribute | [AI contributor guide](ai-contributors.md) and [handoff template](agent-handoff.md) |
 
 ## Research tracks
 

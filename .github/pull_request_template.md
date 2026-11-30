@@ -12,7 +12,7 @@
 
 ## Checks and AI assistance
 
-<!-- List exact commands and results, including failed or pending checks. State whether you used AI and what you checked independently. -->
+<!-- List exact commands and results, including failed or pending checks. State whether you used AI and what you checked independently. For agent-assisted work, include source commits, outcome, and the next unresolved step from docs/agent-handoff.md. Agent review is not human review. -->
 
 ## Human mathematical review requested
 

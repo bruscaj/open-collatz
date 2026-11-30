@@ -19,8 +19,8 @@
     },
     {
       "path": ".github/pull_request_template.md",
-      "bytes": 791,
-      "sha256": "1f381187d34a637cc058b2e44ab14fb7f24a76950668af392684cd3cd5ac6917"
+      "bytes": 940,
+      "sha256": "78895ff53867f915dd1d817e279eb8309326c5dcd32b4e1e75f13bd3afb51456"
     },
     {
       "path": ".github/workflows/verify.yml",
@@ -34,8 +34,8 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 4197,
-      "sha256": "e87110564596e34afb5d83c5eb2da6e4a55058452a1662294a8e32db33cdaaa2"
+      "bytes": 5072,
+      "sha256": "b9cebab0fff693f9fe9378ebe63a68374306eb9613594be6ad9e85adc56bbf35"
     },
     {
       "path": "CHANGELOG.md",
@@ -714,13 +714,23 @@
     },
     {
       "path": "docs/README.md",
-      "bytes": 3312,
-      "sha256": "d904cc28712ed0eeced74975cb3eb2395a2ce33ab3369d490f75f1350f71bd95"
+      "bytes": 3353,
+      "sha256": "e6d04513fbcff096714eaf8b3e34c1477cb83bd2508f670ee4971af220994ff4"
+    },
+    {
+      "path": "docs/agent-handoff.md",
+      "bytes": 1451,
+      "sha256": "48f134e96750f46853c2acd46ebc8d2288fa161814cb0781d92deb2ae54abafe"
+    },
+    {
+      "path": "docs/agent-task-checklist.md",
+      "bytes": 1928,
+      "sha256": "ba8525770f754ec4b916a6b1d0becafbddc755383dfbf27f4c9d48cecc5091a0"
     },
     {
       "path": "docs/ai-contributors.md",
-      "bytes": 1513,
-      "sha256": "6026843c3d20eb55181be44019880d45b4a4cff6642aee55b1e2f70996161c6a"
+      "bytes": 6675,
+      "sha256": "dd00e40568cb23fa7432fff3e0bab9ae07205d8694625d2a530d835f9b38051a"
     },
     {
       "path": "docs/blueprints/seven-step-capture.md",

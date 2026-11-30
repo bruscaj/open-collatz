@@ -25,6 +25,21 @@ that independence, exact arithmetic, source pins, and proof audits when reusing
 infrastructure. Do not replace an independent verifier with the implementation it
 is meant to verify.
 
+## Agent task completion
+
+Before changing files, identify the issue, one concrete deliverable, public input
+files, baseline command, and acceptance criterion. Check comments, open PRs, and
+existing declarations for overlap. An unassigned issue is not necessarily free.
+Treat standing issues as indexes and choose a bounded subtask. If evidence is
+missing, record that blocker instead of inventing a baseline.
+
+For historical starter examples, reproduce the pinned revision in a separate
+checkout and base the contribution on current main. Do not reset the contributor's
+workspace. Respect the session budget, including setup and checks. Return the
+[handoff](docs/agent-handoff.md) even for partial, blocked, or already-covered work.
+An agent review does not satisfy a request for independent human review. Do not
+close a parent issue merely because one subtask is complete.
+
 ## Mathematical evidence
 
 - Fix the model before calculating. State the map, forcing word, domain, phase, clock, rank, and sampling measure where they matter. For a merger, check both clocks and the common phased state, and compare the partner with the original rank where applicable.
