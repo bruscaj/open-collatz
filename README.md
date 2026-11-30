@@ -1,22 +1,48 @@
 # Open Collatz
 
-**An open collaboration on the Collatz conjecture and related problems.**
+**A collaborative, open-source research project on the Collatz conjecture and related discrete dynamics.**
 
-[Browse problems, progress, and starter tasks on the project site.](https://bruscaj.github.io/open-collatz/)
+Open Collatz brings together mathematicians, hobbyists, programmers, and AI researchers to develop ideas, test them, review arguments, and turn useful results into reusable mathematics. We welcome work on the original conjecture, Collatz-type variants, and the theory connecting them. Periodically perturbed Collatz dynamics are our first research program; the project’s scope extends to any open Collatz-type problem.
 
-**New here?** Start with [three small contributor tasks](docs/start.md) or join the [contributor pilot](https://github.com/bruscaj/open-collatz/issues/26). You can reproduce an exact check, review a proof, or formalize a Lean lemma.
+Our long-term goal is a public body of research that anyone can inspect, reproduce, extend, and help formalize in Lean. Progress includes a new lemma, a counterexample, a carefully documented failed approach, a better experiment, or an independent review. **The Collatz conjecture and the central capture questions in our first program remain open.**
 
-**Public research draft, updated 29 November 2026 (original snapshot 26 November).** Read [*Periodic forcing of the shortcut Collatz map* (PDF)](paper.pdf), [its TeX source](paper.tex), or the [claim-to-evidence map](claims.json). **Authors: Open-Collatz contributors.** [Jake S. Brusca](https://github.com/bruscaj) founded the project. OpenAI’s ChatGPT assisted with proof ideas, writing, code, Lean proofs, and review. See [reuse and credit](docs/reuse-and-credit.md) and [citation metadata](CITATION.cff).
-
-Our first research program studies the shortcut Collatz map with fixed periodic integer impulses and an explicit forcing phase. The dynamics continue through zero. It contains a self-contained manuscript, the selected Lean proof projects, and exact arithmetic certificates with their reproduction programs.
+[Explore the project site](https://bruscaj.github.io/open-collatz/) · [Find a first task](docs/start.md) · [Read the contributor guide](.github/CONTRIBUTING.md) · [Join the discussion](https://github.com/bruscaj/open-collatz/discussions)
 
 ## Research goals and contributions
 
-We welcome work on any open Collatz-type problem, including the original conjecture, variants, and related dynamics. One current proof goal is to settle the remaining capture obligation for the fixed seven-step forcing. Two parallel directions study how nearby trajectories separate or merge and how affine branches compose to describe their basins. The [research roadmap](docs/roadmap.md) gives the current milestones, starting references, and suggested first steps. The [open research catalogue](docs/open-questions.md) lists specific theorem targets and verification tasks.
+We are building four connected parts of the project.
 
-Pick an [open research task](https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20is%3Aopen) or propose one. The [contributor guide](.github/CONTRIBUTING.md) walks through choosing a claim, preparing evidence, and opening a pull request.
+| Area | What we want to build | Where to begin |
+| --- | --- | --- |
+| Open problem attempts | Precise questions, partial results, obstructions, and reproducible attempts that others can continue | [Problem catalogue](docs/open-questions.md) and [attempts](docs/problems/README.md) |
+| Theory and studies | Reusable ideas about trajectories, perturbation distance, basin algebra, inverse dynamics, and related Collatz systems | [Theory guide](docs/theory/README.md) and [research roadmap](docs/roadmap.md) |
+| Experiments and evidence | Exact checkers, finite certificates, and clearly bounded numerical explorations | [First tasks](docs/start.md) and [reproduction commands](#reproduce) |
+| Formalization and review | Lean proofs of the mathematical results, manageable proof modules, and independent human review | [Lean progress](docs/formalization/README.md) and [review guide](docs/review.md) |
 
-The [documentation hub](docs/README.md) connects the main research, individual problem attempts, theory development, and Lean progress. See the [AI contributor guide](docs/ai-contributors.md) for help navigating the repo or carrying a scoped task through to review. The [standing issues](docs/README.md#standing-work) track Lean formalization, smaller Lean modules, and independent human review.
+The [documentation hub](docs/README.md) connects these areas. The [standing work](docs/README.md#standing-work) tracks ongoing formalization, module organization, and review. New directions are welcome through an issue that states the question, relevant prior work, and a checkable first step.
+
+## Find your way in
+
+- **Mathematicians:** review an argument, contribute a lemma, identify a missing hypothesis, or propose a problem in the [research catalogue](docs/open-questions.md).
+- **Hobbyists and curious newcomers:** start with [a small reproducible task](docs/start.md), explore an example, or improve an explanation. You do not need a proof of a major conjecture to contribute.
+- **Programmers and Lean contributors:** improve a checker, reproduce a result, or formalize a precisely scoped statement in the [formalization guide](docs/formalization/README.md).
+- **AI researchers and agent users:** use the [AI contributor guide](docs/ai-contributors.md) and [agent instructions](AGENTS.md) to investigate one scoped task, preserve the evidence, and submit work for review. Disclose AI assistance and verify generated claims.
+
+Choose an [open issue](https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20is%3Aopen), check for existing attempts, and follow the [contribution workflow](.github/CONTRIBUTING.md#from-a-research-question-to-a-pull-request). Small pull requests and draft attempts are welcome. GitHub issues track work, discussions host questions, and pull requests carry reviewable changes.
+
+## What counts as progress
+
+Every contribution should state its assumptions, evidence, and remaining limits. Conjectures, written arguments, finite exact checks, numerical observations, and Lean-checked statements have different scopes. We record human review separately and identify the exact declarations covered by formal proofs. A checked special case or supporting lemma does not certify a broader claim.
+
+**Formalizing the mathematical results in Lean is a project-wide goal.** Useful ideas and written arguments can enter the public record before formalization when their status is explicit. Passing CI checks reproducibility within its selected scope; mathematical review still needs people. See the [evidence requirements](.github/CONTRIBUTING.md#record-the-evidence), [Lean coverage](#lean-coverage), and [source-linked claims](claims.json).
+
+## Current research and papers
+
+The [paper library](https://bruscaj.github.io/open-collatz/papers.html) provides the manuscripts and reading interface. The first program studies the shortcut Collatz map with fixed periodic integer impulses and an explicit forcing phase, with dynamics continuing through zero. Other current work examines classical Syracuse potentials and admissible Collatz words. Each paper and claim retains its own hypotheses and proof status.
+
+**Public research draft, updated 29 November 2026 (original snapshot 26 November).** Read [*Periodic forcing of the shortcut Collatz map* (PDF)](paper.pdf), [its TeX source](paper.tex), or the [claim-to-evidence map](claims.json). **Authors: Open-Collatz contributors.** [Jake S. Brusca](https://github.com/bruscaj) founded the project. OpenAI’s ChatGPT assisted with proof ideas, writing, code, Lean proofs, and review. See [reuse and credit](docs/reuse-and-credit.md) and [citation metadata](CITATION.cff).
+
+The sections below document the current release and its verification boundaries. The [roadmap](docs/roadmap.md) and [open questions](docs/open-questions.md) connect this existing work to next steps.
 
 ## The current seven-step result
 
