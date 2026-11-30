@@ -404,7 +404,6 @@ private theorem pump_p6 (v : Int) :
     · simp only [step, shortcut, impulse]; split <;> omega
   simp only [run, h0, h1, h2, h3, h4, h5, h6]
 
-/-- The exact all-even normalized period, proved directly in signed physical coordinates. -/
 /-- On the phase-two normalized cylinder z = 128*q + 19, one all-shrink
 lap returns to phase two at z = q + 1. In signed coordinates this is
 n = 128*q + 18 returning to n = q. The whole forward orbit remains safe. -/
@@ -439,6 +438,7 @@ theorem phase_two_all_shrink_lap (q : Int) (hq : 0 ≤ q) :
     simp [Safe, height]
     omega
 
+/-- The exact all-even normalized period, proved directly in signed physical coordinates. -/
 theorem seven_step_pump (p : Phase) (v : Int) :
     run (launch p (128*v)) 7 = launch p (243*v) := by
   cases p with
