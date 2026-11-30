@@ -44,4 +44,6 @@ by a single agent attempt.
 Every PR targeting `gh-pages` runs the read-only `Website checks` workflow. It
 checks generated-file consistency and runs Playwright with failure traces,
 including for documentation-only changes. It does not merge PRs or deploy the
-site; GitHub Pages has a separate deployment workflow.
+site; GitHub Pages has a separate deployment workflow. Repository rules require
+the browser check to pass and review threads to be resolved before merging a
+website PR.
