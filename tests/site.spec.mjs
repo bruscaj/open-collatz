@@ -29,7 +29,7 @@ test('all pages load without script or policy errors', async ({page}) => {
 
 test('all manuscripts render and the reader closes', async ({page}) => {
   await page.goto('papers.html');
-  for (let index = 0; index < 3; index++) {
+  for (let index = 0; index < await page.locator('.paper-open').count(); index++) {
     await page.locator('.paper-open').nth(index).click();
     await expect(page.locator('#paper-stack canvas').first()).toBeVisible();
     await expect(page.locator('#paper-status')).toContainText('Page 1 of');
@@ -400,12 +400,22 @@ test('forum falls back to the legacy feed when the new feed is unavailable', asy
 
 test('manuscript table of contents opens the selected page', async ({page}) => {
   await page.goto('papers.html');
-  await page.locator('.paper-open').first().click();
+  await page.locator('.paper-open[href*="periodic-forcing-contributors"]').click();
   const entry = page.locator('.paper-sheet[data-page="1"] button.pdf-link').first();
   await expect(entry).toHaveAttribute('aria-label', 'Go to page 3');
   await entry.click();
   await expect(page.locator('#paper-page')).toHaveValue('3');
   await expect(page.locator('.paper-sheet[data-page="3"] canvas')).toBeVisible();
+});
+
+test('project overview contents opens the selected page', async ({page}) => {
+  await page.goto('papers.html');
+  await page.locator('.paper-open[href*="open-collatz-overview"]').click();
+  const entry = page.locator('.paper-sheet[data-page="1"] button.pdf-link').first();
+  await expect(entry).toHaveAttribute('aria-label', 'Go to page 2');
+  await entry.click();
+  await expect(page.locator('#paper-page')).toHaveValue('2');
+  await expect(page.locator('.paper-sheet[data-page="2"] canvas')).toBeVisible();
 });
 
 test('continuous paper scrolling and zoom retain the current page', async ({page}) => {

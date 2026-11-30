@@ -10,6 +10,11 @@ The site prefers live GitHub data and falls back to the newest valid dated snaps
 
 ## Maintenance
 
+The papers page's project overview is copied from main's
+`papers/overview/overview.pdf` to `pdf/open-collatz-overview.pdf`. When it
+changes, update the site copy in a website PR after the source PR lands and
+compare their SHA-256 hashes. The periodic-forcing PDF is a separate program paper.
+
 Follow the [reuse-first instructions](AGENTS.md). The [code reuse audit](docs/code-reuse-audit.md)
 records candidates for established libraries and browser features, migration order,
 and behavior that must survive changes. See [hosting](docs/hosting.md) for the
