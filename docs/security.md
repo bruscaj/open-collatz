@@ -78,3 +78,20 @@ If provisioning remains stalled after the documented retry/wait process, use
 The production dependency audit reported zero known advisories during this check.
 The existing hostile-content/CSP browser tests remain the application-level checks;
 TLS provisioning is a separate unresolved hosting issue.
+
+## TLS repair — 30 November 2026
+
+GitHub domain ownership verification was enabled for `opencollatz.com` with a
+Vercel DNS TXT challenge. Keep that record: deleting it can remove takeover
+protection. After GitHub Pages certificate provisioning was restarted, GitHub
+approved a certificate for both `opencollatz.com` and `www.opencollatz.com`
+(expiring 28 February 2027) and HTTPS enforcement was enabled. The stale
+`collatz.jakebrusca.dev` CNAME was updated to Vercel; both personal-domain
+redirects now have valid certificates and redirect to the canonical HTTPS site.
+
+Direct certificate validation passed for all four hosts. During the first
+recheck, one GitHub edge cache still returned `http://opencollatz.com/` as the
+first redirect for the `www` root; the apex then redirected to HTTPS. A fresh
+`/research.html` request redirected directly to HTTPS. This cached first hop
+remains flagged by `tools/check-https.py`; repeat the check after propagation.
+Do not equate eventual redirection with an immediate HTTPS upgrade.

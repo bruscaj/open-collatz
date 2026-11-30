@@ -14,15 +14,16 @@ to `opencollatz.com`. The destination is also registered on that project because
 Vercel requires native redirect targets to be registered. Its explicit DNS record
 routes actual site traffic to GitHub. No custom redirect server is required.
 
-Migration status on 29 November 2026: apex/www personal-domain redirects preserve
-paths and queries. Removing the old explicit `collatz.jakebrusca.dev` CNAME to
-GitHub is awaiting Vercel's required human confirmation. Until then, that subdomain
-still resolves to GitHub instead of reaching its configured Vercel redirect.
-Once removed, Vercel's existing wildcard DNS routes it to the redirect service.
+Status on 30 November 2026: GitHub account domain ownership verification is
+active for `opencollatz.com`; retain its `_github-pages-challenge-bruscaj` TXT
+record in Vercel DNS. GitHub Pages issued a certificate covering the apex and
+`www`, and HTTPS enforcement is enabled. The personal Collatz subdomain now
+points to Vercel and redirects to the canonical HTTPS site.
 
-GitHub's new-domain certificate is still provisioning. Check TLS on the apex and
-www, then enable HTTPS enforcement in Pages settings before calling the migration
-complete. The default GitHub Pages URL redirects to the canonical custom domain.
+One observed GitHub edge cache still served an older root `www` HTTP redirect
+to the HTTP apex before the apex upgraded to HTTPS. Fresh paths and direct HTTPS
+were correct. Run `python3 tools/check-https.py` to confirm that root cache has
+expired; the diagnostic intentionally flags an HTTP-to-HTTP first hop.
 
 To use the personal domain for another site later, change its Vercel project
 association or redirect. Leave the opencollatz.com DNS and Pages CNAME in place.
