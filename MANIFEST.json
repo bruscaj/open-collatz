@@ -169,8 +169,8 @@
     },
     {
       "path": "certificates/frontier/basin_frontier/two_clock.py",
-      "bytes": 6632,
-      "sha256": "a9b43c6c7e6fc8d4f3ee216da13f1a81f805b7ec74f8cc3b12a23268d305ab56"
+      "bytes": 7286,
+      "sha256": "166c6cd45404cc091450d3b502f178a6814b599b7e08d4e14fe5ab5a4bc06aa4"
     },
     {
       "path": "certificates/frontier/basin_frontier/two_clock_verification.json",
