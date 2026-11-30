@@ -3059,8 +3059,8 @@
     },
     {
       "path": "lean/inventory.json",
-      "bytes": 710143,
-      "sha256": "626eed79c45a8d6464fa1c64515a70170c8fa882d938ac7138ac8f9f6096715f"
+      "bytes": 711478,
+      "sha256": "9474c68c861a8518dbb8bf1422845dcdfcf15007e471bc0e4ce11db358fce4ca"
     },
     {
       "path": "lean/inverse/Audit.lean",
@@ -3429,8 +3429,8 @@
     },
     {
       "path": "verification/agent_trials/lean-starter/README.md",
-      "bytes": 1118,
-      "sha256": "9dd15f25ccb35068424360e261334eeea59113ecd5fedd9546c69258f38044aa"
+      "bytes": 1338,
+      "sha256": "1914354fe0f797af68cbeb1994dc2a8e831e5878b7d890c5ae3dd809cd175e2e"
     },
     {
       "path": "verification/external_analysis/README.md",

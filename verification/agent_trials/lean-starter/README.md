@@ -13,6 +13,8 @@ basic module is built. The focused check printed `[propext, Quot.sound]`; the fu
 with 36 jobs. The existing frontier axiom audit passed for 4,368 theorems,
 and the frontier adversarial check passed. The updated frontier inventory matched
 all 625 named source declarations and audited 5,298 theorem constants, including
-the new module. The release-wide saved inventory and independent human review remain
-outstanding.
+the new module. The clean four-project Lean verification passed with both pinned toolchains.
+The three unchanged project inventories match their saved records, and every
+previous frontier declaration is unchanged. The saved frontier inventory was
+refreshed from that run. Independent human review remains outstanding.
 Independent human review remains outstanding.
