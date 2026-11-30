@@ -581,6 +581,7 @@ run_cmd do
     ``FamilyCoverTheory.n03_ternary_guard,
     ``FamilyCoverTheory.n03_ternary_rank,
     ``FamilyCoverTheory.n03_ternary_reduction,
+    ``FamilyCoverTheory.phase_two_all_shrink_lap,
     ``FamilyCoverTheory.run_add,
     ``FamilyCoverTheory.safe_run,
     ``FamilyCoverTheory.safe_step,
