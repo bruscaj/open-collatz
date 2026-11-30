@@ -10,7 +10,7 @@ import subprocess
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / 'papers/overview/overview.tex'
+SOURCE = ROOT / 'paper.tex'
 REGISTERS = ('tex/research_updates.tex', 'tex/perturbation_basin_register.tex',
              'tex/research_ledger_digest.tex')
 
@@ -25,7 +25,7 @@ def source_hash():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--output', type=Path, default=ROOT / 'papers/overview/overview.pdf')
+    parser.add_argument('--output', type=Path, default=ROOT / 'paper.pdf')
     parser.add_argument('--source-hash', action='store_true', help='print the combined source hash and exit')
     args = parser.parse_args()
     if args.source_hash:
@@ -66,6 +66,10 @@ def main():
         target = args.output.resolve()
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(tmp / 'overview.pdf', target)
+        # Keep the former overview URLs usable while the root is canonical.
+        if target == (ROOT / 'paper.pdf').resolve():
+            shutil.copyfile(SOURCE, ROOT / 'papers/overview/overview.tex')
+            shutil.copyfile(target, ROOT / 'papers/overview/overview.pdf')
         print(f'Built {target}: {target.stat().st_size:,} bytes; {len(paths)} repository links checked.')
 
 

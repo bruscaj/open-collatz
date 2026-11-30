@@ -58,7 +58,7 @@ jobs:
       - name: Clean build and compare with checked-in PDF
         run: |
           python3 scripts/build_paper.py --output "$RUNNER_TEMP/release-paper.pdf"
-          cmp paper.pdf "$RUNNER_TEMP/release-paper.pdf"
+          cmp papers/periodic_forcing/paper.pdf "$RUNNER_TEMP/release-paper.pdf"
       - name: Preserve clean build
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
