@@ -362,3 +362,13 @@ test('long forum posts can be scrolled by keyboard', async ({page}) => {
     await expect.poll(() => body.evaluate(element => element.scrollTop)).toBeGreaterThan(0);
   }
 });
+
+test('manuscript table of contents opens the selected page', async ({page}) => {
+  await page.goto('papers.html');
+  await page.locator('.paper-open').first().click();
+  const entry = page.locator('.paper-sheet[data-page="1"] button.pdf-link').first();
+  await expect(entry).toHaveAttribute('aria-label', 'Go to page 3');
+  await entry.click();
+  await expect(page.locator('#paper-page')).toHaveValue('3');
+  await expect(page.locator('.paper-sheet[data-page="3"] canvas')).toBeVisible();
+});
