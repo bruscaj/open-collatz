@@ -8,6 +8,11 @@
       "sha256": "f0b536243ac8298afbe435ca87e9d6bb3555233020b2e857bf9b5ed8d5424eaa"
     },
     {
+      "path": ".github/ISSUE_TEMPLATE/agent-task.yml",
+      "bytes": 1329,
+      "sha256": "2cd19a31ed141efafd32566babb3916f71ff72a910af400e556fa2e37c9db4c0"
+    },
+    {
       "path": ".github/OPEN_RESEARCH_QUESTIONS.md",
       "bytes": 79,
       "sha256": "662abc2132cc911884f95faf8ebc2e27e17ff8ed76edd427dd8e611a8b4d5fda"
@@ -34,8 +39,8 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 5109,
-      "sha256": "5a75f548250343007eedc10c60a419d193a6c4af6dbfa4e377088447e6972b83"
+      "bytes": 5344,
+      "sha256": "7ab42a5d020b9cfd1e65507b24effea36fdf9e2a334337727ded737dd352bdb2"
     },
     {
       "path": "CHANGELOG.md",
@@ -718,19 +723,29 @@
       "sha256": "e6d04513fbcff096714eaf8b3e34c1477cb83bd2508f670ee4971af220994ff4"
     },
     {
+      "path": "docs/agent-coordination.md",
+      "bytes": 3283,
+      "sha256": "3bb4d3b6bbeb3116b9ea61b45531fa06afdf985138326a2ea19f05950f84cd33"
+    },
+    {
       "path": "docs/agent-handoff.md",
       "bytes": 1451,
       "sha256": "48f134e96750f46853c2acd46ebc8d2288fa161814cb0781d92deb2ae54abafe"
     },
     {
       "path": "docs/agent-task-checklist.md",
-      "bytes": 1928,
-      "sha256": "ba8525770f754ec4b916a6b1d0becafbddc755383dfbf27f4c9d48cecc5091a0"
+      "bytes": 2118,
+      "sha256": "efb823456c21cddc3b505d2760992c3667564a38efb5d8ec43905c3a51f2fb6d"
+    },
+    {
+      "path": "docs/agent-tools.md",
+      "bytes": 3090,
+      "sha256": "742de6c813b19caf0b7a5af1652e7b557cff8405c5f1ea6610ea13d72346cfcc"
     },
     {
       "path": "docs/ai-contributors.md",
-      "bytes": 7134,
-      "sha256": "f225b8b43067930f14a3e01b380a0ded6e38585ff1a051cf8dfbefa4b85a090a"
+      "bytes": 7521,
+      "sha256": "12bf51c9a11f152895bb71a5c6067f08542a5b8190e993ce99351bf6f7796034"
     },
     {
       "path": "docs/blueprints/seven-step-capture.md",
@@ -3491,6 +3506,26 @@
       "path": "requirements-figures.txt",
       "bytes": 153,
       "sha256": "5f4e73486e7845c7183e420eb7b94c939ab2a5c4a5780211eb8b63421bd1e55a"
+    },
+    {
+      "path": "scripts/agent-pilot/README.md",
+      "bytes": 4198,
+      "sha256": "9342b51f022e8a7270b67f823675cba662c5a2bc23f03e54e4ee07a01c6de21e"
+    },
+    {
+      "path": "scripts/agent-pilot/requirements.txt",
+      "bytes": 148,
+      "sha256": "ebbbd14d11024a957c1e7ac22c93f495d45f9c238085ff061c2b3dae1b5f733a"
+    },
+    {
+      "path": "scripts/agent-pilot/run.py",
+      "bytes": 4355,
+      "sha256": "d44db3fa0bcec63e879f72b2a0c701ebd812309e44f46663cd9894ac13abf07a"
+    },
+    {
+      "path": "scripts/agent-pilot/test_preview.py",
+      "bytes": 1633,
+      "sha256": "8466dd53508af9d97cc820f00e23017eec6b0b76930bb1b78c9d412eb968389b"
     },
     {
       "path": "scripts/build_paper.py",

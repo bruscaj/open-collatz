@@ -5,6 +5,10 @@ standing goal such as “formalize everything” needs smaller tasks underneath 
 Use the normal GitHub issue and link it to the standing issue; no separate board
 or agent service is required.
 
+Use the **Bounded contribution task** GitHub issue form and the
+[shared attempt format](agent-coordination.md). Mark readiness explicitly only
+after public inputs and checks are available.
+
 ## Suggested issue body
 
 **Parent issue and target.** Name the exact statement, defect, or missing artifact.

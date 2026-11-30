@@ -25,6 +25,10 @@ that independence, exact arithmetic, source pins, and proof audits when reusing
 infrastructure. Do not replace an independent verifier with the implementation it
 is meant to verify.
 
+Use [the shared coordination process](docs/agent-coordination.md) for agent work.
+An attempt note is not an exclusive lock; check overlapping work before editing.
+Keep one scope and workspace per worker and preserve partial handoffs.
+
 ## Agent task completion
 
 Before changing files, identify the issue, one concrete deliverable, public input

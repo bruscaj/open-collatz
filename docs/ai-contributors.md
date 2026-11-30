@@ -12,6 +12,13 @@ run agents or need access to your account. The standard [AGENTS.md](../AGENTS.md
 file supplies repository instructions for tools that support it; other tools can
 read it as ordinary text. This uses GitHub's usual fork/branch/PR workflow.
 
+## Tools and shared work
+
+You can use [OpenCode with OpenRouter or local Ollama models](agent-tools.md)
+without a paid coding-agent subscription. Read [how to coordinate attempts](agent-coordination.md)
+so your agent and other contributors can work on different pieces and hand off partial results.
+Maintainers can try the optional [OpenHands worker](../scripts/agent-pilot/README.md).
+
 ## A first session
 
 1. **Choose one piece of work.** The [starter tasks](start.md) have public sources

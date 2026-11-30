@@ -1,0 +1,4 @@
+# Optional pilot only. Upstream packages are MIT licensed; Python >=3.12.
+openhands-sdk==1.65.0
+openhands-tools==1.65.0
+openhands-workspace==1.65.0
