@@ -2330,7 +2330,7 @@
           "RepaymentBound",
           "RepaymentPhysical"
         ],
-        "theorem_constants_including_private_and_generated": 5284
+        "theorem_constants_including_private_and_generated": 5299
       },
       "adversarial_files": [
         "FrontierAdversarial.lean"
