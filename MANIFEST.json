@@ -89,8 +89,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 18988,
-      "sha256": "6fa6896b6efb6f763dea780f7576df28e429e52af376e5bc14496fa171eb7b0c"
+      "bytes": 18922,
+      "sha256": "a9bc640f54b5d0fbe89f3de4d9f3a42371d1c3a5f138f046757ead19bddeccfe"
     },
     {
       "path": "certificates/exposition/examples.json",
@@ -3519,13 +3519,13 @@
     },
     {
       "path": "paper.pdf",
-      "bytes": 1278820,
-      "sha256": "9ef5cad297b19585ca3c3155ca9b9f6903b175d7c3f414ebe951d2a659cd142c"
+      "bytes": 1278726,
+      "sha256": "85e86626e22b4f30909385f65e521b5766325685d4ac620ea1df65767c8d3a6a"
     },
     {
       "path": "paper.tex",
-      "bytes": 5231,
-      "sha256": "9bd3e09c2159a090a8b5e32763c8f6496864db2d5f648c013a3f7c00d2d3a919"
+      "bytes": 5168,
+      "sha256": "11762decf37f151709388dd8797a5427d6c650ffaf0d54169facae9ed236a74b"
     },
     {
       "path": "papers/README.md",
@@ -3534,18 +3534,18 @@
     },
     {
       "path": "papers/arithmetic_bridge_pressure/README.md",
-      "bytes": 18967,
-      "sha256": "19fa828514f65fced0a464f024c34902d5b2e6a1952ea5052efa99a5775e9a8c"
+      "bytes": 18978,
+      "sha256": "3afc102b6588c5a17ce8986654f9e2771b4432f42923ec81acbbddc27ef93727"
     },
     {
       "path": "papers/arithmetic_bridge_pressure/paper.pdf",
-      "bytes": 318022,
-      "sha256": "d5b23caa92e2904d60cd2868d9dc761434e3ac497f2bda1818b6473c5fad58f7"
+      "bytes": 317500,
+      "sha256": "d0e50398d4a6aca83ebe620270f316b00afd86924d2e5e010dd1a24ba6f82c85"
     },
     {
       "path": "papers/arithmetic_bridge_pressure/paper.tex",
-      "bytes": 31080,
-      "sha256": "cfe7b19475643e968083d0db6dea6e08cbb1fbb1dff13e1b4f54219444a113bb"
+      "bytes": 31014,
+      "sha256": "1d4d8c6e947cb0dfc96b78ef16fcf5ea5317d8469120e0aa9bdfc2e504107e23"
     },
     {
       "path": "papers/build.py",
@@ -3559,8 +3559,8 @@
     },
     {
       "path": "papers/external_problems/README.md",
-      "bytes": 10667,
-      "sha256": "db696e5ab259d9cc6ac36322e5c734b9dbfd0f4fc3009012cba24be77c457627"
+      "bytes": 10683,
+      "sha256": "437fb0c098699dfa1c5237c561225dd24cae3b0596bee76aeb8351e8fa592e84"
     },
     {
       "path": "papers/external_problems/status.json",
@@ -3569,18 +3569,18 @@
     },
     {
       "path": "papers/finite_information_lyapunov/README.md",
-      "bytes": 10022,
-      "sha256": "07095b0a9e9ca49febc0c1d65e7ef2ebb8fa32f65389d36d19c312dae718d6d3"
+      "bytes": 10033,
+      "sha256": "f7b940d336f3903cc8a8324df54c4918dad7ca6088c11ee5fd2a25fd42693dd0"
     },
     {
       "path": "papers/finite_information_lyapunov/paper.pdf",
-      "bytes": 393655,
-      "sha256": "d6206c4a1f70719d2b10a1344c110270a56733184ca36aaefbd34421e3b13e62"
+      "bytes": 392340,
+      "sha256": "33342195b60181acb3f040eb5cf3c858fd55f566939eb9a2401ab17f3132907a"
     },
     {
       "path": "papers/finite_information_lyapunov/paper.tex",
-      "bytes": 43425,
-      "sha256": "025e14cb3e28a1b2088a827d7f14e39da6656604c37dc682a87e4c990a73e161"
+      "bytes": 43359,
+      "sha256": "c3c00814e7cc52c9ac53fb02e95f58d9d6a38fe9000b57166cc3748185e164aa"
     },
     {
       "path": "requirements-figures.txt",
