@@ -8,33 +8,35 @@
 <title>Claims · Open Collatz</title>
 <link rel="icon" href="icon.png" type="image/png">
 <link rel="stylesheet" href="vendor/pdfjs/text-layer.css">
-<link rel="stylesheet" href="style.css?v=pages-2">
+<link rel="stylesheet" href="style.css?v=review-1">
 
-<script src="tasks.js?v=pages-2" defer></script>
-<script src="app.js?v=pages-2" defer></script>
+<script src="tasks.js?v=review-1" defer></script>
+<script src="app.js?v=review-1" defer></script>
 
-<script src="reader.js?v=pages-2" defer></script>
-<script src="navigation.js?v=pages-2" defer></script>
+<script src="reader.js?v=review-1" defer></script>
+<script src="navigation.js?v=review-1" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="shell top">
 <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a>
-<nav aria-label="Main navigation"><a href="./">Workspace</a><a href="research.html">Research</a><a href="papers.html">Papers</a><a href="forum.html">Forum</a><a href="contribute.html">Contribute</a></nav>
+<nav aria-label="Main navigation"><a href="./">Home</a><a href="research.html">Research</a><a href="papers.html">Papers</a><a href="forum.html">Forum</a><a href="contribute.html">Contribute</a></nav>
 <a class="repo" href="https://github.com/bruscaj/open-collatz">GitHub ↗</a>
 </header>
 <main id="main">
 
 <div class="research-index shell">
-<div class="view-rail"><p class="rail-label">Repository index</p><nav class="board-tabs" aria-label="Workspace pages">
+<div class="view-rail"><p class="rail-label">Follow the work</p><nav class="board-tabs" aria-label="Workspace pages">
 <a href="./" data-view="activity">Project activity</a>
-<a href="issues.html" data-view="issues">All open work</a>
-<a href="claims.html" data-view="claims" aria-current="page">Claims</a>
-<a href="pulls.html" data-view="pulls">Pull requests</a>
+<a href="issues.html" data-view="issues">Open questions</a>
+<a href="claims.html" data-view="claims" aria-current="page">Results &amp; proofs</a>
+<a href="pulls.html" data-view="pulls">Review changes</a>
 <a href="releases.html" data-view="releases">Releases</a>
 </nav></div>
 <section id="workspace" class="workspace" aria-labelledby="workspace-title">
-<div class="section-title"><div><h1 id="workspace-title">Claims</h1></div></div>
+<p class="breadcrumb"><a href="./">Home</a> / Follow the work</p>
+<div class="section-title"><div><h1 id="workspace-title">Results &amp; proofs</h1></div></div>
+<p class="page-intro">Inspect the scope and evidence behind each result. Lean coverage applies to the stated claim and assumptions.</p>
 <div class="board">
 
 <div class="board-controls" id="board-controls">
@@ -54,7 +56,7 @@
 
 </div><dialog id="record" aria-labelledby="record-title"><form method="dialog"><button class="button" autofocus>Close ×</button></form><p class="kicker" id="record-id"></p><h2 id="record-title"></h2><div id="record-body"></div><div class="record-actions"><a class="button primary" id="record-source">Open source ↗</a><button type="button" class="button" id="record-save">Save</button></div></dialog>
 </main>
-<footer class="shell footer"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a><p>Open-Collatz contributors · <a href="contribute.html#about">About</a> · <a href="https://github.com/bruscaj/open-collatz/pull/6">Proposed onboarding and licensing (PR #6)</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/.github/CONTRIBUTING.md">Contributor guide draft</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/reuse-and-credit.md">Reuse and credit draft</a></p><a href="https://github.com/bruscaj/open-collatz/issues/22">Help with human review ↗</a></footer>
+<footer class="shell footer"><span>Open-Collatz contributors</span><nav aria-label="Project links"><a href="contribute.html#about">About</a><a href="contribute.html#guidelines">Contributor guide</a><a href="https://github.com/bruscaj/open-collatz">GitHub</a></nav></footer>
 <aside id="paper-reader" aria-label="Paper reader" hidden>
 <header class="reader-head"><div class="reader-meta"><span id="paper-edition">Manuscript</span><button type="button" id="close-paper">Close ×</button></div><h2 id="paper-name"></h2></header>
 <div class="reader-tools"><label>Page <input id="paper-page" type="number" min="1" value="1" disabled></label><span id="paper-total"></span><button id="paper-prev" aria-label="Previous page" disabled>←</button><button id="paper-next" aria-label="Next page" disabled>→</button><label class="reader-zoom">Zoom <select id="paper-zoom"><option value="1">Fit width</option><option value="1.25">125%</option><option value="1.5">150%</option><option value="2">200%</option></select></label><a id="paper-tab" target="_blank" rel="noopener">Open PDF ↗</a></div>

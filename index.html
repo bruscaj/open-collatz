@@ -5,36 +5,36 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f7f7f5">
 <meta name="description" content="A public, collaborative mathematics project for anyone interested in Collatz-type problems. Join mathematicians, hobbyists, and AI practitioners to explore questions and check results together.">
-<title>Workspace · Open Collatz</title>
+<title>Open Collatz · Collaborative research</title>
 <link rel="icon" href="icon.png" type="image/png">
 <link rel="stylesheet" href="vendor/pdfjs/text-layer.css">
-<link rel="stylesheet" href="style.css?v=pages-2">
+<link rel="stylesheet" href="style.css?v=review-1">
 <script src="legacy-links.js"></script>
-<script src="tasks.js?v=pages-2" defer></script>
-<script src="app.js?v=pages-2" defer></script>
-<script src="wheel.js?v=pages-2" defer></script>
-<script src="reader.js?v=pages-2" defer></script>
-<script src="navigation.js?v=pages-2" defer></script>
+<script src="tasks.js?v=review-1" defer></script>
+<script src="app.js?v=review-1" defer></script>
+<script src="wheel.js?v=review-1" defer></script>
+<script src="reader.js?v=review-1" defer></script>
+<script src="navigation.js?v=review-1" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="shell top">
 <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a>
-<nav aria-label="Main navigation"><a href="./" aria-current="page">Workspace</a><a href="research.html">Research</a><a href="papers.html">Papers</a><a href="forum.html">Forum</a><a href="contribute.html">Contribute</a></nav>
+<nav aria-label="Main navigation"><a href="./" aria-current="page">Home</a><a href="research.html">Research</a><a href="papers.html">Papers</a><a href="forum.html">Forum</a><a href="contribute.html">Contribute</a></nav>
 <a class="repo" href="https://github.com/bruscaj/open-collatz">GitHub ↗</a>
 </header>
 <main id="main">
 <section class="masthead shell" aria-labelledby="page-title">
-<div class="mast-copy"><h1 id="page-title">Open Collatz</h1><p class="mast-description">An open research project on the Collatz conjecture and its variants. Explore an orbit, check a result, or bring a question.</p><div class="quick-start"><a href="contribute.html#first-orbit">Try an orbit ↓</a><a href="research.html#problems">Explore the research ↓</a></div></div>
+<div class="mast-copy"><h1 id="page-title">Open Collatz</h1><p class="mast-description">An open research project on the Collatz conjecture and its variants. Mathematicians, hobbyists, and AI builders can explore an orbit, check a result, or bring a question.</p><div class="quick-start"><a class="button primary" href="research.html">Explore the questions</a><a class="button" href="contribute.html">Start contributing</a></div></div>
 <figure class="wheel" id="step-map"><canvas id="wheel" role="img" aria-label="Circular plot of one classical Collatz step for each seed from zero to 127, with outputs reduced modulo 128"></canvas><figcaption>One classical step · outputs modulo 128
 <label class="visual-control">Trace seed <input id="wheel-seed" aria-label="Trace classical seed" type="range" min="0" max="127" value="43"></label><output id="wheel-value" for="wheel-seed"></output></figcaption></figure>
 </section>
 <div class="research-index shell">
-<div class="view-rail"><p class="rail-label">Repository index</p><nav class="board-tabs" aria-label="Workspace pages">
+<div class="view-rail"><p class="rail-label">Follow the work</p><nav class="board-tabs" aria-label="Workspace pages">
 <a href="./" data-view="activity" aria-current="page">Project activity</a>
-<a href="issues.html" data-view="issues">All open work</a>
-<a href="claims.html" data-view="claims">Claims</a>
-<a href="pulls.html" data-view="pulls">Pull requests</a>
+<a href="issues.html" data-view="issues">Open questions</a>
+<a href="claims.html" data-view="claims">Results &amp; proofs</a>
+<a href="pulls.html" data-view="pulls">Review changes</a>
 <a href="releases.html" data-view="releases">Releases</a>
 </nav></div>
 <section id="workspace" class="workspace" aria-labelledby="workspace-title">
@@ -58,7 +58,7 @@
 
 </div><dialog id="record" aria-labelledby="record-title"><form method="dialog"><button class="button" autofocus>Close ×</button></form><p class="kicker" id="record-id"></p><h2 id="record-title"></h2><div id="record-body"></div><div class="record-actions"><a class="button primary" id="record-source">Open source ↗</a><button type="button" class="button" id="record-save">Save</button></div></dialog>
 </main>
-<footer class="shell footer"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a><p>Open-Collatz contributors · <a href="contribute.html#about">About</a> · <a href="https://github.com/bruscaj/open-collatz/pull/6">Proposed onboarding and licensing (PR #6)</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/.github/CONTRIBUTING.md">Contributor guide draft</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/reuse-and-credit.md">Reuse and credit draft</a></p><a href="https://github.com/bruscaj/open-collatz/issues/22">Help with human review ↗</a></footer>
+<footer class="shell footer"><span>Open-Collatz contributors</span><nav aria-label="Project links"><a href="contribute.html#about">About</a><a href="contribute.html#guidelines">Contributor guide</a><a href="https://github.com/bruscaj/open-collatz">GitHub</a></nav></footer>
 <aside id="paper-reader" aria-label="Paper reader" hidden>
 <header class="reader-head"><div class="reader-meta"><span id="paper-edition">Manuscript</span><button type="button" id="close-paper">Close ×</button></div><h2 id="paper-name"></h2></header>
 <div class="reader-tools"><label>Page <input id="paper-page" type="number" min="1" value="1" disabled></label><span id="paper-total"></span><button id="paper-prev" aria-label="Previous page" disabled>←</button><button id="paper-next" aria-label="Next page" disabled>→</button><label class="reader-zoom">Zoom <select id="paper-zoom"><option value="1">Fit width</option><option value="1.25">125%</option><option value="1.5">150%</option><option value="2">200%</option></select></label><a id="paper-tab" target="_blank" rel="noopener">Open PDF ↗</a></div>

@@ -7,16 +7,16 @@
 <meta name="description" content="A public, collaborative mathematics project for anyone interested in Collatz-type problems. Join mathematicians, hobbyists, and AI practitioners to explore questions and check results together.">
 <title>Contribute · Open Collatz</title>
 <link rel="icon" href="icon.png" type="image/png">
-<link rel="stylesheet" href="style.css?v=pages-1">
-<script src="tasks.js?v=pages-1" defer></script>
-<script src="contribute.js?v=pages-1" defer></script>
-<script src="navigation.js?v=pages-1" defer></script>
+<link rel="stylesheet" href="style.css?v=review-1">
+<script src="tasks.js?v=review-1" defer></script>
+<script src="contribute.js?v=review-1" defer></script>
+<script src="navigation.js?v=review-1" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="shell top">
 <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a>
-<nav aria-label="Main navigation"><a href="./">Workspace</a><a href="research.html">Research</a><a href="papers.html">Papers</a><a href="forum.html">Forum</a><a href="contribute.html" aria-current="page">Contribute</a></nav>
+<nav aria-label="Main navigation"><a href="./">Home</a><a href="research.html">Research</a><a href="papers.html">Papers</a><a href="forum.html">Forum</a><a href="contribute.html" aria-current="page">Contribute</a></nav>
 <a class="repo" href="https://github.com/bruscaj/open-collatz">GitHub ↗</a>
 </header>
 <main id="main">
@@ -32,7 +32,7 @@
 <dt>Software developers</dt><dd>Run the Python recurrence audit, then implement one transition independently. Report the inputs, expected and observed outputs, and the commit you tested. <a href="issues.html?record=%235#workspace">Reproduce a recurrence ↗</a></dd>
 <dt>Lean contributors</dt><dd>Check the phase-two shrink identity on its stated progression. Link the matching Lean declaration or submit a small lemma with its build result and axiom report. <a href="issues.html?record=%233#workspace">Formalize a shrink lap ↗</a></dd>
 </dl></details>
-<h2>Start with one task</h2>
+<h2 class="subheading">Start with one task</h2>
 <div class="contribute-grid">
 <div class="starter">
 <a href="issues.html?record=%235#workspace"><span class="tag">Python · 15–30 min</span><strong>Check one perturbation recurrence</strong><span aria-hidden="true">↗</span></a>
@@ -54,10 +54,10 @@
 </div>
 <details class="disclosure"><summary>New to Collatz? Try the rule</summary><article id="first-orbit" class="agent"><h3>Try the classical rule</h3><p>Start at 7. For an odd value, multiply by 3 and add 1. For an even value, divide by 2. Predict the next value, then reveal it.</p><p id="classical-trace" aria-live="polite">7</p><button class="button" id="orbit-next">Reveal next step</button> <button class="button" id="orbit-reset">Start again</button></article></details>
 </section>
-<section class="section shell"><details class="disclosure" id="about"><summary>About Open Collatz</summary><p class="about-copy">What happens when you repeatedly halve an even number or triple an odd number and add one? The classical Collatz conjecture asks whether every positive integer eventually reaches 1. Open Collatz is a public collaboration on that question and on related maps. Our first research program studies periodic forcing. Anyone can bring another open Collatz-type problem.</p>
+<section class="section shell"><details id="guidelines" class="disclosure"><summary>Contribution guidelines and reuse</summary><p>The proposed contributor guide covers evidence, review, and attribution. Its onboarding and licensing changes are awaiting integration.</p><p><a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/.github/CONTRIBUTING.md">Read the proposed contributor guide</a> · <a href="https://github.com/bruscaj/open-collatz/pull/6">Follow the proposal</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/reuse-and-credit.md">Reuse and credit</a></p></details><details class="disclosure" id="about"><summary>About Open Collatz</summary><p class="about-copy">What happens when you repeatedly halve an even number or triple an odd number and add one? The classical Collatz conjecture asks whether every positive integer eventually reaches 1. Open Collatz is a public collaboration on that question and on related maps. Our first research program studies periodic forcing. Anyone can bring another open Collatz-type problem.</p>
 <p class="about-copy">We use GitHub to discuss attempts, publish manuscripts, and keep a record of what has been checked. A useful contribution can be a single verified step, a counterexample to a proposed argument, or a question that exposes a missing assumption. When you share a result, state which inputs it covers, how you checked it, and what remains open.</p>
 </details></section>
 </main>
-<footer class="shell footer"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a><p>Open-Collatz contributors · <a href="#about">About</a> · <a href="https://github.com/bruscaj/open-collatz/pull/6">Proposed onboarding and licensing (PR #6)</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/.github/CONTRIBUTING.md">Contributor guide draft</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/reuse-and-credit.md">Reuse and credit draft</a></p><a href="https://github.com/bruscaj/open-collatz/issues/22">Help with human review ↗</a></footer>
+<footer class="shell footer"><span>Open-Collatz contributors</span><nav aria-label="Project links"><a href="contribute.html#about">About</a><a href="contribute.html#guidelines">Contributor guide</a><a href="https://github.com/bruscaj/open-collatz">GitHub</a></nav></footer>
 </body>
 </html>

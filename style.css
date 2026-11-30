@@ -323,3 +323,46 @@ body.reading .wheel {display:none}
 }
 
 .board-tabs a { text-decoration:none; }
+
+/* Shared page rhythm and readable navigation. */
+.shell { width:min(1180px,calc(100% - 3rem)); }
+.top { min-height:76px; border-bottom:1px solid var(--line); }
+.top nav a,.top .repo { font-size:.875rem; min-height:44px; display:inline-flex; align-items:center; }
+.top nav a { padding-inline:.65rem; }
+.top nav [aria-current="page"] { background:#e8eaf1; text-decoration:none; }
+.masthead { border-top:0; padding-block:3rem; }
+.masthead h1 { font-size:clamp(3.7rem,7vw,6rem); }
+.mast-description { font-size:1.125rem; line-height:1.6; max-width:56ch; }
+.quick-start { gap:.75rem; margin-top:1.4rem; }
+.section { padding-block:2.5rem; }
+.section-title h1 { font-size:clamp(2.5rem,5vw,3.7rem); }
+.page-intro { max-width:68ch; color:var(--muted); margin:0 0 1.5rem; }
+.breadcrumb { font:.875rem/1.5 var(--mono); color:var(--muted); margin-bottom:1rem; }
+.board-tabs a { font-size:.875rem; min-height:44px; display:flex; align-items:center; }
+.board-tabs a[aria-current="page"]::after { content:none; }
+.board-meta,#activity-feed small,.byline,.kicker { font-size:.8rem; }
+.board-search,.board-filter,.saved-filter { font-size:.875rem; }
+.frontier { gap:1.5rem; padding:1.5rem; margin-top:1rem; align-items:start; }
+.frontier h3 { font-size:clamp(1.6rem,3vw,2.2rem); line-height:1.2; }
+.subheading { font-size:1.5rem; margin-block:2rem 1rem; }
+.contribute-grid { grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); }
+.starter > a { grid-template-columns:1fr auto; padding-block:1rem; gap:.35rem; }
+.starter > a .tag { grid-column:1/-1; background:transparent; padding:0; color:var(--muted); white-space:normal; }
+.starter > a strong { font-weight:550; }
+.about-copy { max-width:70ch; }
+.footer { margin-top:2rem; padding-block:1.5rem; }
+.footer nav { flex-wrap:wrap; gap:1rem; }
+.footer nav a { font-size:.875rem; min-height:36px; display:inline-flex; align-items:center; }
+@media(max-width:760px) {
+  .shell { width:calc(100% - 2rem); }
+  .top { gap:.5rem; padding-block:.65rem; }
+  .top nav { gap:.1rem; justify-content:space-between; }
+  .top nav a { padding-inline:.35rem; font-size:.82rem; }
+  .masthead { padding-block:2rem; }
+  .masthead .wheel { display:none; }
+  .masthead:has(#step-map:target) .wheel { display:block; }
+  .contribute-grid { grid-template-columns:1fr; gap:1rem; }
+  .frontier { grid-template-columns:1fr; }
+  .board-tabs { gap:.3rem; }
+  .board-tabs a { flex:1 1 auto; justify-content:center; border:1px solid var(--line); font-size:.82rem; padding:.5rem; }
+}
