@@ -30,7 +30,7 @@ jobs:
           node tools/update-agent-brief.mjs
           npm run vendor:markdown
           git diff --exit-code -- agent-brief.txt agent-brief-lean.txt vendor/markdown-it
-      - run: npx playwright install --with-deps chromium
+      - run: npx playwright install --with-deps chromium webkit
       - run: npm test
       - name: Preserve browser report and failure traces
         if: always()

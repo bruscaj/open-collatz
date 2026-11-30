@@ -20,7 +20,7 @@ test('all pages load without script or policy errors', async ({page}) => {
     document.addEventListener('securitypolicyviolation', event => window.policyErrors.push(event.effectiveDirective));
   });
   for (const file of ['index', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases']) {
-    await page.goto(file + '.html');
+    await page.goto(file + '.html', {waitUntil:'networkidle'});
     await expect(page.locator('h1')).toBeVisible();
     expect(await page.evaluate(() => window.policyErrors)).toEqual([]);
   }
@@ -202,7 +202,9 @@ test('quickstart routes are distinct and the existing-agent route works by keybo
   await existing.focus();
   await page.keyboard.press('Enter');
   await expect(page.locator('#agent-briefs')).toHaveAttribute('open', '');
-  await page.keyboard.press('Tab');
+  await expect(page.locator('#agent-briefs > summary')).toBeFocused();
+  await existing.focus();
+  await page.keyboard.press('Enter');
   await expect(page.locator('#agent-briefs > summary')).toBeFocused();
   await expect(page.locator('#agent-budget')).toHaveValue('30');
   await expect(page.locator('#agent-submission')).toHaveValue('local');
