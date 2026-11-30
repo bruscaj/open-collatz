@@ -1,7 +1,7 @@
 "use strict";
 
 const wheel = document.querySelector("#wheel");
-const wheelSeed = document.querySelector("#wheel-seed");
+let seed = 43;
 const modulusLabel = document.querySelector("#wheel-modulus");
 const pauseButton = document.querySelector("#wheel-pause");
 const motionPreference = matchMedia("(prefers-reduced-motion: reduce)");
@@ -19,8 +19,7 @@ function changeModulus() {
   const choices = moduli.filter(value => value !== modulus);
   modulus = choices[Math.floor(Math.random() * choices.length)];
   modulusLabel.textContent = modulus;
-  wheelSeed.max = modulus - 1;
-  wheelSeed.value = Math.floor(Math.random() * modulus);
+  seed = Math.floor(Math.random() * modulus);
   progress = 0;
   drawWheel();
 }
@@ -28,7 +27,6 @@ wheel.addEventListener("click", changeModulus);
 wheel.addEventListener("keydown", event => {
   if (event.key === "Enter" || event.key === " ") { event.preventDefault(); changeModulus(); }
 });
-wheelSeed.addEventListener("input", () => { progress = 0; drawWheel(); });
 syncPause();
 function drawWheel() {
   const ctx = wheel.getContext("2d");
@@ -53,7 +51,7 @@ function drawWheel() {
     ctx.fillStyle = "#2c4569";
     ctx.fillRect(...point(i), 1.8, 1.8);
   }
-  const n = Number(wheelSeed.value);
+  const n = seed;
   const next = n % 2 ? 3*n + 1 : n/2;
   const residue = next % modulus;
   const start = point(n), end = point(residue);
@@ -63,11 +61,6 @@ function drawWheel() {
   ctx.moveTo(...start);
   ctx.lineTo(...end);
   ctx.stroke();
-  ctx.fillStyle = "#244994";
-  ctx.fillRect(start[0]-3,start[1]-3,6,6);
-  ctx.beginPath();
-  ctx.arc(start[0] + (end[0] - start[0]) * progress, start[1] + (end[1] - start[1]) * progress, 3.5, 0, 2*Math.PI);
-  ctx.fill();
   const calculation = (n % 2 ? `3 × ${n} + 1` : `${n} ÷ 2`) + ` = ${next}`;
   const readout = next === residue ? calculation : calculation + ` ≡ ${residue} (mod ${modulus})`;
   document.querySelector("#wheel-value").textContent = readout;
@@ -82,9 +75,9 @@ function animate(time) {
     progress += elapsed / 1100;
     if (progress >= 1) {
       progress %= 1;
-      wheelSeed.value = (Number(wheelSeed.value) + 1) % modulus;
+      seed = (seed + 1) % modulus;
+      drawWheel();
     }
-    drawWheel();
   }
   requestAnimationFrame(animate);
 }
