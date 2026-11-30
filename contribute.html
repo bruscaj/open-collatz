@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f7f7f5">
-<meta name="description" content="A public, collaborative mathematics project for anyone interested in Collatz-type problems. Join mathematicians, hobbyists, and AI practitioners to explore questions and check results together.">
+<meta name="description" content="Open research on the Collatz conjecture and related problems. Papers, experiments, proof attempts, and Lean formalizations.">
 <title>Contribute · Open Collatz</title>
 <link rel="icon" href="icon.png" type="image/png">
 <link rel="stylesheet" href="style.css?v=readable-1">
@@ -24,18 +24,18 @@
 <main id="main">
 <section id="contribute" class="section shell" aria-labelledby="contribute-title">
 <div class="section-title"><h1 id="contribute-title">Contribute</h1></div>
-<p class="about-copy">Pick one small question, check the existing work, and share what you find. Proof reviews, reproducible computations, Lean lemmas, and careful questions all help.</p>
-<p class="about-copy">Discuss your approach in the issue first. A draft pull request should include the exact claim, the evidence, and any remaining gaps. If you use an AI agent, review its output and explain its role.</p>
+<p class="about-copy">You can contribute a proof, review an argument, run an experiment, write Lean code, or improve the documentation. Unfinished attempts are useful too, especially when they explain where an approach gets stuck.</p>
+<p class="about-copy">Check the related issue before starting, and leave a comment if you plan to work on it. Submit changes in a pull request with what you checked and what remains unresolved. AI-assisted work is welcome; explain how you used it and check the output before submitting.</p>
 
-<details class="disclosure" id="paths"><summary>Choose a path by experience</summary><dl class="role-paths">
-<dt>Mathematicians</dt><dd>Take one reduction apart. For the two-clock basin merger, check the phases and the strict decrease across the claimed family. Post a derivation or identify the first unsupported step. <a href="issues.html?record=%234#workspace">Review a basin merger ↗</a></dd>
-<dt>Hobbyists and curious readers</dt><dd>Start with 7 and predict its next two values. Use the browser exercise to check them. Bring your prediction and any questions to the forum. <a href="#first-orbit">Try the classical rule ↓</a> · <a href="forum.html">Ask a question ↗</a></dd>
-<dt>AI engineers</dt><dd>Choose a scoped issue and copy its agent brief. Have your agent reproduce the baseline on the specified revision. Independently check one output and explain the agent’s role in your draft PR. <a href="#agent-briefs">Choose a task brief ↓</a></dd>
-<dt>Software developers</dt><dd>Run the Python recurrence audit, then implement one transition independently. Report the inputs, expected and observed outputs, and the commit you tested. <a href="issues.html?record=%235#workspace">Reproduce a recurrence ↗</a></dd>
-<dt>Lean contributors</dt><dd>Check the phase-two shrink identity on its stated progression. Link the matching Lean declaration or submit a small lemma with its build result and axiom report. <a href="issues.html?record=%233#workspace">Formalize a shrink lap ↗</a></dd>
+<details class="disclosure" id="paths"><summary>Ways to help</summary><dl class="role-paths">
+<dt>Mathematicians</dt><dd>Review a proof, work on an open question, or suggest a connection to existing literature. One argument needing review is the two-clock basin merger, particularly its phase conditions and strict decrease. <a href="issues.html?record=%234#workspace">Review a basin merger ↗</a></dd>
+<dt>Hobbyists and curious readers</dt><dd>You do not need a research background to take part. Try an experiment, reproduce a calculation, or ask about a step in a paper. There is also a short example of the classical map below. <a href="#first-orbit">See a classical orbit ↓</a> · <a href="forum.html">Ask a question ↗</a></dd>
+<dt>AI engineers</dt><dd>Use an agent to investigate an issue, reproduce a calculation, or help formalize a lemma. The task briefs include starting files and checks. Review the resulting work and describe the agent’s role in your PR. <a href="#agent-briefs">Choose a task brief ↓</a></dd>
+<dt>Software developers</dt><dd>Help with reproducible experiments, independent checkers, or the website. The recurrence task below is one starting point; include the inputs, outputs, and source revision when reporting a result. <a href="issues.html?record=%235#workspace">Reproduce a recurrence ↗</a></dd>
+<dt>Lean contributors</dt><dd>Formalize a written result, review an existing proof, or simplify a large module. The phase-two shrink identity is one suggested task. Include the declaration, build result, and axiom audit. <a href="issues.html?record=%233#workspace">Formalize a shrink lap ↗</a></dd>
 </dl></details>
-<h2 class="subheading">Start with one task</h2>
-<details class="disclosure"><summary>Get the source for a starter task</summary>
+<h2 class="subheading">Suggested tasks</h2>
+<details class="disclosure"><summary>Run the starter tasks locally</summary>
 <p>Install Git and Python 3.10 or newer, then run these commands in a terminal to reproduce the Python tasks at their pinned baseline.</p>
 <pre class="setup-code"><code>git clone https://github.com/bruscaj/open-collatz.git
 cd open-collatz
@@ -49,8 +49,8 @@ git checkout --detach bc757b01e18151e5c9705d54b478d9c2c0b62f3d</code></pre>
 <a href="issues.html?record=%233#workspace"><span class="tag">Lean · 1–2 hours</span><strong>Prove a shrink lap in Lean</strong><span aria-hidden="true">↗</span></a>
 <p><a href="https://github.com/bruscaj/open-collatz/issues/new?body=%23%23%20Open%20problem%20or%20contribution%0AState%20the%20map%2C%20domain%2C%20and%20question.%20Link%20to%20the%20original%20problem%20or%20relevant%20work%20if%20available.%0A%0A%23%23%20First%20checkable%20step%0ADescribe%20a%20proof%20step%2C%20computation%2C%20counterexample%20search%2C%20or%20Lean%20formalization%20someone%20could%20start%20with.%0A%0A%23%23%20Evidence%20and%20limitations%0AIf%20you%20have%20a%20result%2C%20link%20the%20evidence%20and%20say%20what%20remains%20unverified.%0A">propose a new problem or contribution</a>.</p>
 </div>
-<details class="disclosure" id="agent-briefs"><summary>Get an AI agent brief</summary>
-<p>Give it a scoped task and review its work before submitting.</p>
+<details class="disclosure" id="agent-briefs"><summary>Task briefs for AI agents</summary>
+<p>Each brief lists the relevant files, expected checks, and what to include in a handoff.</p>
 <label for="agent-task">Choose a task</label>
 <select id="agent-task">
 <option value="5">Reproduce a perturbation recurrence</option>
@@ -61,10 +61,10 @@ git checkout --detach bc757b01e18151e5c9705d54b478d9c2c0b62f3d</code></pre>
 <p id="copy-status" role="status" hidden></p>
 </details>
 </div>
-<details class="disclosure"><summary>New to Collatz? Try the rule</summary><article id="first-orbit" class="agent"><h3>Try the classical rule</h3><p>Start at 7. For an odd value, multiply by 3 and add 1. For an even value, divide by 2. Predict the next value, then reveal it.</p><p id="classical-trace" aria-live="polite">7</p><button class="button" id="orbit-next">Reveal next step</button> <button class="button" id="orbit-reset">Start again</button><p><a href="forum.html">Ask a question about a step</a></p></article></details>
+<details class="disclosure"><summary>A classical Collatz orbit</summary><article id="first-orbit" class="agent"><h3>Starting from 7</h3><p>The classical map is n/2 for even n and 3n + 1 for odd n. This example starts at 7 and shows one step at a time.</p><p id="classical-trace" aria-live="polite">7</p><button class="button" id="orbit-next">Next step</button> <button class="button" id="orbit-reset">Start again</button><p><a href="forum.html">Ask a question about a step</a></p></article></details>
 </section>
-<section class="section shell"><details id="guidelines" class="disclosure"><summary>Contribution guidelines and reuse</summary><p>The proposed contributor guide covers evidence, review, and attribution. Its onboarding and licensing changes are awaiting integration.</p><p><a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/.github/CONTRIBUTING.md">Read the proposed contributor guide</a> · <a href="https://github.com/bruscaj/open-collatz/pull/6">Follow the proposal</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/reuse-and-credit.md">Reuse and credit</a></p></details><details class="disclosure" id="about"><summary>About Open Collatz</summary><p class="about-copy">What happens when you repeatedly halve an even number or triple an odd number and add one? The classical Collatz conjecture asks whether every positive integer eventually reaches 1. Open Collatz is a public collaboration on that question and on related maps. Our first research program studies periodic forcing. Anyone can bring another open Collatz-type problem.</p>
-<p class="about-copy">We use GitHub to discuss attempts, publish manuscripts, and keep a record of what has been checked. A useful contribution can be a single verified step, a counterexample to a proposed argument, or a question that exposes a missing assumption. When you share a result, state which inputs it covers, how you checked it, and what remains open.</p>
+<section class="section shell"><details id="guidelines" class="disclosure"><summary>Contribution guidelines and reuse</summary><p>The proposed contributor guide covers evidence, review, and attribution. Its onboarding and licensing changes are awaiting integration.</p><p><a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/.github/CONTRIBUTING.md">Read the proposed contributor guide</a> · <a href="https://github.com/bruscaj/open-collatz/pull/6">Follow the proposal</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/reuse-and-credit.md">Reuse and credit</a></p></details><details class="disclosure" id="about"><summary>About Open Collatz</summary><p class="about-copy">Open Collatz is an open-source research project on the Collatz conjecture and related discrete dynamics. The initial work concerns periodically perturbed maps, perturbation distance, and basin algebra. Contributions on other Collatz-type problems are welcome.</p>
+<p class="about-copy">We keep papers, computations, and proof attempts on GitHub so others can check and build on them. The aim is to formalize the mathematical results in Lean and get independent human review. Until then, written arguments, computational evidence, and formal proofs are labeled separately. The Collatz conjecture remains open.</p>
 </details></section>
 </main>
 <footer class="shell footer"><span>Open-Collatz contributors</span><nav aria-label="Project links"><a href="contribute.html#about">About</a><a href="contribute.html#guidelines">Contributor guide</a><a href="https://github.com/bruscaj/open-collatz">GitHub</a></nav></footer>

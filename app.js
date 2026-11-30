@@ -394,7 +394,7 @@ async function showActivity(request, refresh) {
     else section.append(element("p", "No entries in the available feeds."));
     feed.append(section);
   }
-  feed.append(resultLink("Explore mathematical results and proof status →", "claims.html"));
+  feed.append(resultLink("Results and proof status →", "claims.html"));
   feed.hidden = false;
   boardStatus.textContent = incomplete
     ? "Some activity is unavailable. Showing the updates we could load."

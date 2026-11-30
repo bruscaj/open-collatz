@@ -52,8 +52,8 @@
       }
       threads.replaceChildren(...items.map(thread));
       status.textContent = items.length
-        ? "Discussion snapshot · Open a thread to read saved posts and replies. Check GitHub for the latest conversation."
-        : "No threads are included in this snapshot. Browse GitHub for current discussions, or start a question about a paper or an orbit.";
+        ? "Saved discussions. Open a thread to read it; GitHub may have newer replies."
+        : "No discussions are saved here yet. See GitHub for current threads or start a discussion.";
     } catch {
       status.textContent = "The latest threads couldn’t be loaded. You can browse the forum on GitHub.";
     }

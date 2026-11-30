@@ -19,3 +19,12 @@ assurance. Never weaken a mathematical gate to simplify website maintenance.
 
 Before publishing, refresh site-data.json using tools/update-site-data.py. Preserve
 CNAME. Test affected routes and behavior, and report checks and remaining limits.
+
+## Site copy
+
+Write as a research collaborator, not a marketing page. State what the project is
+working on, what is known, and what someone can do next. Prefer specific link labels
+and ordinary language. Avoid rhetorical hooks, recruitment slogans, repeated
+invitations to "explore," and beginner exercises presented as the only route for
+hobbyists. Keep introductory examples optional. Preserve exact mathematical scope,
+proof status, attribution, and unresolved gaps when simplifying prose.

@@ -6,7 +6,7 @@
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f7f7f5">
-<meta name="description" content="A public, collaborative mathematics project for anyone interested in Collatz-type problems. Join mathematicians, hobbyists, and AI practitioners to explore questions and check results together.">
+<meta name="description" content="Open research on the Collatz conjecture and related problems. Papers, experiments, proof attempts, and Lean formalizations.">
 <title>Research · Open Collatz</title>
 <link rel="icon" href="icon.png" type="image/png">
 <link rel="stylesheet" href="style.css?v=readable-1">
@@ -23,17 +23,17 @@
 <main id="main">
 <section id="problems" class="section shell" aria-labelledby="problems-title">
 <div class="section-title"><h1 id="problems-title">Research questions</h1><a href="https://github.com/bruscaj/open-collatz/issues">All GitHub issues ↗</a></div>
-<p class="program-intro">Explore open questions about Collatz and related maps. Each question links to its precise statement, evidence, and next steps.</p>
-<p class="about-copy">Our first program studies periodic forcing, which adds a repeating sequence of small changes to the shortcut Collatz rule. The global capture question remains open. <a href="papers.html">Read the papers</a> or <a href="claims.html">check the evidence for individual results</a>.</p>
+<p class="program-intro">Current problems and research notes. The linked issues contain the full statements, existing work, and unresolved questions.</p>
+<p class="about-copy">Much of the work so far concerns periodic forcing: a repeating sequence of integer adjustments to the shortcut Collatz map. Whether every safe orbit reaches the target cycle remains open. <a href="papers.html">Read the papers</a> or <a href="claims.html">check the evidence for individual results</a>.</p>
 <article class="frontier">
-<div><p class="kicker">Featured problem · Periodic forcing</p><h3>Does every safe orbit reach the target cycle?</h3></div>
-<div><p>We ask whether every orbit satisfying the stated safety conditions eventually enters the target cycle. For the fixed seven-step perturbation, Lean reduces this global capture question to one family, B1, outside five explicit sufficient conditions. One place to start is a subprogression of <code>t ≡ 19 (mod 128)</code>.</p><a href="https://github.com/bruscaj/open-collatz/issues/7">Read the exact B1 obligation ↗</a></div>
+<div><p class="kicker">Periodic forcing</p><h3>Does every safe orbit reach the target cycle?</h3></div>
+<div><p>For the fixed seven-step perturbation, a Lean proof reduces the capture question to the B1 launches outside five explicit guards. Capture on this remainder is unproved. Current work includes subprogressions of <code>t ≡ 19 (mod 128)</code>.</p><a href="https://github.com/bruscaj/open-collatz/issues/7">Read the exact B1 obligation ↗</a></div>
 </article>
 <article class="frontier"><div><p class="kicker">Classical Syracuse dynamics · O3′</p><h3>How often must a potential fail to decrease?</h3></div><div><p>For a positive odd x, take its next odd Collatz iterate S(x). At depth one the potential is log(x) + f(v₂(x+1)). Find the infimum, over f, of the density of inputs where the potential fails to decrease. A first review task is to check that the paper uses the information allowed by the original question.</p><a href="https://github.com/bruscaj/open-collatz/issues/9">Review O3′ and its source ↗</a></div></article>
-<details class="disclosure"><summary>Explore related tracks and compare orbits</summary><div class="tracks">
-<article><p class="kicker">Trajectory pairs</p><h3>Perturbation distance</h3><p>When do nearby starting values separate or merge under the same forcing schedule?</p><a href="#trajectory-comparison">Compare two starts ↓</a><a href="https://github.com/bruscaj/open-collatz/issues/17">Explore the track ↗</a></article>
-<article><p class="kicker">Affine branches</p><h3>Basin algebra</h3><p>Which trajectories reach the same phased state at different times, and which mergers give a smaller rank?</p><a href="https://github.com/bruscaj/open-collatz/issues/19">Explore the track ↗</a></article>
-<article><p class="kicker">Preimages</p><h3>Inverse dynamics</h3><p>How many ancestors does an integer target have, and how are they distributed across progressions?</p><a href="https://github.com/bruscaj/open-collatz/issues/21">Explore the track ↗</a></article>
+<details class="disclosure"><summary>Related work</summary><div class="tracks">
+<article><p class="kicker">Trajectory pairs</p><h3>Perturbation distance</h3><p>When do nearby starting values separate or merge under the same forcing schedule?</p><a href="#trajectory-comparison">Compare two starts ↓</a><a href="https://github.com/bruscaj/open-collatz/issues/17">Notes and open questions ↗</a></article>
+<article><p class="kicker">Affine branches</p><h3>Basin algebra</h3><p>Which trajectories reach the same phased state at different times, and which mergers give a smaller rank?</p><a href="https://github.com/bruscaj/open-collatz/issues/19">Notes and open questions ↗</a></article>
+<article><p class="kicker">Preimages</p><h3>Inverse dynamics</h3><p>How many ancestors does an integer target have, and how are they distributed across progressions?</p><a href="https://github.com/bruscaj/open-collatz/issues/21">Notes and open questions ↗</a></article>
 </div><figure class="plot" id="trajectory-comparison" aria-labelledby="plot-title">
 <div class="plot-head"><div><p class="kicker">Periodic forcing</p><h2 id="plot-title">Seven-step orbit</h2></div><span class="formula" aria-label="Impulse word: zero, zero, one, minus one, zero, one, minus one">0 0 + − 0 + −</span></div>
 <canvas id="orbit" role="img" aria-label="Physical heights of seed 113 across 28 forced steps"></canvas>
