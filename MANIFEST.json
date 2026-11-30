@@ -759,8 +759,8 @@
     },
     {
       "path": "docs/README.md",
-      "bytes": 3842,
-      "sha256": "5025b8d7541ac67bbb9ee291f3175202bc862defe297327989ceb5bcf3c8363a"
+      "bytes": 3838,
+      "sha256": "8c0417c1fbce3053c4190168687ac69ed2c210bc0d5829c0556c0405a97d4e68"
     },
     {
       "path": "docs/agent-coordination.md",
@@ -914,8 +914,8 @@
     },
     {
       "path": "docs/research-programs-progress.md",
-      "bytes": 4673,
-      "sha256": "0f78d2c698b5f43f9f508550f62459536179ef57a0c1b8b919a075a11ad28372"
+      "bytes": 4929,
+      "sha256": "91202f24e795020fac7db107b5b517e13d9bfb584a289cd728879b4f4f233d14"
     },
     {
       "path": "docs/reuse-and-credit.md",
@@ -939,8 +939,8 @@
     },
     {
       "path": "docs/start.md",
-      "bytes": 4600,
-      "sha256": "b1607aef30a2482ddf1f15b8495048cd81614179cff081a1824b2083bfbe5eda"
+      "bytes": 5218,
+      "sha256": "4859decd02a3b8f3e2f96ea15cb69c6422432e69865b98b5c9d30e9d6c023f52"
     },
     {
       "path": "docs/theory/README.md",
