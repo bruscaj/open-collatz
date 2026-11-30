@@ -15,6 +15,5 @@ OpenCode is the coding agent. OpenRouter supplies hosted models; Ollama runs loc
 models. Choosing either does not enroll your computer in a shared worker pool.
 The [volunteer queue](../volunteer-compute.md) is a separate, inactive pilot.
 
-These guides are being reviewed with the contributor documentation. They link to
-current provider instructions instead of maintaining a second set of installer
-scripts. The site never asks for a model API key.
+These guides link to current provider instructions instead of maintaining a
+second set of installer scripts. The site never asks for a model API key.
