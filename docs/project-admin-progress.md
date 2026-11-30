@@ -71,3 +71,4 @@ Keep proof status and source pins intact. A successful CI run or volunteer repla
 - A live Chromium check of the deployed forum loaded `site-data/forum.json` with HTTP 200 and displayed its empty state, consistent with the current zero discussions. This does not replace a test with a real discussion.
 - Enabled GitHub private vulnerability reporting and confirmed it is active. The reporting guide is in [public PR #68](https://github.com/bruscaj/open-collatz/pull/68), which remains a draft and has not been merged.
 - [#67](https://github.com/bruscaj/open-collatz/pull/67) passed the documentation-only website browser check and merged, correcting stale maintenance instructions.
+- Checked the issue references in the open-question catalogue, roadmap, and first-contribution guide against GitHub: all 31 references across those documents pointed to open issues at the time of the check (some are repeated across guides).
