@@ -411,26 +411,40 @@ theorem phase_two_all_shrink_lap (q : Int) (hq : 0 ≤ q) :
     run (.p2, 128 * q + 18) 7 = (.p2, q) ∧
       ∀ k, Safe (run (.p2, 128 * q + 18) k) := by
   have h0 : step (.p2, 128 * q + 18) = (.p3, 64 * q + 10) := by
-    simp only [step, Phase.next, impulse, shortcut]
-    split <;> omega
+    apply Prod.ext
+    · rfl
+    · simp only [step, shortcut, impulse]
+      split <;> omega
   have h1 : step (.p3, 64 * q + 10) = (.p4, 32 * q + 4) := by
-    simp only [step, Phase.next, impulse, shortcut]
-    split <;> omega
+    apply Prod.ext
+    · rfl
+    · simp only [step, shortcut, impulse]
+      split <;> omega
   have h2 : step (.p4, 32 * q + 4) = (.p5, 16 * q + 2) := by
-    simp only [step, Phase.next, impulse, shortcut]
-    split <;> omega
+    apply Prod.ext
+    · rfl
+    · simp only [step, shortcut, impulse]
+      split <;> omega
   have h3 : step (.p5, 16 * q + 2) = (.p6, 8 * q + 2) := by
-    simp only [step, Phase.next, impulse, shortcut]
-    split <;> omega
+    apply Prod.ext
+    · rfl
+    · simp only [step, shortcut, impulse]
+      split <;> omega
   have h4 : step (.p6, 8 * q + 2) = (.p0, 4 * q) := by
-    simp only [step, Phase.next, impulse, shortcut]
-    split <;> omega
+    apply Prod.ext
+    · rfl
+    · simp only [step, shortcut, impulse]
+      split <;> omega
   have h5 : step (.p0, 4 * q) = (.p1, 2 * q) := by
-    simp only [step, Phase.next, impulse, shortcut]
-    split <;> omega
+    apply Prod.ext
+    · rfl
+    · simp only [step, shortcut, impulse]
+      split <;> omega
   have h6 : step (.p1, 2 * q) = (.p2, q) := by
-    simp only [step, Phase.next, impulse, shortcut]
-    split <;> omega
+    apply Prod.ext
+    · rfl
+    · simp only [step, shortcut, impulse]
+      split <;> omega
   constructor
   · simp only [run, h0, run, h1, run, h2, run, h3, run, h4, run, h5, run, h6, run]
   · intro k
