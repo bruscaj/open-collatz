@@ -28,3 +28,11 @@ and ordinary language. Avoid rhetorical hooks, recruitment slogans, repeated
 invitations to "explore," and beginner exercises presented as the only route for
 hobbyists. Keep introductory examples optional. Preserve exact mathematical scope,
 proof status, attribution, and unresolved gaps when simplifying prose.
+
+## Keep setup in repository guides
+
+The site provides short orientation and useful actions. Link to the README or an
+existing contributor guide for installation, toolchain commands, credentials,
+worker configuration and detailed workflows. Avoid duplicating setup manuals in
+page disclosures. Keep essential permission choices visible beside the action
+that grants them. Identify proposed or inactive features plainly.

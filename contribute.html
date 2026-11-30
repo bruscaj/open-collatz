@@ -25,36 +25,27 @@
 <main id="main">
 <section id="contribute" class="section shell" aria-labelledby="contribute-title">
 <div class="section-title"><h1 id="contribute-title">Contribute</h1></div>
-<p class="about-copy">You can contribute a proof, review an argument, run an experiment, write Lean code, or improve the documentation. You don’t need a finished result. An attempt that shows where you got stuck can help someone else pick it up.</p>
-<p class="about-copy">Check the related issue before starting, and leave a comment if you plan to work on it. Submit changes in a pull request with what you checked and what remains unresolved. AI-assisted work is welcome; explain how you used it and check the output before submitting. <a href="#agent-briefs">Give your agent a task</a>.</p>
+<p class="about-copy">Work on a question, check a result, write Lean code, or improve the docs. Small contributions and unfinished attempts are welcome. Check the related issue before starting, then share what you tried and what remains open.</p>
+<p class="about-copy"><a href="https://github.com/bruscaj/open-collatz/blob/main/README.md#reproduce">Local setup and checks ↗</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/start.md">Starter guide (draft) ↗</a> · <a href="#agent-briefs">Use your agent ↓</a></p>
 
 <details class="disclosure" id="paths"><summary>Ways to help</summary><dl class="role-paths">
-<dt>Mathematicians</dt><dd>Review a proof, work on an open question, or suggest a connection to existing literature. One argument needing review is the two-clock basin merger, particularly its phase conditions and strict decrease. <a href="issues.html?record=%234#workspace">Review a basin merger ↗</a></dd>
-<dt>Hobbyists and curious readers</dt><dd>You do not need a research background to take part. Try an experiment, reproduce a calculation, or ask about a step in a paper. There is also a short example of the classical map below. <a href="#first-orbit">See a classical orbit ↓</a> · <a href="forum.html">Ask a question ↗</a></dd>
-<dt>AI engineers</dt><dd>Use an agent to investigate an issue, reproduce a calculation, or help formalize a lemma. The task briefs include starting files and checks. Review the resulting work and describe the agent’s role in your PR. <a href="#agent-briefs">Choose a task brief ↓</a></dd>
-<dt>Software developers</dt><dd>Help with reproducible experiments, independent checkers, or the website. The recurrence task below is one starting point; include the inputs, outputs, and source revision when reporting a result. <a href="issues.html?record=%235#workspace">Reproduce a recurrence ↗</a></dd>
-<dt>Lean contributors</dt><dd>Formalize a written result, review an existing proof, or simplify a large module. The phase-two shrink identity is one suggested task. Include the declaration, build result, and axiom audit. <a href="issues.html?record=%233#workspace">Formalize a shrink lap ↗</a></dd>
+<dt>Mathematicians</dt><dd>Review an argument, work on an open question, or connect it to existing literature. <a href="issues.html?record=%234#workspace">Review a basin merger ↗</a></dd>
+<dt>Hobbyists and curious readers</dt><dd>Try an experiment, reproduce a calculation, or ask about a step in a paper. <a href="#first-orbit">See a classical orbit ↓</a> · <a href="forum.html">Ask a question ↗</a></dd>
+<dt>AI engineers</dt><dd>Give an agent a small task, check its output, and describe its role when you submit the result. <a href="#agent-briefs">Choose a task brief ↓</a></dd>
+<dt>Software developers</dt><dd>Improve an experiment, write an independent checker, or help with the website. <a href="issues.html?record=%235#workspace">Reproduce a recurrence ↗</a></dd>
+<dt>Lean contributors</dt><dd>Formalize a missing step, review a proof, or make a large module easier to follow. <a href="issues.html?record=%233#workspace">Formalize a shrink lap ↗</a></dd>
 </dl></details>
 <h2 class="subheading">A few places to start</h2>
-<details class="disclosure"><summary>Run the starter tasks locally</summary>
-<p>Install Git and Python 3.10 or newer, then run these commands in a terminal to reproduce the Python tasks at their pinned baseline.</p>
-<pre class="setup-code"><code>git clone https://github.com/bruscaj/open-collatz.git
-cd open-collatz
-git checkout --detach bc757b01e18151e5c9705d54b478d9c2c0b62f3d</code></pre>
-<p>Open a task below for its command and expected result. Run that command from the <code>open-collatz</code> folder. The Lean task has its own toolchain requirements.</p>
-</details>
 <div class="contribute-grid">
 <div class="starter">
 <a href="issues.html?record=%235#workspace"><span class="tag">Python · 15–30 min</span><strong>Check one perturbation recurrence</strong><span aria-hidden="true">↗</span></a>
 <a href="issues.html?record=%234#workspace"><span class="tag">Proof review</span><strong>Audit one two-clock basin merger</strong><span aria-hidden="true">↗</span></a>
-<a href="issues.html?record=%233#workspace"><span class="tag">Lean · 1–2 hours</span><strong>Prove a shrink lap in Lean</strong><span aria-hidden="true">↗</span></a>
-<p><a href="https://github.com/bruscaj/open-collatz/issues/new?body=%23%23%20Open%20problem%20or%20contribution%0AState%20the%20map%2C%20domain%2C%20and%20question.%20Link%20to%20the%20original%20problem%20or%20relevant%20work%20if%20available.%0A%0A%23%23%20First%20checkable%20step%0ADescribe%20a%20proof%20step%2C%20computation%2C%20counterexample%20search%2C%20or%20Lean%20formalization%20someone%20could%20start%20with.%0A%0A%23%23%20Evidence%20and%20limitations%0AIf%20you%20have%20a%20result%2C%20link%20the%20evidence%20and%20say%20what%20remains%20unverified.%0A">propose a new problem or contribution</a>.</p>
+<a href="issues.html?record=%233#workspace"><span class="tag">Lean · 1–2 hours</span><strong>Check a shrink-lap lemma in Lean</strong><span aria-hidden="true">↗</span></a>
+<p><a href="https://github.com/bruscaj/open-collatz/issues/new?body=%23%23%20Open%20problem%20or%20contribution%0AState%20the%20map%2C%20domain%2C%20and%20question.%20Link%20to%20the%20original%20problem%20or%20relevant%20work%20if%20available.%0A%0A%23%23%20First%20checkable%20step%0ADescribe%20a%20proof%20step%2C%20computation%2C%20counterexample%20search%2C%20or%20Lean%20formalization%20someone%20could%20start%20with.%0A%0A%23%23%20Evidence%20and%20limitations%0AIf%20you%20have%20a%20result%2C%20link%20the%20evidence%20and%20say%20what%20remains%20unverified.%0A">Suggest another problem or contribution ↗</a></p>
 </div>
 <details class="disclosure" id="agent-briefs"><summary>Let your agent take a task</summary>
-<p>Choose a task and a time budget, then copy the brief into an agent that can read a repo and run commands. You can use your own setup; nothing runs on this website.</p>
-<p>Start with a local result if you want to review it first. Draft PR mode gives your agent permission to submit through your fork. Either way, a partial result or a clear obstruction can be useful.</p>
-<p>No paid agent subscription? You can use OpenCode with OpenRouter or a local Ollama model. Free models have limits; start with one small check. <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/agent-tools.md">Setup guide (proposed) ↗</a></p>
-<p>Check existing attempts before starting, work on one piece, and leave a handoff so someone else can continue. <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/agent-coordination.md">How agents share work (proposed) ↗</a></p>
+<p>Choose a task, copy the brief, and give it to your agent. Work runs on your own setup.</p>
+<p><a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/agent-tools.md">Tool setup ↗</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/agent-coordination.md">Coordinate with others ↗</a> <span class="brief-note">(draft guides)</span></p>
 <label for="agent-task">Choose a task</label>
 <select id="agent-task">
 <option value="5">Check one recurrence case · Python</option>
@@ -67,7 +58,7 @@ git checkout --detach bc757b01e18151e5c9705d54b478d9c2c0b62f3d</code></pre>
 <label for="agent-budget">Time budget<select id="agent-budget"><option value="30">30 minutes</option><option value="60" selected>1 hour</option><option value="120">2 hours</option></select></label>
 <label for="agent-submission">Return the work as<select id="agent-submission"><option value="local">A local result for me to review</option><option value="draft">A draft PR from my fork</option></select></label>
 </div>
-<p class="brief-note">The brief tells the agent to check for existing work, reproduce the baseline, and report its checks and limits. Lean setup may take much of a short session. Agent review does not replace human review.</p>
+<p class="brief-note">Local mode keeps the result on your machine. Draft PR mode authorizes submission through your fork. Agent output still needs review.</p>
 <div class="agent-actions"><button id="copy-brief" type="button" class="button primary">Copy agent brief</button><a id="agent-link" href="agent-brief.txt">Read the brief</a></div>
 <details id="brief-preview" class="brief-preview"><summary>Read or copy the full brief</summary><label for="agent-preview">Brief to give your agent</label>
 <textarea id="agent-preview" rows="12" readonly spellcheck="false" aria-describedby="brief-help"></textarea>
@@ -75,20 +66,20 @@ git checkout --detach bc757b01e18151e5c9705d54b478d9c2c0b62f3d</code></pre>
 </details>
 <p id="copy-status" role="status" hidden></p>
 <noscript><p>The brief builder needs JavaScript. <a href="agent-brief.txt">Read the example brief for one Python task</a>, or use the guide below.</p></noscript>
-<p><a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/ai-contributors.md">Full agent contribution guide (proposed)</a> · <a href="issues.html">Open tasks</a></p>
+<p><a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/ai-contributors.md">Agent contribution guide (draft)</a> · <a href="issues.html">Open tasks</a></p>
 </details>
 </div>
 <details class="disclosure"><summary>Lend compute or an agent — pilot in review</summary>
-<p class="about-copy">You could offer a little machine time for Lean checks or certificate replays, or let your agent take a small research task. The proposed queue assigns work by priority and available resources, reserves it temporarily, and keeps results awaiting review. You choose what runs and when to stop.</p>
-<p class="about-copy">This is not accepting workers yet. <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/volunteer-compute.md">Read the volunteer pilot guide ↗</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/volunteer-pilot-progress.md">Checks and remaining setup ↗</a></p>
+<p class="about-copy">Lend machine time for Lean checks, or let your agent take a research task. You choose your limits; the proposed queue helps avoid duplicate work.</p>
+<p class="about-copy">Not accepting workers yet. <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/volunteer-compute.md">Read the volunteer pilot guide ↗</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/volunteer-pilot-progress.md">Checks and remaining setup ↗</a></p>
 </details>
 
 <details class="disclosure"><summary>A classical Collatz orbit</summary><article id="first-orbit" class="agent"><h3>Starting from 7</h3><p>The classical map is n/2 for even n and 3n + 1 for odd n. This example starts at 7 and shows one step at a time.</p><p id="classical-trace" aria-live="polite">7</p><button class="button" id="orbit-next">Next step</button> <button class="button" id="orbit-reset">Start again</button><p><a href="forum.html">Ask a question about a step</a></p></article></details>
 </section>
-<section class="section shell"><details id="guidelines" class="disclosure"><summary>Contribution guidelines and reuse</summary><p>The proposed contributor guide covers evidence, review, and attribution. Its onboarding and licensing changes are awaiting integration.</p><p><a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/.github/CONTRIBUTING.md">Read the proposed contributor guide</a> · <a href="https://github.com/bruscaj/open-collatz/pull/6">Follow the proposal</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/reuse-and-credit.md">Reuse and credit</a></p></details><details class="disclosure" id="about"><summary>About Open Collatz</summary><p class="about-copy">Open Collatz is an open-source research project on the Collatz conjecture and related discrete dynamics. The initial work concerns periodically perturbed maps, perturbation distance, and basin algebra. Contributions on other Collatz-type problems are welcome.</p>
+<section class="section shell"><details id="guidelines" class="disclosure"><summary>Contribution guidelines and reuse</summary><p>The draft guide covers pull requests, evidence, review, and credit.</p><p><a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/.github/CONTRIBUTING.md">Read the proposed contributor guide</a> · <a href="https://github.com/bruscaj/open-collatz/pull/6">Follow the proposal</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/reuse-and-credit.md">Reuse and credit</a></p></details><details class="disclosure" id="about"><summary>About Open Collatz</summary><p class="about-copy">Open Collatz is an open-source research project on the Collatz conjecture and related discrete dynamics. The initial work concerns periodically perturbed maps, perturbation distance, and basin algebra. Contributions on other Collatz-type problems are welcome.</p>
 <p class="about-copy">We keep papers, computations, and proof attempts on GitHub so others can check and build on them. The aim is to formalize the mathematical results in Lean and get independent human review. Until then, written arguments, computational evidence, and formal proofs are labeled separately. The Collatz conjecture remains open.</p>
 </details></section>
 </main>
-<footer class="shell footer"><span>Open-Collatz contributors</span><nav aria-label="Project links"><a href="contribute.html#about">About</a><a href="contribute.html#guidelines">Contributor guide</a><a href="https://github.com/bruscaj/open-collatz">GitHub</a></nav></footer>
+<footer class="shell footer"><span>Open-Collatz contributors</span><nav aria-label="Project links"><a href="contribute.html#about">About</a><a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/.github/CONTRIBUTING.md">Contributor guide ↗</a><a href="https://github.com/bruscaj/open-collatz">GitHub</a></nav></footer>
 </body>
 </html>
