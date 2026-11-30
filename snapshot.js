@@ -7,8 +7,9 @@ function getPublicSnapshot() {
   publicSnapshotRequest ??= Promise.allSettled([
     "https://raw.githubusercontent.com/bruscaj/open-collatz/site-data/site-data.json",
     "site-data.json",
-  ].map(async url => {
-    const response = await fetch(url, {signal: AbortSignal.timeout(5000)});
+  ].map(async (url, index) => {
+    // Do not hold the bundled fallback for a slow remote data host.
+    const response = await fetch(url, {signal: AbortSignal.timeout(index === 0 ? 1500 : 5000)});
     if (!response.ok) throw new Error("Saved data unavailable");
     const data = await response.json();
     if (!data.views || !Array.isArray(data.views.issues) || !Array.isArray(data.views.pulls) ||
