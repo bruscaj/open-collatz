@@ -14,3 +14,13 @@ Follow the [reuse-first instructions](AGENTS.md). The [code reuse audit](docs/co
 records candidates for established libraries and browser features, migration order,
 and behavior that must survive changes. See [hosting](docs/hosting.md) for the
 custom domain and native Vercel redirects.
+
+## Browser regression checks
+
+Use Node.js 22 or later and Python 3. Install the pinned development tools with
+`npm ci`, then install the test browser with `npx playwright install chromium`.
+Run `npm test`. Playwright starts and stops the local static server, tests GitHub
+failure fallbacks, security controls, page loading, and desktop/mobile paper reading.
+Failure traces and the HTML report are saved locally and ignored by Git. Open the
+report with `npx playwright show-report`. The site remains buildless; Node is only
+needed for development checks. See the audit for coverage limits and CI follow-up.
