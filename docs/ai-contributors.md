@@ -25,7 +25,7 @@ read it as ordinary text. This uses GitHub's usual fork/branch/PR workflow.
    merge, issue closure, or unrelated comments.
 3. **Let the agent reproduce before changing things.** Record the current main
    commit and the baseline commit. Use a separate checkout for historical examples;
-   do the contribution on a branch based on current main. An old passing check does
+   base research contributions on current main. Website work belongs on gh-pages. An old passing check does
    not certify a new revision.
 4. **Read the handoff.** It should name the exact result, changed files, commands,
    failures, and gaps. Rerun a relevant check yourself when possible. If you cannot
@@ -42,10 +42,11 @@ read it as ordinary text. This uses GitHub's usual fork/branch/PR workflow.
 | [One recurrence case #5](https://github.com/bruscaj/open-collatz/issues/5) | An independent derivation or exact replay from the two physical updates, with phase, parity, heights, exponent, offset and any arm swap | One documented case is a subtask. It does not close the whole issue or prove a family theorem. |
 | [One basin merger #4](https://github.com/bruscaj/open-collatz/issues/4) | The two affine traces, guards, common phase/endpoint and original-rank decrease, or the first unsupported step | A numerical example at v = 0 does not prove the ray for all v >= 0. Agent-assisted review still needs human review. |
 | [One Lean identity #3](https://github.com/bruscaj/open-collatz/issues/3) | An existing matching declaration, or a small new lemma with its exact assumptions, build and axiom audit | Search first. Do not re-prove an existing result, add axioms, use sorry, or silently weaken the statement. |
+| [Three-arm recurrence #17](https://github.com/bruscaj/open-collatz/issues/17) | Both vector children for one specified common binary cylinder, with parity conditions and a worked example of dependence | The pair baseline is not a verifier for a three-arm extension. Keep a one-cylinder derivation scoped to that cylinder. |
 | [Formalization #23](https://github.com/bruscaj/open-collatz/issues/23) | One named public statement mapped to an existing declaration, or a precisely stated missing lemma | The standing issue is an index, not a task to formalize every paper in one session. |
 | [Lean organization #24](https://github.com/bruscaj/open-collatz/issues/24) | One proposed module split with unchanged statements and passing relevant checks | Preserve imports, declaration names, proof coverage, and audit requirements. |
 
-The three starter commands refer to the historical baseline
+The starter commands and the pair baseline for the three-arm task refer to the historical baseline
 `bc757b01e18151e5c9705d54b478d9c2c0b62f3d`. Check current issue status and source
 before starting; this table does not reserve work. Advanced research tracks can
 also be split into small tasks with an explicit public input and acceptance test.
@@ -60,7 +61,7 @@ Copy this and adjust the budget or submission permission:
 > small task with public inputs and a checkable acceptance criterion; avoid work
 > already done or underway. Write down the chosen issue, deliverable, baseline
 > command, and expected result before editing. Use a separate branch based on
-> current main and preserve my existing changes. Reproduce historical evidence in
+> current main for research, or gh-pages for website work, and preserve my existing changes. Reproduce historical evidence in
 > a separate checkout if needed. Use established tools, run the relevant checks,
 > and report failures and gaps. Keep written arguments, exact finite checks,
 > observations, and Lean proofs distinct. Stop at the budget with a local commit
@@ -71,7 +72,7 @@ Copy this and adjust the budget or submission permission:
 To authorize submission, replace the publication sentence with:
 
 > You may create or use my fork, push this task's branch there, and open one draft
-> PR to bruscaj/open-collatz:main. Check for an existing draft and update it rather
+> PR to bruscaj/open-collatz against the chosen base branch. Check for an existing draft and update it rather
 > than opening duplicates. Do not push upstream, merge, close issues, or post other
 > messages. If authentication is unavailable, leave the local work and PR text.
 

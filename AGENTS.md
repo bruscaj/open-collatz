@@ -34,7 +34,7 @@ Treat standing issues as indexes and choose a bounded subtask. If evidence is
 missing, record that blocker instead of inventing a baseline.
 
 For historical starter examples, reproduce the pinned revision in a separate
-checkout and base the contribution on current main. Do not reset the contributor's
+checkout and base research contributions on current main. Website work targets gh-pages. Do not reset the contributor's
 workspace. Respect the session budget, including setup and checks. Return the
 [handoff](docs/agent-handoff.md) even for partial, blocked, or already-covered work.
 An agent review does not satisfy a request for independent human review. Do not

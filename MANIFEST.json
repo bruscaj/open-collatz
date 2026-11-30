@@ -34,8 +34,8 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 5072,
-      "sha256": "b9cebab0fff693f9fe9378ebe63a68374306eb9613594be6ad9e85adc56bbf35"
+      "bytes": 5109,
+      "sha256": "5a75f548250343007eedc10c60a419d193a6c4af6dbfa4e377088447e6972b83"
     },
     {
       "path": "CHANGELOG.md",
@@ -729,8 +729,8 @@
     },
     {
       "path": "docs/ai-contributors.md",
-      "bytes": 6675,
-      "sha256": "dd00e40568cb23fa7432fff3e0bab9ae07205d8694625d2a530d835f9b38051a"
+      "bytes": 7134,
+      "sha256": "f225b8b43067930f14a3e01b380a0ded6e38585ff1a051cf8dfbefa4b85a090a"
     },
     {
       "path": "docs/blueprints/seven-step-capture.md",
