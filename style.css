@@ -381,3 +381,4 @@ button.row-title { font-size:1rem; line-height:1.5; }
   #paper-reader .reader-tools button { min-width:40px; }
   #paper-tab { min-height:40px; display:inline-flex; align-items:center; }
 }
+.setup-code { overflow:auto; padding:1rem; border:1px solid var(--line); font:.875rem/1.7 var(--mono); background:#fff8; }
