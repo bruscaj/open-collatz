@@ -59,9 +59,9 @@ The site now uses **Playwright Test** with a pinned npm dependency, lockfile,
 standard local-server lifecycle, isolated browser contexts, failure traces, and an
 HTML report. `npm test` runs the existing 25-case GitHub fallback matrix and hostile
 content checks, plus all-page loading and desktop/mobile manuscript checks.
-This replaces ad hoc invocation of those checks. CI integration and broader
-cross-browser coverage remain follow-up work; a local runner is not an enforced
-merge gate. The custom Markdown parser has now been replaced as described below.
+This replaces ad hoc invocation of those checks. A read-only GitHub Actions workflow now runs the suite on website code/data
+changes and PRs targeting gh-pages. Broader cross-browser coverage and making the
+check a required merge gate remain follow-up work. The custom Markdown parser has now been replaced as described below.
 
 Additional primary references:
 

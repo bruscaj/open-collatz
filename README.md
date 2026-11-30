@@ -26,3 +26,23 @@ report with `npx playwright show-report`. The site remains buildless; Node is on
 needed for development checks. See the audit for coverage limits and CI follow-up.
 
 Markdown rendering uses a pinned local markdown-it bundle. See the [vendor record](vendor/markdown-it/README.md) for licenses and the reproducible update command.
+
+## Agent contribution briefs
+
+The contribution page builds a task-specific prompt from `agent-brief.js` and the
+public baseline commands in `tasks.js`. No agent service or credentials run on the
+site. Local work is the default; draft-PR permission must be selected explicitly.
+After changing the builder, run `node tools/update-agent-brief.mjs` to refresh the
+static example used without JavaScript, then `npm test`. Tests cover selection,
+publication boundaries, clipboard failure, and consistency of the example.
+
+Before adding a task, check its live issue, public inputs, acceptance criterion,
+and scope boundary. Keep the historical baseline distinct from the current branch
+on which a contribution is made. Do not label a broad research track as completed
+by a single agent attempt.
+
+Website changes on `gh-pages` and PRs targeting that branch run the read-only
+`Website checks` workflow. It checks generated-file consistency and runs Playwright
+with failure traces. It does not merge PRs or deploy changes itself. GitHub Pages
+still has its own deployment workflow; this check is not yet a required branch
+protection gate. Documentation-only changes outside the workflow's paths skip it.

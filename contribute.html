@@ -11,7 +11,8 @@
 <link rel="icon" href="icon.png" type="image/png">
 <link rel="stylesheet" href="style.css?v=terminal-1">
 <script src="tasks.js?v=review-1" defer></script>
-<script src="contribute.js?v=review-1" defer></script>
+<script src="agent-brief.js?v=1" defer></script>
+<script src="contribute.js?v=agent-builder-1" defer></script>
 <script src="navigation.js?v=review-1" defer></script>
 </head>
 <body>
@@ -25,7 +26,7 @@
 <section id="contribute" class="section shell" aria-labelledby="contribute-title">
 <div class="section-title"><h1 id="contribute-title">Contribute</h1></div>
 <p class="about-copy">You can contribute a proof, review an argument, run an experiment, write Lean code, or improve the documentation. You don’t need a finished result. An attempt that shows where you got stuck can help someone else pick it up.</p>
-<p class="about-copy">Check the related issue before starting, and leave a comment if you plan to work on it. Submit changes in a pull request with what you checked and what remains unresolved. AI-assisted work is welcome; explain how you used it and check the output before submitting.</p>
+<p class="about-copy">Check the related issue before starting, and leave a comment if you plan to work on it. Submit changes in a pull request with what you checked and what remains unresolved. AI-assisted work is welcome; explain how you used it and check the output before submitting. <a href="#agent-briefs">Give your agent a task</a>.</p>
 
 <details class="disclosure" id="paths"><summary>Ways to help</summary><dl class="role-paths">
 <dt>Mathematicians</dt><dd>Review a proof, work on an open question, or suggest a connection to existing literature. One argument needing review is the two-clock basin merger, particularly its phase conditions and strict decrease. <a href="issues.html?record=%234#workspace">Review a basin merger ↗</a></dd>
@@ -49,16 +50,30 @@ git checkout --detach bc757b01e18151e5c9705d54b478d9c2c0b62f3d</code></pre>
 <a href="issues.html?record=%233#workspace"><span class="tag">Lean · 1–2 hours</span><strong>Prove a shrink lap in Lean</strong><span aria-hidden="true">↗</span></a>
 <p><a href="https://github.com/bruscaj/open-collatz/issues/new?body=%23%23%20Open%20problem%20or%20contribution%0AState%20the%20map%2C%20domain%2C%20and%20question.%20Link%20to%20the%20original%20problem%20or%20relevant%20work%20if%20available.%0A%0A%23%23%20First%20checkable%20step%0ADescribe%20a%20proof%20step%2C%20computation%2C%20counterexample%20search%2C%20or%20Lean%20formalization%20someone%20could%20start%20with.%0A%0A%23%23%20Evidence%20and%20limitations%0AIf%20you%20have%20a%20result%2C%20link%20the%20evidence%20and%20say%20what%20remains%20unverified.%0A">propose a new problem or contribution</a>.</p>
 </div>
-<details class="disclosure" id="agent-briefs"><summary>Task briefs for AI agents</summary>
-<p>Each brief lists the relevant files, expected checks, and what to include in a handoff.</p>
+<details class="disclosure" id="agent-briefs"><summary>Let your agent take a task</summary>
+<p>Choose a task and a time budget, then copy the brief into an agent that can read a repo and run commands. You can use your own setup; nothing runs on this website.</p>
+<p>Start with a local result if you want to review it first. Draft PR mode gives your agent permission to submit through your fork. Either way, a partial result or a clear obstruction can be useful.</p>
 <label for="agent-task">Choose a task</label>
 <select id="agent-task">
-<option value="5">Reproduce a perturbation recurrence</option>
-<option value="4">Review a two-clock basin merger</option>
-<option value="3">Formalize a shrink lap in Lean</option>
+<option value="5">Check one recurrence case · Python</option>
+<option value="4">Check one basin merger · proof review</option>
+<option value="3">Find or prove one identity · Lean</option>
+<option value="17">Try a three-arm recurrence · research</option>
+<option value="choose">Let the agent find a suitable task</option>
 </select>
+<div class="brief-options">
+<label for="agent-budget">Time budget<select id="agent-budget"><option value="30">30 minutes</option><option value="60" selected>1 hour</option><option value="120">2 hours</option></select></label>
+<label for="agent-submission">Return the work as<select id="agent-submission"><option value="local">A local result for me to review</option><option value="draft">A draft PR from my fork</option></select></label>
+</div>
+<p class="brief-note">The brief tells the agent to check for existing work, reproduce the baseline, and report its checks and limits. Lean setup may take much of a short session. Agent review does not replace human review.</p>
 <div class="agent-actions"><button id="copy-brief" type="button" class="button primary">Copy agent brief</button><a id="agent-link" href="agent-brief.txt">Read the brief</a></div>
+<details id="brief-preview" class="brief-preview"><summary>Read or copy the full brief</summary><label for="agent-preview">Brief to give your agent</label>
+<textarea id="agent-preview" rows="12" readonly spellcheck="false" aria-describedby="brief-help"></textarea>
+<p id="brief-help">You can also select and copy the text directly. No account or API key is needed on this site.</p>
+</details>
 <p id="copy-status" role="status" hidden></p>
+<noscript><p>The brief builder needs JavaScript. <a href="agent-brief.txt">Read the example brief for one Python task</a>, or use the guide below.</p></noscript>
+<p><a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/ai-contributors.md">Full agent contribution guide (proposed)</a> · <a href="issues.html">Open tasks</a></p>
 </details>
 </div>
 <details class="disclosure"><summary>A classical Collatz orbit</summary><article id="first-orbit" class="agent"><h3>Starting from 7</h3><p>The classical map is n/2 for even n and 3n + 1 for odd n. This example starts at 7 and shows one step at a time.</p><p id="classical-trace" aria-live="polite">7</p><button class="button" id="orbit-next">Next step</button> <button class="button" id="orbit-reset">Start again</button><p><a href="forum.html">Ask a question about a step</a></p></article></details>

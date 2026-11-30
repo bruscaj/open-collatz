@@ -99,3 +99,55 @@ test('branch drawing starts empty, holds its modulus, and respects reduced motio
   await page.emulateMedia({reducedMotion: 'reduce'});
   await expect(page.locator('#wheel-pause')).toHaveText('Replay');
 });
+
+test('agent briefs preserve the selected task, budget, and publication boundary', async ({page}) => {
+  await page.goto('contribute.html#agent-briefs');
+  const preview = page.locator('#agent-preview');
+  await expect(preview).toHaveValue(/Keep the work local/);
+  await expect(preview).toHaveValue(/issues\/5/);
+  await expect(preview).toHaveValue(/blob\/bc757b/);
+  await page.selectOption('#agent-budget', '30');
+  await page.selectOption('#agent-task', '3');
+  await expect(preview).toHaveValue(/Time budget: 30 minutes/);
+  await expect(preview).toHaveValue(/Lean 4.24.0/);
+  await expect(preview).toHaveValue(/No sorry/);
+  await page.selectOption('#agent-submission', 'draft');
+  await expect(preview).toHaveValue(/one DRAFT pull request/);
+  await expect(preview).toHaveValue(/Do not push to upstream, merge, close issues/);
+  await expect(preview).not.toHaveValue(/Keep the work local/);
+  const downloaded = await page.locator('#agent-link').getAttribute('href');
+  expect(decodeURIComponent(downloaded.split(',')[1])).toBe(await preview.inputValue());
+  await page.selectOption('#agent-task', 'choose');
+  await expect(preview).toHaveValue(/Selection checkpoint/);
+  await expect(preview).toHaveValue(/needs public baseline/);
+  await expect(preview).not.toHaveValue(/Historical reproduction baseline/);
+  await expect(preview).toHaveValue(/not independent human review/);
+});
+
+test('agent brief remains copyable when clipboard access fails', async ({page}) => {
+  await page.goto('contribute.html#agent-briefs');
+  await page.evaluate(() => Object.defineProperty(navigator, 'clipboard', {
+    configurable:true, value:{writeText:async () => {throw new Error('denied');}}
+  }));
+  await page.locator('#copy-brief').click();
+  await expect(page.locator('#copy-status')).toContainText('Select and copy');
+  await expect(page.locator('#agent-preview')).toBeFocused();
+  expect(await page.locator('#agent-preview').evaluate(input => input.selectionEnd - input.selectionStart)).toBeGreaterThan(1000);
+});
+
+test('agent brief fallback file matches the default builder', async ({page, request}) => {
+  await page.goto('contribute.html#agent-briefs');
+  const file = await request.get('agent-brief.txt');
+  expect(await file.text()).toBe(await page.locator('#agent-preview').inputValue());
+});
+
+
+test('task links select the brief without granting publication permission', async ({page}) => {
+  await page.goto('contribute.html?task=17&submission=draft#agent-briefs');
+  await expect(page.locator('#agent-task')).toHaveValue('17');
+  await expect(page.locator('#agent-submission')).toHaveValue('local');
+  await expect(page.locator('#agent-preview')).toHaveValue(/BOTH vector children/);
+  await expect(page.locator('#agent-preview')).toHaveValue(/not evidence for a three-arm extension/);
+  await page.goto('contribute.html?task=not-a-task#agent-briefs');
+  await expect(page.locator('#agent-task')).toHaveValue('5');
+});

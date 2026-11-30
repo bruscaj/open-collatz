@@ -426,3 +426,17 @@ button.row-title { font-size:1rem; line-height:1.5; }
 .wheel figcaption { font-size:.75rem; line-height:1.6; }
 #wheel-pause { border:1px solid var(--line); background:transparent; color:var(--ink); min-height:32px; }
 @media(max-width:760px) { .masthead h1 { font-size:2.3rem; } }
+
+.brief-options { display:grid; grid-template-columns:1fr 1fr; gap:.75rem; margin-block:1rem; }
+#agent-briefs label { display:block; font:.875rem/1.5 var(--mono); }
+#agent-preview { display:block; width:100%; resize:vertical; min-height:16rem; margin:.5rem 0; padding:.8rem; border:1px solid var(--line); background:var(--paper); color:var(--ink); font:.8125rem/1.6 var(--mono); }
+#agent-briefs :is(.brief-note,#brief-help) { font-size:.875rem; color:var(--muted); margin:.75rem 0; }
+@media(max-width:650px) { .brief-options { grid-template-columns:1fr; } }
+
+.contribute-grid:has(#agent-briefs) { grid-template-columns:1fr; }
+#agent-briefs { max-width:58rem; }
+#agent-briefs > p { max-width:72ch; margin-block:.75rem; }
+#agent-briefs select { width:100%; min-height:42px; padding:.5rem .6rem; background:var(--paper); color:var(--ink); border:1px solid var(--line); font: .875rem/1.5 var(--mono); }
+#agent-briefs .agent-actions { margin-block:1rem; }
+.brief-preview { margin-block:1rem; }
+.brief-preview summary { cursor:pointer; font:.875rem/1.5 var(--mono); }

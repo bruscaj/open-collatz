@@ -239,6 +239,7 @@ function showRecord(row) {
   const task = currentView === "issues" && starterTasks[row.id.slice(1)];
   if (task) {
     body.append(element("p", task[0], "task-meta"), resultLink("Source for the starter baseline", repo + "/tree/" + baselineRevision));
+    body.append(resultLink("Give this task to your agent", "contribute.html?task=" + encodeURIComponent(row.id.slice(1)) + "#agent-briefs"));
   }
   if (row.details) {
     for (const [label, value] of row.details) body.append(element("h3", label), element("p", value));

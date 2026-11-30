@@ -3,6 +3,12 @@
 const repo = "https://github.com/bruscaj/open-collatz";
 const baselineRevision = "bc757b01e18151e5c9705d54b478d9c2c0b62f3d";
 const starterTasks = {
+  "17": [
+    "Python 3.10+ and symbolic derivation · 1–2 hours",
+    "python3 -c \"import runpy; print(runpy.run_path('certificates/frontier/paired_recurrence/verify.py')['transition_audit']())\"",
+    "Expect 12166 cases in the PAIR baseline. This is a starting check, not evidence for a three-arm extension.",
+    "Derive both children for one specified three-arm common cylinder. State parity assumptions and show an example of dependence between the arms."
+  ],
   "5": [
     "Python 3.10+ · 15–30 minutes",
     "python3 -c \"import runpy; print(runpy.run_path('certificates/frontier/paired_recurrence/verify.py')['transition_audit']())\"",

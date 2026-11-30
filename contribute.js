@@ -4,58 +4,34 @@ const selectedTask = document.querySelector("#agent-task");
 const copyBrief = document.querySelector("#copy-brief");
 const readBrief = document.querySelector("#agent-link");
 const copyStatus = document.querySelector("#copy-status");
-const defaultBrief = readBrief.getAttribute("href");
-let briefRequest;
+const budget = document.querySelector("#agent-budget");
+const submission = document.querySelector("#agent-submission");
+const preview = document.querySelector("#agent-preview");
+const requestedTask = new URLSearchParams(location.search).get("task");
+if ([...selectedTask.options].some(option => option.value === requestedTask)) selectedTask.value = requestedTask;
 
-function getBrief(task) {
-  briefRequest ??= fetch(defaultBrief).then(response => {
-    if (!response.ok) throw new Error("Brief unavailable");
-    return response.text();
-  }).catch(error => {
-    briefRequest = undefined;
-    throw error;
-  });
-  return briefRequest.then(brief => [
-    brief.replace(`${repo}/issues/5`, `${repo}/issues/${task}`),
-    "Baseline checkout: " + repo + "/tree/" + baselineRevision,
-    ...starterTasks[task],
-    "Check the issue for existing attempts. If a check fails, record the command, input, actual output and first unresolved step."
-  ].join("\n\n"));
-}
-
-function updateBriefLink() {
+function updateBrief() {
+  const brief = buildAgentBrief(selectedTask.value, budget.value, submission.value);
+  preview.value = brief;
+  readBrief.href = `data:text/plain;charset=utf-8,${encodeURIComponent(brief)}`;
+  readBrief.download = `open-collatz-${selectedTask.value}-brief.txt`;
+  readBrief.textContent = "Download brief";
   copyStatus.hidden = true;
-  readBrief.href = defaultBrief;
-  readBrief.removeAttribute("download");
-  readBrief.textContent = "Read example brief";
-  const task = selectedTask.value;
-  getBrief(task).then(brief => {
-    if (selectedTask.value === task) {
-      readBrief.href = `data:text/plain;charset=utf-8,${encodeURIComponent(brief)}`;
-      readBrief.download = `open-collatz-issue-${task}.txt`;
-      readBrief.textContent = "Download brief";
-    }
-  }).catch(() => {
-    readBrief.removeAttribute("download");
-    readBrief.textContent = "Read example brief";
-  });
 }
-
 copyBrief.addEventListener("click", async () => {
-  const task = selectedTask.value;
-  let message;
   try {
-    await navigator.clipboard.writeText(await getBrief(task));
-    message = `Copied the brief for issue #${task}.`;
+    await navigator.clipboard.writeText(preview.value);
+    copyStatus.textContent = "Copied. Paste this into your coding agent.";
   } catch {
-    message = "Clipboard access is unavailable. Use the brief link.";
+    document.querySelector("#brief-preview").open = true;
+    preview.focus();
+    preview.select();
+    copyStatus.textContent = "Select and copy the brief below, or download it.";
   }
-  if (selectedTask.value !== task) return;
   copyStatus.hidden = false;
-  copyStatus.textContent = message;
 });
-selectedTask.addEventListener("change", updateBriefLink);
-updateBriefLink();
+for (const control of [selectedTask, budget, submission]) control.addEventListener("change", updateBrief);
+updateBrief();
 
 let classicalValue = 7;
 document.querySelector("#orbit-next").addEventListener("click", () => {
