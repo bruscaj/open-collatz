@@ -4,7 +4,7 @@ Target
 Independently check one perturbation recurrence case
 https://github.com/bruscaj/open-collatz/issues/5
 
-Time budget: 60 minutes, including setup, checks, and handoff. Work independently within this scope. Stop at the budget with useful evidence and a handoff even if the problem is unfinished.
+Time budget: 30 minutes, including setup, checks, and handoff. Work independently within this scope. Stop at the budget with useful evidence and a handoff even if the problem is unfinished.
 
 Before editing
 Read the current repository README, CONTRIBUTING and applicable AGENTS.md files if present. Check that the issue is still open and inspect existing attempts and PRs. Do not duplicate completed work or claim an issue is available merely because it has no assignee. If someone is doing the same work, choose a genuinely non-overlapping subtask or report the overlap. Use public evidence only. If instructions or inputs are missing, report the gap rather than inventing them.

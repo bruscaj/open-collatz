@@ -13,6 +13,7 @@ if ([...selectedTask.options].some(option => option.value === requestedTask)) se
 function updateBrief() {
   const brief = buildAgentBrief(selectedTask.value, budget.value, submission.value);
   preview.value = brief;
+  copyBrief.disabled = false;
   readBrief.href = `data:text/plain;charset=utf-8,${encodeURIComponent(brief)}`;
   readBrief.download = `open-collatz-${selectedTask.value}-brief.txt`;
   readBrief.textContent = "Download brief";

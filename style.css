@@ -440,3 +440,12 @@ button.row-title { font-size:1rem; line-height:1.5; }
 #agent-briefs .agent-actions { margin-block:1rem; }
 .brief-preview { margin-block:1rem; }
 .brief-preview summary { cursor:pointer; font:.875rem/1.5 var(--mono); }
+
+/* Provider setup lives in repository guides; these links only choose a route. */
+.quickstart-paths { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem; list-style:none; padding:0; margin:1rem 0; max-width:58rem; }
+.quickstart-paths a { display:block; height:100%; padding:1rem; border:1px solid var(--line); color:var(--ink); text-decoration:none; }
+.quickstart-paths strong { display:block; font:600 .95rem/1.5 var(--mono); }
+.quickstart-paths span { display:block; margin-top:.35rem; color:var(--muted); font-size:.95rem; }
+.quickstart-paths a:hover strong, .quickstart-paths a:focus-visible strong { text-decoration:underline; text-underline-offset:.2em; }
+.quickstart-note { max-width:72ch; color:var(--muted); font-size:.875rem; }
+@media(max-width:650px) { .quickstart-paths { grid-template-columns:1fr; } }

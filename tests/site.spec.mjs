@@ -185,3 +185,39 @@ test('task links select the brief without granting publication permission', asyn
   await page.goto('contribute.html?task=not-a-task#agent-briefs');
   await expect(page.locator('#agent-task')).toHaveValue('5');
 });
+
+
+test('quickstart routes are distinct and the existing-agent route works by keyboard', async ({page}) => {
+  await page.goto('contribute.html');
+  const routes = page.locator('.quickstart-paths a');
+  await expect(routes).toHaveCount(4);
+  await expect(page.getByRole('link', {name:/OpenRouter quickstart/})).toHaveAttribute('href', /quickstarts\/openrouter\.md$/);
+  await expect(page.getByRole('link', {name:/Ollama quickstart/})).toHaveAttribute('href', /quickstarts\/ollama\.md$/);
+  await expect(page.getByRole('link', {name:/Work without an agent/})).toHaveAttribute('href', /docs\/start\.md$/);
+  const existing = page.getByRole('link', {name:/I already have an agent/});
+  await existing.focus();
+  await page.keyboard.press('Enter');
+  await expect(page.locator('#agent-briefs')).toHaveAttribute('open', '');
+  await page.keyboard.press('Tab');
+  await expect(page.locator('#agent-briefs > summary')).toBeFocused();
+  await expect(page.locator('#agent-budget')).toHaveValue('30');
+  await expect(page.locator('#agent-submission')).toHaveValue('local');
+  await expect(page.locator('#copy-brief')).toBeEnabled();
+  await page.setViewportSize({width:390, height:844});
+  expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)).toBe(false);
+});
+
+test('quickstarts and the plain brief remain usable without JavaScript', async ({browser, baseURL}) => {
+  const context = await browser.newContext({javaScriptEnabled:false});
+  const page = await context.newPage();
+  await page.goto(new URL('contribute.html', baseURL).href);
+  await expect(page.getByRole('link', {name:/OpenRouter quickstart/})).toBeVisible();
+  await expect(page.getByRole('link', {name:/Ollama quickstart/})).toBeVisible();
+  await page.locator('#agent-briefs > summary').click();
+  await expect(page.getByRole('link', {name:'read the 30-minute example brief'})).toBeVisible();
+  await expect(page.locator('#copy-brief')).toBeDisabled();
+  await page.getByRole('link', {name:'read the 30-minute example brief'}).click();
+  await expect(page.locator('body')).toContainText('Time budget: 30 minutes');
+  await expect(page.locator('body')).toContainText('Keep the work local');
+  await context.close();
+});
