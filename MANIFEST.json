@@ -829,8 +829,8 @@
     },
     {
       "path": "docs/quickstarts/first-task.md",
-      "bytes": 3120,
-      "sha256": "5fcf669a7135a76019a677a87c1f8b58b8bb841986e85ceb300b2433facfc4fe"
+      "bytes": 3348,
+      "sha256": "ca663b589da7bea77b9ee8b15421e032bf64ae1a45c3cd3c0d4b9d26c23a24cf"
     },
     {
       "path": "docs/quickstarts/ollama.md",
@@ -859,8 +859,8 @@
     },
     {
       "path": "docs/start.md",
-      "bytes": 3619,
-      "sha256": "a16ba99557f5f800a9b3a6c42f987f6ced088b6a8ea8baf0de2f422c6a03dbf1"
+      "bytes": 3786,
+      "sha256": "9181effa440424e31fd55d876dce43245bcc9dae94fe949282aafb329975ead4"
     },
     {
       "path": "docs/theory/README.md",

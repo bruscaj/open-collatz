@@ -40,6 +40,9 @@ python3 -c "import runpy; print(runpy.run_path('certificates/frontier/paired_rec
 ```
 
 At source commit `bc757b01e18151e5c9705d54b478d9c2c0b62f3d`, expect **12166**.
+A clean checkout of main at `4546e268518e92cc223693db19c86daf4594cc51` was
+also tested with this command. A later revision may legitimately differ; record
+`git rev-parse HEAD` rather than assuming the old count applies forever.
 That reproduces an existing finite check. A useful contribution is one independently
 derived case, a discrepancy, or a precise obstruction—not a PR that just reruns an
 unchanged checker. It does not prove the full Collatz conjecture.
