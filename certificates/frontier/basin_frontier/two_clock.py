@@ -74,7 +74,7 @@ def query(t,source_cap=112,partner_cap=14):
     return dict(status='unresolved_through_caps',t=str(t),source_cap=source_cap,partner_cap=partner_cap)
 
 def independent_signed_ray_replay():
-    """Independently check issue #4's second affine ray in signed coordinates.
+    """Independently check both displayed issue #4 affine rays in signed coordinates.
 
     This deliberately does not call tick(), physical(), inverse(), or witness().
     It propagates n(v)=a*v+b directly through signedT(n)+impulse[phase].
@@ -115,6 +115,17 @@ def independent_signed_ray_replay():
          "the source parameter is not larger for every v >= 0")
     need(source[1] + 1 - height[source[2]] == 183,
          "the signed-to-normalized endpoint conversion is incorrect")
+
+    first_source = replay((549755813888, 17), 39)
+    first_partner = replay((55788550416, 2), 4)
+    need(first_source[:3] == first_partner[:3] == (564859072962, 20, 5),
+         "the first signed affine rays do not meet at the reported endpoint")
+    need(first_source[3] == 23 and first_partner[3] == 3,
+         "the first affine growth counts differ from the reported clocks")
+    need(549755813888 - 55788550416 > 0 and 17 - 2 > 0,
+         "the first source parameter is not larger for every v >= 0")
+    need(first_source[1] + 1 - height[first_source[2]] == 21,
+         "the first signed-to-normalized endpoint conversion is incorrect")
 
 
 def check():
