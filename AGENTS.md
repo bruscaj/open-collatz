@@ -10,6 +10,21 @@ Start at [the documentation hub](docs/README.md). It links the [main research](d
 - Publish branches, open PRs, or post issue updates only when the contributor authorizes those actions. Use their fork for outside contributions and leave merges to the maintainers.
 - Use public sources and files for public contributions. Discuss a dependency on unavailable evidence in the handoff as a gap.
 
+## Reuse established software
+
+Before building generic infrastructure, check maintained libraries, standard tools,
+browser APIs, and native GitHub features. Prefer established solutions when they
+reduce total maintenance and preserve security, accessibility, licensing, and
+reproducibility. Keep custom code focused on project-specific research behavior.
+Record dependency versions, licenses, sources, and update instructions; retain
+lockfiles or vendored provenance. Avoid a framework migration for a small utility
+without a concrete benefit. Make replacements incrementally with relevant checks.
+
+Independently implemented mathematical checks may be essential evidence. Preserve
+that independence, exact arithmetic, source pins, and proof audits when reusing
+infrastructure. Do not replace an independent verifier with the implementation it
+is meant to verify.
+
 ## Mathematical evidence
 
 - Fix the model before calculating. State the map, forcing word, domain, phase, clock, rank, and sampling measure where they matter. For a merger, check both clocks and the common phased state, and compare the partner with the original rank where applicable.
