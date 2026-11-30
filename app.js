@@ -102,9 +102,32 @@ const currentView = document.querySelector(".board-tabs [aria-current=page]").da
 let limit = batchSize;
 let selection = 0;
 const loaded = new Map();
+const loadedAt = new Map();
+const viewCacheLifetime = 2 * 60 * 1000;
 
-async function loadView(name) {
-  if (loaded.has(name)) return loaded.get(name);
+async function loadView(name, refresh = false) {
+  const cacheKey = "open-collatz-view-v1-" + name;
+  if (refresh) {
+    loaded.delete(name);
+    loadedAt.delete(name);
+    try { sessionStorage.removeItem(cacheKey); } catch { /* Storage is optional. */ }
+  }
+  const now = Date.now();
+  if (!refresh && now - loadedAt.get(name) < viewCacheLifetime && loaded.has(name)) {
+    return loaded.get(name);
+  }
+  if (!refresh) {
+    try {
+      const cached = JSON.parse(sessionStorage.getItem(cacheKey));
+      if (cached && Number.isFinite(cached.savedAt) && now >= cached.savedAt &&
+          now - cached.savedAt < viewCacheLifetime && Array.isArray(cached.rows) &&
+          cached.rows.every(row => row && typeof row.title === "string" && Array.isArray(row.tags))) {
+        loaded.set(name, cached.rows);
+        loadedAt.set(name, cached.savedAt);
+        return cached.rows;
+      }
+    } catch { /* Invalid or unavailable storage falls through to GitHub. */ }
+  }
   const view = views[name];
   let revision;
   let url = view.url;
@@ -118,7 +141,11 @@ async function loadView(name) {
   const response = await fetch(url, { signal: AbortSignal.timeout(8500) });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   const rows = view.map(await response.json(), revision).filter(row => typeof row.title === "string");
+  const savedAt = Date.now();
   loaded.set(name, rows);
+  loadedAt.set(name, savedAt);
+  try { sessionStorage.setItem(cacheKey, JSON.stringify({savedAt, rows})); }
+  catch { /* Keep the fetched data usable when storage is full or disabled. */ }
   return rows;
 }
 
@@ -266,9 +293,9 @@ function renderResults() {
   }
 }
 
-async function showActivity(request) {
+async function showActivity(request, refresh) {
   const feeds = await Promise.allSettled([
-    ...["issues", "pulls", "releases"].map(loadView),
+    ...["issues", "pulls", "releases"].map(name => loadView(name, refresh)),
     fetch(api + "/issues/comments?sort=created&direction=desc&per_page=100", {signal:AbortSignal.timeout(8500)}).then(async response => {
       if (!response.ok) throw new Error("Comments unavailable");
       return response.json();
@@ -322,7 +349,7 @@ function offerRetry(name) {
   retry.type = "button";
   retry.addEventListener("click", async () => {
     retry.disabled = true;
-    await selectView(name, new URLSearchParams(location.search));
+    await selectView(name, new URLSearchParams(location.search), true);
     if (retry.isConnected) retry.disabled = false;
     else {
       const heading = document.querySelector("#workspace-title");
@@ -333,7 +360,7 @@ function offerRetry(name) {
   boardStatus.append(" ", retry);
 }
 
-async function selectView(name, initial = new URLSearchParams()) {
+async function selectView(name, initial = new URLSearchParams(), refresh = false) {
   const request = ++selection;
   limit = batchSize;
   const view = views[name];
@@ -354,10 +381,10 @@ async function selectView(name, initial = new URLSearchParams()) {
       const address = new URL(location.href);
       for (const key of ["filter", "q", "record"]) address.searchParams.delete(key);
       history.replaceState(null, "", address);
-      await showActivity(request);
+      await showActivity(request, refresh);
       return;
     }
-    const rows = await loadView(name);
+    const rows = await loadView(name, refresh);
     if (selection !== request) return;
     const tags = [...new Set(rows.flatMap(row => row.tags))].sort((a, b) => a.localeCompare(b));
     filter.append(...tags.map(tag => new Option(tag.length > 82 ? `${tag.slice(0, 79)}…` : tag, tag)));
