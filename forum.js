@@ -44,8 +44,8 @@
       const items = await response.json();
       threads.replaceChildren(...items.map(thread));
       status.textContent = items.length
-        ? "Recent discussions · Open a thread to read the post and recent replies."
-        : "No discussions yet. Have a question about a paper, or an orbit you’d like someone to check? Start the first thread.";
+        ? "Discussion snapshot · Open a thread to read saved posts and replies. Check GitHub for the latest conversation."
+        : "No threads are included in this snapshot. Browse GitHub for current discussions, or start a question about a paper or an orbit.";
     } catch {
       status.textContent = "The latest threads couldn’t be loaded. You can browse the forum on GitHub.";
     }

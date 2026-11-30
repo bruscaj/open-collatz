@@ -161,7 +161,10 @@ function showRecord(row) {
     for (const [label, value] of row.details) body.append(element("h3", label), element("p", value));
     for (const path of row.artifacts || []) body.append(resultLink(path, sectionLink(path, row.revision)));
   } else {
-    body.append(element("p", row.searchText || "See the source for the full record."));
+    const description = element("div", row.searchText || "See the source for the full record.");
+    description.style.whiteSpace = "pre-wrap";
+    description.style.overflowWrap = "anywhere";
+    body.append(description);
   }
   document.querySelector("#record-source").href = row.href;
   saveButton.textContent = saved.has(activeKey) ? "Remove from saved" : "Save on this device";
@@ -194,7 +197,7 @@ function renderRow(row) {
   title.addEventListener("click", () => showRecord(row));
   title.className = "row-title";
   main.append(title);
-  if (row.tags.length && !row.details) {
+  if (row.tags.length) {
     const tags = element("div", null, "row-tags");
     tags.append(...row.tags.map(tag => element("span", tag, "row-tag")));
     main.append(tags);
@@ -245,6 +248,19 @@ function renderResults() {
     const empty = element("li", rows.length ? "No entries match these filters." : "No entries have been published in this view.", "board-empty");
     if (currentView === "releases" && !rows.length) {
       empty.append(" ", resultLink("Read the repository changelog ↗", `${publicMain}/CHANGELOG.md`));
+    }
+    if (rows.length) {
+      const clear = element("button", "Clear filters", "button");
+      clear.type = "button";
+      clear.addEventListener("click", () => {
+        query.value = "";
+        filter.value = "";
+        savedOnly.checked = false;
+        limit = batchSize;
+        renderResults();
+        query.focus();
+      });
+      empty.append(" ", clear);
     }
     results.append(empty);
   }
@@ -298,6 +314,23 @@ async function showActivity(request) {
   boardStatus.textContent = feeds.every(f => f.status === "fulfilled")
     ? "From GitHub · public attempt notes, assignees, PR authors and release publishers"
     : "Some GitHub feeds are unavailable. Showing the activity we could load.";
+  if (feeds.some(feed => feed.status === "rejected")) offerRetry("activity");
+}
+
+function offerRetry(name) {
+  const retry = element("button", "Try again", "button");
+  retry.type = "button";
+  retry.addEventListener("click", async () => {
+    retry.disabled = true;
+    await selectView(name, new URLSearchParams(location.search));
+    if (retry.isConnected) retry.disabled = false;
+    else {
+      const heading = document.querySelector("#workspace-title");
+      heading.tabIndex = -1;
+      heading.focus();
+    }
+  });
+  boardStatus.append(" ", retry);
 }
 
 async function selectView(name, initial = new URLSearchParams()) {
@@ -340,7 +373,10 @@ async function selectView(name, initial = new URLSearchParams()) {
       if (name === "issues" && /^#\d+$/.test(requested)) boardStatus.append(" ", resultLink("Open issue " + requested + " on GitHub ↗", repo + "/issues/" + requested.slice(1)));
     }
   } catch {
-    if (selection === request) boardStatus.textContent = "Couldn’t load this view. Open the source on GitHub to continue.";
+    if (selection === request) {
+      boardStatus.textContent = "Couldn’t load this view. You can retry or open the source on GitHub.";
+      offerRetry(name);
+    }
   }
 }
 

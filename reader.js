@@ -30,7 +30,13 @@ document.addEventListener("click", event => {
   const directory = new URL("./pdf/", location.href);
   if (url.origin !== directory.origin || !url.pathname.startsWith(directory.pathname) || !url.pathname.endsWith(".pdf")) return;
   event.preventDefault();
-  paperOpener = link;
+  const sourceDialog = link.closest("dialog[open]");
+  if (sourceDialog) {
+    sourceDialog.close();
+    paperOpener = document.activeElement;
+  } else {
+    paperOpener = link;
+  }
   reader.hidden = false;
   document.body.classList.add("reading");
   syncReaderAccess();
