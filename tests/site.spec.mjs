@@ -190,7 +190,8 @@ test('task links select the brief without granting publication permission', asyn
 test('quickstart routes are distinct and the existing-agent route works by keyboard', async ({page}) => {
   await page.goto('contribute.html');
   const routes = page.locator('.quickstart-paths a');
-  await expect(routes).toHaveCount(4);
+  await expect(routes).toHaveCount(5);
+  await expect(page.getByRole('link', {name:/I am an agent/})).toHaveAttribute('href', /quickstarts\/agent\.md$/);
   await expect(page.getByRole('link', {name:/OpenRouter quickstart/})).toHaveAttribute('href', /quickstarts\/openrouter\.md$/);
   await expect(page.getByRole('link', {name:/Ollama quickstart/})).toHaveAttribute('href', /quickstarts\/ollama\.md$/);
   await expect(page.getByRole('link', {name:/Work without an agent/})).toHaveAttribute('href', /docs\/start\.md$/);
