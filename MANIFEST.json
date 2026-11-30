@@ -89,8 +89,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7825,
-      "sha256": "db0fa8adad734aa13e4481574802d2e363bdf357b834dc53fd6486073d4b766f"
+      "bytes": 7795,
+      "sha256": "2121d85a457fdd36548a591c2fdd807d89bc33da1ba0cd63bd2456ccc203ff52"
     },
     {
       "path": "certificates/exposition/examples.json",
@@ -769,8 +769,8 @@
     },
     {
       "path": "docs/ai-contributors.md",
-      "bytes": 7855,
-      "sha256": "6cf4e098a45364366e6a52179e504144980383d8fb9ebac4b6d0e4c5a8efd0ff"
+      "bytes": 7840,
+      "sha256": "d9a66fb5fd7eceea57e85b387041791d10bb465495840236c4f1a162225f6924"
     },
     {
       "path": "docs/blueprints/seven-step-capture.md",
@@ -899,8 +899,8 @@
     },
     {
       "path": "docs/start.md",
-      "bytes": 4037,
-      "sha256": "61869d7b12ba84fe4456d1a653569aad4c90d30252d360349f01e9dd04f61c5b"
+      "bytes": 4022,
+      "sha256": "ea2ac13b1a527bc19c3b59f7aa4562f48a7f5c61965998d7f6ff388f5d7865cf"
     },
     {
       "path": "docs/theory/README.md",
