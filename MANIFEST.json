@@ -4,8 +4,8 @@
   "files": [
     {
       "path": ".github/CONTRIBUTING.md",
-      "bytes": 5086,
-      "sha256": "9286d9851e51b77f22d0f4d510102ac3cd0e9424bd613680da5abfc6f40002b3"
+      "bytes": 5408,
+      "sha256": "f68e1d6a754292444688557741aff89d0041ba5c6686c313a0d37d32c4ab2dc4"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/agent-task.yml",
