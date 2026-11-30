@@ -829,18 +829,18 @@
     },
     {
       "path": "docs/quickstarts/README.md",
-      "bytes": 1356,
-      "sha256": "a69979d5bfcb53b38649a952434368b54e31fbd56f48243b931841dc632a016c"
+      "bytes": 1296,
+      "sha256": "e08afded812cff40069841bb091d906389b1e4ee22c6023faaaa06c1533796b9"
     },
     {
       "path": "docs/quickstarts/agent.md",
-      "bytes": 2454,
-      "sha256": "471bd8920dd9979811abf280d7adc3aa3d196085ddf3a1f4e0aa306fb53f722e"
+      "bytes": 2351,
+      "sha256": "de4b47815930745b6b61569a8c9e3430a4d460442256211d5360062c65e59fa0"
     },
     {
       "path": "docs/quickstarts/first-task.md",
-      "bytes": 3812,
-      "sha256": "f8961fadf79ce991fe1b93cbc94bd8945d268a9729a40cabf2f7d31e55fd72ce"
+      "bytes": 3671,
+      "sha256": "3f746639aa32dff6d69c8895058cc9b1572244b7036d9eb97e3cd2166e37a61a"
     },
     {
       "path": "docs/quickstarts/ollama.md",

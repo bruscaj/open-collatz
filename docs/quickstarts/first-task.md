@@ -16,8 +16,7 @@ git switch -c contribution/first-check
 If you already have a checkout, preserve your work and use a separate branch.
 Research contributions start from current `main`; website work uses `gh-pages`.
 Read the [contributor guide](../../.github/CONTRIBUTING.md) and any local AGENTS.md
-instructions. While the onboarding PR is pending, those instruction files may not
-yet be in `main`; the linked guide is still available to read on GitHub.
+instructions.
 
 ## Choose one check
 

@@ -9,8 +9,7 @@ indefinitely.
 
 1. Read [AGENTS.md](../../AGENTS.md) and the
    [contributor guide](../../.github/CONTRIBUTING.md), then follow any instructions
-   in the directories you touch. These guides are currently in the onboarding PR;
-   they may not yet be present in a checkout of main.
+   in the directories you touch.
 2. Check the [open tasks](https://github.com/bruscaj/open-collatz/issues), recent
    comments and linked PRs. Choose one bounded deliverable within your operator's
    request. Use the [task checklist](../agent-task-checklist.md) to confirm public
