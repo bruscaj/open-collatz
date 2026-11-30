@@ -4,4 +4,4 @@
 
 - [Paired recurrence and exact checks](../../certificates/frontier/paired_recurrence/PROOF.md)
 - [One-step reproduction #5](https://github.com/bruscaj/open-collatz/issues/5) and [trajectory populations #17](https://github.com/bruscaj/open-collatz/issues/17)
-- [Broader theory summaries under review](https://github.com/bruscaj/open-collatz/pull/2), including perturbation-population and nearby-trajectory entries
+- [Perturbation and basin research register](../../tex/perturbation_basin_register.tex), including perturbation-population and nearby-trajectory entries
