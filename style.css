@@ -382,3 +382,15 @@ button.row-title { font-size:1rem; line-height:1.5; }
   #paper-tab { min-height:40px; display:inline-flex; align-items:center; }
 }
 .setup-code { overflow:auto; padding:1rem; border:1px solid var(--line); font:.875rem/1.7 var(--mono); background:#fff8; }
+.clear-filters { margin:0 0 .75rem; min-height:36px; font-size:.875rem; }
+#record-body .record-description { line-height:1.65; }
+#record-body .record-description h3 { margin-top:1.4rem; font:600 1.05rem/1.4 var(--sans); }
+#record-body .record-description a { display:inline; margin:0; color:var(--accent); }
+#record-body .record-description pre { overflow:auto; padding:1rem; background:#eceef2; border:1px solid var(--line); font:.875rem/1.6 var(--mono); }
+#record-body .record-description li { margin:.4rem 0; }
+#record-body .record-description code { font-family:var(--mono); overflow-wrap:anywhere; }
+.task-meta { font:.875rem/1.5 var(--mono); color:var(--ink); }
+#record[open] { display:flex; flex-direction:column; overflow:hidden; }
+#record > form,#record > .kicker,#record > h2 { flex-shrink:0; }
+#record-body { min-height:0; overflow:auto; flex:1; padding-bottom:1rem; scrollbar-gutter:stable; }
+#record .record-actions { position:static; flex-shrink:0; margin-top:.5rem; }

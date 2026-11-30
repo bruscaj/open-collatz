@@ -238,18 +238,16 @@ function showRecord(row) {
   }
   const task = currentView === "issues" && starterTasks[row.id.slice(1)];
   if (task) {
-    body.append(element("h3", "Reproduce this task"),element("p", task[0]),element("code", task[1]),element("p", task[2]),element("p", task[3]),resultLink("Baseline source ↗", repo + "/tree/" + baselineRevision));
+    body.append(element("p", task[0], "task-meta"), resultLink("Source for the starter baseline", repo + "/tree/" + baselineRevision));
   }
   if (row.details) {
     for (const [label, value] of row.details) body.append(element("h3", label), element("p", value));
     for (const path of row.artifacts || []) body.append(resultLink(path, sectionLink(path, row.revision)));
   } else {
-    const description = element("div", row.searchText || "See the source for the full record.");
-    description.style.whiteSpace = "pre-wrap";
-    description.style.overflowWrap = "anywhere";
-    body.append(description);
+    body.append(renderRecordText(row.searchText || "See the source for the full record."));
   }
   document.querySelector("#record-source").href = row.href;
+  document.querySelector("#record-source").textContent = {issues:"Discuss this issue on GitHub", pulls:"Review this change on GitHub", claims:"Read the source evidence", releases:"Open this release on GitHub"}[currentView];
   saveButton.textContent = saved.has(activeKey) ? "Remove from saved" : "Save on this device";
   const address = new URL(location.href);
   address.searchParams.set("record", row.id);
@@ -268,6 +266,18 @@ record.addEventListener("close", () => {
   address.searchParams.delete("record");
   history.replaceState(null, "", address);
   if (savedOnly.checked) renderResults();
+});
+const clearFilters = element("button", "Clear filters", "button clear-filters");
+clearFilters.type = "button";
+clearFilters.hidden = true;
+controls.after(clearFilters);
+clearFilters.addEventListener("click", () => {
+  query.value = "";
+  filter.value = "";
+  savedOnly.checked = false;
+  limit = batchSize;
+  renderResults();
+  query.focus();
 });
 savedOnly.addEventListener("change", () => { limit = batchSize; renderResults(); });
 
@@ -318,7 +328,7 @@ function renderResults() {
     return (!savedOnly.checked || saved.has(currentView + "/" + row.id)) && (!filter.value || row.tags.includes(filter.value)) && words.every(word => searchText.includes(word));
   });
   const address = new URL(location.href);
-  for (const [key, value] of [["q", query.value], ["filter", filter.value]]) {
+  for (const [key, value] of [["q", query.value], ["filter", filter.value], ["saved", savedOnly.checked ? "1" : ""]]) {
     if (value) address.searchParams.set(key, value);
     else address.searchParams.delete(key);
   }
@@ -327,23 +337,11 @@ function renderResults() {
   boardStatus.textContent = `Showing ${visible.length} of ${matches.length} matches · ${rows.length} records` + savedNotice([currentView]);
   results.replaceChildren(...visible.map(renderRow));
   showMore.hidden = matches.length <= limit;
+  clearFilters.hidden = !query.value && !filter.value && !savedOnly.checked;
   if (!matches.length) {
     const empty = element("li", rows.length ? "No entries match these filters." : "No entries have been published in this view.", "board-empty");
     if (currentView === "releases" && !rows.length) {
       empty.append(" ", resultLink("Read the repository changelog ↗", `${publicMain}/CHANGELOG.md`));
-    }
-    if (rows.length) {
-      const clear = element("button", "Clear filters", "button");
-      clear.type = "button";
-      clear.addEventListener("click", () => {
-        query.value = "";
-        filter.value = "";
-        savedOnly.checked = false;
-        limit = batchSize;
-        renderResults();
-        query.focus();
-      });
-      empty.append(" ", clear);
     }
     results.append(empty);
   }
@@ -428,7 +426,8 @@ async function selectView(name, initial = new URLSearchParams(), refresh = false
   document.querySelector("#activity-feed").hidden = true;
   savedOnly.parentElement.hidden = true;
   query.value = initial.get("q") || "";
-  savedOnly.checked = false;
+  savedOnly.checked = initial.get("saved") === "1";
+  clearFilters.hidden = true;
   query.placeholder = view.placeholder;
   filter.replaceChildren(new Option(view.all, ""));
   controls.hidden = true;
