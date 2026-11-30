@@ -7,3 +7,10 @@ The evidence section links to the public claims ledger and the exact Lean source
 Preview this folder with a static HTTP server. Edit this branch for site changes.
 
 Before publishing, run `python3 tools/update-site-data.py` with GitHub CLI authentication. This refreshes the dated public fallback in `site-data.json`, including a pinned claims revision. Browser requests use live GitHub data when available and show this saved copy with its capture time when GitHub fails. Refresh this file with each release so fallback data remains useful.
+
+## Maintenance
+
+Follow the [reuse-first instructions](AGENTS.md). The [code reuse audit](docs/code-reuse-audit.md)
+records candidates for established libraries and browser features, migration order,
+and behavior that must survive changes. See [hosting](docs/hosting.md) for the
+custom domain and native Vercel redirects.
