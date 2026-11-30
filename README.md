@@ -18,14 +18,14 @@ custom domain and native Vercel redirects.
 ## Browser regression checks
 
 Use Node.js 22 or later and Python 3. Install the pinned development tools with
-`npm ci`, then install the test browser with `npx playwright install chromium`.
-Run `npm test`. Playwright starts and stops the local static server, tests GitHub
+`npm ci`, then install the test browser with `npx playwright install chromium webkit`.
+Run `npm test`. The suite runs Chromium and focused WebKit checks. Playwright starts and stops the local static server, tests GitHub
 failure fallbacks, security controls, page loading, and desktop/mobile paper reading.
 Failure traces and the HTML report are saved locally and ignored by Git. Open the
 report with `npx playwright show-report`. The site remains buildless; Node is only
 needed for development checks. See the audit for coverage limits and CI follow-up.
 
-Markdown rendering uses a pinned local markdown-it bundle. See the [vendor record](vendor/markdown-it/README.md) for licenses and the reproducible update command.
+Markdown rendering uses a pinned local markdown-it bundle. See the [vendor record](vendor/markdown-it/README.md) for licenses and the reproducible update command. The [PDF.js vendor record](vendor/pdfjs/README.md) documents its pinned package and reproduction steps.
 
 ## Agent contribution briefs
 
