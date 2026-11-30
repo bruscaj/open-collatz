@@ -37,8 +37,8 @@
 
   async function loadForum() {
     try {
-      // Read the branch directly so Actions updates are visible between Pages builds.
-      const response = await fetch("https://raw.githubusercontent.com/bruscaj/open-collatz/gh-pages/forum.json",
+      // The published snapshot is available even when GitHub requests are blocked.
+      const response = await fetch("forum.json",
         { signal: AbortSignal.timeout(10000) });
       if (!response.ok) throw new Error("Forum unavailable");
       const items = await response.json();

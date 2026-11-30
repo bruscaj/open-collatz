@@ -105,7 +105,63 @@ const loaded = new Map();
 const loadedAt = new Map();
 const viewCacheLifetime = 2 * 60 * 1000;
 
+const snapshotSources = new Map();
+let snapshotRequest;
+
+function getSnapshot() {
+  snapshotRequest ??= fetch("site-data.json", {signal: AbortSignal.timeout(5000)})
+    .then(async response => {
+      if (!response.ok) throw new Error("Saved data unavailable");
+      const data = await response.json();
+      if (!data.views || !/^[0-9a-f]{40}$/.test(data.revision) || !Number.isFinite(Date.parse(data.capturedAt))) {
+        throw new Error("Invalid saved data");
+      }
+      return data;
+    }).catch(error => {
+      snapshotRequest = undefined;
+      throw error;
+    });
+  return snapshotRequest;
+}
+
+function savedNotice(names) {
+  const dates = names.map(name => snapshotSources.get(name)).filter(Boolean);
+  if (!dates.length) return "";
+  return " · Saved copy from " + new Date(dates.sort()[0]).toLocaleString() + ". Live GitHub updates are unavailable.";
+}
+
 async function loadView(name, refresh = false) {
+  try {
+    const rows = await loadLiveView(name, refresh);
+    snapshotSources.delete(name);
+    return rows;
+  } catch {
+    const snapshot = await getSnapshot();
+    const rows = views[name].map(snapshot.views[name], snapshot.revision);
+    loaded.set(name, rows);
+    loadedAt.delete(name);
+    snapshotSources.set(name, snapshot.capturedAt);
+    return rows;
+  }
+}
+
+async function loadComments() {
+  try {
+    const response = await fetch(api + "/issues/comments?sort=created&direction=desc&per_page=100",
+      {signal: AbortSignal.timeout(4000)});
+    if (!response.ok) throw new Error("Comments unavailable");
+    const comments = await response.json();
+    if (!Array.isArray(comments)) throw new Error("Invalid comments");
+    snapshotSources.delete("comments");
+    return comments;
+  } catch {
+    const snapshot = await getSnapshot();
+    snapshotSources.set("comments", snapshot.capturedAt);
+    return snapshot.comments;
+  }
+}
+
+async function loadLiveView(name, refresh = false) {
   const cacheKey = "open-collatz-view-v1-" + name;
   if (refresh) {
     loaded.delete(name);
@@ -132,13 +188,13 @@ async function loadView(name, refresh = false) {
   let revision;
   let url = view.url;
   if (name === "claims") {
-    const head = await fetch(api + "/commits/main", {signal: AbortSignal.timeout(8500)});
+    const head = await fetch(api + "/commits/main", {signal: AbortSignal.timeout(4000)});
     if (!head.ok) throw new Error("Source revision unavailable");
     revision = (await head.json()).sha;
     if (!/^[0-9a-f]{40}$/.test(revision)) throw new Error("Invalid Git revision");
     url = url.replace("/main/claims.json", "/" + revision + "/claims.json");
   }
-  const response = await fetch(url, { signal: AbortSignal.timeout(8500) });
+  const response = await fetch(url, { signal: AbortSignal.timeout(4000) });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   const rows = view.map(await response.json(), revision).filter(row => typeof row.title === "string");
   const savedAt = Date.now();
@@ -268,7 +324,7 @@ function renderResults() {
   }
   history.replaceState(null, "", address);
   const visible = matches.slice(0, limit);
-  boardStatus.textContent = `Showing ${visible.length} of ${matches.length} matches · ${rows.length} loaded from GitHub`;
+  boardStatus.textContent = `Showing ${visible.length} of ${matches.length} matches · ${rows.length} records` + savedNotice([currentView]);
   results.replaceChildren(...visible.map(renderRow));
   showMore.hidden = matches.length <= limit;
   if (!matches.length) {
@@ -296,10 +352,7 @@ function renderResults() {
 async function showActivity(request, refresh) {
   const feeds = await Promise.allSettled([
     ...["issues", "pulls", "releases"].map(name => loadView(name, refresh)),
-    fetch(api + "/issues/comments?sort=created&direction=desc&per_page=100", {signal:AbortSignal.timeout(8500)}).then(async response => {
-      if (!response.ok) throw new Error("Comments unavailable");
-      return response.json();
-    })
+    loadComments()
   ]);
   if (selection !== request) return;
   const [issues, pulls, releases, comments] = feeds.map(feed => feed.status === "fulfilled" ? feed.value : []);
@@ -348,6 +401,7 @@ async function showActivity(request, refresh) {
   boardStatus.textContent = incomplete
     ? "Some activity is unavailable. Showing the updates we could load."
     : "Recent updates from GitHub";
+  boardStatus.append(savedNotice(["issues", "pulls", "releases", "comments"]));
   if (incomplete) offerRetry("activity");
 }
 
@@ -372,7 +426,7 @@ async function selectView(name, initial = new URLSearchParams(), refresh = false
   limit = batchSize;
   const view = views[name];
   document.querySelector("#activity-feed").hidden = true;
-  savedOnly.parentElement.hidden = name === "activity";
+  savedOnly.parentElement.hidden = true;
   query.value = initial.get("q") || "";
   savedOnly.checked = false;
   query.placeholder = view.placeholder;
@@ -398,6 +452,7 @@ async function selectView(name, initial = new URLSearchParams(), refresh = false
     if (tags.includes(initial.get("filter"))) filter.value = initial.get("filter");
     filter.parentElement.hidden = tags.length === 0;
     controls.hidden = rows.length === 0;
+    savedOnly.parentElement.hidden = rows.length === 0;
     renderResults();
     const requested = initial.get("record");
     const target = requested && rows.find(row => row.id === requested);
