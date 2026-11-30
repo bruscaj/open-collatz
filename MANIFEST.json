@@ -4,8 +4,8 @@
   "files": [
     {
       "path": ".github/CONTRIBUTING.md",
-      "bytes": 5408,
-      "sha256": "f68e1d6a754292444688557741aff89d0041ba5c6686c313a0d37d32c4ab2dc4"
+      "bytes": 6534,
+      "sha256": "c8c9e6c78a73cf1d0b213dde31c61c05651392ecaa02f8c86ebbee6ead56a81b"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/agent-task.yml",
@@ -99,8 +99,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7795,
-      "sha256": "2121d85a457fdd36548a591c2fdd807d89bc33da1ba0cd63bd2456ccc203ff52"
+      "bytes": 7807,
+      "sha256": "3682933b3bc69b4581407c59390d54692127d3c3a379dfc9f6e4c6d7d951cf64"
     },
     {
       "path": "certificates/exposition/examples.json",
@@ -914,8 +914,8 @@
     },
     {
       "path": "docs/start.md",
-      "bytes": 4022,
-      "sha256": "ea2ac13b1a527bc19c3b59f7aa4562f48a7f5c61965998d7f6ff388f5d7865cf"
+      "bytes": 4600,
+      "sha256": "b1607aef30a2482ddf1f15b8495048cd81614179cff081a1824b2083bfbe5eda"
     },
     {
       "path": "docs/theory/README.md",

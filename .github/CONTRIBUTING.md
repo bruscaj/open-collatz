@@ -1,6 +1,6 @@
 # Contributing to Open Collatz
 
-We welcome contributions to the original Collatz conjecture and any open Collatz-type problem, including variants and related dynamics. Contributions can include proofs, proof reviews, counterexamples, reproducible experiments, Lean formalizations, and documentation corrections. Start with the [open research tasks](https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20is%3Aopen) or open an issue describing the question you want to investigate. Small, well-scoped contributions are welcome.
+We welcome contributions to the original Collatz conjecture and any open Collatz-type problem, including variants and related dynamics. Contributions can include proofs, proof reviews, counterexamples, reproducible experiments, Lean formalizations, finding and checking citations, and documentation corrections. Start with the [open research tasks](https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20is%3Aopen) or open an issue describing the question you want to investigate. Small, well-scoped contributions are welcome.
 
 See the [documentation hub](../docs/README.md) for problem attempts, theory studies, and Lean progress. The [AI contributor guide](../docs/ai-contributors.md) has starter prompts for navigation and autonomous contribution.
 
@@ -27,6 +27,12 @@ For ongoing priorities, see the [standing work](../docs/README.md#standing-work)
 Link the contributions you build on, including issue comments, proof notes, computations, reviews, and counterexamples. When incorporating someone’s work, preserve attribution in the relevant note or manuscript. Discuss authorship with the people involved before a manuscript submission.
 
 Use the [open questions](../docs/open-questions.md) to record the state of a question. When a PR adds evidence, give its kind and exact scope in the [claim catalogue](../claims.json) as applicable. If you used AI assistance, describe its role and report the checks you performed.
+
+### Find and check sources
+
+References are useful contributions on their own. Pick a claim, definition, open question, or related method and check the existing paper references, [research catalogue](../docs/open-questions.md), and [related-projects survey](../docs/related-projects.md) for duplicates. Find the original source where possible; give its authors, title, year, stable link or DOI, and the relevant theorem, section, or page. Explain in a sentence how it relates to the project, including differences in definitions, hypotheses, or scope. Say if you could not access or verify the source; do not present an abstract, search result, or AI-generated citation as an inspected proof.
+
+Add the reference to the relevant research note or manuscript bibliography, or open an issue with the details if you are unsure where it belongs. Link the claim or question and describe what you checked in your PR. A citation provides context and credit; it does not by itself establish that a project claim is proved or formalized. Do not add third-party full text without checking its reuse terms.
 
 ## Verify a pull request
 

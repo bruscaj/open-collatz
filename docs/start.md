@@ -6,6 +6,10 @@ Pick one task and leave a note on its issue about the part you want to check. Ja
 
 Start at 7. For an odd value, multiply by 3 and add 1. For an even value, divide by 2. Predict the next two values, then check your answer in the [interactive exercise](https://opencollatz.com/contribute.html#first-orbit). This example uses the classical map. The paired recurrence below studies a different, periodically forced map.
 
+## Find a useful reference
+
+Choose a question in the [research catalogue](open-questions.md), or a claim in a paper, and look for a source that supplies background, a related result, or an earlier approach. Check whether it is already cited. Share a stable link, the exact section or theorem, and a short note on how its assumptions and scope compare. If you cannot inspect the source, say so. You can suggest it in an issue or add it in a small PR; the [citation guidance](../.github/CONTRIBUTING.md#find-and-check-sources) has the details. No coding or Lean setup is needed.
+
 ## Reproduce one exact recurrence case
 
 **About 15–30 minutes.** The existing checker provides a baseline, so an independent implementation of even one case is useful. In the repo root, use Python 3.10 or later:
