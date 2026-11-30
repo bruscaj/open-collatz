@@ -1,6 +1,6 @@
 # Working on Open Collatz
 
-Start at [the documentation hub](docs/README.md). It links the [main research](docs/general/README.md), [problem attempts](docs/problems/README.md), [theory and studies](docs/theory/README.md), and [Lean progress](docs/formalization/README.md). Use [claims.json](claims.json) and the linked public sources for the exact claim, hypotheses, evidence, and limits. Read the [contributor guide](.github/CONTRIBUTING.md) before editing.
+Start at [the documentation hub](docs/README.md). It links the [research programs](docs/general/README.md), [problem attempts](docs/problems/README.md), [theory and studies](docs/theory/README.md), and [Lean progress](docs/formalization/README.md). Use [claims.json](claims.json) and the linked public sources for the exact claim, hypotheses, evidence, and limits. Read the [contributor guide](.github/CONTRIBUTING.md) before editing.
 
 ## Navigation and contribution
 

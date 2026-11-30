@@ -5,7 +5,7 @@ The [roadmap](roadmap.md) describes the current priorities. The [open research c
 | What you want to do | Where to begin |
 | --- | --- |
 | Make a first contribution | [Three small tasks and the pilot](start.md) |
-| Understand the main research and reproduce results | [Main research](general/README.md) |
+| Find research programs and reproduce results | [Research programs](general/README.md) |
 | Pick a problem or continue a proof attempt | [Open problems and attempts](problems/README.md) |
 | Develop reusable mathematical tools | [Theory and studies](theory/README.md) |
 | Find related repositories and collaboration ideas | [Related projects](related-projects.md) |
@@ -36,4 +36,4 @@ These issues stay open as indexes. Link individual tasks and PRs to the relevant
 
 Browse [starter tasks](https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22), [open proof targets](https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22open%20proof%22), or [research tracks](https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22research%20track%22).
 
-The [flagship paper](../paper.pdf) gives the model and results. The [papers index](../papers/README.md) links related manuscripts. Use the [claim catalogue](../claims.json) to find statement-specific evidence and limits. Each research track links to the manuscript, runnable evidence, or formal declarations relevant to its questions.
+The [periodic-forcing paper](../paper.pdf) covers one research program. The [papers index](../papers/README.md) lists the project’s manuscripts and their scopes. Use the [claim catalogue](../claims.json) to find statement-specific evidence and limits. Each research track links to the manuscript, runnable evidence, or formal declarations relevant to its questions.

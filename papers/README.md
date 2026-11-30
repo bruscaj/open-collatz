@@ -1,6 +1,6 @@
-# External research drafts
+# Research papers
 
-These research manuscripts by Jake S. Brusca were developed with ChatGPT assistance. The M4, R8, and R9 candidates remain open for independent human review. The run-length-only O3′ package has source-pinned machine verification in its stated scope, with human review still open. The [flagship paper](../paper.pdf) covers periodic forcing and basin structure.
+These manuscripts have different scopes and evidence. See each paper for authorship and disclosures. The M4, R8, and R9 candidates remain open for independent human review. The run-length-only O3′ package has source-pinned machine verification in its stated scope, with human review still open. The [periodic-forcing paper](../paper.pdf) covers periodic forcing and basin structure; see its [program guide](../docs/general/periodic-forcing.md). It is one paper within Open Collatz, not a survey of the entire project.
 
 | Draft | Mathematical development | Limit |
 | --- | --- | --- |
