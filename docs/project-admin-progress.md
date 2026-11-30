@@ -5,11 +5,11 @@ Started 30 November 2026. This tracks a five-hour maintenance pass, not mathemat
 | Priority | Work | Status | Next evidence or action |
 | --- | --- | --- | --- |
 | 1 | Site QA, accessibility and data reliability | Sampled checks passed; follow-up in progress | Chromium and WebKit checks, mobile layouts, fallback behavior and HTTPS were exercised. Confirm the scheduled data refresh; real Safari and assistive-technology testing remain open. |
-| 1 | Administrative PRs and CI | In progress | Forum publisher [#65](https://github.com/bruscaj/open-collatz/pull/65) awaits its final evidence job. Preserve active research and contributor experiments. |
+| 1 | Administrative PRs and CI | In progress | Forum publisher [#65](https://github.com/bruscaj/open-collatz/pull/65) merged after targeted verification. Verify the protected website PR path in [#69](https://github.com/bruscaj/open-collatz/pull/69); preserve active research and contributor experiments. |
 | 1 | Volunteer distribution pilot | Implemented but disabled | The empty state and issue exist; an opted-in roster and a real claim-to-review session are still needed. See [pilot status](volunteer-pilot-progress.md). |
 | 2 | Contributor quickstarts and agent handoffs | Partially checked | Starter Python replays passed; local Lean and a hosted-model session have not been freshly verified. |
 | 2 | Broad project and paper organization | Improved; overview open | Research tracks are separated and the README broadened. A project-wide overview PDF remains in [#36](https://github.com/bruscaj/open-collatz/issues/36). |
-| 2 | Security, reuse and repository hygiene | In progress | Dependency alerts and private reporting are enabled; the weekly website audit passed a manual run. Complete forum migration before considering website branch protection. Preserve active and provenance branches. |
+| 2 | Security, reuse and repository hygiene | In progress | Dependency alerts and private reporting are enabled; the weekly website audit passed a manual run. Verify a protected website merge and Pages deployment. Preserve active and provenance branches. |
 
 Keep proof status and source pins intact. A successful CI run or volunteer replay does not establish an unverified mathematical theorem or substitute for human review. Record important findings and checks below as work proceeds.
 
