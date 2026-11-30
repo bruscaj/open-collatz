@@ -829,8 +829,8 @@
     },
     {
       "path": "docs/quickstarts/ollama.md",
-      "bytes": 4089,
-      "sha256": "17b0f7d225577845f3e4e74872810e49eb0e796d707369f621273eb53253b3c8"
+      "bytes": 4877,
+      "sha256": "ef5cc8a00359f48321d2401463325bcac50b357f8e5f4566202c01da3269371e"
     },
     {
       "path": "docs/quickstarts/openrouter.md",

@@ -73,7 +73,7 @@ Successful model setup is not evidence that its mathematics is correct.
 
 | What happened | Try this |
 | --- | --- |
-| No Ollama models in OpenCode | Confirm the app/server is running and `ollama list` includes the downloaded model. Restart OpenCode afterward. |
+| No Ollama models in OpenCode | Confirm the app/server is running and `ollama list` includes the downloaded model. Restart OpenCode afterward. For CLI runs, use the exact model tag, including `:latest` when listed. |
 | Port already in use | The app may already be serving Ollama; use that instance. |
 | Out of memory or very slow inference | Stop the session; choose a smaller tool-capable model or use the hosted route. Account for context memory, not just download size. |
 | Chat works but tools fail | Check model tool support, context allocation and OpenCode permissions. |
@@ -81,5 +81,16 @@ Successful model setup is not evidence that its mathematics is correct.
 
 Ollama also documents its own [OpenCode launcher](https://docs.ollama.com/integrations/opencode)
 if you prefer that integration. Keep personal configuration outside the repository.
-These instructions were checked on 29 November 2026; no model download or full
-local inference session was performed during this documentation update.
+## What we have actually tested
+
+On 29 November 2026, OpenCode 2.4.3 connected to Ollama 0.20.5 and a cached
+`qwen3:1.7b` model read a repository file through a tool. A subsequent contribution
+attempt failed: it proposed incorrect arithmetic and invalid edit calls. No
+research source changed. The run used CPU inference with 4k, then 8k context;
+it was slow and below the recommended setup above.
+
+The [trial log and receipts](https://github.com/bruscaj/open-collatz/blob/contribution/ollama-validation-20261129/verification/agent_trials/ollama-20261129/PROGRESS.md)
+separate connection success from contribution quality. The larger `qwen3.5:9b`
+example in this guide has **not** been tested end to end here. Start with the
+file-reading check, then verify one small result before giving an agent a larger
+task. Successful installation alone is not a readiness test.
