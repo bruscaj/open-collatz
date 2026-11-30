@@ -156,6 +156,11 @@ test('agent briefs preserve the selected task, budget, and publication boundary'
   await expect(preview).toHaveValue(/needs public baseline/);
   await expect(preview).not.toHaveValue(/Historical reproduction baseline/);
   await expect(preview).toHaveValue(/not independent human review/);
+  await page.selectOption('#agent-task', 'program');
+  await expect(preview).toHaveValue(/Explore one Collatz-type question/);
+  await expect(preview).toHaveValue(/does not need a fabricated executable baseline/);
+  await expect(preview).toHaveValue(/Do not invent citations/);
+  await expect(preview).not.toHaveValue(/Historical reproduction baseline/);
 });
 
 test('agent brief remains copyable when clipboard access fails', async ({page}) => {
