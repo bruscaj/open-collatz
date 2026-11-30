@@ -729,8 +729,8 @@
     },
     {
       "path": "docs/README.md",
-      "bytes": 3353,
-      "sha256": "e6d04513fbcff096714eaf8b3e34c1477cb83bd2508f670ee4971af220994ff4"
+      "bytes": 3460,
+      "sha256": "0c0bdc32bc98a76f4c7b11a759e84f0fcefb4f5385cd355c0694d6bf9d0c083d"
     },
     {
       "path": "docs/agent-coordination.md",
@@ -749,13 +749,13 @@
     },
     {
       "path": "docs/agent-tools.md",
-      "bytes": 3090,
-      "sha256": "742de6c813b19caf0b7a5af1652e7b557cff8405c5f1ea6610ea13d72346cfcc"
+      "bytes": 1306,
+      "sha256": "54e35cb8041e237e09b567be8d3811e180f8f682f33793393fa9f4079f2d5140"
     },
     {
       "path": "docs/ai-contributors.md",
-      "bytes": 7735,
-      "sha256": "dd43a51b6ef5472214d2e510d2ee85d44c776aacf328457af09bb08a24e91861"
+      "bytes": 7855,
+      "sha256": "6cf4e098a45364366e6a52179e504144980383d8fb9ebac4b6d0e4c5a8efd0ff"
     },
     {
       "path": "docs/blueprints/seven-step-capture.md",
@@ -816,6 +816,26 @@
       "path": "docs/problems/r9.md",
       "bytes": 553,
       "sha256": "5a4f177450dad498b84b2c94683de8f21daade9a4b554a5049ea2985350ef16f"
+    },
+    {
+      "path": "docs/quickstarts/README.md",
+      "bytes": 1253,
+      "sha256": "78ff95531a867f7447cfab2a4def09a7be0eaec4b12a699a032e279e07f7e9d5"
+    },
+    {
+      "path": "docs/quickstarts/first-task.md",
+      "bytes": 3120,
+      "sha256": "5fcf669a7135a76019a677a87c1f8b58b8bb841986e85ceb300b2433facfc4fe"
+    },
+    {
+      "path": "docs/quickstarts/ollama.md",
+      "bytes": 4089,
+      "sha256": "17b0f7d225577845f3e4e74872810e49eb0e796d707369f621273eb53253b3c8"
+    },
+    {
+      "path": "docs/quickstarts/openrouter.md",
+      "bytes": 3626,
+      "sha256": "229b17922d009e834d41329d5385130f8f0b65f695ba79cc8bed4f4cfcebe862"
     },
     {
       "path": "docs/reuse-and-credit.md",

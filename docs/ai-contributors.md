@@ -18,8 +18,9 @@ reservations; ordinary contributions can still use the process below.
 
 ## Tools and shared work
 
-You can use [OpenCode with OpenRouter or local Ollama models](agent-tools.md)
-without a paid coding-agent subscription. Read [how to coordinate attempts](agent-coordination.md)
+Choose the [OpenRouter quickstart](quickstarts/openrouter.md) for hosted models
+or the [Ollama quickstart](quickstarts/ollama.md) for a local model. If you already
+have an agent, go straight to [your first task](quickstarts/first-task.md). Read [how to coordinate attempts](agent-coordination.md)
 so your agent and other contributors can work on different pieces and hand off partial results.
 Maintainers can try the optional [OpenHands worker](../scripts/agent-pilot/README.md).
 
