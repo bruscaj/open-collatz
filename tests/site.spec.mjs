@@ -79,25 +79,59 @@ test('Markdown structures and links render without executable content', async ({
   ]);
 });
 
-test('branch drawing starts empty, holds its modulus, and respects reduced motion', async ({page}) => {
+test('branches loop forward and backward, pause, and respect reduced motion', async ({page}) => {
   await page.emulateMedia({reducedMotion: 'no-preference'});
-  await page.goto('index.html');
-  const reset = await page.evaluate(() => {
-    document.querySelector('#wheel').click();
-    const canvas = document.querySelector('#wheel');
-    const pixels = canvas.getContext('2d').getImageData(0, 0, canvas.width, canvas.height).data;
-    return {modulus: document.querySelector('#wheel-modulus').textContent, empty: pixels.every(value => value === 0)};
+  await page.addInitScript(() => {
+    let callbacks = [], time = 0;
+    window.requestAnimationFrame = callback => (callbacks.push(callback), callbacks.length);
+    window.stepAnimation = milliseconds => {
+      for (let elapsed = 0; elapsed < milliseconds; elapsed += 100) {
+        time += 100;
+        const current = callbacks;
+        callbacks = [];
+        current.forEach(callback => callback(time));
+      }
+    };
+    window.wheelInk = () => {
+      const canvas = document.querySelector('#wheel');
+      const pixels = canvas.getContext('2d').getImageData(0, 0, canvas.width, canvas.height).data;
+      let alpha = 0;
+      for (let i = 3; i < pixels.length; i += 4) alpha += pixels[i];
+      return alpha;
+    };
   });
-  expect(reset.empty).toBe(true);
-  await expect(page.locator('#wheel-pause')).toHaveText('Replay');
-  await expect(page.locator('#wheel-modulus')).toHaveText(reset.modulus);
-  const finished = await page.locator('#wheel').evaluate(canvas => canvas.toDataURL());
-  await page.waitForTimeout(250);
-  expect(await page.locator('#wheel').evaluate(canvas => canvas.toDataURL())).toBe(finished);
+  await page.goto('index.html');
   await page.locator('#wheel').click();
-  await expect(page.locator('#wheel-modulus')).not.toHaveText(reset.modulus);
+  const modulus = await page.locator('#wheel-modulus').textContent();
+  expect(await page.evaluate(() => wheelInk())).toBe(0);
+  await page.evaluate(() => stepAnimation(6100));
+  const full = await page.evaluate(() => wheelInk());
+  expect(full).toBeGreaterThan(0);
+  await expect(page.locator('#wheel-pause')).toHaveText('Pause');
+  await page.evaluate(() => stepAnimation(3000));
+  const fading = await page.evaluate(() => wheelInk());
+  expect(fading).toBeGreaterThan(0);
+  expect(fading).toBeLessThan(full);
+  await page.evaluate(() => stepAnimation(3000));
+  expect(await page.evaluate(() => wheelInk())).toBe(0);
+  await page.evaluate(() => stepAnimation(3000));
+  expect(await page.evaluate(() => wheelInk())).toBeGreaterThan(0);
+  await expect(page.locator('#wheel-modulus')).toHaveText(modulus);
+  await page.locator('#wheel-pause').click();
+  const paused = await page.locator('#wheel').evaluate(canvas => canvas.toDataURL());
+  await page.evaluate(() => stepAnimation(3000));
+  expect(await page.locator('#wheel').evaluate(canvas => canvas.toDataURL())).toBe(paused);
+  await page.locator('#wheel-pause').click();
+  await page.evaluate(() => stepAnimation(1000));
+  expect(await page.locator('#wheel').evaluate(canvas => canvas.toDataURL())).not.toBe(paused);
+  await page.locator('#wheel').click();
+  await expect(page.locator('#wheel-modulus')).not.toHaveText(modulus);
+  expect(await page.evaluate(() => wheelInk())).toBe(0);
   await page.emulateMedia({reducedMotion: 'reduce'});
-  await expect(page.locator('#wheel-pause')).toHaveText('Replay');
+  await expect(page.locator('#wheel-pause')).toHaveText('Play');
+  const reduced = await page.locator('#wheel').evaluate(canvas => canvas.toDataURL());
+  await page.evaluate(() => stepAnimation(12000));
+  expect(await page.locator('#wheel').evaluate(canvas => canvas.toDataURL())).toBe(reduced);
 });
 
 test('agent briefs preserve the selected task, budget, and publication boundary', async ({page}) => {

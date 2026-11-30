@@ -7,19 +7,19 @@ const motionPreference = matchMedia("(prefers-reduced-motion: reduce)");
 let modulus = 128;
 let running = !motionPreference.matches;
 let progress = motionPreference.matches ? 1 : 0, previousTime = 0;
+let direction = motionPreference.matches ? -1 : 1;
 const moduli = [16, 24, 32, 48, 64, 96, 128, 192, 256];
 function syncPause() {
-  pauseButton.textContent = progress >= 1 ? "Replay" : running ? "Pause" : "Play";
+  pauseButton.textContent = running ? "Pause" : "Play";
   pauseButton.setAttribute("aria-pressed", String(!running));
 }
 pauseButton.addEventListener("click", () => {
-  if (progress >= 1) { progress = 0; running = true; }
-  else running = !running;
+  running = !running;
   syncPause();
 });
 motionPreference.addEventListener("change", () => {
   running = !motionPreference.matches;
-  if (motionPreference.matches) progress = 1;
+  if (motionPreference.matches) { progress = 1; direction = -1; }
   drawWheel(); syncPause();
 });
 function changeModulus() {
@@ -27,6 +27,7 @@ function changeModulus() {
   modulus = choices[Math.floor(Math.random() * choices.length)];
   modulusLabel.textContent = modulus;
   progress = motionPreference.matches ? 1 : 0;
+  direction = motionPreference.matches ? -1 : 1;
   running = !motionPreference.matches;
   syncPause();
   drawWheel();
@@ -73,9 +74,11 @@ function animate(time) {
   const elapsed = previousTime ? Math.min(time - previousTime, 100) : 0;
   previousTime = time;
   if (running && !document.hidden && wheel.getClientRects().length) {
-    progress = Math.min(1, progress + elapsed / 6000);
+    progress += direction * elapsed / 6000;
+    // Reflect at each endpoint: fill, fade back to empty, then fill again.
+    if (progress >= 1) { progress = 2 - progress; direction = -1; }
+    else if (progress <= 0) { progress = -progress; direction = 1; }
     drawWheel();
-    if (progress >= 1) { running = false; syncPause(); }
   }
   requestAnimationFrame(animate);
 }
