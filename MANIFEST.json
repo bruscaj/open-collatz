@@ -3015,7 +3015,7 @@
     {
       "path": "lean/frontier/FamilyCoverTheory.lean",
       "bytes": 34663,
-      "sha256": "9ba03008cdd2da4169b3a9b4c9e7ab70993263cc6d21f301885a2927d7c52669"
+      "sha256": "0688b1e223c14bf5de85d9d450169151f6b1dc96fcab49b686bb0f5dc032bd6e"
     },
     {
       "path": "lean/frontier/FrontierAdversarial.lean",
