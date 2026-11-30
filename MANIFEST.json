@@ -43,6 +43,11 @@
       "sha256": "7d27afffc9912aae0f22dcd2dbb0052b5f6d7db381e5240e6c3ede6ad641066f"
     },
     {
+      "path": ".github/workflows/site-dependency-audit.yml",
+      "bytes": 1283,
+      "sha256": "60bb6104a190f19bf3969f70ccbf5aa0d2665091a76cb203447a207eae3dbc99"
+    },
+    {
       "path": ".github/workflows/site-snapshot.yml",
       "bytes": 1252,
       "sha256": "ee3ee372957bd6d449c7b7b3918f494da71ed62e101b03c9862cc1da92428912"
@@ -879,8 +884,8 @@
     },
     {
       "path": "docs/reproduce.md",
-      "bytes": 12626,
-      "sha256": "c986c0f7f097fa55e2a35ed29ea7eff6dd04aecfb6510f8784364f7bae8b446c"
+      "bytes": 13086,
+      "sha256": "1e285ccccecbbc7e63c484d555017a5cd33c5f770ce850a160af25f1920c8db0"
     },
     {
       "path": "docs/reuse-and-credit.md",
