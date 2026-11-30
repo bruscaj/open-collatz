@@ -1,10 +1,10 @@
 name: Build project overview
 on:
   pull_request:
-    paths: ['papers/overview/**', 'tex/research_updates.tex', 'tex/perturbation_basin_register.tex', 'tex/research_ledger_digest.tex', 'scripts/build_overview.py', '.github/workflows/overview.yml']
+    paths: ['paper.tex', 'paper.pdf', 'papers/overview/**', 'tex/research_updates.tex', 'tex/perturbation_basin_register.tex', 'tex/research_ledger_digest.tex', 'scripts/build_overview.py', '.github/workflows/overview.yml']
   push:
     branches: [main]
-    paths: ['papers/overview/**', 'tex/research_updates.tex', 'tex/perturbation_basin_register.tex', 'tex/research_ledger_digest.tex', 'scripts/build_overview.py', '.github/workflows/overview.yml']
+    paths: ['paper.tex', 'paper.pdf', 'papers/overview/**', 'tex/research_updates.tex', 'tex/perturbation_basin_register.tex', 'tex/research_ledger_digest.tex', 'scripts/build_overview.py', '.github/workflows/overview.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -22,7 +22,9 @@ jobs:
         run: |
           python3 scripts/build_overview.py --output "$RUNNER_TEMP/overview.pdf"
           source_sha=$(python3 scripts/build_overview.py --source-hash)
-          pdfinfo papers/overview/overview.pdf | grep -F "Source SHA256: $source_sha"
+          pdfinfo paper.pdf | grep -F "Source SHA256: $source_sha"
+          cmp paper.pdf papers/overview/overview.pdf
+          cmp paper.tex papers/overview/overview.tex
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: overview-${{ github.sha }}

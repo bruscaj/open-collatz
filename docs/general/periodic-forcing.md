@@ -1,6 +1,6 @@
 # Periodic forcing: research program and release
 
-This is one research program within [Open Collatz](../../README.md). The [periodic-forcing paper](../../paper.pdf) and its [source](../../paper.tex) remain at their existing paths for stable links and reproducible builds. The paper is a subject-specific research draft, not an overview of all project work.
+This is one research program within [Open Collatz](../../README.md). The [periodic-forcing paper](../../papers/periodic_forcing/paper.pdf) and its [source](../../papers/periodic_forcing/paper.tex) live in the program directory. The paper is a subject-specific research draft, not an overview of all project work.
 
 ## The current seven-step result
 

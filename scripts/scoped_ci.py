@@ -58,15 +58,19 @@ def select_scope(event, base, head):
     changed.discard("MANIFEST.json")
     if not changed:
         return "full"
-    manuscript = "paper.tex" in changed or any(
+    # The root paper is the overview, with its own build. Do not classify it
+    # as the separate periodic-forcing manuscript.
+    if changed & {"paper.tex", "paper.pdf"}:
+        return "full"
+    manuscript = "papers/periodic_forcing/paper.tex" in changed or any(
         p.startswith("tex/") and p.endswith(".tex") for p in changed
     )
     allowed = all(
-        is_doc(p) or p in {"paper.tex", "paper.pdf"} or
+        is_doc(p) or p in {"papers/periodic_forcing/paper.tex", "papers/periodic_forcing/paper.pdf"} or
         (p.startswith("tex/") and p.endswith(".tex"))
         for p in changed
     )
-    if not allowed or ("paper.pdf" in changed and not manuscript):
+    if not allowed or ("papers/periodic_forcing/paper.pdf" in changed and not manuscript):
         return "full"
     return "manuscript" if manuscript else "docs"
 

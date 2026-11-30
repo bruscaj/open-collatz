@@ -1,8 +1,8 @@
 # Research papers
 
-Start with the [project-wide research overview](overview/overview.pdf) ([source](overview/overview.tex), [build instructions](overview/README.md)). It organizes the programs and selected results and links to the complete records; its summaries await independent human review.
+Start with the [project-wide research overview](../paper.pdf) ([source](../paper.tex), [build instructions](overview/README.md)). It organizes the programs and selected results and links to the complete records; its summaries await independent human review.
 
-These manuscripts have different scopes and evidence. See each paper for authorship and disclosures. The M4, R8, and R9 candidates remain open for independent human review. The run-length-only O3′ package has source-pinned machine verification in its stated scope, with human review still open. The [periodic-forcing paper](../paper.pdf) covers periodic forcing and basin structure; see its [program guide](../docs/general/periodic-forcing.md). It is one paper within Open Collatz, not a survey of the entire project.
+These manuscripts have different scopes and evidence. See each paper for authorship and disclosures. The M4, R8, and R9 candidates remain open for independent human review. The run-length-only O3′ package has source-pinned machine verification in its stated scope, with human review still open. The [periodic-forcing paper](periodic_forcing/paper.pdf) covers periodic forcing and basin structure; see its [program guide](../docs/general/periodic-forcing.md). It is one paper within Open Collatz, not a survey of the entire project.
 
 | Draft | Mathematical development | Limit |
 | --- | --- | --- |

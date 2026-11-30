@@ -22,7 +22,7 @@ Build reusable rules for composing affine branches, finding common futures at un
 
 ## Other established directions
 
-The manuscript also develops inverse counts in arithmetic progressions, synchronization of finite seed sets, and sharp bounds at small impulse support. Contributors can independently replay a certificate or test which hypotheses carry over to a new forcing word. [Manuscript](../paper.pdf) · [Claim and evidence map](../claims.json)
+The manuscript also develops inverse counts in arithmetic progressions, synchronization of finite seed sets, and sharp bounds at small impulse support. Contributors can independently replay a certificate or test which hypotheses carry over to a new forcing word. [Manuscript](../papers/periodic_forcing/paper.pdf) · [Claim and evidence map](../claims.json)
 
 ## Independent review of public open-problem work
 
