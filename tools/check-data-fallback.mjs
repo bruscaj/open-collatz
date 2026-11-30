@@ -3,7 +3,7 @@ export async function checkDataFallback(page, base) {
   const errors = [];
   page.on("pageerror", error => errors.push(error.message));
   await page.unrouteAll({behavior:"wait"});
-  await page.goto(base+"forum.html");
+  await page.goto(base+"forum.html", {waitUntil:"networkidle"});
   for (const failure of ["rate-limit", "server", "network", "invalid-json", "timeout"]) {
     await page.route("https://api.github.com/**", route => {
       if (failure === "network") return route.abort();
@@ -17,6 +17,7 @@ export async function checkDataFallback(page, base) {
       await page.waitForFunction(() => document.querySelector("#board-status").textContent.includes("Saved copy from"), {timeout:15000});
       const rows = await page.locator(file === "index" ? "#activity-feed li" : ".board-row").count();
       if (!rows) throw new Error(failure + ": empty " + file);
+      await page.waitForLoadState("networkidle");
       report.push({failure,file,rows});
     }
     await page.unroute("https://api.github.com/**");

@@ -29,6 +29,12 @@ function renderRecordText(source, sourceUrl = recordFileBase) {
       block.setAttribute("role", "region");
       block.setAttribute("aria-label", "Code block");
     }
+    block.addEventListener("keydown", event => {
+      if (event.target !== block || block.scrollWidth <= block.clientWidth) return;
+      if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+      event.preventDefault();
+      block.scrollLeft += event.key === "ArrowRight" ? 40 : -40;
+    });
   }
   return container;
 }

@@ -8,7 +8,11 @@ export default defineConfig({
   retries: 0,
   reporter: [['list'], ['html', {open: 'never'}]],
   use: {baseURL: 'http://127.0.0.1:8765/', trace: 'retain-on-failure'},
-  projects: [{name: 'chromium', use: {...devices['Desktop Chrome']}}],
+  projects: [
+    {name: 'chromium', use: {...devices['Desktop Chrome']}},
+    {name: 'webkit', use: {...devices['Desktop Safari']},
+     grep: /GitHub failure cases|all pages load|all manuscripts render|mobile reader|quickstart routes|long record details|stalled remote|rendered code blocks/},
+  ],
   webServer: {
     command: 'python3 -m http.server 8765 --bind 127.0.0.1',
     url: 'http://127.0.0.1:8765/',
