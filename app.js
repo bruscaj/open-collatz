@@ -320,6 +320,13 @@ async function showActivity(request, refresh) {
   ];
   const feed = document.querySelector("#activity-feed");
   feed.replaceChildren();
+  const incomplete = feeds.some(result => result.status === "rejected");
+  if (incomplete && !ongoing.length && !outcomes.length) {
+    feed.hidden = true;
+    boardStatus.textContent = "Activity is temporarily unavailable. Browse the repository or try again.";
+    offerRetry("activity");
+    return;
+  }
   for (const [heading, entries] of [["Work underway", ongoing], ["Recent outcomes", outcomes]]) {
     const section = element("section");
     section.append(element("h3", heading));
@@ -338,10 +345,10 @@ async function showActivity(request, refresh) {
   }
   feed.append(resultLink("Explore mathematical results and proof status →", "claims.html"));
   feed.hidden = false;
-  boardStatus.textContent = feeds.every(f => f.status === "fulfilled")
-    ? "From GitHub · public attempt notes, assignees, PR authors and release publishers"
-    : "Some GitHub feeds are unavailable. Showing the activity we could load.";
-  if (feeds.some(feed => feed.status === "rejected")) offerRetry("activity");
+  boardStatus.textContent = incomplete
+    ? "Some activity is unavailable. Showing the updates we could load."
+    : "Recent updates from GitHub";
+  if (incomplete) offerRetry("activity");
 }
 
 function offerRetry(name) {
