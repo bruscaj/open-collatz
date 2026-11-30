@@ -350,7 +350,7 @@ test('clicking the body of a manuscript card opens its paper', async ({page}) =>
 test('long forum posts can be scrolled by keyboard', async ({page}) => {
   const item = {number:1,title:'Example discussion',bodyText:'A line of discussion.\n'.repeat(150),
     author:{login:'contributor'},category:{name:'General'},comments:{totalCount:1,nodes:[{author:{login:'reviewer'},bodyText:'A line of reply.\n'.repeat(150),replies:{nodes:[]}}]}};
-  await page.route('https://raw.githubusercontent.com/bruscaj/open-collatz/gh-pages/forum.json', route => route.fulfill({json:[item]}));
+  await page.route('https://raw.githubusercontent.com/bruscaj/open-collatz/site-data/forum.json', route => route.fulfill({json:[item]}));
   await page.goto('forum.html');
   await page.locator('#forum-threads summary').click();
   const bodies = page.locator('#forum-threads .forum-body');
@@ -361,6 +361,15 @@ test('long forum posts can be scrolled by keyboard', async ({page}) => {
     await page.keyboard.press('PageDown');
     await expect.poll(() => body.evaluate(element => element.scrollTop)).toBeGreaterThan(0);
   }
+});
+
+test('forum falls back to the legacy feed when the new feed is unavailable', async ({page}) => {
+  const item = {number:42,title:'Legacy discussion',bodyText:'Previous feed',author:null,
+    category:{name:'General'},comments:{totalCount:0,nodes:[]}};
+  await page.route('https://raw.githubusercontent.com/bruscaj/open-collatz/site-data/forum.json', route => route.fulfill({status:404}));
+  await page.route('https://raw.githubusercontent.com/bruscaj/open-collatz/gh-pages/forum.json', route => route.fulfill({json:[item]}));
+  await page.goto('forum.html');
+  await expect(page.locator('#forum-threads summary')).toContainText('Legacy discussion');
 });
 
 test('manuscript table of contents opens the selected page', async ({page}) => {
