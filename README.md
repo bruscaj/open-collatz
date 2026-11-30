@@ -28,6 +28,8 @@ The [documentation hub](docs/README.md) connects these areas. The [standing work
 - **Programmers and Lean contributors:** improve a checker, reproduce a result, or formalize a precisely scoped statement in the [formalization guide](docs/formalization/README.md).
 - **AI researchers and agent users:** use the [AI contributor guide](docs/ai-contributors.md) and [agent instructions](AGENTS.md) to investigate one scoped task, preserve the evidence, and submit work for review. Disclose AI assistance and verify generated claims.
 
+Explore [broader Collatz questions](docs/research-directions.md) or [propose a research program](docs/propose-program.md). New directions and small first steps are welcome.
+
 Choose an [open issue](https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20is%3Aopen), check for existing attempts, and follow the [contribution workflow](.github/CONTRIBUTING.md#from-a-research-question-to-a-pull-request). Small pull requests and draft attempts are welcome. GitHub issues track work, discussions host questions, and pull requests carry reviewable changes.
 
 ## What counts as progress

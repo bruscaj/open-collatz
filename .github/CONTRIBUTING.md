@@ -4,6 +4,8 @@ We welcome contributions to the original Collatz conjecture and any open Collatz
 
 See the [documentation hub](../docs/README.md) for problem attempts, theory studies, and Lean progress. The [AI contributor guide](../docs/ai-contributors.md) has starter prompts for navigation and autonomous contribution.
 
+The [broader questions guide](../docs/research-directions.md) introduces directions beyond the existing tracks. To organize a new direction, [propose a research program](../docs/propose-program.md); a finished proof is not required.
+
 ## From a research question to a pull request
 
 1. Pick an [open task](https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20is%3Aopen) or find a result in the [research roadmap](../docs/roadmap.md), [claim catalogue](../claims.json), or [papers index](../papers/README.md). Comment on the task if you are starting it. For a new problem, result, or substantial revision, open an issue with the exact question, map and domain where applicable, relevant sources, and a checkable first step. Small corrections can go straight to a pull request.
@@ -21,6 +23,12 @@ For ongoing priorities, see the [standing work](../docs/README.md#standing-work)
 - For a certificate or experiment, specify what you enumerated, the bounds, the command, and the output. Say whether the check is exact or numerical, and whether it is exhaustive or sampled.
 - For Lean, give the file, declaration, toolchain, and relevant build or axiom audit. State exactly which part of the mathematical claim is formalized.
 - Report a failed approach with its exact obstruction, counterexample, or search limit. Include enough information for another contributor to pick up where you stopped.
+
+## Keep submissions reviewable
+
+An issue can ask a preliminary question. For a PR, focus on one checkable contribution, identify the exact claim or change and the evidence, and disclose relevant gaps. Link related work and earlier attempts; if an argument is long, point reviewers to a self-contained step and explain its dependencies. Do not submit many unreviewed generated claims as established results. If AI helped, identify its role and what a person checked.
+
+Maintainers may ask for clarification or a smaller change, link or close duplicates, defer work for lack of review capacity, or decline out-of-scope or unreviewable submissions. CI checks and merging do not by themselves certify a mathematical claim. Record independent human review and Lean coverage separately, at the exact scope actually checked.
 
 ## Credit and review
 

@@ -1,0 +1,36 @@
+name: Propose a research program
+description: Suggest a coordinated direction for Collatz or a related dynamical system.
+title: "[Program] "
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question and scope
+      description: What would the program study? Define the map, domain, and iteration convention if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context and sources
+      description: Link related literature or project work, or describe what you searched and what you have not yet checked.
+  - type: textarea
+    id: first-task
+    attributes:
+      label: A first checkable task
+      description: Suggest one small task and what a useful outcome would look like. Reproduction, literature review, or an obstruction is welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: status
+    attributes:
+      label: Evidence, limits, and assistance
+      description: Distinguish ideas, conjectures, arguments, computations, and Lean proofs; mention gaps and any AI assistance and human checks.
+  - type: textarea
+    id: coordination
+    attributes:
+      label: Coordination
+      description: Would you like to coordinate this direction or help review work? No commitment is required to suggest it.
+  - type: markdown
+    attributes:
+      value: "A proposal is public discussion, not an endorsement or a proof. Please share only material you have permission to publish. See the [program guide](https://github.com/bruscaj/open-collatz/blob/main/docs/propose-program.md) for triage and review."
