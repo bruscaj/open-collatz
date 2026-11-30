@@ -2,6 +2,8 @@
 
 Run the commands below from the repository root. This guide preserves the scope and source-pinned receipts for the existing releases; see the [project README](../README.md) for the broader research program.
 
+GitHub dependency alerts cover the default branch. A separate weekly [website dependency audit](../.github/workflows/site-dependency-audit.yml) checks the `gh-pages` npm lockfile and the documented vendored PDF.js package for high or critical npm advisories. The workflow can also be dispatched manually. It does not automatically update dependencies or prove the site secure; when updating PDF.js, update the audit pin alongside the website's vendor record.
+
 ## Reproduce
 
 GitHub Actions selects the verification scope from the complete PR diff. Changes

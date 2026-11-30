@@ -1,0 +1,35 @@
+name: Audit website dependencies
+on:
+  schedule:
+    - cron: '23 8 * * 1'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/site-dependency-audit.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: gh-pages
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - name: Audit the website lockfile
+        run: npm audit --audit-level=high
+      - name: Audit the vendored PDF.js package
+        if: success() || failure()
+        run: |
+          # Fail visibly if the website's documented vendor pin has changed.
+          grep -F 'npm pack --ignore-scripts pdfjs-dist@5.4.624 ' vendor/pdfjs/README.md
+          audit_dir="$(mktemp -d)"
+          cd "$audit_dir"
+          printf '%s\n' '{"name":"pdfjs-audit","version":"1.0.0","private":true}' > package.json
+          # Keep this version in step with gh-pages/vendor/pdfjs/README.md.
+          npm install --package-lock-only --ignore-scripts --no-audit --no-fund pdfjs-dist@5.4.624
+          npm audit --audit-level=high

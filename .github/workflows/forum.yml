@@ -29,7 +29,7 @@ jobs:
           gh api graphql -F query=@.github/forum/feed.graphql -f owner=bruscaj -f name=open-collatz --jq '.data.repository.discussions.nodes' > "$RUNNER_TEMP/forum.json"
           jq -e 'type == "array"' "$RUNNER_TEMP/forum.json" >/dev/null
           endpoint="repos/$GITHUB_REPOSITORY/contents/forum.json"
-          old=$(gh api "$endpoint?ref=gh-pages" --jq .sha)
+          old=$(gh api "$endpoint?ref=site-data" --jq .sha)
           new=$(git hash-object "$RUNNER_TEMP/forum.json")
           if [[ "$old" == "$new" ]]; then exit 0; fi
-          base64 -w0 "$RUNNER_TEMP/forum.json" | gh api --method PUT "$endpoint" -f branch=gh-pages -f sha="$old" -f message="Refresh public discussions" -F content=@- --silent
+          base64 -w0 "$RUNNER_TEMP/forum.json" | gh api --method PUT "$endpoint" -f branch=site-data -f sha="$old" -f message="Refresh public discussions" -F content=@- --silent
