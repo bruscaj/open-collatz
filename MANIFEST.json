@@ -739,8 +739,8 @@
     },
     {
       "path": "docs/README.md",
-      "bytes": 3460,
-      "sha256": "0c0bdc32bc98a76f4c7b11a759e84f0fcefb4f5385cd355c0694d6bf9d0c083d"
+      "bytes": 3556,
+      "sha256": "2cd1c4ac39ad33209f4b049e6d9cef01df246c341b27ded38d8bf0fe4b9cd377"
     },
     {
       "path": "docs/agent-coordination.md",
@@ -851,6 +851,11 @@
       "path": "docs/quickstarts/openrouter.md",
       "bytes": 3626,
       "sha256": "229b17922d009e834d41329d5385130f8f0b65f695ba79cc8bed4f4cfcebe862"
+    },
+    {
+      "path": "docs/related-projects.md",
+      "bytes": 8932,
+      "sha256": "d335ea1e7bde8fbe2c2322fdfb3f9656ed890afd27f0bcd539b05b642e1e2626"
     },
     {
       "path": "docs/reuse-and-credit.md",
