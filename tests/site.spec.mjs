@@ -267,3 +267,20 @@ test('newest valid public snapshot wins and the bundled copy remains a fallback'
   await page.reload();
   await expect(page.locator('#contributors-list')).toContainText('@bundled-user');
 });
+
+
+test('long record details can be scrolled using the keyboard', async ({page}) => {
+  await page.goto('issues.html');
+  await page.locator('.board-row').first().click();
+  const details = page.locator('#record-body');
+  await expect(details).toBeVisible();
+  await details.evaluate(element => {
+    const spacer = document.createElement('div');
+    spacer.style.height = '2000px';
+    element.append(spacer);
+  });
+  await details.focus();
+  await expect(details).toBeFocused();
+  await page.keyboard.press('PageDown');
+  await expect.poll(() => details.evaluate(element => element.scrollTop)).toBeGreaterThan(0);
+});
