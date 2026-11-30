@@ -24,9 +24,7 @@
     status.textContent = "From GitHub · up to 100 accounts";
   } catch {
     try {
-      const response = await fetch("site-data.json", {signal: AbortSignal.timeout(5000)});
-      if (!response.ok) throw new Error("Snapshot unavailable");
-      const snapshot = await response.json();
+      const snapshot = await getPublicSnapshot();
       if (!Array.isArray(snapshot.contributors)) throw new Error("No contributor snapshot");
       render(snapshot.contributors);
       status.textContent = "Saved GitHub snapshot · may be out of date";

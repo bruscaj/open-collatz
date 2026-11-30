@@ -106,23 +106,6 @@ const loadedAt = new Map();
 const viewCacheLifetime = 2 * 60 * 1000;
 
 const snapshotSources = new Map();
-let snapshotRequest;
-
-function getSnapshot() {
-  snapshotRequest ??= fetch("site-data.json", {signal: AbortSignal.timeout(5000)})
-    .then(async response => {
-      if (!response.ok) throw new Error("Saved data unavailable");
-      const data = await response.json();
-      if (!data.views || !/^[0-9a-f]{40}$/.test(data.revision) || !Number.isFinite(Date.parse(data.capturedAt))) {
-        throw new Error("Invalid saved data");
-      }
-      return data;
-    }).catch(error => {
-      snapshotRequest = undefined;
-      throw error;
-    });
-  return snapshotRequest;
-}
 
 function savedNotice(names) {
   const dates = names.map(name => snapshotSources.get(name)).filter(Boolean);
@@ -136,7 +119,7 @@ async function loadView(name, refresh = false) {
     snapshotSources.delete(name);
     return rows;
   } catch {
-    const snapshot = await getSnapshot();
+    const snapshot = await getPublicSnapshot();
     const rows = views[name].map(snapshot.views[name], snapshot.revision);
     loaded.set(name, rows);
     loadedAt.delete(name);
@@ -155,7 +138,7 @@ async function loadComments() {
     snapshotSources.delete("comments");
     return comments;
   } catch {
-    const snapshot = await getSnapshot();
+    const snapshot = await getPublicSnapshot();
     snapshotSources.set("comments", snapshot.capturedAt);
     return snapshot.comments;
   }
