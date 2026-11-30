@@ -26,9 +26,11 @@ For ongoing priorities, see the [standing work](../docs/README.md#standing-work)
 
 ## Keep submissions reviewable
 
-An issue can ask a preliminary question. For a PR, focus on one checkable contribution, identify the exact claim or change and the evidence, and disclose relevant gaps. Link related work and earlier attempts; if an argument is long, point reviewers to a self-contained step and explain its dependencies. Do not submit many unreviewed generated claims as established results. If AI helped, identify its role and what a person checked.
+An issue can ask a preliminary question. For a PR, focus on one checkable contribution, identify the exact claim or change and the evidence, and disclose relevant gaps. Link related work and earlier attempts; if an argument is long, point reviewers to a self-contained step and explain its dependencies. For a batch of ideas or generated output, start with one scoped, checked submission and coordinate before opening more. Do not submit unreviewed generated claims as established results. If AI helped, identify its role and what a person checked.
 
 Maintainers may ask for clarification or a smaller change, link or close duplicates, defer work for lack of review capacity, or decline out-of-scope or unreviewable submissions. CI checks and merging do not by themselves certify a mathematical claim. Record independent human review and Lean coverage separately, at the exact scope actually checked.
+
+GitHub issues and PRs are public when submitted; they are not screened before appearing. Maintainers decide what enters the curated repository and may use GitHub's moderation tools when necessary. There is no automatic mathematical quality or spam filter implied by these guidelines, and review time depends on volunteer capacity.
 
 ## Credit and review
 

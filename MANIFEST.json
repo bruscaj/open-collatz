@@ -4,8 +4,8 @@
   "files": [
     {
       "path": ".github/CONTRIBUTING.md",
-      "bytes": 7586,
-      "sha256": "94e43c03061fbafc6e3170ebaebb563b70d6ef5817492fbe9d18cea857dcddad"
+      "bytes": 8033,
+      "sha256": "ca052d96e5977997476554f68630b709ff8a48a24f21bee6c2f9e913f740ab6f"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/agent-task.yml",
@@ -814,8 +814,8 @@
     },
     {
       "path": "docs/open-questions.md",
-      "bytes": 12136,
-      "sha256": "7338255d30c1c34fe929d3aeee28a18d03b57ce7cec950f68d922b79a69066b6"
+      "bytes": 12335,
+      "sha256": "f9c0193f9427445521764e20dda24ce64a8881f5798aa3920f63933ea2acd6e1"
     },
     {
       "path": "docs/problems/README.md",
@@ -894,8 +894,8 @@
     },
     {
       "path": "docs/related-projects.md",
-      "bytes": 8932,
-      "sha256": "d335ea1e7bde8fbe2c2322fdfb3f9656ed890afd27f0bcd539b05b642e1e2626"
+      "bytes": 9537,
+      "sha256": "700a57dd36499cc9b093456fb74508b55faa8cec6c1c86065bd87b6d9e35bb6a"
     },
     {
       "path": "docs/reproduce.md",
@@ -904,13 +904,13 @@
     },
     {
       "path": "docs/research-directions.md",
-      "bytes": 3314,
-      "sha256": "d19c42d14b9d406d78e9549a84498c101b82571654f00d72cb4eac1f4125777e"
+      "bytes": 4415,
+      "sha256": "fb0bb58bf0cb7db38c1f681946406073e962133daf224952e91b8b8fbcd2cba1"
     },
     {
       "path": "docs/research-programs-progress.md",
-      "bytes": 2184,
-      "sha256": "9cbc7a3aade4dd4e1875239ae602ba217a784bbc3e8634d5be8f121073e0bc68"
+      "bytes": 3045,
+      "sha256": "4410a08e003a456d8fdada4d4fc732de16f4a94e0432a35766ac9701151fbde7"
     },
     {
       "path": "docs/reuse-and-credit.md",
@@ -924,8 +924,8 @@
     },
     {
       "path": "docs/roadmap.md",
-      "bytes": 5077,
-      "sha256": "6a2f0d0ba00184586ebc088236f94bed4bb11838ca113cb910a82aba0bbd6c3e"
+      "bytes": 5297,
+      "sha256": "cc912f26a82dfe773b8d6df3e4fc0dd0fde073b41148ad3f551fe27351ac6210"
     },
     {
       "path": "docs/site-data-refresh.md",
