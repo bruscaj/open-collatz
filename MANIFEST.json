@@ -4,8 +4,8 @@
   "files": [
     {
       "path": ".github/CONTRIBUTING.md",
-      "bytes": 5086,
-      "sha256": "9286d9851e51b77f22d0f4d510102ac3cd0e9424bd613680da5abfc6f40002b3"
+      "bytes": 5408,
+      "sha256": "f68e1d6a754292444688557741aff89d0041ba5c6686c313a0d37d32c4ab2dc4"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/agent-task.yml",
@@ -34,8 +34,8 @@
     },
     {
       "path": ".github/workflows/forum.yml",
-      "bytes": 1257,
-      "sha256": "24274451ad5cb6bed9851c91c8cc987c82b635fe228197c4523c7126726f45d6"
+      "bytes": 1327,
+      "sha256": "7d27afffc9912aae0f22dcd2dbb0052b5f6d7db381e5240e6c3ede6ad641066f"
     },
     {
       "path": ".github/workflows/site-snapshot.yml",

@@ -34,4 +34,6 @@ Use the checks for the files you change. The [reproduction guide](../README.md#r
 
 Maintainers review whether the claim matches the evidence and whether the result fits the paper or the research register. GitHub runs the repository verification workflow before merge. Include the checks you ran locally and any checks still pending in the PR.
 
+GitHub enforces the required checks and resolution of review threads, but does not currently require an approving review count. A passing check is not an independent mathematical review. Record human review separately, including its scope and the revision examined, as described in the [review guide](../docs/review.md).
+
 See [reuse and credit](../docs/reuse-and-credit.md) for contribution terms and citation guidance. Follow the [review guide](../docs/review.md) when submitting a human review. Use public sources in issues and PRs, and discuss proposed third-party material with a maintainer before adding it.
