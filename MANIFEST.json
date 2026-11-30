@@ -828,6 +828,11 @@
       "sha256": "5a4f177450dad498b84b2c94683de8f21daade9a4b554a5049ea2985350ef16f"
     },
     {
+      "path": "docs/project-admin-progress.md",
+      "bytes": 1882,
+      "sha256": "8e97c99ed31a0bf212ddb7338c161f56cb1419b53f658588ad1a06fd67bb0573"
+    },
+    {
       "path": "docs/quickstarts/README.md",
       "bytes": 1296,
       "sha256": "e08afded812cff40069841bb091d906389b1e4ee22c6023faaaa06c1533796b9"

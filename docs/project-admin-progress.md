@@ -1,0 +1,18 @@
+# Project administration: work tracker
+
+Started 30 November 2026. This tracks a five-hour maintenance pass, not mathematical proof progress. Statuses describe checks actually completed, not assumptions that a feature is live.
+
+| Priority | Work | Status | Next evidence or action |
+| --- | --- | --- | --- |
+| 1 | Audit the deployed site and its core routes, mobile layout, accessibility and data-failure handling | In progress | Run existing browser tests and inspect representative workflows and live HTTPS. |
+| 1 | Review pending administrative PRs and current CI; avoid active contributor experiments | In progress | Check PR #34 and the documentation reorganization in #35 against current main. |
+| 1 | Make the volunteer distribution pilot understandable and verify what is actually deployed | In progress | Compare documentation, workflow configuration, queue state and tests; do not claim activation without a real end-to-end volunteer session. |
+| 2 | Test contributor quickstarts and agent handoff paths | Pending | Check commands against installed tools and report credentials or model limitations. |
+| 2 | Clarify broad project versus subject-specific papers | In progress | Review #35 and track the project-wide overview PDF in [#36](https://github.com/bruscaj/open-collatz/issues/36). |
+| 2 | Review repo hygiene, reproducibility and reuse opportunities | Pending | Inspect workflows and branch state, preserving active work. |
+
+Keep proof status and source pins intact. A successful CI run or volunteer replay does not establish an unverified mathematical theorem or substitute for human review. Record important findings and checks below as work proceeds.
+
+## Log
+
+- Started the administration pass. The volunteer coordination documentation describes a proposed pilot; activation and a real end-to-end session still need verification against the current deployment.
