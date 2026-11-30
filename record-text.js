@@ -21,5 +21,14 @@ function renderRecordText(source, sourceUrl = recordFileBase) {
   const container = document.createElement("div");
   container.className = "record-description";
   container.innerHTML = recordMarkdown.render(source, {sourceUrl});
+  // Code blocks and tables may scroll independently of their parent panel.
+  // A keyboard user needs to be able to focus them to scroll their contents.
+  for (const block of container.querySelectorAll("pre, table")) {
+    block.tabIndex = 0;
+    if (block.tagName === "PRE") {
+      block.setAttribute("role", "region");
+      block.setAttribute("aria-label", "Code block");
+    }
+  }
   return container;
 }

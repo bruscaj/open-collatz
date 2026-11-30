@@ -297,3 +297,19 @@ test('a stalled remote snapshot does not block the bundled fallback', async ({pa
   await expect(page.locator('#board-status')).toContainText('Saved copy from', {timeout:3500});
   await expect(page.locator('.board-row').first()).toBeVisible();
 });
+
+
+test('rendered code blocks can be scrolled by keyboard', async ({page}) => {
+  await page.goto('issues.html');
+  await page.locator('.board-row').first().click();
+  const code = page.locator('#record-body').locator('pre');
+  await page.evaluate(() => {
+    const rendered = renderRecordText('```\n' + 'x'.repeat(1000) + '\n```');
+    document.querySelector('#record-body').replaceChildren(rendered);
+  });
+  await code.focus();
+  await expect(code).toBeFocused();
+  await expect(code).toHaveAttribute('aria-label', 'Code block');
+  await page.keyboard.press('ArrowRight');
+  await expect.poll(() => code.evaluate(element => element.scrollLeft)).toBeGreaterThan(0);
+});
