@@ -5,7 +5,7 @@
     {
       "id": "REL-01",
       "tex_label": "thm:admissibility",
-      "manuscript": "tex/foundations.tex",
+      "manuscript": "papers/periodic_forcing/tex/foundations.tex",
       "title": "General admissibility and conservative-word classification",
       "evidence_status": "complete analytical proof",
       "artifacts": [
@@ -32,7 +32,7 @@
     {
       "id": "REL-02",
       "tex_label": "prop:height-conjugacy",
-      "manuscript": "tex/foundations.tex",
+      "manuscript": "papers/periodic_forcing/tex/foundations.tex",
       "title": "Binary-height conjugacy and safe domain",
       "evidence_status": "complete analytical proof",
       "artifacts": [
@@ -61,7 +61,7 @@
     {
       "id": "REL-03",
       "tex_label": "prop:affine-parity",
-      "manuscript": "tex/foundations.tex",
+      "manuscript": "papers/periodic_forcing/tex/foundations.tex",
       "title": "Finite parity branch identity",
       "evidence_status": "complete analytical proof",
       "artifacts": [
@@ -87,7 +87,7 @@
     {
       "id": "REL-04",
       "tex_label": "thm:impulse-bounds",
-      "manuscript": "tex/impulses.tex",
+      "manuscript": "papers/periodic_forcing/tex/impulses.tex",
       "title": "Sharp base-launch support bounds",
       "evidence_status": "analytical exhaustive reduction plus complete exact censuses",
       "artifacts": [
@@ -121,7 +121,7 @@
     {
       "id": "REL-05",
       "tex_label": "thm:all-phase-synchronization",
-      "manuscript": "tex/synchronization.tex",
+      "manuscript": "papers/periodic_forcing/tex/synchronization.tex",
       "title": "Logarithmic all-phase finite-interval synchronization",
       "evidence_status": "complete analytical proof",
       "artifacts": [
@@ -145,7 +145,7 @@
     {
       "id": "REL-06",
       "tex_label": "lem:inverse-certificate",
-      "manuscript": "tex/inverse.tex",
+      "manuscript": "papers/periodic_forcing/tex/inverse.tex",
       "title": "24-step inverse branch minima",
       "evidence_status": "complete exact finite enumeration",
       "artifacts": [
@@ -166,7 +166,7 @@
     {
       "id": "REL-07",
       "tex_label": "thm:inverse-growth",
-      "manuscript": "tex/inverse.tex",
+      "manuscript": "papers/periodic_forcing/tex/inverse.tex",
       "title": "Inverse growth in every progression",
       "evidence_status": "analytical counting and steering proof plus REL-06",
       "artifacts": [
@@ -198,7 +198,7 @@
     {
       "id": "REL-08",
       "tex_label": "cor:exceptional-set",
-      "manuscript": "tex/inverse.tex",
+      "manuscript": "papers/periodic_forcing/tex/inverse.tex",
       "title": "Exceptional-set upper bound would force capture",
       "evidence_status": "proved conditional implication",
       "artifacts": [],
@@ -222,7 +222,7 @@
     {
       "id": "REL-09",
       "tex_label": "thm:seven-four",
-      "manuscript": "tex/seven_step.tex",
+      "manuscript": "papers/periodic_forcing/tex/seven_step.tex",
       "title": "Four-family conditional global capture equivalence",
       "evidence_status": "analytical induction plus whole-domain exact reconstruction",
       "artifacts": [
@@ -249,7 +249,7 @@
     {
       "id": "REL-10",
       "tex_label": "prop:seven-six-barrier",
-      "manuscript": "tex/seven_step.tex",
+      "manuscript": "papers/periodic_forcing/tex/seven_step.tex",
       "title": "Limitation of direct phase-affine first-return ranks",
       "evidence_status": "finite slope contradiction plus exact affine branch checks",
       "artifacts": [
@@ -273,7 +273,7 @@
     {
       "id": "REL-11",
       "tex_label": "thm:seven-three",
-      "manuscript": "tex/three_family.tex",
+      "manuscript": "papers/periodic_forcing/tex/three_family.tex",
       "title": "Three-family conditional global capture equivalence",
       "evidence_status": "analytical proof and independent exact reconstruction; conditional positive-seed capture equivalence also proved in Lean",
       "artifacts": [
@@ -308,7 +308,7 @@
     {
       "id": "REL-12",
       "tex_label": "prop:seven-three-barrier",
-      "manuscript": "tex/three_family.tex",
+      "manuscript": "papers/periodic_forcing/tex/three_family.tex",
       "title": "Three growing domains optimal for the second section",
       "evidence_status": "three disjoint slope-cycle contradictions plus complete exact partition",
       "artifacts": [
@@ -330,7 +330,7 @@
     {
       "id": "REL-13",
       "tex_label": "prop:geometry-cycles",
-      "manuscript": "tex/geometry.tex",
+      "manuscript": "papers/periodic_forcing/tex/geometry.tex",
       "title": "Two exact nonnegative three-step-word cycles",
       "evidence_status": "literal integer replay and period argument",
       "artifacts": [
@@ -351,7 +351,7 @@
     {
       "id": "REL-14",
       "tex_label": "cor:geometry-interlacing",
-      "manuscript": "tex/geometry.tex",
+      "manuscript": "papers/periodic_forcing/tex/geometry.tex",
       "title": "Both integer basins in every arithmetic neighborhood",
       "evidence_status": "consequence of REL-07 and the two exact cycles",
       "artifacts": [],
@@ -371,7 +371,7 @@
     {
       "id": "REL-15",
       "tex_label": "prop:binary-zoom",
-      "manuscript": "tex/geometry.tex",
+      "manuscript": "papers/periodic_forcing/tex/geometry.tex",
       "title": "Exact all-depth binary zoom",
       "evidence_status": "analytical identity with directly supporting Lean lemmas",
       "artifacts": [
@@ -399,7 +399,7 @@
     {
       "id": "REL-16",
       "tex_label": "prop:integer-cycle-attraction",
-      "manuscript": "tex/geometry.tex",
+      "manuscript": "papers/periodic_forcing/tex/geometry.tex",
       "title": "Attraction of nonnegative admissible integer cycles in the cosine model",
       "evidence_status": "complete analytic product and local contraction proof",
       "artifacts": [
@@ -423,7 +423,7 @@
     {
       "id": "REL-17",
       "tex_label": "prop:integer-capture-disks",
-      "manuscript": "tex/geometry.tex",
+      "manuscript": "papers/periodic_forcing/tex/geometry.tex",
       "title": "Explicit complex capture disks around three integer cycles",
       "evidence_status": "analytic Taylor bound plus rational inequalities",
       "artifacts": [
@@ -445,7 +445,7 @@
     {
       "id": "REL-18",
       "tex_label": "prop:noninteger-traps",
-      "manuscript": "tex/geometry.tex",
+      "manuscript": "papers/periodic_forcing/tex/geometry.tex",
       "title": "Two noninteger attracting cycles",
       "evidence_status": "rational disk inclusions and contraction proof",
       "artifacts": [
@@ -468,7 +468,7 @@
     {
       "id": "REL-19",
       "tex_label": "thm:real-separator",
-      "manuscript": "tex/geometry.tex",
+      "manuscript": "papers/periodic_forcing/tex/geometry.tex",
       "title": "Complete real basin partition on the interval [0,0.18]",
       "evidence_status": "gap-free rational interval cover and monotonicity proof",
       "artifacts": [
@@ -492,7 +492,7 @@
     {
       "id": "REL-20",
       "tex_label": "prop:complex-phase-dependence",
-      "manuscript": "tex/geometry.tex",
+      "manuscript": "papers/periodic_forcing/tex/geometry.tex",
       "title": "A certified complex point with phase-dependent destination",
       "evidence_status": "exact rational complex-ball trace and certified target disks",
       "artifacts": [
@@ -516,7 +516,7 @@
     {
       "id": "REL-21",
       "tex_label": "thm:b1-complement",
-      "manuscript": "tex/frontier.tex",
+      "manuscript": "papers/periodic_forcing/tex/frontier.tex",
       "title": "B1-only global capture equivalence with five explicit guards",
       "evidence_status": "whole-ray arithmetic certificate, induction and Lean proof",
       "artifacts": [
@@ -540,7 +540,7 @@
     {
       "id": "REL-22",
       "tex_label": "sec:legal-exits",
-      "manuscript": "tex/frontier.tex",
+      "manuscript": "papers/periodic_forcing/tex/frontier.tex",
       "title": "Compatible-Q classifiers, guarded A3 exit and legal B1 repayment",
       "evidence_status": "independent signed physical replay and named Lean lemmas",
       "artifacts": [
@@ -562,7 +562,7 @@
     {
       "id": "REL-23",
       "tex_label": "sec:pair-coalescence",
-      "manuscript": "tex/frontier.tex",
+      "manuscript": "papers/periodic_forcing/tex/frontier.tex",
       "title": "Density-one neighbor merger, sparse candidates and two-clock reductions",
       "evidence_status": "written proofs with exact finite arithmetic and physical replay",
       "artifacts": [
@@ -588,7 +588,7 @@
     {
       "id": "REL-24",
       "tex_label": "thm:inverse-interval",
-      "manuscript": "tex/frontier.tex",
+      "manuscript": "papers/periodic_forcing/tex/frontier.tex",
       "title": "Uniform proportional-interval B1 ancestry",
       "evidence_status": "written inverse construction with whole-ray adapter checks",
       "artifacts": [
@@ -608,7 +608,7 @@
     {
       "id": "REL-25",
       "tex_label": "cor:cone",
-      "manuscript": "tex/frontier.tex",
+      "manuscript": "papers/periodic_forcing/tex/frontier.tex",
       "title": "Global capture iff there are unbounded homogeneous proportional intervals",
       "evidence_status": "written corollary of interval hitting",
       "artifacts": [
@@ -626,7 +626,7 @@
     {
       "id": "REL-26",
       "tex_label": "sec:affine-root",
-      "manuscript": "tex/frontier.tex",
+      "manuscript": "papers/periodic_forcing/tex/frontier.tex",
       "title": "Phase-two affine-root equivalence",
       "evidence_status": "written block induction with exhaustive whole-ray checks",
       "artifacts": [
@@ -646,7 +646,7 @@
       "id": "REL-27",
       "title": "Regular sufficient domains and bounded even-digit-sum entry",
       "tex_label": "sec:phase-balance",
-      "manuscript": "tex/frontier.tex",
+      "manuscript": "papers/periodic_forcing/tex/frontier.tex",
       "artifacts": [
         "certificates/frontier/regular_domain/PROOF.md",
         "certificates/frontier/regular_domain/verify.py"
@@ -665,7 +665,7 @@
       "id": "REL-28",
       "title": "Phase-quotient equivalences and signed phase-label transfer",
       "tex_label": "sec:phase-balance",
-      "manuscript": "tex/frontier.tex",
+      "manuscript": "papers/periodic_forcing/tex/frontier.tex",
       "artifacts": [
         "certificates/frontier/phase_quotient/PROOF.md",
         "certificates/frontier/phase_balance/PROOF.md",
@@ -1411,5 +1411,5 @@
       "lean_coverage": "Reproduces ledger claims, evidence descriptions, and limits for 335 additional entries; preserves written, conditional, Lean, finite-certificate, and observational status as recorded. Not an independent proof audit."
     }
   ],
-  "literature_scope": "Citation keys resolve in tex/references.tex. Relationships identify attribution and limits, not a literature-wide priority certification."
+  "literature_scope": "Citation keys resolve in papers/periodic_forcing/tex/references.tex. Relationships identify attribution and limits, not a literature-wide priority certification."
 }

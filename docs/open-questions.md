@@ -82,7 +82,7 @@ Coordinate in [#14](https://github.com/bruscaj/open-collatz/issues/14). See PPG-
 
 ## Synchronization and protected control
 
-Coordinate in [#16](https://github.com/bruscaj/open-collatz/issues/16) and use the [synchronization proof](../tex/synchronization.tex).
+Coordinate in [#16](https://github.com/bruscaj/open-collatz/issues/16) and use the [synchronization proof](../papers/periodic_forcing/tex/synchronization.tex).
 
 | Question | A concrete first result |
 | --- | --- |
@@ -105,7 +105,7 @@ Coordinate proof grammar work in [#15](https://github.com/bruscaj/open-collatz/i
 
 ## Inverse progressions, basin prediction, and broader dynamics
 
-Coordinate inverse and prediction work in [#18](https://github.com/bruscaj/open-collatz/issues/18). The [inverse proof](../tex/inverse.tex), [support bounds](../tex/impulses.tex), and [basin geometry](../tex/geometry.tex) give public starting points.
+Coordinate inverse and prediction work in [#18](https://github.com/bruscaj/open-collatz/issues/18). The [inverse proof](../papers/periodic_forcing/tex/inverse.tex), [support bounds](../papers/periodic_forcing/tex/impulses.tex), and [basin geometry](../papers/periodic_forcing/tex/geometry.tex) give public starting points.
 
 | Question | A concrete first result |
 | --- | --- |

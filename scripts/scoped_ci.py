@@ -63,11 +63,11 @@ def select_scope(event, base, head):
     if changed & {"paper.tex", "paper.pdf"}:
         return "full"
     manuscript = "papers/periodic_forcing/paper.tex" in changed or any(
-        p.startswith("tex/") and p.endswith(".tex") for p in changed
+        (p.startswith("tex/") or p.startswith("papers/periodic_forcing/tex/")) and p.endswith(".tex") for p in changed
     )
     allowed = all(
         is_doc(p) or p in {"papers/periodic_forcing/paper.tex", "papers/periodic_forcing/paper.pdf"} or
-        (p.startswith("tex/") and p.endswith(".tex"))
+        ((p.startswith("tex/") or p.startswith("papers/periodic_forcing/tex/")) and p.endswith(".tex"))
         for p in changed
     )
     if not allowed or ("papers/periodic_forcing/paper.pdf" in changed and not manuscript):

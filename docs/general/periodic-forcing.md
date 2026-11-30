@@ -4,7 +4,7 @@ This is one research program within [Open Collatz](../../README.md). The [period
 
 ## The current seven-step result
 
-Every safe phased state is captured **if and only if** each positive B1 launch outside five explicit guards is captured. Here B1 means starting at physical height `6t−1` in phase one. The Lean proof verifies the equivalence, including a whole progression outside the guards. Proving capture on that complement remains open. [The exact Lean theorem](../../lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean) · [Manuscript section](../../tex/frontier.tex)
+Every safe phased state is captured **if and only if** each positive B1 launch outside five explicit guards is captured. Here B1 means starting at physical height `6t−1` in phase one. The Lean proof verifies the equivalence, including a whole progression outside the guards. Proving capture on that complement remains open. [The exact Lean theorem](../../lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean) · [Manuscript section](../../papers/periodic_forcing/tex/frontier.tex)
 
 Almost every B1 parameter in each fixed progression merges with its smaller neighbor. The parameters for which the argument gives no merger still matter for universal capture. A separate theorem puts an ancestor of each target inside every sufficiently large interval of fixed relative width. The release also includes regular-domain entry, signed phase comparisons, an alternative phase-two criterion, complete two-clock examples, and the independently replayable proof supplements. [Research update and evidence](../../certificates/frontier/README.md)
 
