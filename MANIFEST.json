@@ -2879,8 +2879,8 @@
     },
     {
       "path": "lean/frontier/Audit.lean",
-      "bytes": 4156,
-      "sha256": "822936c169a2d827b6861b94200c25f3535814168b3ee6848c7d6b6d73404aba"
+      "bytes": 4271,
+      "sha256": "591f3e906ac099ea48e39177b8dacc7e0e092c1a6675a04177db7a9d19cf63aa"
     },
     {
       "path": "lean/frontier/B1GuardComplement.lean",
@@ -3024,8 +3024,8 @@
     },
     {
       "path": "lean/frontier/Inventory.lean",
-      "bytes": 36254,
-      "sha256": "3ab5060fbbd135d0701ecc7b9f5d37347e0332db747af13b47ae9f4132bab07c"
+      "bytes": 36357,
+      "sha256": "24861551be381d25ee89f8242654e0b3d66d74304e485aa56a57eb00be001e03"
     },
     {
       "path": "lean/frontier/PeriodComposition.lean",
@@ -3254,8 +3254,8 @@
     },
     {
       "path": "lean/verify.py",
-      "bytes": 11356,
-      "sha256": "8fe057c4152744deb153366698234d83176ecb32079e4207df5cbccf29d275fb"
+      "bytes": 11416,
+      "sha256": "16c6f43670712d90b14ab2b8e5265f173e0950cc80388b48e6aaad061edd33e5"
     },
     {
       "path": "paper.pdf",
@@ -3429,8 +3429,8 @@
     },
     {
       "path": "verification/agent_trials/lean-starter/README.md",
-      "bytes": 976,
-      "sha256": "52d1fd4595f7a1ab6d71a17bbcde1b9e84937661c9e7c916235fca9cc764122d"
+      "bytes": 1118,
+      "sha256": "9dd15f25ccb35068424360e261334eeea59113ecd5fedd9546c69258f38044aa"
     },
     {
       "path": "verification/external_analysis/README.md",

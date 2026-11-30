@@ -1,4 +1,5 @@
 import Lean
+import Collatz.SevenStepCertificate.PhaseTwoShrink
 import Collatz.SevenStepCertificate
 import Collatz.SevenStepCertificate.B1Primitives
 import Collatz.SevenStepCertificate.B1Recursive
@@ -7,6 +8,7 @@ import Collatz.SevenStepCertificate.RefinedFrontier
 import Collatz.SevenStepCertificate.B1FinalObligation
 import Collatz.SevenStepCertificate.B1ComplementWitness
 
+#print axioms Collatz.SevenStepCertificate.phase_two_shrink_lap
 #print axioms Collatz.SevenStepCertificate.update_faithful
 #print axioms Collatz.SevenStepCertificate.run_faithful
 #print axioms Collatz.SevenStepCertificate.phase_six_merger

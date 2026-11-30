@@ -430,6 +430,7 @@ run_cmd do
     ``Collatz.SevenStepCertificate.n03_two_stage_progress,
     ``Collatz.SevenStepCertificate.phase_one_capture_of_b1_alone,
     ``Collatz.SevenStepCertificate.phase_six_capture_reduction,
+    ``Collatz.SevenStepCertificate.phase_two_shrink_lap,
     ``Collatz.SevenStepCertificate.phase_six_merger,
     ``Collatz.SevenStepCertificate.phase_six_signed_merger,
     ``Collatz.SevenStepCertificate.physical_nonneg,
@@ -646,7 +647,7 @@ run_cmd do
   -- Checking theorem closures avoids compiler-only auxiliary implementation
   -- constants while rejecting any such axiom if a theorem depends on it.
   let env ← getEnv
-  let modules : List Name := [`Collatz.SevenStepCertificate, `Collatz.SevenStepCertificate.A3Recursive, `Collatz.SevenStepCertificate.A3TwoStage, `Collatz.SevenStepCertificate.B1AllGuards, `Collatz.SevenStepCertificate.B1ComplementWitness, `Collatz.SevenStepCertificate.B1Entry, `Collatz.SevenStepCertificate.B1FinalObligation, `Collatz.SevenStepCertificate.B1Primitives, `Collatz.SevenStepCertificate.B1Recursive, `Collatz.SevenStepCertificate.B1Repayment, `Collatz.SevenStepCertificate.B1RepaymentArithmetic, `Collatz.SevenStepCertificate.B1RepaymentPrimitive, `Collatz.SevenStepCertificate.B1SelfReturns, `Collatz.SevenStepCertificate.B1Terminals, `Collatz.SevenStepCertificate.Basic, `Collatz.SevenStepCertificate.Certificates, `Collatz.SevenStepCertificate.FrontierIdentities, `Collatz.SevenStepCertificate.N03Recursive, `Collatz.SevenStepCertificate.N03TwoStage, `Collatz.SevenStepCertificate.RefinedFrontier, `Collatz.SevenStepCertificate.Relational, `Collatz.SevenStepCertificate.ResidualInduction, `A3SharedComponent, `AffineCounterTermination, `ResidualVerification, `B1GuardComplement, `CoverAlgebra, `FamilyCoverTheory, `GeneralRepaymentBound, `PeriodComposition, `RepaymentBound, `RepaymentPhysical]
+  let modules : List Name := [`Collatz.SevenStepCertificate, `Collatz.SevenStepCertificate.A3Recursive, `Collatz.SevenStepCertificate.A3TwoStage, `Collatz.SevenStepCertificate.B1AllGuards, `Collatz.SevenStepCertificate.B1ComplementWitness, `Collatz.SevenStepCertificate.B1Entry, `Collatz.SevenStepCertificate.B1FinalObligation, `Collatz.SevenStepCertificate.B1Primitives, `Collatz.SevenStepCertificate.B1Recursive, `Collatz.SevenStepCertificate.B1Repayment, `Collatz.SevenStepCertificate.B1RepaymentArithmetic, `Collatz.SevenStepCertificate.B1RepaymentPrimitive, `Collatz.SevenStepCertificate.B1SelfReturns, `Collatz.SevenStepCertificate.B1Terminals, `Collatz.SevenStepCertificate.Basic, `Collatz.SevenStepCertificate.Certificates, `Collatz.SevenStepCertificate.FrontierIdentities, `Collatz.SevenStepCertificate.N03Recursive, `Collatz.SevenStepCertificate.N03TwoStage, `Collatz.SevenStepCertificate.PhaseTwoShrink, `Collatz.SevenStepCertificate.RefinedFrontier, `Collatz.SevenStepCertificate.Relational, `Collatz.SevenStepCertificate.ResidualInduction, `A3SharedComponent, `AffineCounterTermination, `ResidualVerification, `B1GuardComplement, `CoverAlgebra, `FamilyCoverTheory, `GeneralRepaymentBound, `PeriodComposition, `RepaymentBound, `RepaymentPhysical]
   let mut theorems := 0
   for modName in modules do
     let mut inModule := 0

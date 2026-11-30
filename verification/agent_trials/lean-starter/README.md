@@ -11,6 +11,8 @@ prints its own transitive axiom report. A focused check is
 `lake env lean Collatz/SevenStepCertificate/PhaseTwoShrink.lean` after the
 basic module is built. The focused check printed `[propext, Quot.sound]`; the full frontier build passed
 with 36 jobs. The existing frontier axiom audit passed for 4,368 theorems,
-and the frontier adversarial check passed. The release-wide inventory and independent human review remain
+and the frontier adversarial check passed. The updated frontier inventory matched
+all 625 named source declarations and audited 5,298 theorem constants, including
+the new module. The release-wide saved inventory and independent human review remain
 outstanding.
 Independent human review remains outstanding.

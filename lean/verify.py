@@ -42,6 +42,7 @@ SOURCE_FILES = {
         "Collatz/SevenStepCertificate/FrontierIdentities.lean",
         "Collatz/SevenStepCertificate/N03Recursive.lean",
         "Collatz/SevenStepCertificate/N03TwoStage.lean",
+        "Collatz/SevenStepCertificate/PhaseTwoShrink.lean",
         "Collatz/SevenStepCertificate/RefinedFrontier.lean",
         "Collatz/SevenStepCertificate/Relational.lean",
         "Collatz/SevenStepCertificate/ResidualInduction.lean",
