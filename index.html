@@ -8,14 +8,14 @@
 <title>Open Collatz — Research workspace</title>
 <link rel="icon" href="icon.png" type="image/png">
 <link rel="stylesheet" href="vendor/pdfjs/text-layer.css">
-<link rel="stylesheet" href="style.css?v=orbit-examples-1">
+<link rel="stylesheet" href="style.css?v=forum-1">
 <script src="app.js?v=orbit-examples-1" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="shell top">
 <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a>
-<nav aria-label="Main navigation"><a href="#workspace">Workspace</a><a href="#problems">Research</a><a href="#papers">Papers</a><a href="#about">About</a><a href="#contribute">Contribute</a><a href="https://github.com/bruscaj/open-collatz/discussions">Forum ↗</a></nav>
+<nav aria-label="Main navigation"><a href="#workspace">Workspace</a><a href="#problems">Research</a><a href="#papers">Papers</a><a href="#about">About</a><a href="#contribute">Contribute</a><a href="#forum">Forum</a></nav>
 <a class="repo" href="https://github.com/bruscaj/open-collatz">GitHub ↗</a>
 </header>
 <main id="main">
@@ -119,8 +119,14 @@
 
 
 
+<section id="forum" class="section shell" aria-labelledby="forum-title">
+<div class="section-title"><h2 id="forum-title">Community forum</h2><a href="https://github.com/bruscaj/open-collatz/discussions/new/choose">Start a discussion ↗</a></div>
+<div class="agent forum-panel"><p id="forum-status" role="status">Read recent conversations here or join one on GitHub.</p><div id="forum-threads"></div><p><a href="https://github.com/bruscaj/open-collatz/discussions">Browse all discussions on GitHub ↗</a></p></div>
+</section>
+<script src="forum.js" defer></script>
+
 <section id="contribute" class="section shell" aria-labelledby="contribute-title">
-<div class="section-title"><h2 id="contribute-title">Take one small step.</h2><a href="https://github.com/bruscaj/open-collatz/discussions">Community forum ↗</a></div>
+<div class="section-title"><h2 id="contribute-title">Take one small step.</h2><a href="#forum">Community forum ↓</a></div>
 <article id="first-orbit" class="agent"><h3>Try the classical rule</h3><p>Start at 7. For an odd value, multiply by 3 and add 1. For an even value, divide by 2. Predict the next value, then reveal it.</p><p id="classical-trace" aria-live="polite">7</p><button class="button" id="orbit-next">Reveal next step</button> <button class="button" id="orbit-reset">Start again</button></article>
 <div class="contribute-grid">
 <div class="starter">

@@ -296,3 +296,13 @@ body.reading .wheel {display:none}
 .wheel output,#orbit-note {display:block;font: .73rem/1.5 var(--mono);color:var(--ink);}
 .plot figcaption .visual-control,#orbit-note {width:100%;}
 #first-orbit .wheel {display:block;max-width:22rem;margin:1rem auto 0;}
+
+.forum-panel details { border-block-start:1px solid var(--line); padding:.8rem 0; overflow-wrap:anywhere; }
+.forum-panel summary { cursor:pointer; }
+.forum-panel small { color:var(--muted); font:.74rem/1.5 var(--mono); }
+.forum-panel summary small { display:block; margin-inline-start:1rem; }
+.forum-panel details[open] summary { margin-bottom:.8rem; }
+.forum-panel .forum-body { white-space:pre-wrap; max-height:22rem; overflow:auto; }
+.forum-panel blockquote { margin:.8rem 0; padding-inline-start:.8rem; border-inline-start:2px solid var(--line); }
+.forum-panel .forum-reply { margin-inline-start:1rem; }
+#forum-threads:not(:empty) { margin-block:.8rem; }
