@@ -15,8 +15,8 @@ For each change, report the claim ID, exact declaration, toolchain, scope, build
 For a first Lean attempt, pick [issue #3](https://github.com/bruscaj/open-collatz/issues/3)
 and use the [agent brief](https://opencollatz.com/contribute.html?task=3#agent-briefs)
 if you want help from an agent. Start with a local result and review it yourself.
-The [plain-text brief](https://github.com/bruscaj/open-collatz/blob/gh-pages/agent-brief.txt)
-is a Python example, so do not use it as the Lean assignment if the site is unavailable.
+If the site is unavailable, use the [plain-text Lean brief](https://github.com/bruscaj/open-collatz/blob/gh-pages/agent-brief-lean.txt),
+which defaults to a 30-minute local attempt.
 
 A successful project build and `#print axioms` check are useful early evidence,
 but they do not update the release inventory automatically. For a new module,
