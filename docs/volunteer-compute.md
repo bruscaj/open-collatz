@@ -26,7 +26,9 @@ human review. An independent implementation is a separate task with its own scop
 The initial [catalogue](../scripts/volunteer/tasks.json) includes a pair-transition
 replay, a later replay by a different contributor, a full legacy Lean audit, and
 two small agent tasks. The public source is pinned to a historical commit. These
-runs reproduce that revision, not every subsequent main revision.
+runs reproduce that revision, not every subsequent main revision. `client.py list` reads
+the local catalogue: a `ready` label describes the task definition, not whether
+the public pilot is enabled or the task is currently available.
 
 ## How a session works
 
