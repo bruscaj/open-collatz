@@ -35,3 +35,13 @@ function followOldLink() {
 }
 window.addEventListener("hashchange", followOldLink);
 followOldLink();
+
+const oldAddress = new URL(location.href);
+const view = oldAddress.searchParams.get("view");
+if (["issues", "claims", "pulls", "releases", "activity"].includes(view) && !Object.hasOwn(movedSections, location.hash.slice(1))) {
+  oldAddress.searchParams.delete("view");
+  const destination = new URL(view === "activity" ? "./" : view + ".html", oldAddress);
+  destination.search = oldAddress.search;
+  destination.hash = oldAddress.hash;
+  location.replace(destination);
+}

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f7f5">
+<meta name="description" content="A public, collaborative mathematics project for anyone interested in Collatz-type problems. Join mathematicians, hobbyists, and AI practitioners to explore questions and check results together.">
+<title>All open work · Open Collatz</title>
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="stylesheet" href="vendor/pdfjs/text-layer.css">
+<link rel="stylesheet" href="style.css?v=pages-2">
+
+<script src="tasks.js?v=pages-2" defer></script>
+<script src="app.js?v=pages-2" defer></script>
+
+<script src="reader.js?v=pages-2" defer></script>
+<script src="navigation.js?v=pages-2" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="shell top">
+<a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a>
+<nav aria-label="Main navigation"><a href="./">Workspace</a><a href="research.html">Research</a><a href="papers.html">Papers</a><a href="forum.html">Forum</a><a href="contribute.html">Contribute</a></nav>
+<a class="repo" href="https://github.com/bruscaj/open-collatz">GitHub ↗</a>
+</header>
+<main id="main">
+
+<div class="research-index shell">
+<div class="view-rail"><p class="rail-label">Repository index</p><nav class="board-tabs" aria-label="Workspace pages">
+<a href="./" data-view="activity">Project activity</a>
+<a href="issues.html" data-view="issues" aria-current="page">All open work</a>
+<a href="claims.html" data-view="claims">Claims</a>
+<a href="pulls.html" data-view="pulls">Pull requests</a>
+<a href="releases.html" data-view="releases">Releases</a>
+</nav></div>
+<section id="workspace" class="workspace" aria-labelledby="workspace-title">
+<div class="section-title"><div><h1 id="workspace-title">All open work</h1></div></div>
+<div class="board">
+
+<div class="board-controls" id="board-controls">
+<label class="board-search">Search <kbd aria-hidden="true">/</kbd><input id="board-query" type="search" aria-keyshortcuts="/" placeholder="Title, issue number, or keyword"></label>
+<label class="board-filter">Filter <select id="board-filter" aria-label="Filter current view"><option value="">All open issues</option></select></label>
+</div>
+<div class="board-meta"><p id="board-status" role="status">Loading open work from GitHub…</p><a id="board-source" href="https://github.com/bruscaj/open-collatz/issues">GitHub issues ↗</a></div>
+<div id="activity-feed" hidden></div>
+<label class="saved-filter"><input type="checkbox" id="saved-only"> Saved in this view</label>
+<ul id="board-results" class="board-results"></ul>
+<button id="board-more" type="button" class="button board-more" hidden>Show more</button>
+<noscript><p class="board-empty">Browse <a href="https://github.com/bruscaj/open-collatz/issues">issues</a>, <a href="https://github.com/bruscaj/open-collatz/blob/main/claims.json">claims</a>, <a href="https://github.com/bruscaj/open-collatz/pulls">pull requests</a>, and <a href="https://github.com/bruscaj/open-collatz/releases">releases</a> directly on GitHub.</p></noscript>
+</div>
+</section>
+
+
+
+</div><dialog id="record" aria-labelledby="record-title"><form method="dialog"><button class="button" autofocus>Close ×</button></form><p class="kicker" id="record-id"></p><h2 id="record-title"></h2><div id="record-body"></div><div class="record-actions"><a class="button primary" id="record-source">Open source ↗</a><button type="button" class="button" id="record-save">Save</button></div></dialog>
+</main>
+<footer class="shell footer"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a><p>Open-Collatz contributors · <a href="contribute.html#about">About</a> · <a href="https://github.com/bruscaj/open-collatz/pull/6">Proposed onboarding and licensing (PR #6)</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/.github/CONTRIBUTING.md">Contributor guide draft</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/reuse-and-credit.md">Reuse and credit draft</a></p><a href="https://github.com/bruscaj/open-collatz/issues/22">Help with human review ↗</a></footer>
+<aside id="paper-reader" aria-label="Paper reader" hidden>
+<header class="reader-head"><div class="reader-meta"><span id="paper-edition">Manuscript</span><button type="button" id="close-paper">Close ×</button></div><h2 id="paper-name"></h2></header>
+<div class="reader-tools"><label>Page <input id="paper-page" type="number" min="1" value="1" disabled></label><span id="paper-total"></span><button id="paper-prev" aria-label="Previous page" disabled>←</button><button id="paper-next" aria-label="Next page" disabled>→</button><label class="reader-zoom">Zoom <select id="paper-zoom"><option value="1">Fit width</option><option value="1.25">125%</option><option value="1.5">150%</option><option value="2">200%</option></select></label><a id="paper-tab" target="_blank" rel="noopener">Open PDF ↗</a></div>
+<div id="paper-surface" tabindex="0" aria-label="Scrollable manuscript"><div id="paper-stack"></div></div>
+<p id="paper-status" role="status"></p></aside>
+</body>
+</html>

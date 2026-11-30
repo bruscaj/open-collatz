@@ -2,7 +2,7 @@
 
 const api = "https://api.github.com/repos/bruscaj/open-collatz";
 const publicMain = `${repo}/blob/main`;
-const viewButtons = [...document.querySelectorAll("[data-view]")];
+
 const query = document.querySelector("#board-query");
 const filter = document.querySelector("#board-filter");
 const controls = document.querySelector("#board-controls");
@@ -98,7 +98,7 @@ const views = {
   },
 };
 
-let currentView = "activity";
+const currentView = document.querySelector(".board-tabs [aria-current=page]").dataset.view;
 let limit = batchSize;
 let selection = 0;
 const loaded = new Map();
@@ -232,7 +232,7 @@ function renderResults() {
     return (!savedOnly.checked || saved.has(currentView + "/" + row.id)) && (!filter.value || row.tags.includes(filter.value)) && words.every(word => searchText.includes(word));
   });
   const address = new URL(location.href);
-  for (const [key, value] of [["view", currentView], ["q", query.value], ["filter", filter.value]]) {
+  for (const [key, value] of [["q", query.value], ["filter", filter.value]]) {
     if (value) address.searchParams.set(key, value);
     else address.searchParams.delete(key);
   }
@@ -293,7 +293,7 @@ async function showActivity(request) {
     else section.append(element("p", "No entries in the available feeds."));
     feed.append(section);
   }
-  feed.append(resultLink("Explore mathematical results and proof status →", "?view=claims#workspace"));
+  feed.append(resultLink("Explore mathematical results and proof status →", "claims.html"));
   feed.hidden = false;
   boardStatus.textContent = feeds.every(f => f.status === "fulfilled")
     ? "From GitHub · public attempt notes, assignees, PR authors and release publishers"
@@ -302,13 +302,10 @@ async function showActivity(request) {
 
 async function selectView(name, initial = new URLSearchParams()) {
   const request = ++selection;
-  currentView = name;
-  document.querySelector("#workspace-title").textContent = viewButtons.find(button => button.dataset.view === name).textContent;
   limit = batchSize;
   const view = views[name];
   document.querySelector("#activity-feed").hidden = true;
   savedOnly.parentElement.hidden = name === "activity";
-  for (const button of viewButtons) button.setAttribute("aria-pressed", String(button.dataset.view === name));
   query.value = initial.get("q") || "";
   savedOnly.checked = false;
   query.placeholder = view.placeholder;
@@ -323,7 +320,6 @@ async function selectView(name, initial = new URLSearchParams()) {
     if (name === "activity") {
       const address = new URL(location.href);
       for (const key of ["filter", "q", "record"]) address.searchParams.delete(key);
-      address.searchParams.set("view", name);
       history.replaceState(null, "", address);
       await showActivity(request);
       return;
@@ -348,7 +344,6 @@ async function selectView(name, initial = new URLSearchParams()) {
   }
 }
 
-for (const button of viewButtons) button.addEventListener("click", () => selectView(button.dataset.view));
 for (const control of [query, filter]) control.addEventListener("input", () => {
   limit = batchSize;
   renderResults();
@@ -366,4 +361,4 @@ document.addEventListener("keydown", event => {
   query.focus();
 });
 const initial = new URLSearchParams(location.search);
-selectView(Object.hasOwn(views, initial.get("view")) ? initial.get("view") : currentView, initial);
+selectView(currentView, initial);

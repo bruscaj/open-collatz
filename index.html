@@ -8,13 +8,13 @@
 <title>Workspace · Open Collatz</title>
 <link rel="icon" href="icon.png" type="image/png">
 <link rel="stylesheet" href="vendor/pdfjs/text-layer.css">
-<link rel="stylesheet" href="style.css?v=pages-1">
+<link rel="stylesheet" href="style.css?v=pages-2">
 <script src="legacy-links.js"></script>
-<script src="tasks.js?v=pages-1" defer></script>
-<script src="app.js?v=pages-1" defer></script>
-<script src="wheel.js?v=pages-1" defer></script>
-<script src="reader.js?v=pages-1" defer></script>
-<script src="navigation.js?v=pages-1" defer></script>
+<script src="tasks.js?v=pages-2" defer></script>
+<script src="app.js?v=pages-2" defer></script>
+<script src="wheel.js?v=pages-2" defer></script>
+<script src="reader.js?v=pages-2" defer></script>
+<script src="navigation.js?v=pages-2" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -30,13 +30,13 @@
 <label class="visual-control">Trace seed <input id="wheel-seed" aria-label="Trace classical seed" type="range" min="0" max="127" value="43"></label><output id="wheel-value" for="wheel-seed"></output></figcaption></figure>
 </section>
 <div class="research-index shell">
-<div class="view-rail"><p class="rail-label">Repository index</p><div class="board-tabs" role="group" aria-label="Workspace view">
-<button type="button" data-view="activity" aria-pressed="true">Project activity</button>
-<button type="button" data-view="issues" aria-pressed="false">All open work</button>
-<button type="button" data-view="claims" aria-pressed="false">Claims</button>
-<button type="button" data-view="pulls" aria-pressed="false">Pull requests</button>
-<button type="button" data-view="releases" aria-pressed="false">Releases</button>
-</div></div>
+<div class="view-rail"><p class="rail-label">Repository index</p><nav class="board-tabs" aria-label="Workspace pages">
+<a href="./" data-view="activity" aria-current="page">Project activity</a>
+<a href="issues.html" data-view="issues">All open work</a>
+<a href="claims.html" data-view="claims">Claims</a>
+<a href="pulls.html" data-view="pulls">Pull requests</a>
+<a href="releases.html" data-view="releases">Releases</a>
+</nav></div>
 <section id="workspace" class="workspace" aria-labelledby="workspace-title">
 <div class="section-title"><div><h2 id="workspace-title">Project activity</h2></div></div>
 <div class="board">
