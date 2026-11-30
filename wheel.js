@@ -6,19 +6,29 @@ const pauseButton = document.querySelector("#wheel-pause");
 const motionPreference = matchMedia("(prefers-reduced-motion: reduce)");
 let modulus = 128;
 let running = !motionPreference.matches;
-let progress = 0, previousTime = 0;
+let progress = motionPreference.matches ? 1 : 0, previousTime = 0;
 const moduli = [16, 24, 32, 48, 64, 96, 128, 192, 256];
 function syncPause() {
-  pauseButton.textContent = running ? "Pause" : "Play";
+  pauseButton.textContent = progress >= 1 ? "Replay" : running ? "Pause" : "Play";
   pauseButton.setAttribute("aria-pressed", String(!running));
 }
-pauseButton.addEventListener("click", () => { running = !running; syncPause(); });
-motionPreference.addEventListener("change", () => { running = !motionPreference.matches; syncPause(); });
+pauseButton.addEventListener("click", () => {
+  if (progress >= 1) { progress = 0; running = true; }
+  else running = !running;
+  syncPause();
+});
+motionPreference.addEventListener("change", () => {
+  running = !motionPreference.matches;
+  if (motionPreference.matches) progress = 1;
+  drawWheel(); syncPause();
+});
 function changeModulus() {
   const choices = moduli.filter(value => value !== modulus);
   modulus = choices[Math.floor(Math.random() * choices.length)];
   modulusLabel.textContent = modulus;
-  progress = 0;
+  progress = motionPreference.matches ? 1 : 0;
+  running = !motionPreference.matches;
+  syncPause();
   drawWheel();
 }
 wheel.addEventListener("click", changeModulus);
@@ -40,13 +50,18 @@ function drawWheel() {
     return [w / 2 + r * Math.cos(angle), h / 2 + r * Math.sin(angle)];
   };
   for (let i = 0; i < modulus; i++) {
+    // Fade whole branches in an interleaved order: no rotating sweep or moving dot.
+    const order = (i * 73) % modulus;
+    const amount = Math.max(0, Math.min(1, (progress * (modulus + 12) - order) / 12));
+    const opacity = amount * amount * (3 - 2 * amount);
+    if (!opacity) continue;
     const even = i % 2 === 0;
-    ctx.strokeStyle = even ? "rgba(25,43,55,.25)" : "rgba(51,85,178,.26)";
+    ctx.strokeStyle = even ? `rgba(25,43,55,${.25 * opacity})` : `rgba(51,85,178,${.3 * opacity})`;
     ctx.beginPath();
     ctx.moveTo(...point(i));
     ctx.lineTo(...point((even ? i / 2 : 3 * i + 1) % modulus));
     ctx.stroke();
-    ctx.fillStyle = "#2c4569";
+    ctx.fillStyle = `rgba(44,69,105,${opacity})`;
     ctx.fillRect(...point(i), 1.8, 1.8);
   }
   modulusLabel.textContent = modulus;
@@ -58,12 +73,9 @@ function animate(time) {
   const elapsed = previousTime ? Math.min(time - previousTime, 100) : 0;
   previousTime = time;
   if (running && !document.hidden && wheel.getClientRects().length) {
-    progress += elapsed / 1500;
-    if (progress >= 1) {
-      progress %= 1;
-      modulus = modulus >= 256 ? 16 : modulus + 1;
-      drawWheel();
-    }
+    progress = Math.min(1, progress + elapsed / 6000);
+    drawWheel();
+    if (progress >= 1) { running = false; syncPause(); }
   }
   requestAnimationFrame(animate);
 }

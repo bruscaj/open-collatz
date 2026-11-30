@@ -78,3 +78,24 @@ test('Markdown structures and links render without executable content', async ({
     'https://example.com/pixel.png', // Disabled images remain ordinary links, with no fetch.
   ]);
 });
+
+test('branch drawing starts empty, holds its modulus, and respects reduced motion', async ({page}) => {
+  await page.emulateMedia({reducedMotion: 'no-preference'});
+  await page.goto('index.html');
+  const reset = await page.evaluate(() => {
+    document.querySelector('#wheel').click();
+    const canvas = document.querySelector('#wheel');
+    const pixels = canvas.getContext('2d').getImageData(0, 0, canvas.width, canvas.height).data;
+    return {modulus: document.querySelector('#wheel-modulus').textContent, empty: pixels.every(value => value === 0)};
+  });
+  expect(reset.empty).toBe(true);
+  await expect(page.locator('#wheel-pause')).toHaveText('Replay');
+  await expect(page.locator('#wheel-modulus')).toHaveText(reset.modulus);
+  const finished = await page.locator('#wheel').evaluate(canvas => canvas.toDataURL());
+  await page.waitForTimeout(250);
+  expect(await page.locator('#wheel').evaluate(canvas => canvas.toDataURL())).toBe(finished);
+  await page.locator('#wheel').click();
+  await expect(page.locator('#wheel-modulus')).not.toHaveText(reset.modulus);
+  await page.emulateMedia({reducedMotion: 'reduce'});
+  await expect(page.locator('#wheel-pause')).toHaveText('Replay');
+});
