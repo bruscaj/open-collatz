@@ -58,7 +58,7 @@ computers, never in that privileged coordination job.
 Requirements: macOS, Linux or WSL; Python 3.12+, Git, and [GitHub CLI](https://cli.github.com/).
 Authenticate with `gh auth login`; use your normal account, not a maintainer token.
 Use a public clone containing the pilot scripts and the pinned source history.
-The examples below are inactive until a maintainer publishes a coordination issue.
+The examples below are inactive until a maintainer publishes a coordination issue. Until the queue state exists, `status` can exit with “Required tool, image or GitHub state unavailable”; it does not mean a reservation was made. Confirm activation before retrying.
 
 ```sh
 python3 scripts/volunteer/client.py list
