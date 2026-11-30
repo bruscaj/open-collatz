@@ -23,8 +23,12 @@
 <main id="main">
 <section id="problems" class="section shell" aria-labelledby="problems-title">
 <div class="section-title"><h1 id="problems-title">Research questions</h1><a href="https://github.com/bruscaj/open-collatz/issues">All GitHub issues ↗</a></div>
-<p class="program-intro">Current problems and research notes. The linked issues contain the full statements, existing work, and unresolved questions.</p>
-<p class="about-copy">Much of the work so far concerns periodic forcing: a repeating sequence of integer adjustments to the shortcut Collatz map. Whether every safe orbit reaches the target cycle remains open. <a href="papers.html">Read the papers</a> or <a href="claims.html">check the evidence for individual results</a>.</p>
+<p class="program-intro">Explore the original conjecture, related maps, and the questions people are investigating. Have another direction in mind? <a href="https://github.com/bruscaj/open-collatz/blob/main/docs/propose-program.md">Propose a research program</a>.</p>
+<article class="frontier">
+<div><p class="kicker">Classical Collatz · open</p><h2>Does every positive integer reach 1?</h2></div>
+<div><p>Apply 3n + 1 to odd numbers and n/2 to even numbers. The conjecture asks whether every positive starting value eventually reaches 1. Related questions concern cycles, stopping times, and the size of exceptional sets.</p><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/research-directions.md#classical-3n--1-dynamics">Explore classical questions ↗</a> · <a href="https://arxiv.org/abs/2111.02635">Read a survey by Lagarias ↗</a></div>
+</article>
+<p class="about-copy">The records below describe work already represented here. Read the <a href="https://github.com/bruscaj/open-collatz/blob/main/docs/research-directions.md">broader questions guide</a>, <a href="papers.html">papers</a>, or <a href="claims.html">evidence for individual results</a>. A research question or proposal is not a proof.</p>
 <article class="frontier">
 <div><p class="kicker">Periodic forcing</p><h3>Does every safe orbit reach the target cycle?</h3></div>
 <div><p>For the fixed seven-step perturbation, a Lean proof reduces the capture question to the B1 launches outside five explicit guards. Capture on this remainder is unproved. Current work includes subprogressions of <code>t ≡ 19 (mod 128)</code>.</p><a href="https://github.com/bruscaj/open-collatz/issues/7">Read the exact B1 obligation ↗</a></div>
