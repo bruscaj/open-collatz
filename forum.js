@@ -44,18 +44,22 @@
   async function loadForum() {
     try {
       let items;
-      try {
-        // Workflow commits are readable here without a separate Pages deployment.
-        const response = await fetch("https://raw.githubusercontent.com/bruscaj/open-collatz/gh-pages/forum.json",
-          {signal: AbortSignal.timeout(4000)});
-        if (!response.ok) throw new Error("Latest snapshot unavailable");
-        items = await response.json();
-        if (!Array.isArray(items)) throw new Error("Invalid snapshot");
-      } catch {
-        const response = await fetch("forum.json", {signal: AbortSignal.timeout(5000)});
-        if (!response.ok) throw new Error("Published snapshot unavailable");
-        items = await response.json();
+      // The older feed remains available during migration and as a fallback.
+      for (const url of [
+        "https://raw.githubusercontent.com/bruscaj/open-collatz/site-data/forum.json",
+        "https://raw.githubusercontent.com/bruscaj/open-collatz/gh-pages/forum.json",
+        "forum.json",
+      ]) {
+        try {
+          const response = await fetch(url, {signal: AbortSignal.timeout(4000)});
+          if (!response.ok) continue;
+          const candidate = await response.json();
+          if (!Array.isArray(candidate)) continue;
+          items = candidate;
+          break;
+        } catch { /* Try the next saved copy. */ }
       }
+      if (!items) throw new Error("No saved forum feed available");
       threads.replaceChildren(...items.map(thread));
       status.textContent = items.length
         ? "Saved discussions. Open a thread to read it; GitHub may have newer replies."
