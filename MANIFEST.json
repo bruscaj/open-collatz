@@ -829,8 +829,8 @@
     },
     {
       "path": "docs/quickstarts/first-task.md",
-      "bytes": 3348,
-      "sha256": "ca663b589da7bea77b9ee8b15421e032bf64ae1a45c3cd3c0d4b9d26c23a24cf"
+      "bytes": 3812,
+      "sha256": "f8961fadf79ce991fe1b93cbc94bd8945d268a9729a40cabf2f7d31e55fd72ce"
     },
     {
       "path": "docs/quickstarts/ollama.md",

@@ -33,11 +33,17 @@ If the website is unavailable, copy the
 [plain-text example brief](https://github.com/bruscaj/open-collatz/blob/gh-pages/agent-brief.txt)
 which defaults to 30 minutes and local output.
 
-The baseline command is:
+From your contribution checkout, reproduce the historical baseline in a separate
+worktree. Choose a different path if `../open-collatz-baseline` already exists:
 
 ```sh
-python3 -c "import runpy; print(runpy.run_path('certificates/frontier/paired_recurrence/verify.py')['transition_audit']())"
+git worktree add --detach ../open-collatz-baseline bc757b01e18151e5c9705d54b478d9c2c0b62f3d
+(cd ../open-collatz-baseline && python3 -c "import runpy; print(runpy.run_path('certificates/frontier/paired_recurrence/verify.py')['transition_audit']())")
 ```
+
+When finished, remove only this clean temporary checkout with
+`git worktree remove ../open-collatz-baseline`. Your contribution branch remains
+on current main; do not reset it to the historical commit.
 
 At source commit `bc757b01e18151e5c9705d54b478d9c2c0b62f3d`, expect **12166**.
 A clean checkout of main at `4546e268518e92cc223693db19c86daf4594cc51` was
