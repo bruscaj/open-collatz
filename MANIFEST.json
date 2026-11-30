@@ -874,13 +874,13 @@
     },
     {
       "path": "docs/volunteer-compute.md",
-      "bytes": 13215,
-      "sha256": "94d1667a52d9bb61b4e1b9bd60a5627cd8e3e468481a777fff577ef6d7b2266f"
+      "bytes": 13261,
+      "sha256": "d1a2d64ffaf4064067e5f07df934342b4eb273093eb6fd5c732b86c4dc0dfa91"
     },
     {
       "path": "docs/volunteer-pilot-progress.md",
-      "bytes": 2527,
-      "sha256": "bbb4acb098664529717f4aedfe7c74534c834fa409660d71c865f1400bdce713"
+      "bytes": 2977,
+      "sha256": "8c30c2a1a965b65060c23ee4e4f8ad6bac6aec40f4537af729020404e5fddf21"
     },
     {
       "path": "figures/README.md",

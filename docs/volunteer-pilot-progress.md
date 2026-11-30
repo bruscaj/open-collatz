@@ -25,8 +25,13 @@
   passed on `aacc6c29ddcaf17d02467882a66b0e07b674e3d2`. A first Docker trial caught
   an output-directory permission problem; running as the contributor's numeric
   user fixed it. Host receipts/logs stay outside the untrusted writable mount.
-- A dedicated full legacy Lean container replay is being added to the same checks.
-  Record its outcome before calling Lean worker setup validated.
+- [Full offline legacy Lean container replay](https://github.com/bruscaj/open-collatz/actions/runs/46350028718)
+  passed on `7549f2c41bfae8fc22087bfb2d38f2ea2483ff14`: all four pinned projects,
+  clean builds, theorem inventory comparisons and axiom audits. Elan initially
+  attempted to write settings inside the read-only image; the existing verifier's
+  direct-distribution options fixed that without relaxing isolation. This replays
+  historical source `bc757b01e18151e5c9705d54b478d9c2c0b62f3d`; it is not new
+  mathematical evidence for later source revisions or independent kernel checking.
 
 ## Activation still needed
 

@@ -5,9 +5,9 @@ piece of Open Collatz. You choose the kind of work and your limits. Maintainers
 choose priorities and dependencies; they do not get control of your computer.
 
 **Status: proposed pilot, not yet enabled.** The coordinator must be merged onto
-GitHub's default branch and explicitly enabled by a maintainer. The Python container replay, output boundaries and deadline cleanup have passed
-GitHub-hosted CI. The deployed coordination workflow and a full Lean worker trial
-remain activation checks. The
+GitHub's default branch and explicitly enabled by a maintainer. The Python and full legacy Lean container replays, output boundaries and deadline
+cleanup have passed GitHub-hosted CI. The deployed coordination workflow and a real
+volunteer session remain activation checks. The
 current catalogue is deliberately small; the concurrency tests use synthetic
 work, not fifteen invented research contributions.
 
@@ -220,6 +220,7 @@ lease expiry, ownership, resource matching, dependent independent replay,
 withdrawn scope, untrusted links, container flags and clean source snapshots.
 The pinned arithmetic command was also run against a fresh archive and returned
 12,166. A live Contents API race is checked separately on a disposable branch.
-The Python Docker trial also checks a real deadline and container cleanup. A full
-volunteer Lean run and the deployed issue-comment event remain separate checks.
+The Python Docker trial also checks a real deadline and container cleanup. The full
+legacy Lean replay also passed; the deployed issue-comment event remains a separate
+activation check.
 See [the progress record](volunteer-pilot-progress.md) for exact runs and limits.
