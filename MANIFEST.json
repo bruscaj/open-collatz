@@ -13,6 +13,11 @@
       "sha256": "2cd19a31ed141efafd32566babb3916f71ff72a910af400e556fa2e37c9db4c0"
     },
     {
+      "path": ".github/ISSUE_TEMPLATE/research-question.yml",
+      "bytes": 1236,
+      "sha256": "6fa0adabb59083c1d770e6215bddf77f1d30f21ee01ab4ecee1924e7bcac21d2"
+    },
+    {
       "path": ".github/OPEN_RESEARCH_QUESTIONS.md",
       "bytes": 79,
       "sha256": "662abc2132cc911884f95faf8ebc2e27e17ff8ed76edd427dd8e611a8b4d5fda"
