@@ -197,6 +197,8 @@ test('broader research and program proposals are discoverable', async ({page}) =
   await page.goto('/contribute.html');
   await expect(page.getByRole('link', {name: 'other Collatz questions'})).toHaveAttribute('href', /docs\/research-directions\.md$/);
   await expect(page.getByRole('link', {name: 'propose a research program'})).toBeVisible();
+  await page.goto('/issues.html');
+  await expect(page.getByText('Anyone can submit an issue', {exact: false})).toBeVisible();
 });
 
 test('quickstart routes are distinct and the existing-agent route works by keyboard', async ({page}) => {
