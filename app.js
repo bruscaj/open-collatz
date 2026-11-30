@@ -431,4 +431,5 @@ document.addEventListener("keydown", event => {
   query.focus();
 });
 const initial = new URLSearchParams(location.search);
-selectView(currentView, initial);
+const reloadRequested = performance.getEntriesByType("navigation")[0]?.type === "reload";
+selectView(currentView, initial, reloadRequested);
