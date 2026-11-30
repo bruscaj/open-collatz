@@ -4,7 +4,7 @@ Pick one task and leave a note on its issue about the part you want to check. Ja
 
 ## Try the classical map in your browser
 
-Start at 7. For an odd value, multiply by 3 and add 1. For an even value, divide by 2. Predict the next two values, then check your answer in the [interactive exercise](https://bruscaj.github.io/open-collatz/#first-orbit). This example uses the classical map. The paired recurrence below studies a different, periodically forced map.
+Start at 7. For an odd value, multiply by 3 and add 1. For an even value, divide by 2. Predict the next two values, then check your answer in the [interactive exercise](https://bruscaj.github.io/open-collatz/contribute.html#first-orbit). This example uses the classical map. The paired recurrence below studies a different, periodically forced map.
 
 ## Reproduce one exact recurrence case
 
