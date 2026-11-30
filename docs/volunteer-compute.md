@@ -5,8 +5,9 @@ piece of Open Collatz. You choose the kind of work and your limits. Maintainers
 choose priorities and dependencies; they do not get control of your computer.
 
 **Status: proposed pilot, not yet enabled.** The coordinator must be merged onto
-GitHub's default branch and explicitly enabled by a maintainer. Container-backed
-execution still needs a real Docker trial before recruiting volunteers. The
+GitHub's default branch and explicitly enabled by a maintainer. The Python container replay, output boundaries and deadline cleanup have passed
+GitHub-hosted CI. The deployed coordination workflow and a full Lean worker trial
+remain activation checks. The
 current catalogue is deliberately small; the concurrency tests use synthetic
 work, not fifteen invented research contributions.
 
@@ -93,6 +94,20 @@ python3 scripts/volunteer/client.py run \
   --image python@sha256:YOUR_REVIEWED_IMAGE_DIGEST \
   --minutes 30 --memory-mb 512 --cpus 1
 ```
+
+For a local Lean image, reuse the repository's existing elan installation method:
+
+```sh
+docker build --iidfile /tmp/oc-lean-image -f scripts/volunteer/Dockerfile.lean .
+# Supply the resulting sha256 image ID as --image, with --minutes 120 --memory-mb 4096.
+cat /tmp/oc-lean-image
+```
+
+This setup step downloads the two pinned toolchains. The actual worker remains
+offline. A local image ID is accepted as well as a registry RepoDigest; both are
+immutable references. Rebuild deliberately for OS/security updates and record the
+new ID. The base image is pinned, while apt and elan resolve their packages during
+setup, as in the existing CI; this is not a fully reproducible image build.
 
 Read the preview, then add `--execute` when ready. It rechecks the lease against
 GitHub and requires your authenticated account to own it. The source snapshot
@@ -203,5 +218,6 @@ lease expiry, ownership, resource matching, dependent independent replay,
 withdrawn scope, untrusted links, container flags and clean source snapshots.
 The pinned arithmetic command was also run against a fresh archive and returned
 12,166. A live Contents API race is checked separately on a disposable branch.
-Docker execution, a full volunteer Lean run, and the deployed issue-comment event
-still require the activation trial described above.
+The Python Docker trial also checks a real deadline and container cleanup. A full
+volunteer Lean run and the deployed issue-comment event remain separate checks.
+See [the progress record](volunteer-pilot-progress.md) for exact runs and limits.

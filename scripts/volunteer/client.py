@@ -58,7 +58,7 @@ def prepare_snapshot(repo, source, destination):
 
 
 def docker_command(task, image, source, output, cpus, memory, name, seconds=1800):
-    if not re.fullmatch(r'[a-zA-Z0-9./:_-]+@sha256:[a-f0-9]{64}', image):
+    if not re.fullmatch(r'(?:[a-zA-Z0-9./:_-]+@)?sha256:[a-f0-9]{64}', image):
         raise ValueError('Use a reviewed, locally available image pinned by sha256 digest')
     return ['docker', 'run', '--rm', '--pull', 'never', '--name', name,
             '--network', 'none', '--user', f'{os.getuid()}:{os.getgid()}',

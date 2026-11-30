@@ -39,8 +39,8 @@
     },
     {
       "path": ".github/workflows/volunteer-tests.yml",
-      "bytes": 1230,
-      "sha256": "c6dbb8dba5dfb08d065e191e9895cdbe3b8ceacf054b811ec5f78f502ad0bcfc"
+      "bytes": 1909,
+      "sha256": "481c5c2ca9a5692e072ba36f7250f0637771350be1dfbdb8a4c9177b5172ba19"
     },
     {
       "path": ".gitignore",
@@ -874,8 +874,13 @@
     },
     {
       "path": "docs/volunteer-compute.md",
-      "bytes": 12215,
-      "sha256": "000ad4ca6d33ce7bc5ebb25b9ceb42fc4d85b454daddb57407b18a0624f804ce"
+      "bytes": 13112,
+      "sha256": "325835f1bc6cd000d5fc4a2b7250b62ed6b063ed6c87992d1ff09054f5ea7c82"
+    },
+    {
+      "path": "docs/volunteer-pilot-progress.md",
+      "bytes": 2527,
+      "sha256": "bbb4acb098664529717f4aedfe7c74534c834fa409660d71c865f1400bdce713"
     },
     {
       "path": "figures/README.md",
@@ -3568,9 +3573,14 @@
       "sha256": "1f9e1fa1b8b81b2b9adadc4726812fd53862d1ebb07bfba340c042bc55ecd743"
     },
     {
+      "path": "scripts/volunteer/Dockerfile.lean",
+      "bytes": 541,
+      "sha256": "62615da7098a5dd8c757c89c3d49c9a34d7714574a715b47a9063e1354fced6b"
+    },
+    {
       "path": "scripts/volunteer/client.py",
-      "bytes": 10540,
-      "sha256": "aa4934fb830343d9b85b7cf4c1f5ed9e736a6c446d812db7c2312b34e97c636e"
+      "bytes": 10545,
+      "sha256": "abc8b79d911160c3a6e5e0db3d7948b08a82190450dd663d2e2f1e8e1dd90ebc"
     },
     {
       "path": "scripts/volunteer/github_queue.py",
@@ -3601,6 +3611,11 @@
       "path": "scripts/volunteer/test_container.py",
       "bytes": 3851,
       "sha256": "b6e4c368a26a02db9d9ebc998d9986986f687092f8e374aac990eb47a5a48f92"
+    },
+    {
+      "path": "scripts/volunteer/test_lean_container.py",
+      "bytes": 1951,
+      "sha256": "7400973029843b18b25c055f652be3f9f26bf29e886cba0a735a34db1030a172"
     },
     {
       "path": "scripts/volunteer/test_queue.py",
