@@ -4,8 +4,8 @@
   "files": [
     {
       "path": ".github/CONTRIBUTING.md",
-      "bytes": 5408,
-      "sha256": "f68e1d6a754292444688557741aff89d0041ba5c6686c313a0d37d32c4ab2dc4"
+      "bytes": 5531,
+      "sha256": "7727524d481c690b43ce8c64f18169a7626fec173f6f1d4bf0cae4d5bcdbefce"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/agent-task.yml",
@@ -756,6 +756,11 @@
       "path": "docs/README.md",
       "bytes": 3687,
       "sha256": "ffa15de08868eabe94f516d66432c6697d78f7eb100bfa6ef379a1097103874b"
+    },
+    {
+      "path": "docs/SECURITY.md",
+      "bytes": 674,
+      "sha256": "a00201397d4ed2db93697013345d02b42c03504df8fe1d2f48627805920239e1"
     },
     {
       "path": "docs/agent-coordination.md",
