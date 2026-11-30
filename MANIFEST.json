@@ -3429,8 +3429,8 @@
     },
     {
       "path": "verification/agent_trials/lean-starter/README.md",
-      "bytes": 872,
-      "sha256": "0f749f39a07706a78ba1bdd4cbd1de980ec37e2180a730c3933fe10171f197b3"
+      "bytes": 976,
+      "sha256": "52d1fd4595f7a1ab6d71a17bbcde1b9e84937661c9e7c916235fca9cc764122d"
     },
     {
       "path": "verification/external_analysis/README.md",

@@ -10,6 +10,7 @@ From `lean/frontier`, use pinned Lean 4.24.0 and run `lake build`; the new modul
 prints its own transitive axiom report. A focused check is
 `lake env lean Collatz/SevenStepCertificate/PhaseTwoShrink.lean` after the
 basic module is built. The focused check printed `[propext, Quot.sound]`; the full frontier build passed
-with 36 jobs. The release-wide inventory and independent human review remain
+with 36 jobs. The existing frontier axiom audit passed for 4,368 theorems,
+and the frontier adversarial check passed. The release-wide inventory and independent human review remain
 outstanding.
 Independent human review remains outstanding.
