@@ -4,8 +4,8 @@
   "files": [
     {
       "path": ".github/CONTRIBUTING.md",
-      "bytes": 5072,
-      "sha256": "f0b536243ac8298afbe435ca87e9d6bb3555233020b2e857bf9b5ed8d5424eaa"
+      "bytes": 5086,
+      "sha256": "9286d9851e51b77f22d0f4d510102ac3cd0e9424bd613680da5abfc6f40002b3"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/agent-task.yml",
@@ -59,8 +59,8 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 5344,
-      "sha256": "7ab42a5d020b9cfd1e65507b24effea36fdf9e2a334337727ded737dd352bdb2"
+      "bytes": 5348,
+      "sha256": "ad919d8fa5105a7f25c1ffddbd60150aa9cc4c23f834203b770fb7ad46cce22d"
     },
     {
       "path": "CHANGELOG.md",
@@ -84,8 +84,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 28833,
-      "sha256": "b34e086c6f0470436021bc077b1d4aed68efeeb64ac3c7bf5760d64c6d313f86"
+      "bytes": 18988,
+      "sha256": "6fa6896b6efb6f763dea780f7576df28e429e52af376e5bc14496fa171eb7b0c"
     },
     {
       "path": "certificates/exposition/examples.json",
@@ -739,8 +739,8 @@
     },
     {
       "path": "docs/README.md",
-      "bytes": 3556,
-      "sha256": "2cd1c4ac39ad33209f4b049e6d9cef01df246c341b27ded38d8bf0fe4b9cd377"
+      "bytes": 3587,
+      "sha256": "1f133daef6128db8dd4232ba5be87fc948f0a70e9c3cf665d43fd86b835988d3"
     },
     {
       "path": "docs/agent-coordination.md",
@@ -779,8 +779,13 @@
     },
     {
       "path": "docs/general/README.md",
-      "bytes": 882,
-      "sha256": "38aa6ac1d629403a960be6724c554e22517bb1d06ce89ed26b18fffa28326d2e"
+      "bytes": 1085,
+      "sha256": "c91f62e2624f994ff606d4bdc81e1ac59869c97e8e6fdcc3ba66e594edf4560d"
+    },
+    {
+      "path": "docs/general/periodic-forcing.md",
+      "bytes": 11297,
+      "sha256": "fa8e85a4c89259f83e6e60ae113474da613139dcbcfdc261f618ffca96cfa88a"
     },
     {
       "path": "docs/open-questions.md",
@@ -3509,8 +3514,8 @@
     },
     {
       "path": "papers/README.md",
-      "bytes": 3454,
-      "sha256": "e5b1fb0ad5af85314682e6f5abe7055b0014afda5fdb5c3c501812534197af1a"
+      "bytes": 3604,
+      "sha256": "eccae7defee680c81de6d52d7ea98c3a43cb4b23dd4d72ed4069a17f07fcab2f"
     },
     {
       "path": "papers/arithmetic_bridge_pressure/README.md",
