@@ -191,9 +191,12 @@ test('task links select the brief without granting publication permission', asyn
 
 
 test('broader research and program proposals are discoverable', async ({page}) => {
+  await page.setViewportSize({width: 320, height: 800});
   await page.goto('/research.html');
-  await expect(page.getByRole('heading', {name: 'Does every positive integer reach 1?'})).toBeVisible();
+  await expect(page.getByRole('heading', {name: 'Does every orbit reach 1?'})).toBeVisible();
   await expect(page.getByRole('link', {name: 'Propose a research program'})).toHaveAttribute('href', /docs\/propose-program\.md$/);
+  await expect(page.getByRole('link', {name: 'browse program proposals on GitHub'})).toHaveAttribute('href', /issues\?q=/);
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.goto('/contribute.html');
   await expect(page.getByRole('link', {name: 'other Collatz questions'})).toHaveAttribute('href', /docs\/research-directions\.md$/);
   await expect(page.getByRole('link', {name: 'propose a research program'})).toBeVisible();
