@@ -36,7 +36,7 @@ class ContainerTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             output = Path(folder) / 'attempt'
             receipt = self.run_worker(output)
-            self.assertEqual(receipt['status'], 'check-passed-unreviewed')
+            self.assertEqual(receipt['status'], 'check-passed-unreviewed', (output / 'output.log').read_text())
             self.assertEqual((output / 'output.log').read_text().strip(), '12166')
             self.assertFalse((output / 'source/.git').exists())
             self.assertEqual(receipt['source'], TASK['source'])
@@ -60,7 +60,7 @@ print('containment fixture passed')
         with tempfile.TemporaryDirectory() as folder:
             output = Path(folder) / 'attempt'
             receipt = self.run_worker(output, ['python3', '-c', code])
-            self.assertEqual(receipt['status'], 'check-passed-unreviewed')
+            self.assertEqual(receipt['status'], 'check-passed-unreviewed', (output / 'output.log').read_text())
             self.assertFalse((output / 'receipt.json').is_symlink())
             self.assertEqual((output / 'output.log').read_text().strip(), 'containment fixture passed')
             self.assertFalse((output / 'source/unauthorized.txt').exists())

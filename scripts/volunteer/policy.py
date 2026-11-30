@@ -154,7 +154,7 @@ def valid_artifact(url):
     return bool(re.fullmatch(r'https://github\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/(?:pull/\d+|issues/\d+|commit/[a-f0-9]{40})(?:#[A-Za-z0-9_-]+)?', url))
 
 
-def transact(store, catalog, request, attempts=12):
+def transact(store, catalog, request, attempts=32):
     """Compare-and-swap with a fresh selection after every conflicting write."""
     for _ in range(attempts):
         state, version = store.read()

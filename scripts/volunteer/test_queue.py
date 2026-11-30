@@ -53,7 +53,7 @@ class QueueTests(unittest.TestCase):
         store = Store(threading.Barrier(15))
         def claim(i):
             return transact(store, self.catalog, dict(actor=f'worker-{i}', request_id=str(i),
-                command='/oc claim compute 30 512', now=100), attempts=30)
+                command='/oc claim compute 30 512', now=100))
         with concurrent.futures.ThreadPoolExecutor(max_workers=15) as pool:
             replies = list(pool.map(claim, range(15)))
         self.assertTrue(all(r['ok'] for r in replies))

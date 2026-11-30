@@ -52,7 +52,7 @@ computers, never in that privileged coordination job.
 
 ## Contributor commands
 
-Requirements: Python 3.12+, Git, and [GitHub CLI](https://cli.github.com/).
+Requirements: macOS, Linux or WSL; Python 3.12+, Git, and [GitHub CLI](https://cli.github.com/).
 Authenticate with `gh auth login`; use your normal account, not a maintainer token.
 Use a public clone containing the pilot scripts and the pinned source history.
 The examples below are inactive until a maintainer publishes a coordination issue.
@@ -80,7 +80,8 @@ For computation, install Docker and explicitly pull/review a suitable image. Use
 `docker image inspect` to find its immutable RepoDigest. The basic recurrence
 checker needs only Python 3.12+. Lean needs an image containing Python plus the
 pinned 4.19.0 and 4.24.0 toolchains already installed; the worker is offline and
-will not download them. Follow [Lean reproduction](../lean/README.md) when preparing
+will not download them. Toolchains must be readable by a non-root user, such as
+an installation under `/opt/elan` with `ELAN_HOME` and `PATH` set in the image. Follow [Lean reproduction](../lean/README.md) when preparing
 that image. Image setup is a contributor decision; the client never pulls implicitly.
 
 ```sh
@@ -97,7 +98,7 @@ GitHub and requires your authenticated account to own it. The source snapshot
 excludes `.git` and untracked files, and is mounted read-only. Only the new results
 directory is writable. The host writes its receipt and captured stdout log outside
 that mounted directory, so task code cannot overwrite them. No host home, credential store or Docker socket is mounted.
-The container has no network, no extra Linux capabilities, a read-only root, and
+The container runs as your numeric user/group, with no network, no extra Linux capabilities, a read-only root, and
 CPU/RAM/process limits. A patched Docker installation is still part of the trust
 boundary. Stopping the client attempts to remove its named container; after a host
 crash, inspect Docker for a leftover `oc-volunteer-*` container and remove it.

@@ -61,13 +61,14 @@ def docker_command(task, image, source, output, cpus, memory, name):
     if not re.fullmatch(r'[a-zA-Z0-9./:_-]+@sha256:[a-f0-9]{64}', image):
         raise ValueError('Use a reviewed, locally available image pinned by sha256 digest')
     return ['docker', 'run', '--rm', '--pull', 'never', '--name', name,
-            '--network', 'none', '--cpus', str(cpus), '--memory', f'{memory}m',
+            '--network', 'none', '--user', f'{os.getuid()}:{os.getgid()}',
+            '--cpus', str(cpus), '--memory', f'{memory}m',
             '--memory-swap', f'{memory}m', '--pids-limit', '256', '--cap-drop', 'ALL',
             '--security-opt', 'no-new-privileges', '--read-only',
             '--tmpfs', '/tmp:rw,nosuid,nodev,size=2g',
             '--mount', f'type=bind,src={source},dst=/work,readonly',
             '--mount', f'type=bind,src={output},dst=/output',
-            '--workdir', '/work', '--env', 'PYTHONDONTWRITEBYTECODE=1',
+            '--workdir', '/work', '--env', 'PYTHONDONTWRITEBYTECODE=1', '--env', 'HOME=/tmp',
             image, *commands(task)]
 
 
