@@ -57,6 +57,16 @@ def active(record, now):
     return record.get('status') == 'leased' and record.get('expires', 0) > now
 
 
+def dependencies_ready(task, tasks, records):
+    def accepted(ident):
+        record = records.get(ident, {})
+        return (record.get('status') == 'accepted'
+                and record.get('task_digest') == task_digest(tasks[ident])
+                and tasks[ident]['status'] == 'ready'
+                and all(accepted(dep) for dep in tasks[ident].get('depends_on', [])))
+    return all(accepted(dep) for dep in task.get('depends_on', []))
+
+
 def transition(state, catalog, *, actor, request_id, command, now, maintainer=False):
     """Return a new state and stable response. `now` is coordinator time, never client time."""
     validate_catalog(catalog)
@@ -101,7 +111,7 @@ def transition(state, catalog, *, actor, request_id, command, now, maintainer=Fa
                 continue
             if active(record, now) or record.get('status') in {'submitted', 'accepted'}:
                 continue
-            if any(records.get(dep, {}).get('status') != 'accepted' or records[dep].get('task_digest') != task_digest(tasks[dep]) for dep in task.get('depends_on', [])):
+            if not dependencies_ready(task, tasks, records):
                 continue
             if any(records.get(dep, {}).get('owner') == actor for dep in task.get('independent_of', [])):
                 continue
@@ -125,7 +135,7 @@ def transition(state, catalog, *, actor, request_id, command, now, maintainer=Fa
     if action in {'accept', 'reopen'}:
         if not maintainer or len(parts) != 5 or record['status'] not in ({'submitted'} if action == 'accept' else {'submitted', 'accepted'}):
             return finish('Only a maintainer may accept or reopen a submitted result, with a review URL.')
-        if action == 'accept' and (tasks[ident]['status'] != 'ready' or record.get('task_digest') != task_digest(tasks[ident])):
+        if action == 'accept' and (tasks[ident]['status'] != 'ready' or record.get('task_digest') != task_digest(tasks[ident]) or not dependencies_ready(tasks[ident], tasks, records)):
             return finish('Task changed or was withdrawn; reopen and review the new scope first.')
         url = parts[4]
         if not valid_artifact(url):
@@ -134,7 +144,7 @@ def transition(state, catalog, *, actor, request_id, command, now, maintainer=Fa
         return finish('Review recorded; evidence scope remains defined by the task.', True, task=ident)
     if record['owner'] != actor or not active(record, now):
         return finish('Only the current unexpired lease owner may update this task.')
-    if tasks[ident]['status'] != 'ready' or record.get('task_digest') != task_digest(tasks[ident]):
+    if tasks[ident]['status'] != 'ready' or record.get('task_digest') != task_digest(tasks[ident]) or not dependencies_ready(tasks[ident], tasks, records):
         return finish('Task was withdrawn or changed. Stop and contact a maintainer.')
     if action == 'heartbeat' and len(parts) == 4:
         record['expires'] = min(now + LEASE_SECONDS, record['started'] + MAX_SESSION_SECONDS)

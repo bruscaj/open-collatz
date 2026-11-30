@@ -24,7 +24,8 @@ class ContainerTests(unittest.TestCase):
         record = dict(status='leased', owner='fixture', lease=args.lease,
                       expires=time.time() + lease_seconds, task_digest=task_digest(TASK))
         with patch.object(client, 'read_state', return_value={'tasks': {TASK['id']: record}}), \
-             patch.object(client, 'gh', return_value={'login': 'fixture'}):
+             patch.object(client, 'read_catalog', return_value=CATALOG), \
+                 patch.object(client, 'gh', return_value={'login': 'fixture'}):
             if command:
                 with patch.object(client, 'commands', return_value=command):
                     client.run_task(args, CATALOG)

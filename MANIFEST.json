@@ -3579,8 +3579,8 @@
     },
     {
       "path": "scripts/volunteer/client.py",
-      "bytes": 10631,
-      "sha256": "bfe2ba75f8575bbae99fce4df383974cd84c6e73ab901b361b53aad089553824"
+      "bytes": 11278,
+      "sha256": "4a6a9420734cc0a58c2b450551204d47ada91325679c4d9405521ee2fa5251d4"
     },
     {
       "path": "scripts/volunteer/github_queue.py",
@@ -3594,8 +3594,8 @@
     },
     {
       "path": "scripts/volunteer/policy.py",
-      "bytes": 8609,
-      "sha256": "3f5eed298038520c280194f734c63504ac7f052e40a6b4fb81dd8ee81a119d22"
+      "bytes": 9059,
+      "sha256": "d47f9888eb318fa4e8d564e4001336251d74fe710aa8e79cdbfa566880c365a4"
     },
     {
       "path": "scripts/volunteer/tasks.json",
@@ -3609,18 +3609,18 @@
     },
     {
       "path": "scripts/volunteer/test_container.py",
-      "bytes": 3851,
-      "sha256": "b6e4c368a26a02db9d9ebc998d9986986f687092f8e374aac990eb47a5a48f92"
+      "bytes": 3930,
+      "sha256": "7e725d83e7f4cda3829ae7ed09887a344aec3b4986ebce244af6f05d8d7cd7c3"
     },
     {
       "path": "scripts/volunteer/test_lean_container.py",
-      "bytes": 1951,
-      "sha256": "7400973029843b18b25c055f652be3f9f26bf29e886cba0a735a34db1030a172"
+      "bytes": 2030,
+      "sha256": "a379e23e33ad14aa02ffd090d2dc4c15334a9c188be1a8b4d2aaff624fe46963"
     },
     {
       "path": "scripts/volunteer/test_queue.py",
-      "bytes": 5790,
-      "sha256": "70ff87e084eaead198cf6013dc998c4e5fab53ddf172839ac255d3e670b6f781"
+      "bytes": 6413,
+      "sha256": "345b7d52a40b62eee743a8c894568d27ee75c8759fa3f3f270e44cd86e27658c"
     },
     {
       "path": "scripts/volunteer/test_transport.py",

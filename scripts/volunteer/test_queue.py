@@ -113,6 +113,17 @@ class QueueTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             validate_catalog(self.catalog)
 
+    def test_reopened_ancestor_blocks_transitive_dependencies(self):
+        from policy import dependencies_ready
+        first = dict(self.catalog['tasks'][0], id='a')
+        second = dict(first, id='b', depends_on=['a'])
+        third = dict(first, id='c', depends_on=['b'])
+        tasks = {t['id']: t for t in [first, second, third]}
+        records = {t['id']: dict(status='accepted', task_digest=task_digest(t)) for t in [first, second]}
+        self.assertTrue(dependencies_ready(third, tasks, records))
+        records['a']['status'] = 'ready'
+        self.assertFalse(dependencies_ready(third, tasks, records))
+
     def test_untrusted_artifact_links_rejected(self):
         claim = self.command('/oc claim compute 30 512')
         for url in ['javascript:alert(1)', 'https://evil.test/a', 'https://github.com@evil.test/a/b/pull/1']:

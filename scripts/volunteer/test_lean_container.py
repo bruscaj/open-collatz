@@ -26,6 +26,7 @@ class LeanContainerTests(unittest.TestCase):
             record = dict(status='leased', owner='fixture', lease=args.lease,
                           expires=time.time() + 1100, task_digest=task_digest(TASK))
             with patch.object(client, 'read_state', return_value={'tasks': {TASK['id']: record}}), \
+                 patch.object(client, 'read_catalog', return_value=CATALOG), \
                  patch.object(client, 'gh', return_value={'login': 'fixture'}):
                 client.run_task(args, CATALOG)
             receipt = json.loads((output / 'receipt.json').read_text())

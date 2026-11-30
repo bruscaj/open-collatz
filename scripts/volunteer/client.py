@@ -13,7 +13,7 @@ import tarfile
 import time
 import uuid
 
-from policy import active, task_digest, validate_catalog
+from policy import active, task_digest, validate_catalog, dependencies_ready
 
 REPOSITORY = 'bruscaj/open-collatz'
 HERE = Path(__file__).resolve().parent
@@ -31,6 +31,11 @@ def gh(endpoint, payload=None):
 def read_state():
     payload = gh(f'repos/{REPOSITORY}/contents/queue.json?ref=volunteer-state')
     return json.loads(base64.b64decode(payload['content']))
+
+
+def read_catalog():
+    payload = gh(f'repos/{REPOSITORY}/contents/scripts/volunteer/tasks.json')
+    return validate_catalog(json.loads(base64.b64decode(payload['content'])))
 
 
 def commands(task):
@@ -96,7 +101,13 @@ def run_task(args, catalog):
     if not args.execute:
         print('Preview only. No reservation, container or model is started.')
         return
+    current = {t['id']: t for t in read_catalog()['tasks']}
+    if (task['id'] not in current or current[task['id']]['status'] != 'ready'
+        or task_digest(current[task['id']]) != task_digest(task)):
+        raise ValueError('Task changed or was withdrawn; refresh the reviewed catalogue')
     state = read_state()
+    if not dependencies_ready(task, current, state['tasks']):
+        raise ValueError('A prerequisite was reopened or changed; stop and request review')
     owner = gh('user')['login'].lower()
     record = state['tasks'].get(task['id'], {})
     if (not active(record, time.time()) or record.get('owner') != owner
