@@ -375,3 +375,9 @@ button.row-title { font-size:1rem; line-height:1.5; }
 #contribute + .section { padding-top:0; }
 .manuscript-card .paper-open { font-size:1rem; margin-top:1rem; }
 .manuscript-card a + a { margin-top:.2rem; }
+@media(max-width:850px) {
+  body.reading { overflow:hidden; }
+  #paper-reader :is(.reader-head,.reader-tools) :is(button,select,input) { min-height:40px; }
+  #paper-reader .reader-tools button { min-width:40px; }
+  #paper-tab { min-height:40px; display:inline-flex; align-items:center; }
+}
