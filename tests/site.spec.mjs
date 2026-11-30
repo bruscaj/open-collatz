@@ -284,3 +284,16 @@ test('long record details can be scrolled using the keyboard', async ({page}) =>
   await page.keyboard.press('PageDown');
   await expect.poll(() => details.evaluate(element => element.scrollTop)).toBeGreaterThan(0);
 });
+
+
+test('a stalled remote snapshot does not block the bundled fallback', async ({page}) => {
+  const remote = 'https://raw.githubusercontent.com/bruscaj/open-collatz/site-data/site-data.json';
+  await page.route('https://api.github.com/**', route => route.abort());
+  await page.route(remote, async route => {
+    await new Promise(resolve => setTimeout(resolve, 5000));
+    await route.abort().catch(() => {});
+  });
+  await page.goto('issues.html', {waitUntil:'domcontentloaded'});
+  await expect(page.locator('#board-status')).toContainText('Saved copy from', {timeout:3500});
+  await expect(page.locator('.board-row').first()).toBeVisible();
+});
