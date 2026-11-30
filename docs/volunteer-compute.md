@@ -4,8 +4,10 @@ This pilot coordinates people who want to lend a machine or an agent to a small
 piece of Open Collatz. You choose the kind of work and your limits. Maintainers
 choose priorities and dependencies; they do not get control of your computer.
 
-**Status: proposed pilot, not yet enabled.** The coordinator must be merged onto
-GitHub's default branch and explicitly enabled by a maintainer. The Python and full legacy Lean container replays, output boundaries and deadline
+**Status: disabled pilot.** The coordinator is on the default branch; its empty
+state and [coordination issue #37](https://github.com/bruscaj/open-collatz/issues/37)
+are initialized, but the enable flag is false and the participant roster is empty.
+The Python and full legacy Lean container replays, output boundaries and deadline
 cleanup have passed GitHub-hosted CI. The deployed coordination workflow and a real
 volunteer session remain activation checks. The
 current catalogue is deliberately small; the concurrency tests use synthetic
@@ -58,16 +60,16 @@ computers, never in that privileged coordination job.
 Requirements: macOS, Linux or WSL; Python 3.12+, Git, and [GitHub CLI](https://cli.github.com/).
 Authenticate with `gh auth login`; use your normal account, not a maintainer token.
 Use a public clone containing the pilot scripts and the pinned source history.
-The examples below are inactive until a maintainer publishes a coordination issue. Until the queue state exists, `status` can exit with “Required tool, image or GitHub state unavailable”; it does not mean a reservation was made. Confirm activation before retrying.
+The examples below remain inactive until a maintainer enables the pilot and enrolls a consenting roster. The designated coordination issue is #37. Reading `status` does not reserve a task; confirm activation before requesting work.
 
 ```sh
 python3 scripts/volunteer/client.py list
 python3 scripts/volunteer/client.py status
 
-# Replace 123 with the project's designated coordination issue.
+# Issue 37 is the designated coordination issue; requests work only after activation.
 # Without --publish, this only previews the comment.
-python3 scripts/volunteer/client.py request '/oc claim compute 30 512' --issue 123
-python3 scripts/volunteer/client.py request '/oc claim compute 30 512' --issue 123 --publish
+python3 scripts/volunteer/client.py request '/oc claim compute 30 512' --issue 37
+python3 scripts/volunteer/client.py request '/oc claim compute 30 512' --issue 37 --publish
 
 # Use the request ID printed by the preceding command.
 python3 scripts/volunteer/client.py status --request 456
@@ -165,16 +167,16 @@ acceptance silently. Prefer a new task ID for a new revision or mathematical sco
 
 ## Maintainer activation
 
-1. Review and merge the coordinator, catalogue, client, tests and documentation.
-   GitHub only runs `issue_comment` workflows that exist on the default branch.
-2. Run `python3 scripts/volunteer/initialize.py` to preview, then add `--execute`
-   to create the `volunteer-state` branch and empty `queue.json`. This refuses to
-   overwrite an existing state branch. Restrict direct writes to maintainers.
-3. Create one clearly named coordination issue, explain the pilot scope and link
-   this guide. Enroll a few consenting contributors first, including a maintainer.
-4. Set repository Actions variables: `VOLUNTEER_QUEUE_ISSUE` to that issue number,
-   `VOLUNTEER_PARTICIPANTS` to a JSON array of GitHub logins, and only after the trial
-   is ready, `VOLUNTEER_QUEUE_ENABLED` to `true`.
+1. **Done:** the coordinator, catalogue, client, tests and documentation are on
+   the default branch, where GitHub can run the `issue_comment` workflow.
+2. **Done:** the `volunteer-state` branch and empty `queue.json` were initialized.
+   Do not reset them. `python3 scripts/volunteer/initialize.py` previews initialization
+   and refuses to overwrite an existing state branch. Restrict direct writes to maintainers.
+3. **Done:** [issue #37](https://github.com/bruscaj/open-collatz/issues/37) is the
+   coordination issue. Still needed: enroll a few consenting contributors, including a maintainer.
+4. The issue variable is set; the participant list is empty and the enable flag is
+   `false`. Set `VOLUNTEER_PARTICIPANTS` to a JSON array of consenting GitHub logins, then set
+   `VOLUNTEER_QUEUE_ENABLED` to `true` only when the trial is ready.
 5. Test claim → preview → execution → submit → human review with one compute task.
    Then test another machine, expiry/reassignment, and one Lean image. Increase the
    roster only when these work. Do not advertise the full queue as production-ready
