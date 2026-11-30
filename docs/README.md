@@ -4,7 +4,8 @@ The [roadmap](roadmap.md) describes the current priorities. The [open research c
 
 | What you want to do | Where to begin |
 | --- | --- |
-| Make a first contribution | [Three small tasks and the pilot](start.md) |
+| Make a first contribution | [Starter tasks and the pilot](start.md) |
+| Explore broader questions or suggest a program | [Collatz questions and directions](research-directions.md) · [Propose a program](propose-program.md) |
 | Find research programs and reproduce results | [Research programs](general/README.md) |
 | Pick a problem or continue a proof attempt | [Open problems and attempts](problems/README.md) |
 | Develop reusable mathematical tools | [Theory and studies](theory/README.md) |

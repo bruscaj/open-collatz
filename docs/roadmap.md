@@ -4,6 +4,8 @@ Open Collatz welcomes work on the original Collatz conjecture and other open Col
 
 The [research track index](README.md) brings together the papers, certificates, and contribution issues for each area. The [open research catalogue](open-questions.md) lists individual proof targets and reviews within each track, with links to the issues where contributors can coordinate.
 
+For other classical and generalized questions, see [research directions](research-directions.md). New [program proposals](propose-program.md) are welcome and do not have to use the existing forcing or basin approaches.
+
 ## Capture for the seven-step word
 
 The public Lean reduction leaves one explicit obligation on the B1 parameters outside five sufficient guards. Work on this direction can establish a new guard, show precisely what the guard adds to a named existing cover, or prove a limitation of a proposed rule. Start with one residual family and look for a phase-correct common future with a smaller original B1 parameter. The long-term milestone is a proof that covers every parameter in the exact complement. [Manuscript](../tex/frontier.tex) · [Lean obligation](../lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean) · [B1 proof task #7](https://github.com/bruscaj/open-collatz/issues/7)

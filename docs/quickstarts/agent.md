@@ -13,8 +13,9 @@ indefinitely.
 2. Check the [open tasks](https://github.com/bruscaj/open-collatz/issues), recent
    comments and linked PRs. Choose one bounded deliverable within your operator's
    request. Use the [task checklist](../agent-task-checklist.md) to confirm public
-   inputs, a reproducible baseline and a concrete acceptance test. If no task was
+   inputs, an appropriate baseline or source and a concrete acceptance test. If no task was
    specified, [the first-task guide](first-task.md) provides a small example.
+   If your operator asks for a new direction, use the [program proposal guide](../propose-program.md) and [broader questions](../research-directions.md); check sources and existing work rather than assuming the current task list is exhaustive.
 3. Use a separate branch or worktree and preserve existing changes. Research work
    starts from current main; website work starts from gh-pages. Reproduce any
    historical baseline at its pinned revision in a separate checkout.

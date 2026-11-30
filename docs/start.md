@@ -10,6 +10,10 @@ Start at 7. For an odd value, multiply by 3 and add 1. For an even value, divide
 
 Choose a question in the [research catalogue](open-questions.md), or a claim in a paper, and look for a source that supplies background, a related result, or an earlier approach. Check whether it is already cited. Share a stable link, the exact section or theorem, and a short note on how its assumptions and scope compare. If you cannot inspect the source, say so. You can suggest it in an issue or add it in a small PR; the [citation guidance](../.github/CONTRIBUTING.md#find-and-check-sources) has the details. No coding or Lean setup is needed.
 
+## Check a classical stopping-time example
+
+For the shortcut map T(n) = (3n + 1)/2 on odd n and n/2 on even n, start at 3. The first four steps are `3 → 5 → 8 → 4 → 2`; the first value below 3 appears at step 4. The products of the multiplicative factors at steps 1 through 4 are `3/2`, `9/4`, `9/8`, and `9/16`, so the first product below 1 also occurs at step 4. Try another starting value and record both clocks and your arithmetic. This example illustrates [Terras's coefficient stopping-time question](research-directions.md#classical-3n--1-dynamics); checking examples does not prove it for all inputs.
+
 ## Reproduce one exact recurrence case
 
 **About 15–30 minutes.** The existing checker provides a baseline, so an independent implementation of even one case is useful. In the repo root, use Python 3.10 or later:
