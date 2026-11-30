@@ -1,0 +1,18 @@
+query ForumFeed($owner: String!, $name: String!) {
+  repository(owner: $owner, name: $name) {
+    discussions(first: 25, orderBy: {field: UPDATED_AT, direction: DESC}) {
+      nodes {
+        number title bodyText url updatedAt
+        author { login }
+        category { name }
+        comments(last: 5) {
+          totalCount
+          nodes {
+            bodyText url author { login }
+            replies(last: 3) { nodes { bodyText url author { login } } }
+          }
+        }
+      }
+    }
+  }
+}

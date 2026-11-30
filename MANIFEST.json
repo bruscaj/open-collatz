@@ -23,9 +23,19 @@
       "sha256": "2576c2287fff7ac5232ffa1a103c77da2dc598c18e147ce78329ca0e9fc14986"
     },
     {
+      "path": ".github/forum/feed.graphql",
+      "bytes": 503,
+      "sha256": "f95b96f658825fbcd57044362b3a665f21ca7cbd8fddff0c367c5552f9235c88"
+    },
+    {
       "path": ".github/pull_request_template.md",
       "bytes": 940,
       "sha256": "78895ff53867f915dd1d817e279eb8309326c5dcd32b4e1e75f13bd3afb51456"
+    },
+    {
+      "path": ".github/workflows/forum.yml",
+      "bytes": 1257,
+      "sha256": "24274451ad5cb6bed9851c91c8cc987c82b635fe228197c4523c7126726f45d6"
     },
     {
       "path": ".github/workflows/verify.yml",

@@ -1,0 +1,34 @@
+name: Refresh public forum
+on:
+  discussion:
+  discussion_comment:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
+permissions:
+  contents: write
+  discussions: read
+concurrency:
+  group: public-forum-feed
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'bruscaj/open-collatz'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Publish the latest public threads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh api graphql -F query=@.github/forum/feed.graphql -f owner=bruscaj -f name=open-collatz --jq '.data.repository.discussions.nodes' > "$RUNNER_TEMP/forum.json"
+          jq -e 'type == "array"' "$RUNNER_TEMP/forum.json" >/dev/null
+          endpoint="repos/$GITHUB_REPOSITORY/contents/forum.json"
+          old=$(gh api "$endpoint?ref=gh-pages" --jq .sha)
+          new=$(git hash-object "$RUNNER_TEMP/forum.json")
+          if [[ "$old" == "$new" ]]; then exit 0; fi
+          base64 -w0 "$RUNNER_TEMP/forum.json" | gh api --method PUT "$endpoint" -f branch=gh-pages -f sha="$old" -f message="Refresh public discussions" -F content=@- --silent
