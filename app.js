@@ -62,7 +62,7 @@ const views = {
         ["Source revision", revision],
         ["Evidence", item.evidence_status],
         ["Independent human review", item.human_reviews?.length ? item.human_reviews.map(r => [r.reviewer,r.revision,r.scope,r.outcome,r.url].join(" · ")).join("\n") : "Awaiting a recorded independent review."],
-        ["Lean coverage", item.lean_coverage || item.evidence_status || "Coverage is unspecified in the ledger."],
+        ["Lean coverage", item.lean_coverage || "Coverage is unspecified in the ledger."],
         ["Scope and limits", item.limitations],
         ["Lean declarations", item.lean_declarations?.join(", ")],
       ].filter(([, value]) => value),

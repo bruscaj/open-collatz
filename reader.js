@@ -6,8 +6,21 @@ let readerSession = 0;
 let paperOpener;
 const mobilePaper = matchMedia("(max-width:850px)");
 function syncReaderAccess() {
+  const modal = !reader.hidden && mobilePaper.matches;
+  if (modal) {
+    reader.setAttribute("role", "dialog");
+    reader.setAttribute("aria-modal", "true");
+    reader.setAttribute("aria-labelledby", "paper-name");
+  } else {
+    reader.removeAttribute("role");
+    reader.removeAttribute("aria-modal");
+    reader.removeAttribute("aria-labelledby");
+  }
   for (const node of document.querySelectorAll("body > header, body > main, body > footer, body > .skip")) {
-    node.inert = !reader.hidden && mobilePaper.matches;
+    node.inert = modal;
+  }
+  if (modal && !reader.contains(document.activeElement)) {
+    document.querySelector("#close-paper").focus();
   }
 }
 mobilePaper.addEventListener("change", syncReaderAccess);
@@ -21,7 +34,24 @@ function closePaper() {
 }
 document.querySelector("#close-paper").addEventListener("click", closePaper);
 document.addEventListener("keydown", event => {
-  if (event.key === "Escape" && !reader.hidden && !document.querySelector("#record[open]")) closePaper();
+  if (reader.hidden || document.querySelector("#record[open]")) return;
+  if (event.key === "Escape") {
+    event.preventDefault();
+    closePaper();
+  }
+  if (event.key !== "Tab" || !mobilePaper.matches) return;
+  const controls = [...reader.querySelectorAll("button, input, select, a[href], [tabindex]")]
+    .filter(node => !node.disabled && node.tabIndex >= 0 && node.getClientRects().length);
+  const first = controls[0];
+  const last = controls.at(-1);
+  const active = document.activeElement;
+  if (event.shiftKey && (active === first || !reader.contains(active))) {
+    event.preventDefault();
+    last?.focus();
+  } else if (!event.shiftKey && (active === last || !reader.contains(active))) {
+    event.preventDefault();
+    first?.focus();
+  }
 });
 document.addEventListener("click", event => {
   const link = event.target.closest("a[href]");
@@ -42,7 +72,7 @@ document.addEventListener("click", event => {
   syncReaderAccess();
   const card = [...document.querySelectorAll(".manuscript-card")].find(card => [...card.querySelectorAll("a")].some(a => a.href === link.href));
   document.querySelector("#paper-name").textContent = card?.querySelector("h3").textContent || "Research paper";
-  document.querySelector("#paper-edition").textContent = link.textContent.includes("Citable") ? "Citable release · November 2026" : "Working draft · November 2026";
+  document.querySelector("#paper-edition").textContent = link.dataset.edition || "Manuscript";
   document.querySelector("#paper-tab").href = link.href;
   const session = ++readerSession;
   document.querySelector("#paper-status").textContent = "Loading manuscript…";
