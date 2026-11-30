@@ -403,7 +403,7 @@ async function showActivity(request) {
     const section = element("section");
     section.append(element("h3", heading));
     const list = element("ul");
-    for (const {row, type, date} of entries.sort((a,b) => Date.parse(b.date) - Date.parse(a.date)).slice(0, 6)) {
+    for (const {row, type, date} of entries.sort((a,b) => Date.parse(b.date) - Date.parse(a.date)).slice(0, 3)) {
       const item = element("li");
       item.append(element("small", type + " · " + dateLabel(date)), resultLink(row.title, row.href));
       const byline = element("div", null, "byline");
@@ -415,8 +415,6 @@ async function showActivity(request) {
     else section.append(element("p", "No entries in the available feeds."));
     feed.append(section);
   }
-  const guidance = element("p", "Working on a case? Start an issue comment with “Attempt:” and describe the case and latest evidence.");
-  feed.append(guidance);
   feed.append(resultLink("Explore mathematical results and proof status →", "?view=claims#workspace"));
   feed.hidden = false;
   boardStatus.textContent = feeds.every(f => f.status === "fulfilled")
@@ -665,3 +663,14 @@ document.addEventListener("click", event => {
   });
   document.querySelector("#close-paper").focus();
 });
+
+function revealSection() {
+  const target = document.getElementById(location.hash.slice(1));
+  const details = target?.closest("details.disclosure");
+  if (details && !details.open) {
+    details.open = true;
+    target.scrollIntoView();
+  }
+}
+window.addEventListener("hashchange", revealSection);
+revealSection();

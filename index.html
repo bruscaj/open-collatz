@@ -8,19 +8,19 @@
 <title>Open Collatz — Research workspace</title>
 <link rel="icon" href="icon.png" type="image/png">
 <link rel="stylesheet" href="vendor/pdfjs/text-layer.css">
-<link rel="stylesheet" href="style.css?v=forum-1">
-<script src="app.js?v=orbit-examples-1" defer></script>
+<link rel="stylesheet" href="style.css?v=layout-2">
+<script src="app.js?v=layout-2" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="shell top">
 <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a>
-<nav aria-label="Main navigation"><a href="#workspace">Workspace</a><a href="#problems">Research</a><a href="#papers">Papers</a><a href="#about">About</a><a href="#contribute">Contribute</a><a href="#forum">Forum</a></nav>
+<nav aria-label="Main navigation"><a href="#workspace">Workspace</a><a href="#problems">Research</a><a href="#papers">Papers</a><a href="#forum">Forum</a><a href="#contribute">Contribute</a></nav>
 <a class="repo" href="https://github.com/bruscaj/open-collatz">GitHub ↗</a>
 </header>
 <main id="main">
 <section class="masthead shell" aria-labelledby="page-title">
-<div class="mast-copy"><h1 id="page-title">Open Collatz</h1><p class="mast-description">A public, collaborative mathematics project for mathematicians, hobbyists, AI researchers and builders, and anyone curious about the Collatz conjecture or its variants.</p><div class="quick-start"><a href="#first-orbit">Try an orbit ↓</a><a href="?view=issues&amp;record=%235">Reproduce one result ↗</a></div></div>
+<div class="mast-copy"><h1 id="page-title">Open Collatz</h1><p class="mast-description">An open research project on the Collatz conjecture and its variants. Explore an orbit, check a result, or bring a question.</p><div class="quick-start"><a href="#first-orbit">Try an orbit ↓</a><a href="#problems">Explore the research ↓</a></div></div>
 <figure class="wheel" id="step-map"><canvas id="wheel" role="img" aria-label="Circular plot of one classical Collatz step for each seed from zero to 127, with outputs reduced modulo 128"></canvas><figcaption>One classical step · outputs modulo 128
 <label class="visual-control">Trace seed <input id="wheel-seed" aria-label="Trace classical seed" type="range" min="0" max="127" value="43"></label><output id="wheel-value" for="wheel-seed"></output></figcaption></figure>
 </section>
@@ -48,73 +48,47 @@
 <noscript><p class="board-empty">Browse <a href="https://github.com/bruscaj/open-collatz/issues">issues</a>, <a href="https://github.com/bruscaj/open-collatz/blob/main/claims.json">claims</a>, <a href="https://github.com/bruscaj/open-collatz/pulls">pull requests</a>, and <a href="https://github.com/bruscaj/open-collatz/releases">releases</a> directly on GitHub.</p></noscript>
 </div>
 </section>
-<aside class="project-rail" aria-labelledby="project-title">
-<div class="intro">
-<h2 id="project-title">About the project</h2>
-<p class="lede"><a href="#paths">Find your starting point by interest ↓</a></p>
-<div class="actions"><a class="button primary" href="https://github.com/bruscaj/open-collatz/issues/new?body=%23%23%20Open%20problem%20or%20contribution%0AState%20the%20map%2C%20domain%2C%20and%20question.%20Link%20to%20the%20original%20problem%20or%20relevant%20work%20if%20available.%0A%0A%23%23%20First%20checkable%20step%0ADescribe%20a%20proof%20step%2C%20computation%2C%20counterexample%20search%2C%20or%20Lean%20formalization%20someone%20could%20start%20with.%0A%0A%23%23%20Evidence%20and%20limitations%0AIf%20you%20have%20a%20result%2C%20link%20the%20evidence%20and%20say%20what%20remains%20unverified.%0A">Propose a problem ↗</a></div>
-</div>
-<ul class="project-links">
 
-<li><a href="#first-orbit">Try your first orbit ↓</a></li><li><a href="https://github.com/bruscaj/open-collatz/issues/26">Ask a getting-started question ↗</a></li>
-<li><a href="#problems">Research programs <span aria-hidden="true">↓</span></a></li>
-<li><a href="#contribute">Starter tasks and agent briefs <span aria-hidden="true">↓</span></a></li>
-<li><a href="pdf/periodic-forcing-6224a4b.pdf">Research PDF <span aria-hidden="true">↗</span></a></li>
-</ul>
-<figure class="plot" id="trajectory-comparison" aria-labelledby="plot-title">
-<div class="plot-head"><div><p class="kicker">Periodic forcing</p><h2 id="plot-title">Seven-step orbit</h2></div><span class="formula" aria-label="Impulse word: zero, zero, one, minus one, zero, one, minus one">0 0 + − 0 + −</span></div>
-<canvas id="orbit" role="img" aria-label="Physical heights of seed 113 across 28 forced steps"></canvas>
-<figcaption><div class="seed-buttons" aria-label="Choose a starting height"><span>Seed</span><button type="button" data-seed="17" aria-pressed="false">17</button><button type="button" data-seed="113" aria-pressed="true">113</button><button type="button" data-seed="127" aria-pressed="false">127</button></div><label><input id="compare-orbit" type="checkbox"> Compare neighboring seed</label>
-<label class="visual-control">Inspect step <input id="orbit-step" type="range" min="0" max="28" value="0"></label><output id="orbit-note" for="orbit-step compare-orbit">Step 0 · height 113</output></figcaption>
-</figure>
-</aside>
 
 
 </div>
 
-<section id="about" class="section shell" aria-labelledby="about-title">
-<div class="section-title"><h2 id="about-title">About Open Collatz</h2></div>
-<p class="about-copy">What happens when you repeatedly halve an even number or triple an odd number and add one? The classical Collatz conjecture asks whether every positive integer eventually reaches 1. Open Collatz is a public collaboration on that question and on related maps. Our first research program studies periodic forcing. Anyone can bring another open Collatz-type problem.</p>
-<p class="about-copy">We use GitHub to discuss attempts, publish manuscripts, and keep a record of what has been checked. A useful contribution can be a single verified step, a counterexample to a proposed argument, or a question that exposes a missing assumption. When you share a result, state which inputs it covers, how you checked it, and what remains open.</p>
-<h3 id="paths">Where to start</h3>
-<dl class="role-paths">
-<dt>Mathematicians</dt><dd>Take one reduction apart. For the two-clock basin merger, check the phases and the strict decrease across the claimed family. Post a derivation or identify the first unsupported step. <a href="?view=issues&amp;record=%234#workspace">Review a basin merger ↗</a></dd>
-<dt>Hobbyists and curious readers</dt><dd>Start with 7 and predict its next two values. Use the browser exercise to check them. If a step surprises you, bring your prediction and question to the pilot thread. <a href="#first-orbit">Try the classical rule ↓</a> · <a href="https://github.com/bruscaj/open-collatz/issues/26">Ask a question ↗</a></dd>
-<dt>AI engineers</dt><dd>Choose a scoped issue and copy its agent brief. Have your agent reproduce the baseline on the specified revision. Independently check one output and explain the agent’s role in your draft PR. <a href="#agent-briefs">Choose a task brief ↓</a></dd>
-<dt>Software developers</dt><dd>Run the Python recurrence audit, then implement one transition independently. Report the inputs, expected and observed outputs, and the commit you tested. <a href="?view=issues&amp;record=%235#workspace">Reproduce a recurrence ↗</a></dd>
-<dt>Lean contributors</dt><dd>Check the phase-two shrink identity on its stated progression. Link the matching Lean declaration or submit a small lemma with its build result and axiom report. <a href="?view=issues&amp;record=%233#workspace">Formalize a shrink lap ↗</a></dd>
-</dl>
-</section>
+
 
 <section id="problems" class="section shell" aria-labelledby="problems-title">
-<div class="section-title"><h2 id="problems-title">Find a problem.</h2><a href="https://github.com/bruscaj/open-collatz/issues">All GitHub issues ↗</a></div>
+<div class="section-title"><h2 id="problems-title">Research questions</h2><a href="https://github.com/bruscaj/open-collatz/issues">All GitHub issues ↗</a></div>
 <p class="program-intro">Our first research program studies perturbed Collatz maps, where small, repeating changes are added to the original map.</p>
 <article class="frontier">
 <div><p class="kicker">Featured problem · Periodic forcing</p><h3>Does every safe orbit reach the target cycle?</h3></div>
 <div><p>For the fixed seven-step perturbation, Lean reduces global capture to one family, B1, outside five explicit sufficient conditions. One place to start is a subprogression of <code>t ≡ 19 (mod 128)</code>.</p><a href="https://github.com/bruscaj/open-collatz/issues/7">Read the exact B1 obligation ↗</a></div>
 </article>
 <article class="frontier"><div><p class="kicker">Classical Syracuse dynamics · O3′</p><h3>How often must a potential fail to decrease?</h3></div><div><p>For a positive odd x, take its next odd Collatz iterate S(x). At depth one the potential is log(x) + f(v₂(x+1)). Find the infimum, over f, of the density of inputs where the potential fails to decrease. A first review task is to check that the paper uses the information allowed by the original question.</p><a href="https://github.com/bruscaj/open-collatz/issues/9">Review O3′ and its source ↗</a></div></article>
-<div class="tracks">
-<article><p class="kicker">Trajectory pairs</p><h3>Perturbation distance</h3><p>When do nearby starting values separate or merge under the same forcing schedule?</p><a href="#trajectory-comparison">Compare two starts ↑</a><a href="https://github.com/bruscaj/open-collatz/issues/17">Explore the track ↗</a></article>
+<details class="disclosure"><summary>Research tracks and orbit comparison</summary><div class="tracks">
+<article><p class="kicker">Trajectory pairs</p><h3>Perturbation distance</h3><p>When do nearby starting values separate or merge under the same forcing schedule?</p><a href="#trajectory-comparison">Compare two starts ↓</a><a href="https://github.com/bruscaj/open-collatz/issues/17">Explore the track ↗</a></article>
 <article><p class="kicker">Affine branches</p><h3>Basin algebra</h3><p>Which trajectories reach the same phased state at different times, and which mergers give a smaller rank?</p><a href="https://github.com/bruscaj/open-collatz/issues/19">Explore the track ↗</a></article>
 <article><p class="kicker">Preimages</p><h3>Inverse dynamics</h3><p>How many ancestors does an integer target have, and how are they distributed across progressions?</p><a href="https://github.com/bruscaj/open-collatz/issues/21">Explore the track ↗</a></article>
-</div>
+</div><figure class="plot" id="trajectory-comparison" aria-labelledby="plot-title">
+<div class="plot-head"><div><p class="kicker">Periodic forcing</p><h2 id="plot-title">Seven-step orbit</h2></div><span class="formula" aria-label="Impulse word: zero, zero, one, minus one, zero, one, minus one">0 0 + − 0 + −</span></div>
+<canvas id="orbit" role="img" aria-label="Physical heights of seed 113 across 28 forced steps"></canvas>
+<figcaption><div class="seed-buttons" aria-label="Choose a starting height"><span>Seed</span><button type="button" data-seed="17" aria-pressed="false">17</button><button type="button" data-seed="113" aria-pressed="true">113</button><button type="button" data-seed="127" aria-pressed="false">127</button></div><label><input id="compare-orbit" type="checkbox"> Compare neighboring seed</label>
+<label class="visual-control">Inspect step <input id="orbit-step" type="range" min="0" max="28" value="0"></label><output id="orbit-note" for="orbit-step compare-orbit">Step 0 · height 113</output></figcaption>
+</figure></details>
 </section>
 
 <section id="papers" class="section shell" aria-labelledby="papers-title">
-<div class="section-title"><h2 id="papers-title">Papers &amp; research</h2><a href="https://github.com/bruscaj/open-collatz/tree/main/papers">Browse manuscript sources ↗</a></div>
-<h3>Project manuscripts</h3><p><a href="?view=releases&amp;record=papers-2026-11-29#workspace">Download the November 2026 paper release (three PDFs)</a></p>
+<div class="section-title"><h2 id="papers-title">Papers</h2><a href="https://github.com/bruscaj/open-collatz/tree/main/papers">Browse manuscript sources ↗</a></div>
+<p><a href="?view=releases&amp;record=papers-2026-11-29#workspace">Download the November 2026 paper release (three PDFs)</a></p>
 <div class="tracks">
 <article class="manuscript-card"><p class="kicker">Research draft</p><h3>Periodic forcing of the shortcut Collatz map</h3><p>Start here for forcing words, basin structure, and the seven-step capture question. The claims ledger identifies the Lean coverage of individual results.</p><a href="https://bruscaj.github.io/open-collatz/?view=claims">Inspect the claims</a><a class="paper-open" aria-label="Read the manuscript: Periodic forcing of the shortcut Collatz map" href="pdf/periodic-forcing-6224a4b.pdf">Read the manuscript <span aria-hidden="true">→</span></a><small>Working draft · Nov 29 · 6224a4b</small><a href="pdf/periodic-forcing-bc757b0.pdf">Citable release · Nov 29 · bc757b0</a></article>
 <article class="manuscript-card"><p class="kicker">Depth-one results formalized</p><h3>Finite-information Syracuse potentials</h3><p>How often does a potential based on run length fail to decrease? The paper covers finite depths. Its Lean package verifies the frozen depth-one targets.</p><a href="https://github.com/bruscaj/open-collatz/issues/9">Join the O3′ review</a><a class="paper-open" aria-label="Read the manuscript: Finite-information Syracuse potentials" href="pdf/finite-information-syracuse.pdf">Read the manuscript <span aria-hidden="true">→</span></a><small>Working draft · Nov 29 · 6224a4b</small><a href="pdf/finite-information-syracuse.pdf">Citable release · Nov 29 · bc757b0</a></article>
 <article class="manuscript-card"><p class="kicker">Candidate argument</p><h3>A near-extremal entropy argument for admissible Collatz words</h3><p>The draft proposes an asymptotic estimate for rung entropy. Its main argument awaits full Lean formalization and independent human review.</p><a href="https://github.com/bruscaj/open-collatz/issues/12">Join the R9 review</a><a class="paper-open" aria-label="Read the manuscript: A near-extremal entropy argument for admissible Collatz words" href="pdf/near-extremal-entropy.pdf">Read the manuscript <span aria-hidden="true">→</span></a><small>Working draft · Nov 29 · 6224a4b</small><a href="pdf/near-extremal-entropy.pdf">Citable release · Nov 29 · bc757b0</a></article>
 </div>
-<h3 style="margin-top:2rem">External reading</h3>
+<details class="disclosure"><summary>Background reading and references</summary>
 <div class="tracks">
 <article><p class="kicker">Jeffrey C. Lagarias</p><h3>The 3x+1 problem: An annotated bibliography (1963–1999)</h3><p>A starting point for finding earlier work on a proposed idea. The annotations explain what each paper contributes.</p><a target="_blank" rel="noopener" href="https://arxiv.org/abs/math/0309224">Read the bibliography ↗</a></article>
 <article><p class="kicker">Terence Tao</p><h3>Almost all orbits of the Collatz map attain almost bounded values</h3><p>For any bound that grows to infinity with the starting value, almost every classical orbit in logarithmic density reaches a value below or equal to that bound.</p><a target="_blank" rel="noopener" href="https://arxiv.org/abs/1909.03562">Read the paper ↗</a></article>
 <article><p class="kicker">Polson &amp; Sokolov</p><h3>On the Collatz Conjecture</h3><p>The authors’ chapter index gives the original problem numbers and statements. Use it to check the scope of the project’s M4, R8, R9, and O3′ work.</p><a target="_blank" rel="noopener" href="https://vsokolov.org/books/collatz/results.html">Browse results by chapter ↗</a></article>
-</div>
+</div></details>
 </section>
 
 
@@ -126,17 +100,23 @@
 <script src="forum.js" defer></script>
 
 <section id="contribute" class="section shell" aria-labelledby="contribute-title">
-<div class="section-title"><h2 id="contribute-title">Take one small step.</h2><a href="#forum">Community forum ↓</a></div>
+<div class="section-title"><h2 id="contribute-title">Contribute</h2></div>
 <article id="first-orbit" class="agent"><h3>Try the classical rule</h3><p>Start at 7. For an odd value, multiply by 3 and add 1. For an even value, divide by 2. Predict the next value, then reveal it.</p><p id="classical-trace" aria-live="polite">7</p><button class="button" id="orbit-next">Reveal next step</button> <button class="button" id="orbit-reset">Start again</button></article>
+<details class="disclosure" id="paths"><summary>Find a task by interest</summary><dl class="role-paths">
+<dt>Mathematicians</dt><dd>Take one reduction apart. For the two-clock basin merger, check the phases and the strict decrease across the claimed family. Post a derivation or identify the first unsupported step. <a href="?view=issues&amp;record=%234#workspace">Review a basin merger ↗</a></dd>
+<dt>Hobbyists and curious readers</dt><dd>Start with 7 and predict its next two values. Use the browser exercise to check them. If a step surprises you, bring your prediction and question to the pilot thread. <a href="#first-orbit">Try the classical rule ↓</a> · <a href="https://github.com/bruscaj/open-collatz/issues/26">Ask a question ↗</a></dd>
+<dt>AI engineers</dt><dd>Choose a scoped issue and copy its agent brief. Have your agent reproduce the baseline on the specified revision. Independently check one output and explain the agent’s role in your draft PR. <a href="#agent-briefs">Choose a task brief ↓</a></dd>
+<dt>Software developers</dt><dd>Run the Python recurrence audit, then implement one transition independently. Report the inputs, expected and observed outputs, and the commit you tested. <a href="?view=issues&amp;record=%235#workspace">Reproduce a recurrence ↗</a></dd>
+<dt>Lean contributors</dt><dd>Check the phase-two shrink identity on its stated progression. Link the matching Lean declaration or submit a small lemma with its build result and axiom report. <a href="?view=issues&amp;record=%233#workspace">Formalize a shrink lap ↗</a></dd>
+</dl></details>
 <div class="contribute-grid">
 <div class="starter">
 <a href="?view=issues&amp;record=%235#workspace"><span class="tag">Reproduce</span><strong>Check one perturbation recurrence</strong><span aria-hidden="true">↗</span></a>
 <a href="?view=issues&amp;record=%234#workspace"><span class="tag">Review</span><strong>Audit one two-clock basin merger</strong><span aria-hidden="true">↗</span></a>
 <a href="?view=issues&amp;record=%233#workspace"><span class="tag">Formalize</span><strong>Prove a shrink lap in Lean</strong><span aria-hidden="true">↗</span></a>
-<p>Have a question about an orbit or a paper? <a href="https://github.com/bruscaj/open-collatz/discussions/categories/q-a">Ask in Q&amp;A</a>. If you have a pattern or an approach you’d like someone to try, <a href="https://github.com/bruscaj/open-collatz/discussions/categories/ideas">share it in Ideas</a>. A small example gives others something to explore.</p><p>Trying the pilot? Tell us which task you picked, where you hesitated, and what you expected next in <a href="https://github.com/bruscaj/open-collatz/issues/26">the pilot thread</a>.</p><p>Discuss the task in its issue. Submit a focused draft PR with your evidence and any remaining gaps. You can also <a href="https://github.com/bruscaj/open-collatz/issues/new?body=%23%23%20Open%20problem%20or%20contribution%0AState%20the%20map%2C%20domain%2C%20and%20question.%20Link%20to%20the%20original%20problem%20or%20relevant%20work%20if%20available.%0A%0A%23%23%20First%20checkable%20step%0ADescribe%20a%20proof%20step%2C%20computation%2C%20counterexample%20search%2C%20or%20Lean%20formalization%20someone%20could%20start%20with.%0A%0A%23%23%20Evidence%20and%20limitations%0AIf%20you%20have%20a%20result%2C%20link%20the%20evidence%20and%20say%20what%20remains%20unverified.%0A">propose a new problem or contribution</a>.</p>
+<p>Discuss the task in its issue. Submit a focused draft PR with your evidence and any remaining gaps. You can also <a href="https://github.com/bruscaj/open-collatz/issues/new?body=%23%23%20Open%20problem%20or%20contribution%0AState%20the%20map%2C%20domain%2C%20and%20question.%20Link%20to%20the%20original%20problem%20or%20relevant%20work%20if%20available.%0A%0A%23%23%20First%20checkable%20step%0ADescribe%20a%20proof%20step%2C%20computation%2C%20counterexample%20search%2C%20or%20Lean%20formalization%20someone%20could%20start%20with.%0A%0A%23%23%20Evidence%20and%20limitations%0AIf%20you%20have%20a%20result%2C%20link%20the%20evidence%20and%20say%20what%20remains%20unverified.%0A">propose a new problem or contribution</a>.</p>
 </div>
-<div class="agent" id="agent-briefs">
-<h3>Working with an AI agent?</h3>
+<details class="disclosure" id="agent-briefs"><summary>Get an AI agent brief</summary>
 <p>Give it a scoped task and review its work before submitting.</p>
 <label for="agent-task">Choose a task</label>
 <select id="agent-task">
@@ -146,12 +126,15 @@
 </select>
 <div class="agent-actions"><button id="copy-brief" type="button" class="button primary">Copy agent brief</button><a id="agent-link" href="agent-brief.txt">Read the brief</a></div>
 <p id="copy-status" role="status" hidden></p>
-</div>
+</details>
 </div>
 </section>
+<section class="section shell"><details class="disclosure" id="about"><summary>About Open Collatz</summary><p class="about-copy">What happens when you repeatedly halve an even number or triple an odd number and add one? The classical Collatz conjecture asks whether every positive integer eventually reaches 1. Open Collatz is a public collaboration on that question and on related maps. Our first research program studies periodic forcing. Anyone can bring another open Collatz-type problem.</p>
+<p class="about-copy">We use GitHub to discuss attempts, publish manuscripts, and keep a record of what has been checked. A useful contribution can be a single verified step, a counterexample to a proposed argument, or a question that exposes a missing assumption. When you share a result, state which inputs it covers, how you checked it, and what remains open.</p>
+</details></section>
 <dialog id="record" aria-labelledby="record-title"><form method="dialog"><button class="button" autofocus>Close ×</button></form><p class="kicker" id="record-id"></p><h2 id="record-title"></h2><div id="record-body"></div><div class="record-actions"><a class="button primary" id="record-source">Open source ↗</a><button type="button" class="button" id="record-save">Save</button></div></dialog>
 </main>
-<footer class="shell footer"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a><p>Open-Collatz contributors · <a href="https://github.com/bruscaj/open-collatz/pull/6">Proposed onboarding and licensing (PR #6)</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/.github/CONTRIBUTING.md">Contributor guide draft</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/reuse-and-credit.md">Reuse and credit draft</a></p><a href="https://github.com/bruscaj/open-collatz/issues/22">Help with human review ↗</a></footer>
+<footer class="shell footer"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a><p>Open-Collatz contributors · <a href="#about">About</a> · <a href="https://github.com/bruscaj/open-collatz/pull/6">Proposed onboarding and licensing (PR #6)</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/.github/CONTRIBUTING.md">Contributor guide draft</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/reuse-and-credit.md">Reuse and credit draft</a></p><a href="https://github.com/bruscaj/open-collatz/issues/22">Help with human review ↗</a></footer>
 <aside id="paper-reader" aria-label="Paper reader" hidden>
 <header class="reader-head"><div class="reader-meta"><span id="paper-edition">Manuscript</span><button type="button" id="close-paper">Close ×</button></div><h2 id="paper-name"></h2></header>
 <div class="reader-tools"><label>Page <input id="paper-page" type="number" min="1" value="1" disabled></label><span id="paper-total"></span><button id="paper-prev" aria-label="Previous page" disabled>←</button><button id="paper-next" aria-label="Next page" disabled>→</button><label class="reader-zoom">Zoom <select id="paper-zoom"><option value="1">Fit width</option><option value="1.25">125%</option><option value="1.5">150%</option><option value="2">200%</option></select></label><a id="paper-tab" target="_blank" rel="noopener">Open PDF ↗</a></div>

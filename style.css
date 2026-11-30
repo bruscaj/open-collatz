@@ -306,3 +306,12 @@ body.reading .wheel {display:none}
 .forum-panel blockquote { margin:.8rem 0; padding-inline-start:.8rem; border-inline-start:2px solid var(--line); }
 .forum-panel .forum-reply { margin-inline-start:1rem; }
 #forum-threads:not(:empty) { margin-block:.8rem; }
+
+.top nav a { background:transparent; padding:.4rem .45rem; }
+.mast-description { max-width:54ch; }
+.research-index { grid-template-rows:auto; }
+.disclosure { margin-block:1rem; border-block-start:1px solid var(--line); }
+.disclosure > summary { cursor:pointer; padding:.9rem .15rem; font-weight:600; }
+.disclosure .plot { margin:1.2rem 0 0; }
+#agent-briefs select { display:block; margin-block:.5rem; max-width:100%; }
+#activity-feed[hidden] { display:none; }
