@@ -22,7 +22,7 @@ Expect `12166` exact transition cases in the public baseline. Choose one phase a
 
 ## Formalize a seven-step Lean identity
 
-**About 1–2 hours if you know Lean.** In phase two, the positive cylinder `z = 128q + 19` follows seven shrink steps to `q + 1` in phase two. For `q = 0`, the trace is `19 → 10 → 5 → 3 → 2 → 1 → 1 → 1`. Use the Lean 4.24.0 project in `lean/frontier`. Start with `cd lean/frontier && lake build` and check the existing declarations. Submit the exact matching declaration if it already exists, or a small lemma with the build result and the output of `#print axioms` for that declaration. [Issue #3](https://github.com/bruscaj/open-collatz/issues/3)
+**About 1–2 hours if you know Lean.** In phase two, the positive cylinder `z = 128q + 19` follows seven shrink steps to `q + 1` in phase two. For `q = 0`, the trace is `19 → 10 → 5 → 3 → 2 → 1 → 1 → 1`. Install Lean using [elan](https://lean-lang.org/install/), then open a new terminal and check `lean --version` and `lake --version`. The `lean/frontier/lean-toolchain` file pins Lean 4.24.0; elan selects it from that directory. Start with `cd lean/frontier && lake build` and check the existing declarations. Submit the exact matching declaration if it already exists, or a small lemma with the build result and the output of `#print axioms` for that declaration. [Issue #3](https://github.com/bruscaj/open-collatz/issues/3)
 
 The [review guide](review.md) explains what to record. If you use an agent, the [AI contributor guide](ai-contributors.md) has a prompt for working through one task.
 
