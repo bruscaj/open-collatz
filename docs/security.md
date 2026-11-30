@@ -52,3 +52,29 @@ host or edge configuration, with a reviewed hosting change.
 
 Keep browser regression checks and dependency updates current. No single scan or
 header establishes that a site is completely secure.
+
+## Follow-up check — 29 November 2026, evening (Chicago)
+
+TLS is **not healthy yet**. Live certificate verification still fails for
+`opencollatz.com`, `www.opencollatz.com`, and `collatz.jakebrusca.dev`; GitHub Pages reports no provisioned
+certificate and `https_enforced: false`. The apex serves HTTP without an upgrade.
+`jakebrusca.dev` has a valid Vercel TLS endpoint and redirects to the canonical
+HTTPS URL, whose certificate is still invalid.
+
+Authoritative DNS returns GitHub's expected A/AAAA addresses, the www CNAME targets
+`bruscaj.github.io`, and CAA permits Let's Encrypt. The Pages health endpoint has
+returned an empty response, so eligibility/provisioning is not confirmed by that
+endpoint. Do not equate a successful deployment or correct DNS with valid TLS.
+The obsolete personal-subdomain CNAME remains pending its previously requested
+Vercel confirmation; no deletion was performed during this check.
+
+Run `python3 tools/check-https.py --output /tmp/open-collatz-https.json` to check all
+four public hostnames with normal certificate verification and HTTP upgrade checks.
+It exits nonzero while any host fails. This diagnostic is manual, not a scheduled
+job. Once GitHub issues the certificate, enable HTTPS enforcement and repeat it.
+If provisioning remains stalled after the documented retry/wait process, use
+[GitHub's certificate troubleshooting](https://docs.github.com/en/pages/getting-started-with-github-pages/securing-your-github-pages-site-with-https).
+
+The production dependency audit reported zero known advisories during this check.
+The existing hostile-content/CSP browser tests remain the application-level checks;
+TLS provisioning is a separate unresolved hosting issue.
