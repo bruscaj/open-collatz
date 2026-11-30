@@ -87,7 +87,7 @@ function layout() {
 export async function openPaper(url) {
   clear();
   status.textContent = "Loading manuscript…";
-  const task = getDocument({url, standardFontDataUrl:new URL("./vendor/pdfjs/standard_fonts/", import.meta.url).href});
+  const task = getDocument({url, isEvalSupported:false, standardFontDataUrl:new URL("./vendor/pdfjs/standard_fonts/", import.meta.url).href});
   loading = task;
   try {
     const opened = await task.promise;
