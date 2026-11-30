@@ -2,7 +2,7 @@
 
 A program is a set of related questions and tasks that people can work on together. It can concern the original Collatz conjecture, a specified Collatz-type map, or reusable methods. Existing project approaches are examples, not prerequisites.
 
-Start with the [research program proposal form](https://github.com/bruscaj/open-collatz/issues/new?template=research-program.yml), or [browse proposals](https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20label%3A%22program%20proposal%22). The form applies the `program proposal` label for discovery; a label does not imply acceptance. A short initial proposal is enough:
+Start with the [research program proposal form](https://github.com/bruscaj/open-collatz/issues/new?template=research-program.yml), or [browse proposals](https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20label%3A%22program%20proposal%22). The form applies the `program proposal` label for discovery; a label does not imply acceptance, and proposals submitted another way may not have it. A short initial proposal is enough:
 
 1. State the question and why it fits the project. Define the map, domain and iteration convention where relevant.
 2. Link known sources and related project work, or say what you searched and what remains unknown. Do not claim novelty without checking it.

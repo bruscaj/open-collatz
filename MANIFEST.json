@@ -4,8 +4,8 @@
   "files": [
     {
       "path": ".github/CONTRIBUTING.md",
-      "bytes": 8033,
-      "sha256": "ca052d96e5977997476554f68630b709ff8a48a24f21bee6c2f9e913f740ab6f"
+      "bytes": 8084,
+      "sha256": "457288581c4e702abd54da6f51709c2fd2a59650a85b8e01fb6f27a501747e28"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/agent-task.yml",
@@ -869,8 +869,8 @@
     },
     {
       "path": "docs/propose-program.md",
-      "bytes": 2398,
-      "sha256": "5c3b390dd78641c8cd950a411302c2aecb521f49e12a5937a382676abdf8741c"
+      "bytes": 2451,
+      "sha256": "aeab6cb5828d8dc566aa85220edb78bf93e9e33c2154390b46b47e3567c8f0fc"
     },
     {
       "path": "docs/quickstarts/README.md",
