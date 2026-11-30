@@ -1,10 +1,48 @@
-# Periodic forcing of the shortcut Collatz map
+# Open Collatz
 
-> **Personal project · work in progress.** I am not an expert in this field. I am exploring these ideas for fun and to learn, and this is still a work in progress. Corrections, counterexamples, and suggestions are welcome.
+**A collaborative, open-source research project on the Collatz conjecture and related discrete dynamics.**
 
-**Public research draft, updated 29 November 2026 (original snapshot: 26 November 2026).** Read [the paper (PDF)](paper.pdf), [its TeX source](paper.tex), or the compact [claim-to-evidence map](claims.json). **Authors: Open-Collatz contributors.** The project was founded by [Jake S. Brusca](https://github.com/bruscaj). OpenAI’s ChatGPT assisted with exploring proof ideas, writing and revising the manuscript, preparing code and Lean proofs, and reviewing this release. Reuse terms remain pending.
+Open Collatz brings together mathematicians, hobbyists, programmers, and AI researchers to develop ideas, test them, review arguments, and turn useful results into reusable mathematics. We welcome work on the original conjecture, Collatz-type variants, and the theory connecting them. Periodically perturbed Collatz dynamics are our first research program; the project’s scope extends to any open Collatz-type problem.
 
-This repository studies the shortcut Collatz map with fixed periodic integer impulses and an explicit forcing phase. The dynamics continue through zero. It contains a self-contained manuscript, the selected Lean proof projects, and exact arithmetic certificates with their reproduction programs.
+Our long-term goal is a public body of research that anyone can inspect, reproduce, extend, and help formalize in Lean. Progress includes a new lemma, a counterexample, a carefully documented failed approach, a better experiment, or an independent review. **The Collatz conjecture and the central capture questions in our first program remain open.**
+
+[Explore the project site](https://bruscaj.github.io/open-collatz/) · [Find a first task](docs/start.md) · [Read the contributor guide](.github/CONTRIBUTING.md) · [Join the discussion](https://github.com/bruscaj/open-collatz/discussions)
+
+## Research goals and contributions
+
+We are building four connected parts of the project.
+
+| Area | What we want to build | Where to begin |
+| --- | --- | --- |
+| Open problem attempts | Precise questions, partial results, obstructions, and reproducible attempts that others can continue | [Problem catalogue](docs/open-questions.md) and [attempts](docs/problems/README.md) |
+| Theory and studies | Reusable ideas about trajectories, perturbation distance, basin algebra, inverse dynamics, and related Collatz systems | [Theory guide](docs/theory/README.md) and [research roadmap](docs/roadmap.md) |
+| Experiments and evidence | Exact checkers, finite certificates, and clearly bounded numerical explorations | [First tasks](docs/start.md) and [reproduction commands](#reproduce) |
+| Formalization and review | Lean proofs of the mathematical results, manageable proof modules, and independent human review | [Lean progress](docs/formalization/README.md) and [review guide](docs/review.md) |
+
+The [documentation hub](docs/README.md) connects these areas. The [standing work](docs/README.md#standing-work) tracks ongoing formalization, module organization, and review. New directions are welcome through an issue that states the question, relevant prior work, and a checkable first step.
+
+## Find your way in
+
+- **Mathematicians:** review an argument, contribute a lemma, identify a missing hypothesis, or propose a problem in the [research catalogue](docs/open-questions.md).
+- **Hobbyists and curious newcomers:** start with [a small reproducible task](docs/start.md), explore an example, or improve an explanation. You do not need a proof of a major conjecture to contribute.
+- **Programmers and Lean contributors:** improve a checker, reproduce a result, or formalize a precisely scoped statement in the [formalization guide](docs/formalization/README.md).
+- **AI researchers and agent users:** use the [AI contributor guide](docs/ai-contributors.md) and [agent instructions](AGENTS.md) to investigate one scoped task, preserve the evidence, and submit work for review. Disclose AI assistance and verify generated claims.
+
+Choose an [open issue](https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20is%3Aopen), check for existing attempts, and follow the [contribution workflow](.github/CONTRIBUTING.md#from-a-research-question-to-a-pull-request). Small pull requests and draft attempts are welcome. GitHub issues track work, discussions host questions, and pull requests carry reviewable changes.
+
+## What counts as progress
+
+Every contribution should state its assumptions, evidence, and remaining limits. Conjectures, written arguments, finite exact checks, numerical observations, and Lean-checked statements have different scopes. We record human review separately and identify the exact declarations covered by formal proofs. A checked special case or supporting lemma does not certify a broader claim.
+
+**Formalizing the mathematical results in Lean is a project-wide goal.** Useful ideas and written arguments can enter the public record before formalization when their status is explicit. Passing CI checks reproducibility within its selected scope; mathematical review still needs people. See the [evidence requirements](.github/CONTRIBUTING.md#record-the-evidence), [Lean coverage](#lean-coverage), and [source-linked claims](claims.json).
+
+## Current research and papers
+
+The [paper library](https://bruscaj.github.io/open-collatz/papers.html) provides the manuscripts and reading interface. The first program studies the shortcut Collatz map with fixed periodic integer impulses and an explicit forcing phase, with dynamics continuing through zero. Other current work examines classical Syracuse potentials and admissible Collatz words. Each paper and claim retains its own hypotheses and proof status.
+
+**Public research draft, updated 29 November 2026 (original snapshot 26 November).** Read [*Periodic forcing of the shortcut Collatz map* (PDF)](paper.pdf), [its TeX source](paper.tex), or the [claim-to-evidence map](claims.json). **Authors: Open-Collatz contributors.** [Jake S. Brusca](https://github.com/bruscaj) founded the project. OpenAI’s ChatGPT assisted with proof ideas, writing, code, Lean proofs, and review. See [reuse and credit](docs/reuse-and-credit.md) and [citation metadata](CITATION.cff).
+
+The sections below document the current release and its verification boundaries. The [roadmap](docs/roadmap.md) and [open questions](docs/open-questions.md) connect this existing work to next steps.
 
 ## The current seven-step result
 

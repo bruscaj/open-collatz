@@ -4,8 +4,8 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-ALLOWED = {".github", ".gitignore", "CHANGELOG.md", "Makefile", "README.md",
-           "certificates", "claims.json", "figures", "lean", "paper.pdf",
+ALLOWED = {".github", ".gitignore", "AGENTS.md", "CITATION.cff", "LICENSE", "CHANGELOG.md", "Makefile", "README.md",
+           "certificates", "claims.json", "docs", "figures", "lean", "paper.pdf",
            "paper.tex", "requirements-figures.txt", "scripts", "tex", "papers", "verification"}
 IGNORED = {".git", ".lake", "__pycache__", "build"}
 GENERATED = {".pyc", ".olean", ".ilean", ".trace", ".aux", ".log", ".out",

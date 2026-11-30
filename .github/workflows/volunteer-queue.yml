@@ -1,0 +1,31 @@
+name: Volunteer task coordination
+on:
+  issue_comment:
+    types: [created]
+permissions:
+  contents: read
+jobs:
+  coordinate:
+    if: >-
+      vars.VOLUNTEER_QUEUE_ENABLED == 'true' &&
+      github.event.issue.number == fromJSON(vars.VOLUNTEER_QUEUE_ISSUE || '0') &&
+      !github.event.issue.pull_request &&
+      github.event.comment.user.type == 'User' &&
+      contains(fromJSON(vars.VOLUNTEER_PARTICIPANTS || '[]'), github.event.comment.user.login) &&
+      startsWith(github.event.comment.body, '/oc ')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      # issue_comment uses default-branch code. Never check out a PR or task revision here.
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Reserve or update work (never execute it)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VOLUNTEER_PARTICIPANTS: ${{ vars.VOLUNTEER_PARTICIPANTS }}
+          VOLUNTEER_ISSUE: ${{ vars.VOLUNTEER_QUEUE_ISSUE }}
+        run: python3 scripts/volunteer/github_queue.py
