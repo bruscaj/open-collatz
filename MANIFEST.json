@@ -39,8 +39,8 @@
     },
     {
       "path": ".github/workflows/volunteer-tests.yml",
-      "bytes": 1909,
-      "sha256": "481c5c2ca9a5692e072ba36f7250f0637771350be1dfbdb8a4c9177b5172ba19"
+      "bytes": 2067,
+      "sha256": "c1fcd222f476ea85b4f2a67eba6349701db30fdac0c0ca76505ddda136292253"
     },
     {
       "path": ".gitignore",
