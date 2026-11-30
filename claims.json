@@ -177,7 +177,7 @@
         "certificates/inverse/worked_examples.py",
         "certificates/inverse/worked_examples.json"
       ],
-      "lean_coverage": "supporting lemmas only",
+      "lean_coverage": "Only the listed supporting Lean lemmas are documented; they do not formalize the full theorem.",
       "lean_declarations": [
         "Collatz.A_parent",
         "Collatz.Coverage.all_phase_preimages",
@@ -652,7 +652,7 @@
         "certificates/frontier/regular_domain/verify.py"
       ],
       "lean_declarations": [],
-      "lean_coverage": "Written arguments and exact arithmetic.",
+      "lean_coverage": "No Lean formalization is documented for this entry. Its recorded evidence is written arguments and exact arithmetic.",
       "evidence_status": "Constructive proof and exhaustive affine certificates.",
       "limitations": "Capture of all parameters in the selected regular language remains an assumption.",
       "literature": {
@@ -674,7 +674,7 @@
         "certificates/frontier/adjacent/verify_machine.py"
       ],
       "lean_declarations": [],
-      "lean_coverage": "Written arguments and exact arithmetic.",
+      "lean_coverage": "No Lean formalization is documented for this entry. Its recorded evidence is written arguments and exact arithmetic.",
       "evidence_status": "Constructive proof and exhaustive affine certificates.",
       "limitations": "The restricted one-sided equivalence uses the adjacent digit machine. Universal absence of the restricted positive error remains open.",
       "literature": {
@@ -959,7 +959,8 @@
         "papers/finite_information_lyapunov/paper.pdf",
         "verification/external_analysis/README.md"
       ],
-      "limitations": "This package supplies an exact series and nonattainment at h=1. Arbitrary-depth density, inverse-depth rates and uniform computable infimum brackets are established in separate packages; no general-depth closed formula or general-depth attainment follows from the h=1 result. No novelty or human expert validation is claimed."
+      "limitations": "This package supplies an exact series and nonattainment at h=1. Arbitrary-depth density, inverse-depth rates and uniform computable infimum brackets are established in separate packages; no general-depth closed formula or general-depth attainment follows from the h=1 result. No novelty or human expert validation is claimed.",
+      "lean_coverage": "All 14 frozen depth-one targets have Lean source proofs in lean/external_analysis; full assurance is pinned to 8524770. The broader O3′ problem is not covered by this package. Later revisions require their own verification."
     },
     {
       "id": "REL-O3-DENSITY",
@@ -971,7 +972,8 @@
         "lean/external_population/inventory.json",
         "verification/external_population/README.md"
       ],
-      "limitations": "This package establishes the density/source representation for each fixed positive finite h. Rate bounds and exact finite optimization with computable literal-infimum brackets are supplied by separate proved packages. Closed-form higher-depth values, novelty and human expert refereeing are not claims of this density foundation. Later heads require their own regression."
+      "limitations": "This package establishes the density/source representation for each fixed positive finite h. Rate bounds and exact finite optimization with computable literal-infimum brackets are supplied by separate proved packages. Closed-form higher-depth values, novelty and human expert refereeing are not claims of this density foundation. Later heads require their own regression.",
+      "lean_coverage": "All 22 frozen fixed finite-depth density and source-model targets have Lean source proofs in lean/external_population; full assurance is pinned to 8746e08. Later revisions require their own verification."
     },
     {
       "id": "REL-O3-RATE",
@@ -984,7 +986,8 @@
         "verification/external_rate/README.md"
       ],
       "claim": "For every positive finite h, 1/[4(h+33)] ≤ p_h ≤ 5/(2h), hence the frozen weaker lower bound 127/(32768h) and p_h→0, for unrestricted run-window corrections and literal odd-seed failure densities.",
-      "limitations": "This rate package has exact source-pinned assurance at1406f1a; later heads require their own regression. Finite optimization/truncation and uniform computable infimum brackets are proved separately by REL-O3-OPTIMIZATION atb5dcda3. The optional stronger liminf, closed-form higher-depth values and sharp leading constant remain outside this rate claim. No novelty, human refereeing, Collatz convergence or capture follows."
+      "limitations": "This rate package has exact source-pinned assurance at1406f1a; later heads require their own regression. Finite optimization/truncation and uniform computable infimum brackets are proved separately by REL-O3-OPTIMIZATION atb5dcda3. The optional stronger liminf, closed-form higher-depth values and sharp leading constant remain outside this rate claim. No novelty, human refereeing, Collatz convergence or capture follows.",
+      "lean_coverage": "All 11 frozen inverse-depth rate targets have Lean source proofs in lean/external_rate; full assurance is pinned to 1406f1a. The optional stronger liminf remains open. Later revisions require their own verification."
     },
     {
       "id": "REL-BRIDGE-FINITE",
@@ -1024,7 +1027,8 @@
         "ExternalFiniteBridgeChallenge.zeroLengthConvention",
         "ExternalFiniteBridgeChallenge.lengthOneBoundary"
       ],
-      "limitations": "Finite source-word/rung/reward/count foundation only. No pressure or entropy limit, microcanonical equality, differentiability, M4/R8/R9 resolution, integer cycle realization, novelty or human expert refereeing. Later trees require their own regression."
+      "limitations": "Finite source-word/rung/reward/count foundation only. No pressure or entropy limit, microcanonical equality, differentiability, M4/R8/R9 resolution, integer cycle realization, novelty or human expert refereeing. Later trees require their own regression.",
+      "lean_coverage": "The 25 frozen finite bridge targets have Lean source proofs in lean/external_bridge; full assurance is pinned to 5369dc97. This does not establish the separate pressure or entropy limits. Later revisions require their own verification."
     },
     {
       "id": "REL-O3-OPTIMIZATION",
@@ -1055,7 +1059,8 @@
         "ExternalO3OptimizationChallenge.computableExactOptimizer",
         "ExternalO3OptimizationChallenge.computableDyadicApproximation"
       ],
-      "limitations": "Literal fixed finite run-length-window correction class, equality failures and relative-odd natural density. Total computable exhaustive search has no claimed practical complexity bound. Optional monotonicity, sharp asymptotic constants and closed-form higher-depth optima remain outside the claim. The generic finite cycle criterion already appears in the source book and is not claimed novel. No M4/R8/R9 analytic limit, integer capture or human expert refereeing follows."
+      "limitations": "Literal fixed finite run-length-window correction class, equality failures and relative-odd natural density. Total computable exhaustive search has no claimed practical complexity bound. Optional monotonicity, sharp asymptotic constants and closed-form higher-depth optima remain outside the claim. The generic finite cycle criterion already appears in the source book and is not claimed novel. No M4/R8/R9 analytic limit, integer capture or human expert refereeing follows.",
+      "lean_coverage": "The 15 frozen finite-optimization and computable-bracket targets have Lean source proofs in lean/external_optimization; full assurance is pinned to b5dcda3. Practical complexity and higher-depth closed forms are not covered. Later revisions require their own verification."
     },
     {
       "id": "REL-M4-ALL-LENGTH",
@@ -1093,7 +1098,8 @@
         "ExternalM4UnrestrictedChallenge.normalizedLogLimsup",
         "ExternalM4UnrestrictedChallenge.noAllLengthLimit"
       ],
-      "limitations": "Actual theta=log(3)/log(2), ordered positive source words at every length, fixed phase-zero B_r, c=1 only. This is a distinct extension, not a refutation of intended rung-only M4, phase-adapted N*, or a theorem for c<1. No pressure/R8/R9 analytic limit, actual integer-cycle realization, capture, novelty or human expert refereeing follows. Assurance is pinned to source739a4f5; later heads require their own regression."
+      "limitations": "Actual theta=log(3)/log(2), ordered positive source words at every length, fixed phase-zero B_r, c=1 only. This is a distinct extension, not a refutation of intended rung-only M4, phase-adapted N*, or a theorem for c<1. No pressure/R8/R9 analytic limit, actual integer-cycle realization, capture, novelty or human expert refereeing follows. Assurance is pinned to source739a4f5; later heads require their own regression.",
+      "lean_coverage": "The 23 frozen targets for the all-length fixed-reference c=1 extension have Lean source proofs in lean/external_unrestricted; full assurance is pinned to 739a4f5. This is not the intended rung-only M4 problem. Later revisions require their own verification."
     },
     {
       "id": "REL-CRITICAL-SUPPORT",
@@ -1121,7 +1127,8 @@
         "ExternalCriticalSupportChallenge.space_topology",
         "ExternalCriticalSupportChallenge.weak_reward_passage"
       ],
-      "limitations": "Twelve supporting statements only. Finite/infinite separation assumes actual null cylinders; infinite-height mass remains possible. Polynomial contradiction is conditional on an excursion lower bound, which is not supplied. No critical Gibbs law, full C01-C08, M4/R8/R9, numerical certificate, capture, novelty or human expert acceptance."
+      "limitations": "Twelve supporting statements only. Finite/infinite separation assumes actual null cylinders; infinite-height mass remains possible. Polynomial contradiction is conditional on an excursion lower bound, which is not supplied. No critical Gibbs law, full C01-C08, M4/R8/R9, numerical certificate, capture, novelty or human expert acceptance.",
+      "lean_coverage": "The 12 frozen critical-space supporting targets have Lean source proofs in lean/external_critical; full assurance is pinned to f6311a6. The complete critical-law problem remains open. Later revisions require their own verification."
     },
     {
       "id": "REL-PRESSURE-HELPERS",
@@ -1205,7 +1212,8 @@
         "ExternalBridgePressureSupportChallenge.word_wordPathPartitionEquality",
         "ExternalBridgePressureSupportChallenge.word_zeroVolumeConvention"
       ],
-      "limitations": "30WORD+34analytic helper meanings only. Auxiliary x1 differs from physical phase0. Arbitrary source closing tracks variable tilt. No full canonical48 model/entropy/critical/effectivity/table or M4/R8/R9 acceptance. Raw77model entries preserve17null current values; historical legacy metadata is separate. No capture, novelty or human expert refereeing."
+      "limitations": "30WORD+34analytic helper meanings only. Auxiliary x1 differs from physical phase0. Arbitrary source closing tracks variable tilt. No full canonical48 model/entropy/critical/effectivity/table or M4/R8/R9 acceptance. Raw77model entries preserve17null current values; historical legacy metadata is separate. No capture, novelty or human expert refereeing.",
+      "lean_coverage": "The 64 frozen finite-word and analytic helper targets have Lean source proofs in lean/external_pressure; full assurance is pinned to d1d641c. Full M4/R8/R9 conclusions remain open and 17 model-origin entries retain opaque null bodies. Later revisions require their own verification."
     },
     {
       "id": "DRAFT-67-IFS",
@@ -1374,7 +1382,7 @@
       "lean_declarations": [],
       "limitations": "Finite word counts do not classify words or periods globally, and none proves capture for the fixed seven-step word.",
       "record_type": "Research update",
-      "lean_coverage": "PTC-07 depends on an inherited coupling package and is not independently regenerated; finite period-46 and period-65 all-phase counts use exact exhaustive checks for those words only."
+      "lean_coverage": "PTC-07 depends on an inherited coupling package and is not independently regenerated; finite period-46 and period-65 all-phase counts use exact exhaustive checks for those words only. The source draft reports no Lean build."
     },
     {
       "id": "UPDATE-PPG-PBA-REGISTER",
