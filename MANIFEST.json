@@ -2874,8 +2874,8 @@
     },
     {
       "path": "lean/frontier/All.lean",
-      "bytes": 1343,
-      "sha256": "32fae0179a0c250382bc24d1f746542acc365c850d1940801df7c8a2c998cebf"
+      "bytes": 1395,
+      "sha256": "617649ab85df8fa42a4a8d028a955cb426e81630d06e83f839374e6734121149"
     },
     {
       "path": "lean/frontier/Audit.lean",
@@ -2976,6 +2976,11 @@
       "path": "lean/frontier/Collatz/SevenStepCertificate/N03TwoStage.lean",
       "bytes": 5174,
       "sha256": "154815d6c8ebe8b8770ec2017907dc2255b8e4bb098e807bd72f8628fe3b813e"
+    },
+    {
+      "path": "lean/frontier/Collatz/SevenStepCertificate/PhaseTwoShrink.lean",
+      "bytes": 1222,
+      "sha256": "328c955a15c940775faf865e50fe2051ca753513ee05a1e4a179021c51a778e4"
     },
     {
       "path": "lean/frontier/Collatz/SevenStepCertificate/RefinedFrontier.lean",
@@ -3421,6 +3426,11 @@
       "path": "tex/three_family_rows.tex",
       "bytes": 2739,
       "sha256": "b3d765597f34af621e1f1d13c86aae0ddbe6d705847a13e282b9e18cc1055a02"
+    },
+    {
+      "path": "verification/agent_trials/lean-starter/README.md",
+      "bytes": 872,
+      "sha256": "0f749f39a07706a78ba1bdd4cbd1de980ec37e2180a730c3933fe10171f197b3"
     },
     {
       "path": "verification/external_analysis/README.md",

@@ -30,3 +30,5 @@ import GeneralRepaymentBound
 import PeriodComposition
 import RepaymentBound
 import RepaymentPhysical
+
+import Collatz.SevenStepCertificate.PhaseTwoShrink
