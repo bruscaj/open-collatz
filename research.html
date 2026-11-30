@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f7f5">
+<meta name="description" content="A public, collaborative mathematics project for anyone interested in Collatz-type problems. Join mathematicians, hobbyists, and AI practitioners to explore questions and check results together.">
+<title>Research · Open Collatz</title>
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="stylesheet" href="style.css?v=pages-1">
+<script src="research.js?v=pages-1" defer></script>
+<script src="navigation.js?v=pages-1" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="shell top">
+<a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a>
+<nav aria-label="Main navigation"><a href="./">Workspace</a><a href="research.html" aria-current="page">Research</a><a href="papers.html">Papers</a><a href="forum.html">Forum</a><a href="contribute.html">Contribute</a></nav>
+<a class="repo" href="https://github.com/bruscaj/open-collatz">GitHub ↗</a>
+</header>
+<main id="main">
+<section id="problems" class="section shell" aria-labelledby="problems-title">
+<div class="section-title"><h1 id="problems-title">Research questions</h1><a href="https://github.com/bruscaj/open-collatz/issues">All GitHub issues ↗</a></div>
+<p class="program-intro">Our first research program studies perturbed Collatz maps, where small, repeating changes are added to the original map.</p>
+<article class="frontier">
+<div><p class="kicker">Featured problem · Periodic forcing</p><h3>Does every safe orbit reach the target cycle?</h3></div>
+<div><p>For the fixed seven-step perturbation, Lean reduces global capture to one family, B1, outside five explicit sufficient conditions. One place to start is a subprogression of <code>t ≡ 19 (mod 128)</code>.</p><a href="https://github.com/bruscaj/open-collatz/issues/7">Read the exact B1 obligation ↗</a></div>
+</article>
+<article class="frontier"><div><p class="kicker">Classical Syracuse dynamics · O3′</p><h3>How often must a potential fail to decrease?</h3></div><div><p>For a positive odd x, take its next odd Collatz iterate S(x). At depth one the potential is log(x) + f(v₂(x+1)). Find the infimum, over f, of the density of inputs where the potential fails to decrease. A first review task is to check that the paper uses the information allowed by the original question.</p><a href="https://github.com/bruscaj/open-collatz/issues/9">Review O3′ and its source ↗</a></div></article>
+<details class="disclosure"><summary>Research tracks and orbit comparison</summary><div class="tracks">
+<article><p class="kicker">Trajectory pairs</p><h3>Perturbation distance</h3><p>When do nearby starting values separate or merge under the same forcing schedule?</p><a href="#trajectory-comparison">Compare two starts ↓</a><a href="https://github.com/bruscaj/open-collatz/issues/17">Explore the track ↗</a></article>
+<article><p class="kicker">Affine branches</p><h3>Basin algebra</h3><p>Which trajectories reach the same phased state at different times, and which mergers give a smaller rank?</p><a href="https://github.com/bruscaj/open-collatz/issues/19">Explore the track ↗</a></article>
+<article><p class="kicker">Preimages</p><h3>Inverse dynamics</h3><p>How many ancestors does an integer target have, and how are they distributed across progressions?</p><a href="https://github.com/bruscaj/open-collatz/issues/21">Explore the track ↗</a></article>
+</div><figure class="plot" id="trajectory-comparison" aria-labelledby="plot-title">
+<div class="plot-head"><div><p class="kicker">Periodic forcing</p><h2 id="plot-title">Seven-step orbit</h2></div><span class="formula" aria-label="Impulse word: zero, zero, one, minus one, zero, one, minus one">0 0 + − 0 + −</span></div>
+<canvas id="orbit" role="img" aria-label="Physical heights of seed 113 across 28 forced steps"></canvas>
+<figcaption><div class="seed-buttons" aria-label="Choose a starting height"><span>Seed</span><button type="button" data-seed="17" aria-pressed="false">17</button><button type="button" data-seed="113" aria-pressed="true">113</button><button type="button" data-seed="127" aria-pressed="false">127</button></div><label><input id="compare-orbit" type="checkbox"> Compare neighboring seed</label>
+<label class="visual-control">Inspect step <input id="orbit-step" type="range" min="0" max="28" value="0"></label><output id="orbit-note" for="orbit-step compare-orbit">Step 0 · height 113</output></figcaption>
+</figure></details>
+</section>
+</main>
+<footer class="shell footer"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a><p>Open-Collatz contributors · <a href="contribute.html#about">About</a> · <a href="https://github.com/bruscaj/open-collatz/pull/6">Proposed onboarding and licensing (PR #6)</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/.github/CONTRIBUTING.md">Contributor guide draft</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/reuse-and-credit.md">Reuse and credit draft</a></p><a href="https://github.com/bruscaj/open-collatz/issues/22">Help with human review ↗</a></footer>
+</body>
+</html>

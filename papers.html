@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f7f5">
+<meta name="description" content="A public, collaborative mathematics project for anyone interested in Collatz-type problems. Join mathematicians, hobbyists, and AI practitioners to explore questions and check results together.">
+<title>Papers · Open Collatz</title>
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="stylesheet" href="vendor/pdfjs/text-layer.css">
+<link rel="stylesheet" href="style.css?v=pages-1">
+<script src="reader.js?v=pages-1" defer></script>
+<script src="navigation.js?v=pages-1" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="shell top">
+<a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a>
+<nav aria-label="Main navigation"><a href="./">Workspace</a><a href="research.html">Research</a><a href="papers.html" aria-current="page">Papers</a><a href="forum.html">Forum</a><a href="contribute.html">Contribute</a></nav>
+<a class="repo" href="https://github.com/bruscaj/open-collatz">GitHub ↗</a>
+</header>
+<main id="main">
+<section id="papers" class="section shell" aria-labelledby="papers-title">
+<div class="section-title"><h1 id="papers-title">Papers</h1><a href="https://github.com/bruscaj/open-collatz/tree/main/papers">Browse manuscript sources ↗</a></div>
+<p><a href="./?view=releases&amp;record=papers-2026-11-29#workspace">Download the November 2026 paper release (three PDFs)</a></p>
+<div class="tracks">
+<article class="manuscript-card"><p class="kicker">Research draft</p><h3>Periodic forcing of the shortcut Collatz map</h3><p>Start here for forcing words, basin structure, and the seven-step capture question. The claims ledger identifies the Lean coverage of individual results.</p><a href="https://bruscaj.github.io/open-collatz/?view=claims">Inspect the claims</a><a class="paper-open" aria-label="Read the manuscript: Periodic forcing of the shortcut Collatz map" href="pdf/periodic-forcing-6224a4b.pdf">Read the manuscript <span aria-hidden="true">→</span></a><small>Working draft · Nov 29 · 6224a4b</small><a href="pdf/periodic-forcing-bc757b0.pdf">Citable release · Nov 29 · bc757b0</a></article>
+<article class="manuscript-card"><p class="kicker">Depth-one results formalized</p><h3>Finite-information Syracuse potentials</h3><p>How often does a potential based on run length fail to decrease? The paper covers finite depths. Its Lean package verifies the frozen depth-one targets.</p><a href="https://github.com/bruscaj/open-collatz/issues/9">Join the O3′ review</a><a class="paper-open" aria-label="Read the manuscript: Finite-information Syracuse potentials" href="pdf/finite-information-syracuse.pdf">Read the manuscript <span aria-hidden="true">→</span></a><small>Working draft · Nov 29 · 6224a4b</small><a href="pdf/finite-information-syracuse.pdf">Citable release · Nov 29 · bc757b0</a></article>
+<article class="manuscript-card"><p class="kicker">Candidate argument</p><h3>A near-extremal entropy argument for admissible Collatz words</h3><p>The draft proposes an asymptotic estimate for rung entropy. Its main argument awaits full Lean formalization and independent human review.</p><a href="https://github.com/bruscaj/open-collatz/issues/12">Join the R9 review</a><a class="paper-open" aria-label="Read the manuscript: A near-extremal entropy argument for admissible Collatz words" href="pdf/near-extremal-entropy.pdf">Read the manuscript <span aria-hidden="true">→</span></a><small>Working draft · Nov 29 · 6224a4b</small><a href="pdf/near-extremal-entropy.pdf">Citable release · Nov 29 · bc757b0</a></article>
+</div>
+<details class="disclosure"><summary>Background reading and references</summary>
+<div class="tracks">
+<article><p class="kicker">Jeffrey C. Lagarias</p><h3>The 3x+1 problem: An annotated bibliography (1963–1999)</h3><p>A starting point for finding earlier work on a proposed idea. The annotations explain what each paper contributes.</p><a target="_blank" rel="noopener" href="https://arxiv.org/abs/math/0309224">Read the bibliography ↗</a></article>
+<article><p class="kicker">Terence Tao</p><h3>Almost all orbits of the Collatz map attain almost bounded values</h3><p>For any bound that grows to infinity with the starting value, almost every classical orbit in logarithmic density reaches a value below or equal to that bound.</p><a target="_blank" rel="noopener" href="https://arxiv.org/abs/1909.03562">Read the paper ↗</a></article>
+<article><p class="kicker">Polson &amp; Sokolov</p><h3>On the Collatz Conjecture</h3><p>The authors’ chapter index gives the original problem numbers and statements. Use it to check the scope of the project’s M4, R8, R9, and O3′ work.</p><a target="_blank" rel="noopener" href="https://vsokolov.org/books/collatz/results.html">Browse results by chapter ↗</a></article>
+</div></details>
+</section>
+</main>
+<footer class="shell footer"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a><p>Open-Collatz contributors · <a href="contribute.html#about">About</a> · <a href="https://github.com/bruscaj/open-collatz/pull/6">Proposed onboarding and licensing (PR #6)</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/.github/CONTRIBUTING.md">Contributor guide draft</a> · <a href="https://github.com/bruscaj/open-collatz/blob/community/contributor-onboarding/docs/reuse-and-credit.md">Reuse and credit draft</a></p><a href="https://github.com/bruscaj/open-collatz/issues/22">Help with human review ↗</a></footer>
+<aside id="paper-reader" aria-label="Paper reader" hidden>
+<header class="reader-head"><div class="reader-meta"><span id="paper-edition">Manuscript</span><button type="button" id="close-paper">Close ×</button></div><h2 id="paper-name"></h2></header>
+<div class="reader-tools"><label>Page <input id="paper-page" type="number" min="1" value="1" disabled></label><span id="paper-total"></span><button id="paper-prev" aria-label="Previous page" disabled>←</button><button id="paper-next" aria-label="Next page" disabled>→</button><label class="reader-zoom">Zoom <select id="paper-zoom"><option value="1">Fit width</option><option value="1.25">125%</option><option value="1.5">150%</option><option value="2">200%</option></select></label><a id="paper-tab" target="_blank" rel="noopener">Open PDF ↗</a></div>
+<div id="paper-surface" tabindex="0" aria-label="Scrollable manuscript"><div id="paper-stack"></div></div>
+<p id="paper-status" role="status"></p></aside>
+</body>
+</html>

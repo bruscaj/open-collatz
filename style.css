@@ -315,3 +315,9 @@ body.reading .wheel {display:none}
 .disclosure .plot { margin:1.2rem 0 0; }
 #agent-briefs select { display:block; margin-block:.5rem; max-width:100%; }
 #activity-feed[hidden] { display:none; }
+
+.top nav [aria-current="page"] { text-decoration:underline; text-underline-offset:.3em; }
+.section-title h1 { margin:0; font:400 clamp(2.4rem,5vw,4.4rem)/1.07 var(--sans); letter-spacing:-.05em; }
+@media(max-width:760px) {
+  .masthead .wheel { display:block; width:min(100%,16rem); justify-self:center; }
+}
