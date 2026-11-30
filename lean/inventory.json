@@ -7981,7 +7981,7 @@
           "declaration": "FamilyCoverTheory.a3_ternary_guard",
           "statement": "∀ (t : Int), (4 * t + 3) % 243 = 0 ↔ t % 243 = 60",
           "source": "FamilyCoverTheory.lean",
-          "line": 806
+          "line": 854
         },
         {
           "axioms": [
@@ -7991,7 +7991,7 @@
           "declaration": "FamilyCoverTheory.a3_ternary_rank",
           "statement": "∀ (v : Int),\n  0 ≤ v →\n    FamilyCoverTheory.rank FamilyCoverTheory.Phase.p3 (512 * v + 128) <\n      FamilyCoverTheory.rank FamilyCoverTheory.Phase.p3 (4 * (243 * v + 60) + 3)",
           "source": "FamilyCoverTheory.lean",
-          "line": 833
+          "line": 881
         },
         {
           "axioms": [
@@ -8001,7 +8001,7 @@
           "declaration": "FamilyCoverTheory.a3_ternary_reduction",
           "statement": "∀ (v : Int),\n  FamilyCoverTheory.run (FamilyCoverTheory.launch FamilyCoverTheory.Phase.p3 (512 * v + 128)) 7 =\n    FamilyCoverTheory.launch FamilyCoverTheory.Phase.p3 (4 * (243 * v + 60) + 3)",
           "source": "FamilyCoverTheory.lean",
-          "line": 826
+          "line": 874
         },
         {
           "axioms": [
@@ -8012,7 +8012,7 @@
           "declaration": "FamilyCoverTheory.b1_ternary_guard",
           "statement": "∀ (t : Int), 2 * t % 243 = 0 ↔ t % 243 = 0",
           "source": "FamilyCoverTheory.lean",
-          "line": 803
+          "line": 851
         },
         {
           "axioms": [
@@ -8022,7 +8022,7 @@
           "declaration": "FamilyCoverTheory.b1_ternary_rank",
           "statement": "∀ (v : Int),\n  1 ≤ v →\n    FamilyCoverTheory.rank FamilyCoverTheory.Phase.p1 (256 * v) <\n      FamilyCoverTheory.rank FamilyCoverTheory.Phase.p1 (2 * (243 * v))",
           "source": "FamilyCoverTheory.lean",
-          "line": 820
+          "line": 868
         },
         {
           "axioms": [
@@ -8032,7 +8032,7 @@
           "declaration": "FamilyCoverTheory.b1_ternary_reduction",
           "statement": "∀ (v : Int),\n  FamilyCoverTheory.run (FamilyCoverTheory.launch FamilyCoverTheory.Phase.p1 (256 * v)) 7 =\n    FamilyCoverTheory.launch FamilyCoverTheory.Phase.p1 (2 * (243 * v))",
           "source": "FamilyCoverTheory.lean",
-          "line": 813
+          "line": 861
         },
         {
           "axioms": [
@@ -8084,7 +8084,7 @@
           "declaration": "FamilyCoverTheory.n03_ternary_guard",
           "statement": "∀ (t : Int), (8 * t + 2) % 243 = 0 ↔ t % 243 = 182",
           "source": "FamilyCoverTheory.lean",
-          "line": 809
+          "line": 857
         },
         {
           "axioms": [
@@ -8094,7 +8094,7 @@
           "declaration": "FamilyCoverTheory.n03_ternary_rank",
           "statement": "∀ (v : Int),\n  0 ≤ v →\n    FamilyCoverTheory.rank FamilyCoverTheory.Phase.p5 (1024 * v + 768) <\n      FamilyCoverTheory.rank FamilyCoverTheory.Phase.p5 (8 * (243 * v + 182) + 2)",
           "source": "FamilyCoverTheory.lean",
-          "line": 846
+          "line": 894
         },
         {
           "axioms": [
@@ -8104,7 +8104,7 @@
           "declaration": "FamilyCoverTheory.n03_ternary_reduction",
           "statement": "∀ (v : Int),\n  FamilyCoverTheory.run (FamilyCoverTheory.launch FamilyCoverTheory.Phase.p5 (1024 * v + 768)) 7 =\n    FamilyCoverTheory.launch FamilyCoverTheory.Phase.p5 (8 * (243 * v + 182) + 2)",
           "source": "FamilyCoverTheory.lean",
-          "line": 839
+          "line": 887
         },
         {
           "axioms": [
@@ -8163,7 +8163,7 @@
           "declaration": "FamilyCoverTheory.seven_step_capture_iff",
           "statement": "∀ (p : FamilyCoverTheory.Phase) (v : Int),\n  FamilyCoverTheory.Captured (FamilyCoverTheory.launch p (128 * v)) ↔\n    FamilyCoverTheory.Captured (FamilyCoverTheory.launch p (243 * v))",
           "source": "FamilyCoverTheory.lean",
-          "line": 437
+          "line": 485
         },
         {
           "axioms": [
@@ -8173,7 +8173,7 @@
           "declaration": "FamilyCoverTheory.seven_step_pump",
           "statement": "∀ (p : FamilyCoverTheory.Phase) (v : Int),\n  FamilyCoverTheory.run (FamilyCoverTheory.launch p (128 * v)) 7 = FamilyCoverTheory.launch p (243 * v)",
           "source": "FamilyCoverTheory.lean",
-          "line": 408
+          "line": 456
         },
         {
           "axioms": [
@@ -8183,7 +8183,7 @@
           "declaration": "FamilyCoverTheory.seven_step_pump_safe",
           "statement": "∀ (p : FamilyCoverTheory.Phase) (v : Int),\n  1 ≤ v → ∀ (k : Nat), FamilyCoverTheory.Safe (FamilyCoverTheory.run (FamilyCoverTheory.launch p (128 * v)) k)",
           "source": "FamilyCoverTheory.lean",
-          "line": 420
+          "line": 468
         },
         {
           "axioms": [
@@ -8193,7 +8193,7 @@
           "declaration": "FamilyCoverTheory.seven_step_rank_gap",
           "statement": "∀ (p : FamilyCoverTheory.Phase),\n  FamilyCoverTheory.InSection p →\n    ∀ (v : Int),\n      FamilyCoverTheory.rank p (243 * v) - FamilyCoverTheory.rank p (128 * v) =\n        115 * FamilyCoverTheory.sectionWeight p * v",
           "source": "FamilyCoverTheory.lean",
-          "line": 426
+          "line": 474
         },
         {
           "axioms": [
@@ -8203,7 +8203,7 @@
           "declaration": "FamilyCoverTheory.seven_step_smaller_rank",
           "statement": "∀ (p : FamilyCoverTheory.Phase),\n  FamilyCoverTheory.InSection p →\n    ∀ (v : Int), 1 ≤ v → FamilyCoverTheory.rank p (128 * v) < FamilyCoverTheory.rank p (243 * v)",
           "source": "FamilyCoverTheory.lean",
-          "line": 431
+          "line": 479
         },
         {
           "axioms": [
@@ -8213,7 +8213,7 @@
           "declaration": "FamilyCoverTheory.zero_precursor_p1",
           "statement": "∀ (v : Int),\n  FamilyCoverTheory.run (FamilyCoverTheory.launch FamilyCoverTheory.Phase.p5 (131072 * v + -1)) 17 =\n    FamilyCoverTheory.launch FamilyCoverTheory.Phase.p1 (177147 * v + 0)",
           "source": "FamilyCoverTheory.lean",
-          "line": 441
+          "line": 489
         },
         {
           "axioms": [
@@ -8223,7 +8223,7 @@
           "declaration": "FamilyCoverTheory.zero_precursor_p1_capture_iff",
           "statement": "∀ (v : Int),\n  FamilyCoverTheory.Captured (FamilyCoverTheory.launch FamilyCoverTheory.Phase.p5 (131072 * v - 1)) ↔\n    FamilyCoverTheory.Captured (FamilyCoverTheory.launch FamilyCoverTheory.Phase.p1 (177147 * v))",
           "source": "FamilyCoverTheory.lean",
-          "line": 539
+          "line": 587
         },
         {
           "axioms": [
@@ -8233,7 +8233,7 @@
           "declaration": "FamilyCoverTheory.zero_precursor_p1_rank_gap",
           "statement": "∀ (v : Int),\n  FamilyCoverTheory.rank FamilyCoverTheory.Phase.p1 (177147 * v) -\n      FamilyCoverTheory.rank FamilyCoverTheory.Phase.p5 (131072 * v - 1) =\n    53228 * v + 5",
           "source": "FamilyCoverTheory.lean",
-          "line": 523
+          "line": 571
         },
         {
           "axioms": [
@@ -8243,7 +8243,7 @@
           "declaration": "FamilyCoverTheory.zero_precursor_p1_safe",
           "statement": "∀ (v : Int),\n  1 ≤ v →\n    ∀ (k : Nat),\n      FamilyCoverTheory.Safe\n        (FamilyCoverTheory.run (FamilyCoverTheory.launch FamilyCoverTheory.Phase.p5 (131072 * v - 1)) k)",
           "source": "FamilyCoverTheory.lean",
-          "line": 533
+          "line": 581
         },
         {
           "axioms": [
@@ -8253,7 +8253,7 @@
           "declaration": "FamilyCoverTheory.zero_precursor_p1_smaller_rank",
           "statement": "∀ (v : Int),\n  1 ≤ v →\n    FamilyCoverTheory.rank FamilyCoverTheory.Phase.p5 (131072 * v - 1) <\n      FamilyCoverTheory.rank FamilyCoverTheory.Phase.p1 (177147 * v)",
           "source": "FamilyCoverTheory.lean",
-          "line": 528
+          "line": 576
         },
         {
           "axioms": [
@@ -8263,7 +8263,7 @@
           "declaration": "FamilyCoverTheory.zero_precursor_p2",
           "statement": "∀ (v : Int),\n  FamilyCoverTheory.run (FamilyCoverTheory.launch FamilyCoverTheory.Phase.p5 (2048 * v + -1)) 11 =\n    FamilyCoverTheory.launch FamilyCoverTheory.Phase.p2 (2187 * v + 0)",
           "source": "FamilyCoverTheory.lean",
-          "line": 545
+          "line": 593
         },
         {
           "axioms": [
@@ -8273,7 +8273,7 @@
           "declaration": "FamilyCoverTheory.zero_precursor_p2_capture_iff",
           "statement": "∀ (v : Int),\n  FamilyCoverTheory.Captured (FamilyCoverTheory.launch FamilyCoverTheory.Phase.p5 (2048 * v - 1)) ↔\n    FamilyCoverTheory.Captured (FamilyCoverTheory.launch FamilyCoverTheory.Phase.p2 (2187 * v))",
           "source": "FamilyCoverTheory.lean",
-          "line": 619
+          "line": 667
         },
         {
           "axioms": [
@@ -8283,7 +8283,7 @@
           "declaration": "FamilyCoverTheory.zero_precursor_p2_rank_gap",
           "statement": "∀ (v : Int),\n  FamilyCoverTheory.rank FamilyCoverTheory.Phase.p2 (2187 * v) -\n      FamilyCoverTheory.rank FamilyCoverTheory.Phase.p5 (2048 * v - 1) =\n    5069 * v + 5",
           "source": "FamilyCoverTheory.lean",
-          "line": 603
+          "line": 651
         },
         {
           "axioms": [
@@ -8293,7 +8293,7 @@
           "declaration": "FamilyCoverTheory.zero_precursor_p2_safe",
           "statement": "∀ (v : Int),\n  1 ≤ v →\n    ∀ (k : Nat),\n      FamilyCoverTheory.Safe\n        (FamilyCoverTheory.run (FamilyCoverTheory.launch FamilyCoverTheory.Phase.p5 (2048 * v - 1)) k)",
           "source": "FamilyCoverTheory.lean",
-          "line": 613
+          "line": 661
         },
         {
           "axioms": [
@@ -8303,7 +8303,7 @@
           "declaration": "FamilyCoverTheory.zero_precursor_p2_smaller_rank",
           "statement": "∀ (v : Int),\n  1 ≤ v →\n    FamilyCoverTheory.rank FamilyCoverTheory.Phase.p5 (2048 * v - 1) <\n      FamilyCoverTheory.rank FamilyCoverTheory.Phase.p2 (2187 * v)",
           "source": "FamilyCoverTheory.lean",
-          "line": 608
+          "line": 656
         },
         {
           "axioms": [
@@ -8313,7 +8313,7 @@
           "declaration": "FamilyCoverTheory.zero_precursor_p3",
           "statement": "∀ (v : Int),\n  FamilyCoverTheory.run (FamilyCoverTheory.launch FamilyCoverTheory.Phase.p5 (4096 * v + -1)) 12 =\n    FamilyCoverTheory.launch FamilyCoverTheory.Phase.p3 (6561 * v + 0)",
           "source": "FamilyCoverTheory.lean",
-          "line": 625
+          "line": 673
         },
         {
           "axioms": [
@@ -8323,7 +8323,7 @@
           "declaration": "FamilyCoverTheory.zero_precursor_p3_capture_iff",
           "statement": "∀ (v : Int),\n  FamilyCoverTheory.Captured (FamilyCoverTheory.launch FamilyCoverTheory.Phase.p5 (4096 * v - 1)) ↔\n    FamilyCoverTheory.Captured (FamilyCoverTheory.launch FamilyCoverTheory.Phase.p3 (6561 * v))",
           "source": "FamilyCoverTheory.lean",
-          "line": 703
+          "line": 751
         },
         {
           "axioms": [
@@ -8333,7 +8333,7 @@
           "declaration": "FamilyCoverTheory.zero_precursor_p3_rank_gap",
           "statement": "∀ (v : Int),\n  FamilyCoverTheory.rank FamilyCoverTheory.Phase.p3 (6561 * v) -\n      FamilyCoverTheory.rank FamilyCoverTheory.Phase.p5 (4096 * v - 1) =\n    5764 * v + 5",
           "source": "FamilyCoverTheory.lean",
-          "line": 687
+          "line": 735
         },
         {
           "axioms": [
@@ -8343,7 +8343,7 @@
           "declaration": "FamilyCoverTheory.zero_precursor_p3_safe",
           "statement": "∀ (v : Int),\n  1 ≤ v →\n    ∀ (k : Nat),\n      FamilyCoverTheory.Safe\n        (FamilyCoverTheory.run (FamilyCoverTheory.launch FamilyCoverTheory.Phase.p5 (4096 * v - 1)) k)",
           "source": "FamilyCoverTheory.lean",
-          "line": 697
+          "line": 745
         },
         {
           "axioms": [
@@ -8353,7 +8353,7 @@
           "declaration": "FamilyCoverTheory.zero_precursor_p3_smaller_rank",
           "statement": "∀ (v : Int),\n  1 ≤ v →\n    FamilyCoverTheory.rank FamilyCoverTheory.Phase.p5 (4096 * v - 1) <\n      FamilyCoverTheory.rank FamilyCoverTheory.Phase.p3 (6561 * v)",
           "source": "FamilyCoverTheory.lean",
-          "line": 692
+          "line": 740
         },
         {
           "axioms": [
@@ -8363,7 +8363,7 @@
           "declaration": "FamilyCoverTheory.zero_precursor_p5",
           "statement": "∀ (v : Int),\n  FamilyCoverTheory.run (FamilyCoverTheory.launch FamilyCoverTheory.Phase.p5 (16384 * v + -1)) 14 =\n    FamilyCoverTheory.launch FamilyCoverTheory.Phase.p5 (19683 * v + 0)",
           "source": "FamilyCoverTheory.lean",
-          "line": 709
+          "line": 757
         },
         {
           "axioms": [
@@ -8373,7 +8373,7 @@
           "declaration": "FamilyCoverTheory.zero_precursor_p5_capture_iff",
           "statement": "∀ (v : Int),\n  FamilyCoverTheory.Captured (FamilyCoverTheory.launch FamilyCoverTheory.Phase.p5 (16384 * v - 1)) ↔\n    FamilyCoverTheory.Captured (FamilyCoverTheory.launch FamilyCoverTheory.Phase.p5 (19683 * v))",
           "source": "FamilyCoverTheory.lean",
-          "line": 795
+          "line": 843
         },
         {
           "axioms": [
@@ -8383,7 +8383,7 @@
           "declaration": "FamilyCoverTheory.zero_precursor_p5_rank_gap",
           "statement": "∀ (v : Int),\n  FamilyCoverTheory.rank FamilyCoverTheory.Phase.p5 (19683 * v) -\n      FamilyCoverTheory.rank FamilyCoverTheory.Phase.p5 (16384 * v - 1) =\n    16495 * v + 5",
           "source": "FamilyCoverTheory.lean",
-          "line": 779
+          "line": 827
         },
         {
           "axioms": [
@@ -8393,7 +8393,7 @@
           "declaration": "FamilyCoverTheory.zero_precursor_p5_safe",
           "statement": "∀ (v : Int),\n  1 ≤ v →\n    ∀ (k : Nat),\n      FamilyCoverTheory.Safe\n        (FamilyCoverTheory.run (FamilyCoverTheory.launch FamilyCoverTheory.Phase.p5 (16384 * v - 1)) k)",
           "source": "FamilyCoverTheory.lean",
-          "line": 789
+          "line": 837
         },
         {
           "axioms": [
@@ -8403,7 +8403,7 @@
           "declaration": "FamilyCoverTheory.zero_precursor_p5_smaller_rank",
           "statement": "∀ (v : Int),\n  1 ≤ v →\n    FamilyCoverTheory.rank FamilyCoverTheory.Phase.p5 (16384 * v - 1) <\n      FamilyCoverTheory.rank FamilyCoverTheory.Phase.p5 (19683 * v)",
           "source": "FamilyCoverTheory.lean",
-          "line": 784
+          "line": 832
         },
         {
           "axioms": [
