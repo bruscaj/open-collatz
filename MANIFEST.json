@@ -38,6 +38,11 @@
       "sha256": "24274451ad5cb6bed9851c91c8cc987c82b635fe228197c4523c7126726f45d6"
     },
     {
+      "path": ".github/workflows/site-snapshot.yml",
+      "bytes": 1252,
+      "sha256": "ee3ee372957bd6d449c7b7b3918f494da71ed62e101b03c9862cc1da92428912"
+    },
+    {
       "path": ".github/workflows/verify.yml",
       "bytes": 25663,
       "sha256": "8fa1ba5625b441b67714b58e78de5b3f91a4d3f1ce4b94a4b4a8646ebae31b17"
@@ -876,6 +881,11 @@
       "path": "docs/roadmap.md",
       "bytes": 5077,
       "sha256": "6a2f0d0ba00184586ebc088236f94bed4bb11838ca113cb910a82aba0bbd6c3e"
+    },
+    {
+      "path": "docs/site-data-refresh.md",
+      "bytes": 1772,
+      "sha256": "b1f6ee8835062778bf6e5694fb25546a38284343e65ae73281b87be4ee737809"
     },
     {
       "path": "docs/start.md",
@@ -3598,6 +3608,11 @@
       "sha256": "0909b97f5f855bc5be3a70a42ff64dd6163df8a0460985cd651c59dd6af6a681"
     },
     {
+      "path": "scripts/refresh-site-snapshot.py",
+      "bytes": 2961,
+      "sha256": "e93ff86d5793ee922310a3b895d5819fa7030e0df49defd4e4b5eeca68913e7c"
+    },
+    {
       "path": "scripts/refresh_manifest.py",
       "bytes": 1734,
       "sha256": "b682ad06a1d0f986ee1086bd6962d95d1eadd4642faa1a46d48f4ea348974811"
@@ -3611,6 +3626,11 @@
       "path": "scripts/scoped_ci.py",
       "bytes": 4916,
       "sha256": "1707387b94ae74fa8d810a7fbd3a1660c0d8b655169705bca820032f7e1c0730"
+    },
+    {
+      "path": "scripts/test_refresh_site_snapshot.py",
+      "bytes": 2633,
+      "sha256": "d258e38a2650847d08553521dca86cfde3c7befaf4ece11d349460433e1d61cb"
     },
     {
       "path": "scripts/verify.py",
