@@ -10,7 +10,7 @@ This working tracker records the one-hour review of contribution pathways and He
 - [x] Draft a research-program proposal form and separate proposal, triage, and research review.
 - [x] Explain proportionate quality standards and how maintainers handle duplicate, unclear, or high-volume submissions.
 - [x] Draft website discovery for broader questions and program proposals without adding a backend; test navigation and links.
-- [ ] Run appropriate checks, submit changes for review, and document remaining limitations.
+- [x] Run local checks and open [the guidance PR](https://github.com/bruscaj/open-collatz/pull/73) and [website PR](https://github.com/bruscaj/open-collatz/pull/74). Their GitHub checks show current merge readiness; the website depends on the guidance landing first.
 
 ## Findings
 
