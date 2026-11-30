@@ -22,7 +22,11 @@ A successful project build and `#print axioms` check are useful early evidence,
 but they do not update the release inventory automatically. For a new module,
 follow the [full Lean verification instructions](../../lean/README.md#reproduce-the-checks),
 including its source list, inventory and audit requirements; record any remaining
-checks rather than describing a draft as release-ready. The first verified local
+checks rather than describing a draft as release-ready. In the current frontier
+project, adding a module also requires registering it in `lean/verify.py` and
+`lean/frontier/Inventory.lean`, and adding its important declaration to
+`lean/frontier/Audit.lean`. Regenerate the saved inventory only from the full
+clean verification run, not from an isolated proof check. The first verified local
 example is recorded on [the trial branch](https://github.com/bruscaj/open-collatz/blob/contribution/lean-shrink-starter/verification/agent_trials/lean-starter/README.md).
 
 - [Formalization coverage #23](https://github.com/bruscaj/open-collatz/issues/23)
