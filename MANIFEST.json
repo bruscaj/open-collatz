@@ -39,8 +39,8 @@
     },
     {
       "path": ".github/workflows/site-snapshot.yml",
-      "bytes": 752,
-      "sha256": "46981b4792139c3fa2ab9d56f9c137d2ecec29d2347bfc94cc5a796cded69bab"
+      "bytes": 1252,
+      "sha256": "ee3ee372957bd6d449c7b7b3918f494da71ed62e101b03c9862cc1da92428912"
     },
     {
       "path": ".github/workflows/verify.yml",
