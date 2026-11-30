@@ -39,8 +39,8 @@
     },
     {
       "path": ".github/workflows/volunteer-tests.yml",
-      "bytes": 751,
-      "sha256": "761b734ce1cbc96373f41a61216cc72c54cd3e61ada62aee941b2a753bf7fb38"
+      "bytes": 1230,
+      "sha256": "c6dbb8dba5dfb08d065e191e9895cdbe3b8ceacf054b811ec5f78f502ad0bcfc"
     },
     {
       "path": ".gitignore",
@@ -3596,6 +3596,11 @@
       "path": "scripts/volunteer/test_client.py",
       "bytes": 2333,
       "sha256": "a23e7422cba2fc48317337aabb2a8271f99c2b1ad5935d5bb5f95966e6c16585"
+    },
+    {
+      "path": "scripts/volunteer/test_container.py",
+      "bytes": 3019,
+      "sha256": "2b91cd1af3d7cbc91815b76662b362418626e08f02432de35f70c90689fe9b1e"
     },
     {
       "path": "scripts/volunteer/test_queue.py",

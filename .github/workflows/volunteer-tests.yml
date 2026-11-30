@@ -16,7 +16,14 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           persist-credentials: false
+          fetch-depth: 0
       - name: Race, lease, ownership and worker-boundary checks
         run: |
           python3 -m unittest discover -s scripts/volunteer -p 'test_*.py'
           python3 scripts/agent-pilot/test_preview.py
+      - name: Pull pinned official Python image for offline worker trial
+        run: docker pull python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+      - name: Real container replay and writable-output boundaries
+        env:
+          VOLUNTEER_TEST_IMAGE: python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+        run: python3 -m unittest discover -s scripts/volunteer -p 'test_container.py'
