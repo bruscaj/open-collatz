@@ -1,6 +1,6 @@
 ## Result or change
 
-<!-- Link the issue and claim ID or paper section. State the result and its scope. -->
+<!-- Link the issue, and a claim ID or paper section if applicable. State the change or result and its scope. -->
 
 ## Evidence and reproduction
 
@@ -16,4 +16,4 @@
 
 ## Human mathematical review requested
 
-<!-- Name the exact statement or proof step to review. If a review is already available, link it and state its scope and outcome. -->
+<!-- For mathematical work, name the exact statement or proof step to review. If a review is already available, link it and state its scope and outcome. -->

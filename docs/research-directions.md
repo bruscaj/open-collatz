@@ -18,6 +18,8 @@ For formalization, [Formal Conjectures' pinned statement](https://github.com/goo
 
 Generalized affine maps, 3n + k variants, accelerated maps, and fixed periodically forced systems can have very different cycles and domains. Choose and define one map, domain, iteration convention, and target before posing a question. A useful first contribution could compare a particular variant with a cited result, prove a small lemma, or supply reproducible examples. Do not assume a result for one map transfers to another.
 
+For one concrete example, take T₅(n) = (5n + 1)/2 for odd positive n and n/2 for even n. Does any positive integer have an orbit tending to infinity? [Lagarias's survey](https://arxiv.org/abs/2111.02635) lists this as an open question and contrasts it with stochastic predictions; a heuristic is not a proof of an individual divergent trajectory. This reference gives a starting point, not a guarantee that no more recent work exists. A small task is to compare its conventions with another source and check the latest literature.
+
 Our current [research programs](general/README.md) include periodic forcing and classical Syracuse-related work. The [existing task catalogue](open-questions.md) is deeper on those programs; it is not the boundary of the project's scope. Use the [question form](https://github.com/bruscaj/open-collatz/issues/new?template=research-question.yml) for a question or the [program proposal form](https://github.com/bruscaj/open-collatz/issues/new?template=research-program.yml) for a coordinated direction.
 
 ## Ways to help

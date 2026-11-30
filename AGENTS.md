@@ -5,7 +5,7 @@ Start at [the documentation hub](docs/README.md). It links the [research program
 ## Navigation and contribution
 
 - For a navigation request, give the exact claim ID, public file or declaration, current scope, and relevant issue. Read the source behind the index before reporting what it proves.
-- For a contribution, work on one scoped task from the [open catalogue](docs/open-questions.md) or an issue the contributor named. Check existing issues and attempts for overlap. If asked to pick a task, prefer a starter issue with an exact acceptance criterion and public inputs.
+- For a contribution, work on one scoped task from the [open catalogue](docs/open-questions.md), an issue the contributor named, or a new question or program within their request. Check existing issues and attempts for overlap. [Broader research directions](docs/research-directions.md) and [program proposals](docs/propose-program.md) are welcome; do not assume existing approaches exhaust the project's scope. If asked to pick a task, prefer one with an exact acceptance criterion and public inputs.
 - Work on a separate branch or worktree and preserve existing changes. Continue through the investigation, scoped edits, and relevant verification within the permission and time the contributor granted. For a substantial change, leave a reproducible local commit or a review-ready diff.
 - Publish branches, open PRs, or post issue updates only when the contributor authorizes those actions. Use their fork for outside contributions and leave merges to the maintainers.
 - Use public sources and files for public contributions. Discuss a dependency on unavailable evidence in the handoff as a gap.
@@ -31,8 +31,7 @@ Keep one scope and workspace per worker and preserve partial handoffs.
 
 ## Agent task completion
 
-Before changing files, identify the issue, one concrete deliverable, public input
-files, baseline command, and acceptance criterion. Check comments, open PRs, and
+Before changing files, identify the issue or proposed question, one concrete deliverable, public inputs, an appropriate baseline or source, and acceptance criterion. A literature or program proposal need not invent an executable baseline. Check comments, open PRs, and
 existing declarations for overlap. An unassigned issue is not necessarily free.
 Treat standing issues as indexes and choose a bounded subtask. If evidence is
 missing, record that blocker instead of inventing a baseline.

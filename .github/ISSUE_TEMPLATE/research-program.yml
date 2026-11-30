@@ -1,6 +1,7 @@
 name: Propose a research program
 description: Suggest a coordinated direction for Collatz or a related dynamical system.
 title: "[Program] "
+labels: ["program proposal"]
 body:
   - type: textarea
     id: question

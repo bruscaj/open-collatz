@@ -18,8 +18,10 @@ For mathematics, include the map, domain, phase, clock and rank where relevant.
 checker. Say if a needed input is absent. Do not label missing-evidence research
 as a ready reproduction task.
 
-**Baseline.** Give the environment, command, expected output and approximate cost.
-Explain which historical commit it applies to and what must be rechecked on main.
+**Baseline or source.** For executable work, give the environment, command,
+expected output and approximate cost; explain which historical commit it applies
+to and what must be rechecked on main. For literature or program scoping, name the
+sources and what can be independently checked instead of inventing a command.
 
 **Smallest useful deliverable.** One lemma, case, independent check, bounded
 counterexample search, module split, or precise obstruction report.
@@ -35,7 +37,7 @@ human reviewer should inspect. Do not use an agent's confidence as acceptance.
 
 ## When work comes back
 
-- Check the source version and reproduce a relevant command.
+- Check the source version and reproduce a relevant command or inspect the cited source.
 - Compare the delivered statement with the target, including extra hypotheses.
 - Keep `partial`, `blocked`, and `already covered` outcomes when they save future
   contributors time. Do not demand a new theorem from every session.

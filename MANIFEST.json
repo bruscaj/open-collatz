@@ -14,8 +14,8 @@
     },
     {
       "path": ".github/ISSUE_TEMPLATE/research-program.yml",
-      "bytes": 1609,
-      "sha256": "9dd19270a894ddfe50f9459b999fe7261534ddf883f130bc6829b14f91117bc6"
+      "bytes": 1638,
+      "sha256": "3bd88e1469afa5d8299a33b607905d7581b271708df2631ddbdef8cef66808e8"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/research-question.yml",
@@ -39,8 +39,8 @@
     },
     {
       "path": ".github/pull_request_template.md",
-      "bytes": 940,
-      "sha256": "78895ff53867f915dd1d817e279eb8309326c5dcd32b4e1e75f13bd3afb51456"
+      "bytes": 990,
+      "sha256": "f4fc38e6de1fca6a817ed43b6ad7ee1fea34c4ffa1e01a10ca8a3af865efe13f"
     },
     {
       "path": ".github/workflows/forum.yml",
@@ -79,8 +79,8 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 5348,
-      "sha256": "ad919d8fa5105a7f25c1ffddbd60150aa9cc4c23f834203b770fb7ad46cce22d"
+      "bytes": 5675,
+      "sha256": "2e970c34760e52eb33b0569f0c254f9b14703812bf05ed575e95eaa8c9a6e899"
     },
     {
       "path": "CHANGELOG.md",
@@ -774,8 +774,8 @@
     },
     {
       "path": "docs/agent-task-checklist.md",
-      "bytes": 2118,
-      "sha256": "efb823456c21cddc3b505d2760992c3667564a38efb5d8ec43905c3a51f2fb6d"
+      "bytes": 2299,
+      "sha256": "2fae9ed9545884f354a8b9def038a062f36bba98a5d3842f5536be51d3a0cf15"
     },
     {
       "path": "docs/agent-tools.md",
@@ -784,8 +784,8 @@
     },
     {
       "path": "docs/ai-contributors.md",
-      "bytes": 7840,
-      "sha256": "d9a66fb5fd7eceea57e85b387041791d10bb465495840236c4f1a162225f6924"
+      "bytes": 8565,
+      "sha256": "fe7a15bcff7e72d50fe23588d79278e9785cc57621462edf837124ac8763c01f"
     },
     {
       "path": "docs/blueprints/seven-step-capture.md",
@@ -806,6 +806,11 @@
       "path": "docs/general/periodic-forcing.md",
       "bytes": 9794,
       "sha256": "9e290d88e7db70f852f849a47e5fdcbd12eae40d990cf64ae60a222db2da5ba6"
+    },
+    {
+      "path": "docs/general/program-template.md",
+      "bytes": 1509,
+      "sha256": "c883ea2de1c370c0106c1e8749120498c73954841d709e0b28ed996fca859d2a"
     },
     {
       "path": "docs/general/related-problems.md",
@@ -864,8 +869,8 @@
     },
     {
       "path": "docs/propose-program.md",
-      "bytes": 1931,
-      "sha256": "f289476eeba2b239c34170fd0897d5b8692d1b096a10d2f5ca8da92f10ed6027"
+      "bytes": 2398,
+      "sha256": "5c3b390dd78641c8cd950a411302c2aecb521f49e12a5937a382676abdf8741c"
     },
     {
       "path": "docs/quickstarts/README.md",
@@ -874,8 +879,8 @@
     },
     {
       "path": "docs/quickstarts/agent.md",
-      "bytes": 2351,
-      "sha256": "de4b47815930745b6b61569a8c9e3430a4d460442256211d5360062c65e59fa0"
+      "bytes": 2605,
+      "sha256": "2de57cc1a9cb5c1e7114f792eea2bace6d53b440b6a9a7c73844d7a7d6744d17"
     },
     {
       "path": "docs/quickstarts/first-task.md",
@@ -904,13 +909,13 @@
     },
     {
       "path": "docs/research-directions.md",
-      "bytes": 4415,
-      "sha256": "fb0bb58bf0cb7db38c1f681946406073e962133daf224952e91b8b8fbcd2cba1"
+      "bytes": 4949,
+      "sha256": "55c1e98befa58e5c4261de9704548713af5faa75d81fc692d4c8e6ce8cc4b9cb"
     },
     {
       "path": "docs/research-programs-progress.md",
-      "bytes": 3045,
-      "sha256": "4410a08e003a456d8fdada4d4fc732de16f4a94e0432a35766ac9701151fbde7"
+      "bytes": 4673,
+      "sha256": "0f78d2c698b5f43f9f508550f62459536179ef57a0c1b8b919a075a11ad28372"
     },
     {
       "path": "docs/reuse-and-credit.md",
@@ -919,8 +924,8 @@
     },
     {
       "path": "docs/review.md",
-      "bytes": 1704,
-      "sha256": "de943224f1f1009e184f356084bad06569cd90bf5226b5c242ba7a12bd2d8d66"
+      "bytes": 3370,
+      "sha256": "5a3c020867e6b30dad6e85927181975840eb883f2290991d58d57a0de9e3958c"
     },
     {
       "path": "docs/roadmap.md",
