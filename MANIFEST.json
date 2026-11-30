@@ -3423,6 +3423,51 @@
       "sha256": "b3d765597f34af621e1f1d13c86aae0ddbe6d705847a13e282b9e18cc1055a02"
     },
     {
+      "path": "verification/agent_trials/ollama-20261129/PROGRESS.md",
+      "bytes": 4458,
+      "sha256": "ce29effe8cd653cd90948b0ae10975a9fbcfd7667d8a38436b799dc4c465d1af"
+    },
+    {
+      "path": "verification/agent_trials/ollama-20261129/missing-tag-events.jsonl.gz",
+      "bytes": 174,
+      "sha256": "a0c3f7dab48e41c9e824b1b69cc66c5c0e64f441d1f01f3de116d1ff2b5db829"
+    },
+    {
+      "path": "verification/agent_trials/ollama-20261129/reviewer-result.json",
+      "bytes": 355,
+      "sha256": "74a0b2107d363db8bba81a1a1fea92131e51ee3186c318629d85b5e4b899880a"
+    },
+    {
+      "path": "verification/agent_trials/ollama-20261129/reviewer_check.py",
+      "bytes": 1491,
+      "sha256": "03e042b73f4ce4703752cd43aab1b893eaf8748a07d91edaf195f66b8cd7abea"
+    },
+    {
+      "path": "verification/agent_trials/ollama-20261129/smoke-config.json",
+      "bytes": 765,
+      "sha256": "dcdd89a3145595c765d7d9215401bfd3e374cd5feeb5767ea0c2deb31fb5b7bf"
+    },
+    {
+      "path": "verification/agent_trials/ollama-20261129/smoke-events.jsonl.gz",
+      "bytes": 6754,
+      "sha256": "f18db6944be9f52128ea39ef2bc2253ef3b7464dfe2a912b20288a6149737b74"
+    },
+    {
+      "path": "verification/agent_trials/ollama-20261129/task-config.json",
+      "bytes": 1168,
+      "sha256": "4964e7c36daae2e133ea7673cb8f9ab5cede5db116e953f0e53f61d90c098a7c"
+    },
+    {
+      "path": "verification/agent_trials/ollama-20261129/task-events.jsonl.gz",
+      "bytes": 1195,
+      "sha256": "4edda3ec5b6b3cc2038b89d9d942d972a5dcedd29553dd38673193f579d7385a"
+    },
+    {
+      "path": "verification/agent_trials/ollama-20261129/task.txt",
+      "bytes": 1022,
+      "sha256": "9658a7b2b5bc582d240ae7ada91fad3db648f745bc0efbd74c55ef4a3bf8f86b"
+    },
+    {
       "path": "verification/external_analysis/README.md",
       "bytes": 1766,
       "sha256": "afb6876df29e37b2899cd0bbd52835f23827aca8bad55866ca3bcc3f9dbac56a"

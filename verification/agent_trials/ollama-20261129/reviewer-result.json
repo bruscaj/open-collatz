@@ -1,0 +1,32 @@
+{
+  "checked_pairs": 512,
+  "phase": 0,
+  "v_range": [
+    1,
+    256
+  ],
+  "examples": [
+    {
+      "parity": 0,
+      "inputs": [
+        4,
+        11
+      ],
+      "outputs": [
+        6,
+        6
+      ]
+    },
+    {
+      "parity": 1,
+      "inputs": [
+        5,
+        14
+      ],
+      "outputs": [
+        3,
+        21
+      ]
+    }
+  ]
+}

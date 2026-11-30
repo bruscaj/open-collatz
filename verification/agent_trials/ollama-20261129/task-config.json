@@ -45,5 +45,17 @@
       "resource": "ollama",
       "effect": "allow"
     }
-  ]
+  ],
+  "providers": {
+    "ollama": {
+      "models": {
+        "open-collatz-trial:latest": {
+          "limit": {
+            "context": 8192,
+            "output": 1200
+          }
+        }
+      }
+    }
+  }
 }
