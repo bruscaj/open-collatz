@@ -8,6 +8,10 @@ Research is the working layer of Open Collatz: programs coordinate people, while
 - [Open questions](../docs/open-questions.md): the current public catalogue and linked issues.
 - [Community](../community/README.md): contribute, review, formalize, propose or synthesize.
 
+## Formal-first research
+
+A program can begin with Lean definitions, conjectures and reusable lemmas, not just a written proof awaiting translation. Consult the [formal mathematics map](../library/formal-mathematics.md#browse-the-formal-mathematics) for the existing signed-dynamics, finite-information and word/pressure packages. Select an exact proposition, model and dependency interface; state any unresolved hypotheses. Formal conjectures are open questions, not proofs. The [formalization guide](../docs/formalization/README.md) and [standing issue #23](https://github.com/bruscaj/open-collatz/issues/23) support direct formal research as well as formalization of written arguments.
+
 ## From existing mathematics to a research task
 
 The [finite parity synthesis](../community/synthesis.md#first-completed-editorial-synthesis-checkpoint) illustrates a first source-linked integration cycle. Read the [mathematical topic](../library/topics/finite-parity-words.md) and the [exact remaining formalization candidate](../library/results/REL-03.md#one-bounded-formalization-candidate). This is an editorial clarification, not a new verified mathematical result or a live availability queue.

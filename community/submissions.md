@@ -19,6 +19,10 @@ Use the [formalized-result issue form](https://github.com/bruscaj/open-collatz/i
 - Reproduction command, observed build results, transitive axioms and limits. Identify any remaining placeholders or unproved assumptions. Do not describe a conjecture statement as a proved theorem.
 - Original author byline in order, exact source citation, separate scoped contribution credits, reuse licence, AI disclosure, related work and existing claim IDs, and what independent review is requested.
 
+## Original formal research and reusable libraries
+
+A result does not need to originate in a written paper or our existing programs. Independently developed definitions, reusable lemmas, formal proof techniques and libraries relevant to Collatz-type dynamics are welcome. Submit one precise proved theorem or useful interface as the starting point, with its dependencies and downstream use. A proposed formal statement or a partial proof with holes belongs in the research-question route with its unresolved obligations explicitly stated. See the [formal mathematics map](../library/formal-mathematics.md) before proposing integration, especially where models or Lean toolchains differ.
+
 ## Formalize or link existing mathematics
 
 A formalization can prove mathematics first established elsewhere. Give the original theorem's authors and citation, then identify the formal development's contributors, exact pinned declaration and scope separately. New formal proofs use the formalized-result form, whether or not the mathematics is new. Independently developed formal-first results can use that same form.
