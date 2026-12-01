@@ -20,7 +20,7 @@ test('all pages load without script or policy errors', async ({page}) => {
     window.policyErrors = [];
     document.addEventListener('securitypolicyviolation', event => window.policyErrors.push(event.effectiveDirective));
   });
-  for (const file of ['index', 'library', 'basins', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases']) {
+  for (const file of ['index', 'library', 'formal', 'basins', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases']) {
     await page.goto(file + '.html', {waitUntil:'networkidle'});
     await expect(page.locator('h1')).toBeVisible();
     expect(await page.evaluate(() => window.policyErrors)).toEqual([]);
@@ -346,7 +346,7 @@ test('rendered code blocks can be scrolled by keyboard', async ({page}) => {
 test('local page and paper links resolve to existing files and anchors', async ({page, baseURL}) => {
   await page.route('https://api.github.com/**', route => route.abort());
   await page.route('https://raw.githubusercontent.com/**', route => route.abort());
-  const files = ['index', 'library', 'basins', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases'];
+  const files = ['index', 'library', 'formal', 'basins', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases'];
   const anchors = new Map(), links = [];
   for (const file of files) {
     await page.goto(file + '.html', {waitUntil:'networkidle'});
@@ -632,5 +632,38 @@ test('independent formalized-result route is distinct and readable without JavaS
     await expect(page.locator('#submissions a').first()).toHaveAttribute('href', /issues\/new\?template=research-question\.yml$/);
     await expect(page.locator('#formalize')).toContainText('Formalize existing mathematics');
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  } finally { await context.close(); }
+});
+
+
+test('formal mathematics routes expose reusable projects and original research without JavaScript', async ({browser, baseURL}) => {
+  const context = await browser.newContext({javaScriptEnabled:false,viewport:{width:320,height:800}});
+  try {
+    const page = await context.newPage();
+    await page.goto(new URL('index.html',baseURL).href);
+    await page.getByRole('link',{name:'Formal mathematics',exact:true}).click();
+    await expect(page.getByRole('heading',{name:'Formal mathematics',exact:true})).toBeVisible();
+    await expect(page.locator('[data-formal-project]')).toHaveCount(13);
+    await expect(page.locator('#formal-signed [data-formal-project]')).toHaveCount(4);
+    await expect(page.locator('#formal-potentials [data-formal-project]')).toHaveCount(4);
+    await expect(page.locator('#formal-pressure [data-formal-project]')).toHaveCount(5);
+    await expect(page.locator('#formal-potentials').getByRole('link',{name:'Receipts',exact:true})).toHaveCount(4);
+    await expect(page.locator('#formal-pressure').getByRole('link',{name:'Declarations',exact:true})).toHaveCount(5);
+    await expect(page.locator('#formal-signed').getByRole('link',{name:'Legacy declaration inventory ↗'})).toHaveAttribute('href','https://github.com/bruscaj/open-collatz/blob/main/lean/inventory.json');
+    await expect(page.locator('#formal-projects + p')).toContainText('not one importable Lean package');
+    await expect(page.locator('#formal-evidence + p')).toContainText('A formal conjecture is not a proof');
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    await page.getByRole('link',{name:'Start a formal research contribution ↗'}).click();
+    await expect(page.locator('#formal-research')).toContainText('Record unresolved obligations as open statements, not proofs');
+    await expect(page.locator('#formalize')).toContainText('Formalize existing mathematics');
+    await expect(page.locator('#formal-foundations')).toContainText('downstream mathematical use');
+    await expect(page.locator('#formal-submission')).toContainText('do not need to move your project');
+    await expect(page.locator('#formal-submission a').first()).toHaveAttribute('href','https://github.com/bruscaj/open-collatz/issues/new?template=formal-result.yml');
+    await expect(page.locator('#submissions a').first()).toHaveAttribute('href',/issues\/new\?template=research-question\.yml$/);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    await page.goto(new URL('research.html',baseURL).href);
+    await page.getByRole('link',{name:'Density, rate and optimization Lean projects ↗'}).click();
+    await expect(page.locator('#formal-potentials')).toBeVisible();
+    expect(page.url()).toContain('formal.html#formal-potentials');
   } finally { await context.close(); }
 });
