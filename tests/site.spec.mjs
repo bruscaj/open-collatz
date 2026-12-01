@@ -20,7 +20,7 @@ test('all pages load without script or policy errors', async ({page}) => {
     window.policyErrors = [];
     document.addEventListener('securitypolicyviolation', event => window.policyErrors.push(event.effectiveDirective));
   });
-  for (const file of ['index', 'library', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases']) {
+  for (const file of ['index', 'library', 'basins', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases']) {
     await page.goto(file + '.html', {waitUntil:'networkidle'});
     await expect(page.locator('h1')).toBeVisible();
     expect(await page.evaluate(() => window.policyErrors)).toEqual([]);
@@ -346,7 +346,7 @@ test('rendered code blocks can be scrolled by keyboard', async ({page}) => {
 test('local page and paper links resolve to existing files and anchors', async ({page, baseURL}) => {
   await page.route('https://api.github.com/**', route => route.abort());
   await page.route('https://raw.githubusercontent.com/**', route => route.abort());
-  const files = ['index', 'library', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases'];
+  const files = ['index', 'library', 'basins', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases'];
   const anchors = new Map(), links = [];
   for (const file of files) {
     await page.goto(file + '.html', {waitUntil:'networkidle'});
@@ -597,4 +597,22 @@ test('finite parity reading connects a worked example to scoped formalization', 
   await expect(page.locator('#parity-formalization-example')).toHaveAttribute('open','');
   await expect(page.locator('#parity-formalization-example')).toContainText('not a reserved or confirmed-ready task');
   await expect(page.locator('#agent-submission')).toHaveValue('local');
+});
+
+test('common futures reading preserves phase clocks and whole-ray limits without JavaScript', async ({browser, baseURL}) => {
+  const context = await browser.newContext({javaScriptEnabled:false,viewport:{width:320,height:800}});
+  try {
+    const page = await context.newPage();
+    await page.goto(new URL('library.html',baseURL).href);
+    await page.getByRole('link',{name:'Read the worked two-clock example ↗'}).click();
+    await expect(page.getByRole('heading',{name:'Common futures and basin algebra',exact:true})).toBeVisible();
+    await expect(page.locator('#two-clocks')).toContainText('after 28 ticks');
+    await expect(page.locator('#two-clocks')).toContainText('after 7');
+    await page.locator('#basin-traces summary').click();
+    await expect(page.getByLabel('Partner normalized trajectory')).toHaveText('96 → 144 → 216 → 108 → 162 → 243 → 365 → 183');
+    await expect(page.locator('#global-capture')).toContainText('not all of it');
+    await expect(page.locator('#global-capture a[href*="pull/31"]')).toBeVisible();
+    await expect(page.locator('#whole-ray a[href*="/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/"]')).toHaveCount(1);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  } finally { await context.close(); }
 });

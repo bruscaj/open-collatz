@@ -66,3 +66,5 @@ Claim-specific contribution links preserve a validated 40-character source revis
 See [user-journey and adversarial QA review](docs/ux-qa.md) for findings, fixes, remaining usability tests and release gates.
 
 A finite parity-word reading section provides a signed worked example and a bounded source-pinned formalization candidate. It is an educational view of existing mathematics, not a new result or a claim that the task is available. After #80 lands, link its maintained detailed topic and result pages instead of duplicating the full exposition.
+
+Common futures and basin algebra has a dedicated static reading page, linked from Library and Research. It explains an existing two-clock whole-ray certificate, distinguishes normalized and physical coordinates, and links the open global obligation. The topic does not introduce a second evidence registry or an unclaimed research task.

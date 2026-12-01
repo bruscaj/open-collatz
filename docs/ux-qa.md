@@ -44,3 +44,9 @@ The next pass concentrated on the mathematician, Lean contributor and returning 
 A returning reader now has a direct route from the homepage to existing program statuses. Do not introduce a second live progress feed; actual research digests should be updated only when source-linked developments warrant them. Continue with a real small user trial rather than adding unrelated controls.
 
 Earlier QA CI at cfe6a18 passed. This round adds a narrow-screen walkthrough of the parity reading to source-aware formalization, in both Chromium and WebKit. The final-head run and actual visual/user evaluation remain pending.
+
+## Iteration 5: a dedicated mathematical topic
+
+The Library landing page should remain a browseable index, not grow into one long textbook. The new common-futures reading is a separate page with a concrete two-clock example, exact trajectories, the affine ray identity and the conditional induction argument. It works without JavaScript and links to existing pinned sources and the live claim catalogue. It labels the known ray as existing mathematics, names overlapping review PR #31, and routes new investigations to the existing basin algebra thread. The corresponding editorial synthesis is in draft #80.
+
+The previous website checkpoint 568c742 passed Website checks. This checkpoint adds a no-JavaScript mobile reading-path regression in both browsers and includes the new page in route/anchor coverage. Full final-head browser and actual user review still remain.
