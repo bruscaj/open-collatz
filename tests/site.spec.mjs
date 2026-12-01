@@ -20,7 +20,7 @@ test('all pages load without script or policy errors', async ({page}) => {
     window.policyErrors = [];
     document.addEventListener('securitypolicyviolation', event => window.policyErrors.push(event.effectiveDirective));
   });
-  for (const file of ['index', 'library', 'basins', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases']) {
+  for (const file of ['index', 'explore', 'library', 'basins', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases']) {
     await page.goto(file + '.html', {waitUntil:'networkidle'});
     await expect(page.locator('h1')).toBeVisible();
     expect(await page.evaluate(() => window.policyErrors)).toEqual([]);
@@ -635,4 +635,32 @@ test('independent formalized-result route is distinct and readable without JavaS
     await expect(page.locator('#formalize')).toContainText('Formalize existing mathematics');
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   } finally { await context.close(); }
+});
+
+
+test('library and community pathways: exploration is one peer entry and its links work without JavaScript', async ({browser,baseURL}) => {
+  for (const width of [320,1280]) {
+    const context=await browser.newContext({javaScriptEnabled:false,viewport:{width,height:800}});
+    try {
+      const page=await context.newPage();
+      await page.goto(new URL('index.html',baseURL).href);
+      const paths=page.locator('.home-pathways');
+      await expect(paths.locator('h3')).toHaveText(['Library','Research','Community','Exploration']);
+      await expect(page.locator('.masthead a[href*="orbit-explorer"]')).toHaveCount(0);
+      await expect(paths.locator('a[href*="#orbit-explorer"],a[href*="#parity-lab"],a[href*="#trajectory-comparison"]')).toHaveCount(0);
+      await paths.getByRole('link',{name:'Exploration',exact:true}).click();
+      await expect(page.getByRole('heading',{name:'Exploration',exact:true})).toBeVisible();
+      for(const [name,path,fragment] of [
+        ['Investigate classical trajectories ↗','library.html','#orbit-explorer'],
+        ['Investigate forced trajectories ↗','research.html','#trajectory-comparison'],
+        ['Investigate parity families ↗','library.html','#parity-lab']
+      ]) {
+        await expect(page.getByRole('link',{name,exact:true})).toHaveAttribute('href',path+fragment);
+        await page.getByRole('link',{name,exact:true}).click();
+        await expect(page.locator(fragment)).toBeAttached();
+        await page.goBack();
+      }
+      expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+    } finally { await context.close(); }
+  }
 });
