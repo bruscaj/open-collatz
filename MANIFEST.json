@@ -774,13 +774,18 @@
     },
     {
       "path": "community/ROADMAP.md",
-      "bytes": 12482,
-      "sha256": "ed2f1d823ee3b8bd2b3ec7c686f9c19b7aef87acbd818f0e1eba2b6221df015f"
+      "bytes": 13407,
+      "sha256": "07e61f31969962aa7b643064c2909d70c452a0715e5ee845a67ec709ba36483b"
     },
     {
       "path": "community/architecture.md",
       "bytes": 4066,
       "sha256": "0aeb2e6711af70c07137842b5bf34d49247ff4f24b92635fa761bb73f786bf23"
+    },
+    {
+      "path": "community/distribution.md",
+      "bytes": 11323,
+      "sha256": "4561a4ae49751c06683dfa9ec825756a17f63b1a2a40d0be0fe0321c06f807b4"
     },
     {
       "path": "community/migration-inventory.md",
@@ -799,8 +804,8 @@
     },
     {
       "path": "community/reuse-and-credit.md",
-      "bytes": 1413,
-      "sha256": "4fb58c8657b36b07e3cc99facec4f7df0d1c5fe1024f478fc8f448380d16dfda"
+      "bytes": 5116,
+      "sha256": "bdb5b8d554be45ba53b59f892f0b7ee6fd7da3e66a40a2336ca57c921f8ff0dc"
     },
     {
       "path": "community/review.md",

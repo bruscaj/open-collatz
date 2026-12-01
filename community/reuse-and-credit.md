@@ -10,3 +10,27 @@ Third-party source material, dependencies, embedded quotations, and archived thi
 Cite [Open Collatz](../CITATION.cff) under the collective name **Open-Collatz contributors**. Include the exact release tag or commit and, where applicable, the paper, section, or claim ID. Cite separately authored papers using their own bylines.
 
 When incorporating a contribution, link the issue or PR and credit the contributor's preferred name or handle in the note, evidence record, or acknowledgments. This includes proofs, computational certificates, counterexamples, and independent reviews. Ask reviewers before naming them publicly. Discuss individual manuscript authorship with the people involved before submission.
+
+## Open reuse and precise citations
+
+The intent is maximal practical openness: no membership, permission request, exclusive publication venue, noncommercial restriction, or requirement to use Open Collatz tooling for reuse allowed by the applicable licence. MIT and CC BY 4.0 permit independent and commercial reuse under their respective conditions. Preserve notices and attribution, identify adaptations where required, and do not imply endorsement. A mathematical fact, a written presentation, a proof source and a dataset may have different applicable rights. Third-party terms still apply.
+
+Use the project-level citation for the collection or software; cite the specific authors and original source of a result when using their mathematics. Where both are material, cite both. Do not replace independent authorship with collective project credit or require coauthorship as the price of listing a result.
+
+| What you used | Citation fields |
+| --- | --- |
+| Collection, tools or library | Open-Collatz contributors. *Open Collatz*. Release date and tag or exact commit. Repository URL or version DOI when available. |
+| Mathematical result | Actual byline or credited contributors. Title of paper or result, year, exact section or claim ID, immutable source URL or version DOI. |
+| Lean theorem or certificate | Author or contributor, exact declaration or artifact path, repository and full revision; cite the associated mathematical result as appropriate. Include toolchain and receipt when discussing reproduction. |
+| Independent contribution | Preferred name or handle, title or description, original pinned source and its own citation instructions. Optionally link our listing. |
+
+For example, the source of the conditional seven-step equivalence is [REL-21](../library/results/REL-21.md); its source and scope, not merely the project's home page, identify the result. The [CITATION.cff](../CITATION.cff) file provides machine-readable project citation metadata. Keep citations accurate about whether a claim is conditional, checked, reproduced or independently reviewed. Citation is not a verification verdict.
+
+Preserve attribution to earlier attempts, partial results, reviewers, literature and reusable lemmas when synthesizing them. Give contributors the choice of preferred name, public handle and optional ORCID; never require personal information beyond what the chosen contribution route needs. Disclose material AI assistance and distinguish it from human authorship and human review. Keep original source links and revisions even when moving or compressing research notes.
+
+### Follow-up proposals (not a licence change)
+
+- Evaluate CC0 1.0 for newly generated, rights-cleared factual citation and catalogue metadata to maximize machine reuse. Academic citation remains encouraged even where not legally required. Do not change existing content or other contributors' licences retroactively, apply CC0 to copied proof text or contributor records wholesale, or waive rights we do not hold.
+- Add a version-specific citation export and consider archival deposits (for example Zenodo) with release-specific DOIs after release and rights checks. Do not invent an existing DOI or replace an author's own citation metadata. No external archive account or publication is created by this proposal.
+
+References: [Creative Commons reuse guidance](https://creativecommons.org/reusing-cc-licensed-content/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [GitHub citation files](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files).

@@ -81,3 +81,9 @@ Custom accounts, social network, browser proof editor, hosted AI gateway, graph 
 ## Evaluate
 
 Track time to find a useful contribution, successful first contributions, unresolved review backlog, duplicate attempts, independent review coverage, time for a returning reader to understand the frontier, and maintainer intervention. Do not turn these into a single mathematical progress score. User research is still needed; the journeys and gates are planning hypotheses, not measured results.
+
+## Distribution and open reuse follow-up
+
+See the proposed [distribution layer](distribution.md): open investigations, bounded work-unit leases and deliberate independent replication; one authoritative reservation owner per pool, GitHub as canonical record, optional local/external execution, and review/synthesis backpressure. Reuse the existing disabled volunteer coordinator and issue #37 for the initial consenting trial rather than introduce another scheduler. The research-state and interoperability drafts remain isolated. Measure useful reviewed outcomes before expanding. No pilot or external service is activated by this design note.
+
+See [reuse and precise citations](reuse-and-credit.md#open-reuse-and-precise-citations) for project-, result- and contribution-level citations. Evaluate prospective CC0 factual metadata and DOI-backed release archiving separately; existing MIT and CC BY 4.0 terms are unchanged.
