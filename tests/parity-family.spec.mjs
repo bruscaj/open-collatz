@@ -38,6 +38,9 @@ test('finite parity reading: exact known example and validation',()=>{
   expect(c.residue).toBe(5n);expect(c.a).toBe(9n);expect(c.b).toBe(6n);
   expect(c.states.map(s=>affine(s.A,s.B))).toEqual(['8q + 5','12q + 9','18q + 14','9q + 6']);
   expect(c.deltaA).toBe(1n);expect(c.deltaB).toBe(1n);
+  const even=prefixFamily('1100',schedules.example,0),odd=prefixFamily('1101',schedules.example,0);
+  expect([affine(even.modulus,even.residue),affine(even.a,even.b)]).toEqual(['16q + 5','9q + 4']);
+  expect([affine(odd.modulus,odd.residue),affine(odd.a,odd.b)]).toEqual(['16q + 13','27q + 24']);
   expect(prefixFamily('1'.repeat(24)).a).toBe(3n**24n);
   for(const bad of ['2','101x','1'.repeat(25)])expect(()=>prefixFamily(bad)).toThrow(RangeError);
   expect(()=>residueFamily(3,8n)).toThrow(RangeError);

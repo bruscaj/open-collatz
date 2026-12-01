@@ -8,7 +8,7 @@ The Research page's previous canvas offered three fixed seeds, only an optional 
 
 ## Change and acceptance
 
-Replace only that figure with a finite two-trajectory workbench for the existing signed shortcut/impulse model. Positive decimal starts (up to 18 digits), independent launch phases 0–6, bounded windows of 28/70/140/280 ticks. Exact BigInt updates and comparison of (height, phase). The meeting minimizes the larger clock, then total ticks, then A's clock; it is an observed witness, not a claim about all future times. Both launch-clock and meeting-aligned views, signed logarithmic or linear heights, and a keyboard-operable exact state inspector. Default reproduces the physical form of the documented common-future example (113 and 95, both phase 1; 182 at clocks 28 and 7). A missing observed meeting is not a proof of separation. No backend or added dependencies. Keep the wheel unchanged.
+Replace only that figure with a finite two-trajectory workbench for the existing signed shortcut/impulse model. Positive decimal starts (up to 18 digits), independent launch phases 0–6, bounded windows of 28/70/140/280 ticks. Exact BigInt updates and comparison of (height, phase). The meeting minimizes the larger clock, then total ticks, then A's clock; it is an observed witness, not a claim about all future times. Both launch-clock and meeting-aligned views, signed logarithmic or linear heights, and a keyboard-operable exact state inspector. Default reproduces the physical form of the documented common-future example (113 and 95, both phase 1; 182 at clocks 28 and 7) with a 70-tick window to expose the subsequent common tail. A missing observed meeting is not a proof of separation. No backend or added dependencies. Keep the wheel unchanged.
 
 ## Verification
 
