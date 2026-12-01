@@ -26,6 +26,24 @@ Attach the report to the corresponding issue or PR. Link it from the relevant pu
 
 When a claim changes, attach a review record to its catalogue entry once the reviewer consents. Use a `human_reviews` array with one object per review containing `reviewer`, `revision` (the source commit examined), `scope`, `outcome`, and `url` (the public report). A later revision can link an earlier report with its original scope. An entry without a report displays “Awaiting a recorded independent review.” CI and Lean receipts belong in their own evidence fields.
 
+## Make a small review contribution
+
+Start from the exact result page: [REL-21](../library/results/REL-21.md) for a conditional reduction or [REL-03](../library/results/REL-03.md) for partial formal coverage. Choose a single claim, dependency or proof step. Check the issue and open PRs, then attach a report to the existing thread or PR (rather than open a duplicate issue).
+
+Copy this short report into the existing thread:
+
+```text
+Review target: claim ID, exact statement or proof step
+Source revision: full SHA and file/declaration
+Review type: statement correspondence / written proof / computation / literature / formal audit
+What I checked: assumptions, derivation, source, commands, results
+Outcome: supported at stated scope / correction needed / narrower scope / inconclusive
+Limits and next step:
+Reviewer and AI assistance: record what the person actually checked
+```
+
+An inconclusive review or correction is a legitimate outcome. A review of one lemma is not an endorsement of its parent theorem; an AI-only source comparison does not satisfy independent human review. Use the existing review record fields above after the review has been inspected and the reviewer consents.
+
 ## Handling submission volume
 
 Issues and PRs are public before a maintainer sees them. Ask for a focused first contribution, link duplicates, and defer submissions when there is not enough review capacity; do not mark an idea as verified merely because it is public. If excessive activity becomes a problem, GitHub documents [temporary interaction limits and per-user concurrent PR limits](https://docs.github.com/en/communities/moderating-comments-and-conversations/limiting-interactions-in-your-repository). These controls restrict participation, so choose their scope and duration carefully. The PR limit does not limit issues or establish mathematical quality. This guide does not claim that either restriction is currently enabled.

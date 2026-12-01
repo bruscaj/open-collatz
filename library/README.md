@@ -16,7 +16,10 @@ The collective library is the maintained reading layer of Open Collatz: definiti
 
 ## Follow a result
 
-Try the first result-page prototype: [REL-21 — seven-step capture and the B1 reduction](results/REL-21.md). It links the precise statement to formal evidence, limitations, review and the open investigation.
+Two result pages illustrate different contribution routes:
+
+- [REL-03 — finite parity words and affine branches](results/REL-03.md): partial formal coverage and a bounded candidate for a reusable Lean lemma.
+- [REL-21 — seven-step capture and the B1 reduction](results/REL-21.md): an existing formal equivalence, its open hypothesis, and statement-review opportunities.
 
 Use the [claim catalogue](../claims.json) for result-specific evidence and limits, the [formalization guide](../docs/formalization/README.md) for Lean coverage, and the [reproduction guide](../docs/reproduce.md) for checks and receipts. A finite check, a written argument, a conditional theorem and a Lean-checked statement have different scopes. Human review is recorded separately.
 

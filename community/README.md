@@ -16,6 +16,20 @@ Open Collatz welcomes mathematicians, students, hobbyists, programmers and peopl
 
 Read the [contributor guide](../.github/CONTRIBUTING.md) before publishing changes. Check the current issue and PRs for overlap; an open issue is not necessarily an unclaimed task. Reviews, documented failures and negative results are valuable. No contribution needs to solve the original conjecture. See [credit and reuse](../docs/reuse-and-credit.md).
 
+## Find a first contribution
+
+Choose by what you want to accomplish, not by which software you use. Estimates depend on familiarity and setup; there is no obligation to publish an exercise.
+
+| Starting route | Useful output | Where to go |
+| --- | --- | --- |
+| Learn, 5–15 min | Understand a trajectory or compare clocks; keep local | [Classical dynamics](../library/topics/classical-dynamics.md) |
+| Read and check, 15–30 min | Identify the scope of a known result; report only a useful correction or gap | [REL-21](../library/results/REL-21.md) and [review guide](../docs/review.md) |
+| Formalize, bounded session | Locate a matching theorem or make progress on a specific documented gap | [REL-03](../library/results/REL-03.md), [formalization guide](../docs/formalization/README.md) |
+| Bring your own result | Prepare one source-pinned mathematical submission | [Submission workflow](submissions.md) |
+| Synthesize or investigate | Improve an existing topic or work on a precise open question | [Synthesis](synthesis.md), [capture dossier](../research/investigations/seven-step-capture.md) |
+
+For actual research, check the current issue, comments and PRs before starting. Use existing standing issues and the [bounded task checklist](../docs/agent-task-checklist.md); this table is not a task queue. Ask for a smaller target if setup or mathematical scope exceeds your budget. A completed educational exercise or an unchanged replay need not become a PR.
+
 ## Project development
 
 The [architecture decision](architecture.md) and [maturity roadmap](ROADMAP.md) are proposals under review. They define the planned transition from a research release to an accessible collective library and distributed research community. They do not activate new infrastructure or promise review capacity. See the [migration inventory](migration-inventory.md) and [first contributor pilot](pilot.md) for the current implementation checkpoints.

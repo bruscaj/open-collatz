@@ -1,6 +1,6 @@
 # Your first contribution
 
-Pick one task and leave a note on its issue about the part you want to check. Jake S. Brusca is the initial triage contact. Use the [pilot thread](https://github.com/bruscaj/open-collatz/issues/26) for setup questions and feedback. Estimates below assume you already have the relevant tools installed.
+Choose a [contribution route](../community/README.md#find-a-first-contribution) or try an educational example below. For research contributions, pick one non-overlapping task and leave a note on its issue about the part you want to check. Jake S. Brusca is the initial triage contact. Use the [pilot thread](https://github.com/bruscaj/open-collatz/issues/26) for setup questions and feedback. Estimates below assume you already have the relevant tools installed.
 
 ## Try the classical map in your browser
 
@@ -16,6 +16,8 @@ For the shortcut map T(n) = (3n + 1)/2 on odd n and n/2 on even n, start at 3. T
 
 ## Reproduce one exact recurrence case
 
+**Existing exercise / historical baseline.** Issue #5 has related work in [PR #32](https://github.com/bruscaj/open-collatz/pull/32); inspect it and current activity before proposing a new independent case. An unchanged replay is useful for learning, not a required submission.
+
 **About 15–30 minutes.** The existing checker provides a baseline, so an independent implementation of even one case is useful. In the repo root, use Python 3.10 or later:
 
 ```sh
@@ -26,9 +28,13 @@ Expect `12166` exact transition cases in the public baseline. Choose one phase a
 
 ## Review one basin-algebra merger
 
+**Existing exercise / review example.** Issue #4 has related work in [PR #31](https://github.com/bruscaj/open-collatz/pull/31). Check overlap before taking a new subtask.
+
 **About 30–60 minutes.** With Python 3.10 or later, run `python3 certificates/frontier/basin_frontier/two_clock.py` from the repo root for the published exact replay. It prints a long JSON report; check `"status": "PASS"` and `"minimum_queries_compared": 19200` near the end. That bounded check is not a universal completeness proof. At parameter lift `v = 0`, the target example uses B1 parameters `t = 19` and `u = 16`. The normalized common state has height `183` in phase one, reached after 28 and 7 steps respectively. The report encodes affine families as `[coefficient, intercept]`: find the example with source intercept `19`, partner intercept `16`, and endpoint intercept `183`. Its separate `t` and `u` fields are large sampled parameters, not the `v = 0` values. Review the affine identities for all lifts `v ≥ 0`, including parity guards, the common phase, and the strict inequality `u < t`. Submit a short independent derivation or pinpoint a gap. [Issue #4](https://github.com/bruscaj/open-collatz/issues/4)
 
 ## Formalize a seven-step Lean identity
+
+**Historical starter, not an unclaimed proof task.** Related [PR #30](https://github.com/bruscaj/open-collatz/pull/30) and [PR #33](https://github.com/bruscaj/open-collatz/pull/33) address this identity. Use it as a learning or explicitly coordinated review example. For a documented partial-formalization gap, see [REL-03](../library/results/REL-03.md).
 
 **About 1–2 hours if you know Lean.** In phase two, the positive cylinder `z = 128q + 19` follows seven shrink steps to `q + 1` in phase two. For `q = 0`, the trace is `19 → 10 → 5 → 3 → 2 → 1 → 1 → 1`. Install Lean using [elan](https://lean-lang.org/install/), then open a new terminal and run `cd lean/frontier`, `lean --version`, and `lake --version`. The project pins Lean 4.24.0; elan selects it in that directory and may download it on first use. Run `lake build` and check the existing declarations. Submit the exact matching declaration if it already exists, or a small lemma with the build result and the output of `#print axioms` for that declaration. [Issue #3](https://github.com/bruscaj/open-collatz/issues/3)
 

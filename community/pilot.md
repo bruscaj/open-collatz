@@ -22,6 +22,7 @@ These are proposed candidates, not a second issue queue. Inspect current comment
 | Parent | Deliverable | Acceptance and limits |
 | --- | --- | --- |
 | [#23](https://github.com/bruscaj/open-collatz/issues/23) | Map REL-21's normalized equivalence to the formal declaration and distinguish the conditional physical transfer. | Source-pinned declaration, exact statement, correspondence or specific mismatch; no new proof needed. |
+| [#23](https://github.com/bruscaj/open-collatz/issues/23) | [REL-03 multiplier candidate](../library/results/REL-03.md): identify the exact power of 3 in the signed dyadic-lift lemma. | Locate an equivalent declaration or prove the precise strengthened lemma, with build/audit; do not claim the full parity bijection. Existing written source and named inventory entry inspected; check fresh overlap before starting. |
 | [#22](https://github.com/bruscaj/open-collatz/issues/22) | Independently review the guarded-versus-complementary induction interface. | A scoped human review of the actual proof and hypotheses, or a precise concern. Do not count AI review as independent human review. |
 | [#7](https://github.com/bruscaj/open-collatz/issues/7) | Check the completeness and clarity of the new investigation summary against the public blueprint. | A source-linked correction, or a report identifying exactly what remains unproved; no claim of capture. |
 

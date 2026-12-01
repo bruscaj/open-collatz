@@ -769,13 +769,13 @@
     },
     {
       "path": "community/README.md",
-      "bytes": 2187,
-      "sha256": "2ecd789bb00e1926743ef3cfcd89beaecb30d0dbf61e4b7ff0b9365b4ade542c"
+      "bytes": 3654,
+      "sha256": "08b69a3965c48d64632095e71851513972634ec4cd0cc4ea64a2ef59fba99cf5"
     },
     {
       "path": "community/ROADMAP.md",
-      "bytes": 8919,
-      "sha256": "92291b70a6ce880d92a281b1c438af3ca6b8c20d4db3f4c7daad3fb90796c2d0"
+      "bytes": 9324,
+      "sha256": "b8b2d48cbac3618b2393d2b3503f2152206b3aeabcb90c8be46c18b578ae3de4"
     },
     {
       "path": "community/architecture.md",
@@ -789,8 +789,8 @@
     },
     {
       "path": "community/pilot.md",
-      "bytes": 4940,
-      "sha256": "cb7098379a53507985cf2180cf2f976eb15bfff14cdb84996526e89257412fae"
+      "bytes": 5359,
+      "sha256": "3a4aba34bd410a472442a292c3e0784372631a7cc58343bc7870c418f184f25e"
     },
     {
       "path": "community/submissions.md",
@@ -829,8 +829,8 @@
     },
     {
       "path": "docs/ai-contributors.md",
-      "bytes": 8565,
-      "sha256": "fe7a15bcff7e72d50fe23588d79278e9785cc57621462edf837124ac8763c01f"
+      "bytes": 9046,
+      "sha256": "b2dfe19d4aed79cbe028afda08c5a464e113ac944fd839412f81fdf1266a214b"
     },
     {
       "path": "docs/blueprints/seven-step-capture.md",
@@ -839,8 +839,8 @@
     },
     {
       "path": "docs/formalization/README.md",
-      "bytes": 3317,
-      "sha256": "0ec7694b042215865a0035ffe1975129b5fa0831217b99118c7d889ee012d979"
+      "bytes": 4129,
+      "sha256": "eb905e94be48283f5e75612a983c576ab395f4c75c8bd89b57d2a3786a36d55f"
     },
     {
       "path": "docs/general/README.md",
@@ -969,8 +969,8 @@
     },
     {
       "path": "docs/review.md",
-      "bytes": 4216,
-      "sha256": "febeb2ea293a6cbdb38bdc0c39a02a50687654c20da4d0d8401b19678bd78259"
+      "bytes": 5407,
+      "sha256": "a46d063701fbc79c500c81c98718687aa60275645241f07929c6f2d79df63c24"
     },
     {
       "path": "docs/roadmap.md",
@@ -984,8 +984,8 @@
     },
     {
       "path": "docs/start.md",
-      "bytes": 5218,
-      "sha256": "4859decd02a3b8f3e2f96ea15cb69c6422432e69865b98b5c9d30e9d6c023f52"
+      "bytes": 6185,
+      "sha256": "dca03a2d69c82d9809d1b2e207bae896fff120568dcd512652b8aa05ba14d1e6"
     },
     {
       "path": "docs/theory/README.md",
@@ -3559,8 +3559,13 @@
     },
     {
       "path": "library/README.md",
-      "bytes": 2480,
-      "sha256": "5cd7d141e4dc692ff3b30eb8ba85f8155e99dc2c97425eeec7a5af2de0159eaa"
+      "bytes": 2645,
+      "sha256": "e7154f0c999254106e699b272dfcb62361634e3071b62fe000f6480372be398e"
+    },
+    {
+      "path": "library/results/REL-03.md",
+      "bytes": 4656,
+      "sha256": "e1ef0ce8d3226d619c97d00c9b367f818f4219f5aa6c02ed48f7405f530fc8ac"
     },
     {
       "path": "library/results/REL-21.md",
