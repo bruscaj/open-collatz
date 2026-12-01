@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="style.css?v=library-community-3">
 <script src="tasks.js?v=agent-1" defer></script>
 <script src="agent-brief.js?v=programs-1" defer></script>
-<script src="contribute.js?v=library-community-4" defer></script>
+<script src="contribute.js?v=consolidate-orbit-1" defer></script>
 <script src="navigation.js?v=keyboard-1" defer></script>
 </head>
 <body>
@@ -73,7 +73,7 @@ Reviewer and AI assistance: what a person actually checked</textarea>
 
 <details class="disclosure" id="paths"><summary>Ways to help</summary><dl class="role-paths">
 <dt>Mathematicians</dt><dd>Review an argument, work on an open question, or connect it to existing literature. <a href="issues.html?record=%234#workspace">Review a basin merger ↗</a></dd>
-<dt>Hobbyists and curious readers</dt><dd>Try an experiment, reproduce a calculation, or ask about a step in a paper. <a href="#first-orbit">See a classical orbit ↓</a> · <a href="forum.html">Ask a question ↗</a></dd>
+<dt>Hobbyists and curious readers</dt><dd>Try an experiment, reproduce a calculation, or ask about a step in a paper. <a href="library.html#orbit-explorer">Investigate a classical orbit ↗</a> · <a href="forum.html">Ask a question ↗</a></dd>
 <dt>AI engineers</dt><dd>Give an agent a small task, check its output, and describe its role when you submit the result. <a href="#agent-briefs">Choose a task brief ↓</a></dd>
 <dt>Software developers</dt><dd>Improve an experiment, write an independent checker, or help with the website. <a href="issues.html?record=%235#workspace">Reproduce a recurrence ↗</a></dd>
 <dt>Lean contributors</dt><dd>Formalize a missing step, review a proof, or make a large module easier to follow. <a href="issues.html?record=%233#workspace">Formalize a shrink lap ↗</a></dd>
@@ -122,7 +122,7 @@ Reviewer and AI assistance: what a person actually checked</textarea>
 <p class="about-copy">Not accepting workers yet. <a href="https://github.com/bruscaj/open-collatz/issues/37">Pilot status ↗</a> · <a href="https://github.com/bruscaj/open-collatz/blob/main/docs/volunteer-compute.md">Volunteer pilot guide ↗</a></p>
 </details>
 
-<details class="disclosure"><summary>A classical Collatz orbit</summary><article id="first-orbit" class="agent"><h3>Starting from 7</h3><p>The classical map is n/2 for even n and 3n + 1 for odd n. This example starts at 7 and shows one step at a time.</p><p id="classical-trace" aria-live="polite">7</p><button class="button" id="orbit-next">Next step</button> <button class="button" id="orbit-reset">Start again</button><p><a href="forum.html">Ask a question about a step</a></p></article></details>
+<div id="first-orbit" class="quickstart-note"><p>Looking for a classical Collatz experiment? <a href="library.html#orbit-explorer">Use the Library orbit explorer</a> to choose a starting value, compare stopping times and read the exact trajectory.</p></div>
 </section>
 <section class="section shell"><details id="guidelines" class="disclosure"><summary>Contribution guidelines and reuse</summary><p>The guide covers pull requests, evidence, review, and credit.</p><p><a href="https://github.com/bruscaj/open-collatz/blob/main/.github/CONTRIBUTING.md">Read the contributor guide</a> · <a href="https://github.com/bruscaj/open-collatz/pull/6">View the merged proposal</a> · <a href="https://github.com/bruscaj/open-collatz/blob/main/docs/reuse-and-credit.md">Reuse and credit</a></p></details><details class="disclosure" id="about"><summary>About Open Collatz</summary><p class="about-copy">Open Collatz is an open-source research project on the Collatz conjecture and related discrete dynamics. The initial work concerns periodically perturbed maps, perturbation distance, and basin algebra. Contributions on other Collatz-type problems are welcome.</p>
 <p class="about-copy">We keep papers, computations, and proof attempts on GitHub so others can check and build on them. The aim is to formalize the mathematical results in Lean and get independent human review. Until then, written arguments, computational evidence, and formal proofs are labeled separately. The Collatz conjecture remains open.</p>

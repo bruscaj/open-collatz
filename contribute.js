@@ -34,18 +34,6 @@ copyBrief.addEventListener("click", async () => {
 for (const control of [selectedTask, budget, submission]) control.addEventListener("change", updateBrief);
 updateBrief();
 
-let classicalValue = 7;
-document.querySelector("#orbit-next").addEventListener("click", () => {
-  classicalValue = classicalValue % 2 ? 3 * classicalValue + 1 : classicalValue / 2;
-  document.querySelector("#classical-trace").append(" → " + classicalValue);
-  document.querySelector("#orbit-next").disabled = classicalValue === 1;
-});
-document.querySelector("#orbit-reset").addEventListener("click", () => {
-  classicalValue = 7;
-  document.querySelector("#classical-trace").textContent = "7";
-  document.querySelector("#orbit-next").disabled = false;
-});
-
 /* Carry a stable claim identifier from the result catalogue; never interpret
    query-string content as markup or a destination URL. */
 const contextParams = new URLSearchParams(location.search);

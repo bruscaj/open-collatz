@@ -26,9 +26,9 @@ function changeModulus() {
   const choices = moduli.filter(value => value !== modulus);
   modulus = choices[Math.floor(Math.random() * choices.length)];
   modulusLabel.textContent = modulus;
-  progress = motionPreference.matches ? 1 : 0;
-  direction = motionPreference.matches ? -1 : 1;
-  running = !motionPreference.matches;
+  // Changing modulus is not permission to resume an explicitly paused animation.
+  progress = running ? 0 : 1;
+  direction = running ? 1 : -1;
   syncPause();
   drawWheel();
 }
@@ -66,7 +66,7 @@ function drawWheel() {
     ctx.fillRect(...point(i), 1.8, 1.8);
   }
   modulusLabel.textContent = modulus;
-  wheel.setAttribute("aria-label", "Change modulus randomly. Currently modulo " + modulus);
+  wheel.setAttribute("aria-label", "Representative transitions modulo " + modulus + ". Change modulus randomly.");
 }
 new ResizeObserver(drawWheel).observe(wheel);
 
