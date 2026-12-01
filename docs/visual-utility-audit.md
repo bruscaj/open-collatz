@@ -84,3 +84,7 @@ This covers standalone interactive or static mathematical presentations in the s
 ## Sprint 2 acceptance and handoff
 
 Source-level findings are reproducible at the cited baseline. Implementation removes the contribution-page stepper and retains its old fragment as a canonical link. The hero wheel's visual geometry, animation and random modulus behavior are preserved; caption states that the edges use representatives, not a quotient map. A user-selected pause persists while changing modulus. The basin page links the exact existing example to the new workbench. Add three browser regressions (wheel pause/semantics, canonical no-JS community fragment, basin-to-workbench including one subsequent aligned tick). Existing #88 arithmetic replay covered the documented witness; final-head CI, live visual review and real task testing still pending. No release or mathematical novelty claimed. Next: design/test a useful classical multi-seed view and parity-prefix lab against the criteria above, not merely increment control count.
+
+## Sprints 3–4 follow-up
+
+See [structure rather than orbit pictures](structure-visualization-sprints.md). The redundant classical line plot is removed, exact clock comparison retained, and two bounded prototypes added: multi-seed intersections with an aligned structural diagram and portable exact data; a signed parity-family lab with local prefix refinement and affine state tables. Critic acceptance remains conditional on real task trials. No inverse graph or dependency dashboard was added merely for completeness.

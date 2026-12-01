@@ -540,3 +540,21 @@ button.row-title { font-size:1rem; line-height:1.5; }
 .intersection-detail h3 { font:500 1.1rem/1.4 var(--mono); }
 #intersect-state { display:block; overflow-wrap:anywhere; font:.85rem/1.5 var(--mono); margin:.6rem 0; }
 @media(max-width:500px) { #intersect-seeds { width:100%; } #intersect-pairs button { font-size:.7rem; padding:.2rem; min-width:0; max-width:100%; } }
+
+/* Symbolic parity cylinders: a single local split, not an exponential graph. */
+.parity-lab { margin-block:1.25rem; border-block:1px solid var(--line); padding-block:1rem; }
+.parity-lab [hidden] { display:none; }
+.parity-residue-input { display:flex; flex-wrap:wrap; gap:.65rem; }
+.parity-lab .forced-inputs select { max-width:min(100%,23rem); }
+#parity-depth,#parity-residue { width:min(9rem,100%); }
+.parity-summary { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem; margin:1rem 0; }
+.parity-summary > div { padding:.65rem; border:1px solid var(--line); min-width:0; }
+.parity-summary dt { font-size:.8rem; color:var(--muted); }
+.parity-summary dd { margin:.35rem 0 0; font: .95rem/1.45 var(--mono); overflow-wrap:anywhere; }
+.parity-split { margin:1rem 0; padding:.75rem; border-inline-start:2px solid var(--accent); }
+.parity-children { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.65rem; }
+.parity-children > div { min-width:0; border:1px solid var(--line); padding:.6rem; }
+.parity-children button { min-height:44px; max-width:100%; white-space:normal; }
+.parity-children p { overflow-wrap:anywhere; font:.85rem/1.5 var(--mono); }
+#parity-back { margin-top:.65rem; min-height:40px; }
+@media(max-width:500px) { .parity-lab .forced-inputs > *, .parity-residue-input > label { min-width:0; max-width:100%; } .parity-lab .forced-inputs select { width:100%; } .parity-summary { grid-template-columns:1fr; } .parity-children { grid-template-columns:1fr; } }

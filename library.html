@@ -9,10 +9,11 @@
 <meta name="description" content="Definitions, mathematical results, proofs, and open questions about Collatz-type dynamics.">
 <title>Mathematical library · Open Collatz</title>
 <link rel="icon" href="favicon-v3.png" type="image/png">
-<link rel="stylesheet" href="style.css?v=intersection-lab-1">
+<link rel="stylesheet" href="style.css?v=parity-family-1">
 <script src="navigation.js?v=keyboard-1" defer></script>
 <script type="module" src="orbit-explorer.mjs?v=clock-table-3"></script>
 <script type="module" src="orbit-intersection-ui.mjs?v=1"></script>
+<script type="module" src="parity-lab.mjs?v=1"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -25,7 +26,7 @@
 <section class="section shell library-section" aria-labelledby="library-title">
 <div class="section-title"><h1 id="library-title">Mathematical library</h1><a href="claims.html">All results and proofs ↗</a></div>
 <p class="page-intro">Read mathematical explanations, locate exact results and their evidence, and find the next useful question. The Collatz conjecture remains open. <a href="#orbit-explorer">Start with an interactive example</a> or <a href="claims.html">search by result, claim ID or Lean declaration</a>.</p>
-<nav class="library-jump" aria-label="Library sections"><a href="#topics">Topics</a><a href="#orbit-explorer">Orbit explorer</a><a href="#parity-words">Parity words</a><a href="basins.html">Common futures</a><a href="#results">Selected results</a><a href="#evidence">Evidence and verification</a></nav>
+<nav class="library-jump" aria-label="Library sections"><a href="#topics">Topics</a><a href="#orbit-explorer">Orbit explorer</a><a href="#parity-words">Parity words</a><a href="#parity-lab">Refine a residue family</a><a href="basins.html">Common futures</a><a href="#results">Selected results</a><a href="#evidence">Evidence and verification</a></nav>
 
 <h2 class="subheading" id="topics">Topics</h2>
 <div class="pathway-grid">
@@ -125,6 +126,27 @@
 </table></div>
 <p>Try deriving one row by substituting 8q + r and checking the input parities. This is a learning exercise, not a request for a duplicate research result.</p>
 </details>
+<section class="parity-lab" id="parity-lab" aria-labelledby="parity-lab-title">
+<h3 id="parity-lab-title">Refine an infinite family</h3>
+<p>Resolve a finite input parity word into its unique residue class, or go the other way. Each step applies the shortcut map and then the current impulse, continuing in the signed integers. Unlike an orbit plot, every row describes infinitely many starts.</p>
+<div class="forced-inputs">
+<label>Forcing model <select id="parity-model" disabled><option value="classical">None: (0)</option><option value="example" selected>Worked example: (1, 0, −1)</option><option value="seven">Seven-phase: (0, 0, 1, −1, 0, 1, −1)</option></select></label>
+<label>Launch phase (zero-based) <select id="parity-phase" disabled><option>0</option></select></label>
+<label>Specify by <select id="parity-mode" disabled><option value="word">Parity prefix</option><option value="residue">Residue class</option></select></label>
+<div id="parity-word-input"><label>Input parities (0 even, 1 odd)<input id="parity-prefix" value="110" inputmode="numeric" type="text" autocomplete="off" disabled></label></div>
+<div id="parity-residue-input" class="parity-residue-input" hidden><label>Depth k (0–24)<input id="parity-depth" value="3" inputmode="numeric" type="text" disabled></label><label>Residue r (0 ≤ r &lt; 2<sup>k</sup>)<input id="parity-residue" value="5" inputmode="numeric" type="text" disabled></label></div>
+<button id="parity-resolve" type="button" class="button primary" disabled>Resolve family</button>
+</div>
+<p id="parity-lab-status" class="quickstart-note" role="status">Example: 110 selects 8q + 5, with image 9q + 6 in three ticks. Enable JavaScript to change the family.</p>
+<div id="parity-lab-results" hidden>
+<dl class="parity-summary"><div><dt>Parity prefix</dt><dd id="parity-result-word"></dd></div><div><dt>Starting family</dt><dd id="parity-result-class"></dd></div><div><dt>Image after k updates</dt><dd id="parity-result-image"></dd></div><div><dt>Exact change n′ − n</dt><dd id="parity-result-delta"></dd></div><div><dt>Multiplicative slope</dt><dd id="parity-result-slope"></dd></div></dl>
+<p class="quickstart-note">All formulas use integer q. A slope below one is not itself a proof of descent for every start, and a finite signed cylinder is not a positive global capture certificate.</p>
+<div class="parity-split"><p>Extend the prefix by one input parity:</p><div class="parity-children"><div><button type="button" class="button" id="parity-append-0">Append even (0)</button><p id="parity-child-0"></p></div><div><button type="button" class="button" id="parity-append-1">Append odd (1)</button><p id="parity-child-1"></p></div></div><button type="button" class="button" id="parity-back">Back one bit</button></div>
+<div class="orbit-table-wrap"><table class="orbit-table"><caption>Exact affine trajectory of the selected family; q is fixed throughout.</caption><thead><tr><th scope="col">Tick</th><th scope="col">Height</th><th scope="col">Phase</th><th scope="col">Input parity</th></tr></thead><tbody id="parity-state-rows"></tbody></table></div>
+<details class="contribution-template"><summary>How the residue is refined at each prefix</summary><p>At depth j, the image is a<sub>j</sub>q + b<sub>j</sub> with a<sub>j</sub> odd. Splitting q into even and odd selects the next input parity. In this table q is reparameterized at each prefix, unlike the trajectory table above.</p>
+<div class="orbit-table-wrap"><table class="orbit-table"><caption>Nested cylinders and their prefix endpoints</caption><thead><tr><th scope="col">Prefix</th><th scope="col">Modulus</th><th scope="col">Residue</th><th scope="col">Image</th></tr></thead><tbody id="parity-lift-rows"></tbody></table></div></details>
+</div>
+</section>
 <p class="quickstart-note">The written finite correspondence and the recorded formal lift lemma have different coverage. Finite parity words do not establish positive realization of arbitrary infinite words or global capture.</p>
 <a href="https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/papers/periodic_forcing/tex/foundations.tex">Written proposition and proof ↗</a><a href="https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/lean/inverse/Collatz/Admissibility.lean">Read the signed parity-lift Lean source ↗</a><a href="claims.html?record=REL-03#workspace">Current REL-03 record ↗</a><a href="contribute.html?claim=REL-03&amp;revision=06e8d93207411941a134d4dbc3608b48d49e7f8a#formalize">See a bounded formalization candidate ↗</a>
 </section>
