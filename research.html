@@ -9,8 +9,8 @@
 <meta name="description" content="Open research on the Collatz conjecture and related problems. Papers, experiments, proof attempts, and Lean formalizations.">
 <title>Research · Open Collatz</title>
 <link rel="icon" href="favicon-v3.png" type="image/png">
-<link rel="stylesheet" href="style.css?v=library-community-3">
-<script src="research.js?v=review-1" defer></script>
+<link rel="stylesheet" href="style.css?v=trajectory-workbench-1">
+<script type="module" src="research.js?v=trajectory-workbench-1"></script>
 <script src="navigation.js?v=keyboard-1" defer></script>
 </head>
 <body>
@@ -49,11 +49,34 @@
 <article><p class="kicker">Trajectory pairs</p><h3>Perturbation distance</h3><p>When do nearby starting values separate or merge under the same forcing schedule?</p><a href="#trajectory-comparison">Compare two starts ↓</a><a href="https://github.com/bruscaj/open-collatz/issues/17">Notes and open questions ↗</a></article>
 <article><p class="kicker">Affine branches</p><h3>Basin algebra</h3><p>Which trajectories reach the same phased state at different times, and which mergers give a smaller rank?</p><a href="https://github.com/bruscaj/open-collatz/issues/19">Notes and open questions ↗</a></article>
 <article><p class="kicker">Preimages</p><h3>Inverse dynamics</h3><p>How many ancestors does an integer target have, and how are they distributed across progressions?</p><a href="https://github.com/bruscaj/open-collatz/issues/21">Notes and open questions ↗</a></article>
-</div><figure class="plot" id="trajectory-comparison" aria-labelledby="plot-title">
-<div class="plot-head"><div><p class="kicker">Periodic forcing</p><h2 id="plot-title">Seven-step orbit</h2></div><span class="formula" aria-label="Impulse word: zero, zero, one, minus one, zero, one, minus one">0 0 + − 0 + −</span></div>
-<canvas id="orbit" role="img" aria-label="Physical heights of seed 113 across 28 forced steps"></canvas>
-<figcaption><div class="seed-buttons" aria-label="Choose a starting height"><span>Seed</span><button type="button" data-seed="17" aria-pressed="false">17</button><button type="button" data-seed="113" aria-pressed="true">113</button><button type="button" data-seed="127" aria-pressed="false">127</button></div><label><input id="compare-orbit" type="checkbox"> Compare neighboring seed</label>
-<label class="visual-control">Inspect step <input id="orbit-step" type="range" min="0" max="28" value="0"></label><output id="orbit-note" for="orbit-step compare-orbit">Step 0 · height 113</output></figcaption>
+</div><figure class="plot forced-workbench" id="trajectory-comparison" aria-labelledby="plot-title">
+<div class="plot-head"><div><p class="kicker">Periodic forcing</p><h2 id="plot-title">When do two trajectories share a future?</h2></div><span class="formula" aria-label="Impulse word: zero, zero, one, minus one, zero, one, minus one">0 0 + − 0 + −</span></div>
+<p>Compare two starts under the fixed seven-step forcing word. The shortcut update is followed by the impulse at the current phase (indexed 0–6), then the phase advances. Heights may pass through zero and continue in the signed model.</p>
+<div class="forced-inputs">
+<label>Start A <input id="forced-a" type="text" value="113" inputmode="numeric" autocomplete="off" disabled></label>
+<label>Phase A <select id="forced-phase-a" disabled><option value="0">0</option><option value="1" selected>1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option></select></label>
+<label>Start B <input id="forced-b" type="text" value="95" inputmode="numeric" autocomplete="off" disabled></label>
+<label>Phase B <select id="forced-phase-b" disabled><option value="0">0</option><option value="1" selected>1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option></select></label>
+<label>Ticks per trace <select id="forced-steps" disabled><option>28</option><option selected>70</option><option>140</option><option>280</option></select></label>
+<button id="forced-compute" class="button primary" type="button" disabled>Compare trajectories</button>
+<button id="forced-example" class="button" type="button" disabled>Load known merger</button>
+</div>
+<p id="forced-status" class="quickstart-note" role="status">Known example: physical heights 113 and 95, both at phase 1. They meet at physical height 182, phase 1, after 28 and 7 ticks respectively. Enable JavaScript for other starts.</p>
+<div id="forced-results" hidden>
+<p id="forced-meeting" class="forced-meeting"></p>
+<div class="forced-chart-controls">
+<label><input id="forced-align" type="checkbox"> Align clocks at the meeting</label>
+<label>Vertical scale <select id="forced-scale"><option value="log">Signed log (base 10)</option><option value="linear">Linear height</option></select></label>
+</div>
+<canvas id="orbit" role="img" aria-label="Two phased trajectories"></canvas>
+<p class="quickstart-note">A = solid green; B = dashed blue. Rings mark the first shared state, chosen by the smallest larger clock (then total ticks, then A's clock). Signed log plots sign(n) × log₁₀(1 + |n|); the table gives exact physical heights.</p>
+<label class="visual-control">Inspect tick <input id="orbit-step" type="range" min="0" max="28" value="0" aria-describedby="orbit-note"></label>
+<output id="orbit-note" for="orbit-step forced-align"></output>
+<div class="orbit-table-wrap"><table class="orbit-table"><caption>Exact selected states (— = outside computed trace)</caption>
+<thead><tr><th scope="col">Trace</th><th scope="col">Launch clock</th><th scope="col">Height</th><th scope="col">Phase</th></tr></thead>
+<tbody><tr><th scope="row">A</th><td id="forced-a-tick"></td><td id="forced-a-height"></td><td id="forced-a-phase"></td></tr><tr><th scope="row">B</th><td id="forced-b-tick"></td><td id="forced-b-height"></td><td id="forced-b-phase"></td></tr></tbody></table></div>
+</div>
+<figcaption>Bounded exact exploration, not a global capture test. A common height alone is not enough: phase must match. <a href="basins.html#two-clocks">Read the whole-ray example and its proof limits ↗</a></figcaption>
 </figure></details>
 </section>
 </main>
