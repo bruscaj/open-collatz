@@ -45,3 +45,13 @@ document.querySelector("#orbit-reset").addEventListener("click", () => {
   document.querySelector("#classical-trace").textContent = "7";
   document.querySelector("#orbit-next").disabled = false;
 });
+
+/* Carry a stable claim identifier from the result catalogue; never interpret
+   query-string content as markup or a destination URL. */
+const requestedClaim = new URLSearchParams(location.search).get("claim");
+if (requestedClaim && /^[A-Za-z0-9][A-Za-z0-9._-]{0,99}$/.test(requestedClaim)) {
+  const claimLink = document.querySelector("#claim-context-link");
+  claimLink.textContent = requestedClaim;
+  claimLink.href = "claims.html?record=" + encodeURIComponent(requestedClaim) + "#workspace";
+  document.querySelector("#claim-context").hidden = false;
+}

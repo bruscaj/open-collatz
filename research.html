@@ -9,7 +9,7 @@
 <meta name="description" content="Open research on the Collatz conjecture and related problems. Papers, experiments, proof attempts, and Lean formalizations.">
 <title>Research · Open Collatz</title>
 <link rel="icon" href="favicon-v3.png" type="image/png">
-<link rel="stylesheet" href="style.css?v=research-programs-1">
+<link rel="stylesheet" href="style.css?v=library-community-1">
 <script src="research.js?v=review-1" defer></script>
 <script src="navigation.js?v=keyboard-1" defer></script>
 </head>
@@ -17,13 +17,15 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="shell top">
 <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a>
-<nav aria-label="Main navigation"><a href="./">Home</a><a href="research.html" aria-current="page">Research</a><a href="papers.html">Papers</a><a href="forum.html">Forum</a><a href="contribute.html">Contribute</a></nav>
+<nav aria-label="Main navigation"><a href="./">Home</a><a href="library.html">Library</a><a href="research.html" aria-current="page">Research</a><a href="papers.html">Papers</a><a href="forum.html">Forum</a><a href="contribute.html">Community</a></nav>
 <a class="repo" href="https://github.com/bruscaj/open-collatz">GitHub ↗</a>
 </header>
 <main id="main">
 <section id="problems" class="section shell" aria-labelledby="problems-title">
-<div class="section-title"><h1 id="problems-title">Research questions</h1><a href="https://github.com/bruscaj/open-collatz/issues">All GitHub issues ↗</a></div>
+<div class="section-title"><h1 id="problems-title">Research</h1><a href="https://github.com/bruscaj/open-collatz/issues">All GitHub issues ↗</a></div>
 <p class="program-intro">Explore the original conjecture, related maps, and the questions people are investigating. Have another direction in mind? <a href="https://github.com/bruscaj/open-collatz/blob/main/docs/propose-program.md">Propose a research program</a> or <a href="https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20label%3A%22program%20proposal%22">browse program proposals on GitHub</a>.</p>
+<nav class="library-jump" aria-label="Research sections"><a href="#open-questions">Open questions</a><a href="#programs">Research programs</a><a href="#studies">Studies and methods</a><a href="issues.html">Open work</a></nav>
+<h2 class="subheading" id="open-questions">Open questions</h2>
 <article class="frontier">
 <div><p class="kicker">Classical Collatz · open</p><h2>Does every orbit reach 1?</h2></div>
 <div><p>Apply 3n + 1 to odd numbers and n/2 to even numbers. The conjecture asks whether every positive starting value eventually reaches 1. Related questions concern cycles, stopping times, and the size of exceptional sets.</p><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/research-directions.md#classical-3n--1-dynamics">Explore classical questions ↗</a> · <a href="https://arxiv.org/abs/2111.02635">Read a survey by Lagarias ↗</a></div>
@@ -36,14 +38,14 @@
 <div><p class="kicker">A related map · open question</p><h2>Can a 5n + 1 orbit diverge?</h2></div>
 <div><p>For odd n use (5n + 1)/2; for even n use n/2. Lagarias's survey asks whether a positive integer orbit tends to infinity. Predictions from random models do not prove it.</p><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/research-directions.md#other-collatz-type-systems">Explore related maps ↗</a> · <a href="https://arxiv.org/abs/2111.02635">Read the survey ↗</a></div>
 </article>
-<h2 class="subheading">Work in this repository</h2>
+<h2 class="subheading" id="programs">Research programs and investigations</h2>
 <p class="about-copy">The records below describe work already represented here. Browse the <a href="https://github.com/bruscaj/open-collatz/blob/main/docs/general/README.md">program index</a>, <a href="papers.html">papers</a>, or <a href="claims.html">evidence for individual results</a>. A research question or proposal is not a proof.</p>
 <article class="frontier">
 <div><p class="kicker">Periodic forcing</p><h3>Does every safe orbit reach the target cycle?</h3></div>
-<div><p>For the fixed seven-step perturbation, a Lean proof reduces the capture question to the B1 launches outside five explicit guards. Capture on this remainder is unproved. Current work includes subprogressions of <code>t ≡ 19 (mod 128)</code>.</p><a href="https://github.com/bruscaj/open-collatz/issues/7">Read the exact B1 obligation ↗</a></div>
+<div><p>For the fixed seven-step perturbation, a Lean proof reduces the capture question to the B1 launches outside five explicit guards. Capture on this remainder is unproved. Current work includes subprogressions of <code>t ≡ 19 (mod 128)</code>.</p><a href="https://github.com/bruscaj/open-collatz/issues/7">Read the exact B1 obligation ↗</a> · <a href="claims.html?record=REL-21#workspace">See the formal reduction ↗</a></div>
 </article>
 <article class="frontier"><div><p class="kicker">Classical Syracuse dynamics · O3′</p><h3>How often must a potential fail to decrease?</h3></div><div><p>For a positive odd x, take its next odd Collatz iterate S(x). At depth one the potential is log(x) + f(v₂(x+1)). Find the infimum, over f, of the density of inputs where the potential fails to decrease. A first review task is to check that the paper uses the information allowed by the original question.</p><a href="https://github.com/bruscaj/open-collatz/issues/9">Review O3′ and its source ↗</a></div></article>
-<details class="disclosure"><summary>Related work</summary><p>Other projects study Collatz dynamics and collaborative formal mathematics. <a href="https://github.com/bruscaj/open-collatz/blob/main/docs/related-projects.md">Browse related repositories and lessons ↗</a></p><div class="tracks">
+<h2 class="subheading" id="studies">Studies and methods</h2><details class="disclosure" open><summary>Related work and mathematical tools</summary><p>Other projects study Collatz dynamics and collaborative formal mathematics. <a href="https://github.com/bruscaj/open-collatz/blob/main/docs/related-projects.md">Browse related repositories and lessons ↗</a></p><div class="tracks">
 <article><p class="kicker">Trajectory pairs</p><h3>Perturbation distance</h3><p>When do nearby starting values separate or merge under the same forcing schedule?</p><a href="#trajectory-comparison">Compare two starts ↓</a><a href="https://github.com/bruscaj/open-collatz/issues/17">Notes and open questions ↗</a></article>
 <article><p class="kicker">Affine branches</p><h3>Basin algebra</h3><p>Which trajectories reach the same phased state at different times, and which mergers give a smaller rank?</p><a href="https://github.com/bruscaj/open-collatz/issues/19">Notes and open questions ↗</a></article>
 <article><p class="kicker">Preimages</p><h3>Inverse dynamics</h3><p>How many ancestors does an integer target have, and how are they distributed across progressions?</p><a href="https://github.com/bruscaj/open-collatz/issues/21">Notes and open questions ↗</a></article>

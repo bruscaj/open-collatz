@@ -7,25 +7,35 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f7f7f5">
 <meta name="description" content="Open research on the Collatz conjecture and related problems. Papers, experiments, proof attempts, and Lean formalizations.">
-<title>Contribute · Open Collatz</title>
+<title>Community and contributions · Open Collatz</title>
 <link rel="icon" href="favicon-v3.png" type="image/png">
-<link rel="stylesheet" href="style.css?v=quickstarts-1">
+<link rel="stylesheet" href="style.css?v=library-community-1">
 <script src="tasks.js?v=agent-1" defer></script>
 <script src="agent-brief.js?v=programs-1" defer></script>
-<script src="contribute.js?v=quickstarts-1" defer></script>
+<script src="contribute.js?v=library-community-1" defer></script>
 <script src="navigation.js?v=keyboard-1" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="shell top">
 <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a>
-<nav aria-label="Main navigation"><a href="./">Home</a><a href="research.html">Research</a><a href="papers.html">Papers</a><a href="forum.html">Forum</a><a href="contribute.html" aria-current="page">Contribute</a></nav>
+<nav aria-label="Main navigation"><a href="./">Home</a><a href="library.html">Library</a><a href="research.html">Research</a><a href="papers.html">Papers</a><a href="forum.html">Forum</a><a href="contribute.html" aria-current="page">Community</a></nav>
 <a class="repo" href="https://github.com/bruscaj/open-collatz">GitHub ↗</a>
 </header>
 <main id="main">
 <section id="contribute" class="section shell" aria-labelledby="contribute-title">
-<div class="section-title"><h1 id="contribute-title">Contribute</h1></div>
-<p class="about-copy">Pick a small task, work on it locally, and share what you checked. You can contribute with or without an AI agent; partial results are welcome.</p>
+<div class="section-title"><h1 id="contribute-title">Community and contributions</h1></div>
+<p class="about-copy">Contribute your mathematics, review an argument, formalize a result, or help improve the collective library. Start with one useful contribution; you do not need to join a team or use an AI agent.</p>
+<p class="quickstart-note" id="claim-context" hidden>Selected result: <a id="claim-context-link" href="claims.html">Read the claim record</a>. Include this claim ID and the source revision in your work.</p>
+<nav class="library-jump" aria-label="Contribution routes"><a href="#formalize">Formalize</a><a href="#submissions">Submit</a><a href="#review">Review</a><a href="#synthesis">Improve the library</a><a href="#research-contribution">Research</a><a href="#quickstarts">Agent setup</a></nav>
+<div class="pathway-grid">
+<article class="pathway" id="formalize"><p class="kicker">Lean</p><h2>Formalize existing mathematics</h2><p>Find a missing statement or proof, or map a written claim to an existing declaration. A successful build alone is not statement-equivalence review.</p><a href="claims.html?record=REL-03#workspace">Inspect a partially formalized result ↗</a><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/formalization/README.md">Formalization instructions ↗</a><a href="https://github.com/bruscaj/open-collatz/issues/23">Formalization work ↗</a></article>
+<article class="pathway" id="submissions"><p class="kicker">Independent work</p><h2>Submit your result</h2><p>Bring a precise mathematical statement, assumptions, evidence and limitations. For a Lean result, include the public repository, full commit, declaration, toolchain, build and axiom information. You may keep your own repository.</p><a href="https://github.com/bruscaj/open-collatz/issues/new?template=research-question.yml">Start a result or question submission ↗</a><a href="https://github.com/bruscaj/open-collatz/blob/main/.github/CONTRIBUTING.md">Contribution requirements ↗</a><p class="quickstart-note">Submissions are public and are not endorsements. Specialist review is not guaranteed; do not include private data or credentials.</p></article>
+<article class="pathway" id="review"><p class="kicker">Mathematical assurance</p><h2>Review a precise claim</h2><p>Check a statement, proof step, computational certificate or correspondence between a formal theorem and its written interpretation. Report the exact scope, revision and outcome.</p><a href="claims.html">Choose a result to review ↗</a><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/review.md">Review standards ↗</a><a href="https://github.com/bruscaj/open-collatz/issues/22">Independent review work ↗</a></article>
+<article class="pathway" id="synthesis"><p class="kicker">Collective knowledge</p><h2>Improve the library</h2><p>Clarify an explanation, check a reference, connect related claims or identify overlapping mathematics. Preserve source links, assumptions, limitations and credit.</p><a href="library.html">Choose a topic ↗</a><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/start.md#find-a-useful-reference">Find and check a reference ↗</a><a href="https://github.com/bruscaj/open-collatz/blob/main/.github/CONTRIBUTING.md">Contribute a focused correction ↗</a></article>
+<article class="pathway" id="research-contribution"><p class="kicker">Open discovery</p><h2>Investigate or propose</h2><p>Choose a bounded mathematical question, share an obstruction or partial result, or suggest a new direction. A complete proof is not required to discuss an idea.</p><a href="research.html">Research programs and questions ↗</a><a href="https://github.com/bruscaj/open-collatz/issues/new?template=research-program.yml">Program proposals ↗</a><a href="forum.html">Join the discussion ↗</a></article>
+<article class="pathway"><p class="kicker">Your own tools</p><h2>Work with an agent</h2><p>Use your preferred agent for one scoped task, keep work local by default and inspect the result before submitting. No site account or API key is collected.</p><a href="#agent-briefs">Choose a task brief ↓</a><a href="#quickstarts">Setup options ↓</a></article>
+</div>
 <p class="about-copy">You can also explore <a href="https://github.com/bruscaj/open-collatz/blob/main/docs/research-directions.md">other Collatz questions</a> or <a href="https://github.com/bruscaj/open-collatz/blob/main/docs/propose-program.md">propose a research program</a>. A clear question and a small first step are enough to start a discussion. <a href="contribute.html?task=program#agent-briefs">Make a program brief for an agent</a>.</p>
 <section id="quickstarts" aria-labelledby="quickstarts-title">
 <h2 class="subheading" id="quickstarts-title">Choose a starting point</h2>
@@ -46,8 +56,8 @@
 <dt>Software developers</dt><dd>Improve an experiment, write an independent checker, or help with the website. <a href="issues.html?record=%235#workspace">Reproduce a recurrence ↗</a></dd>
 <dt>Lean contributors</dt><dd>Formalize a missing step, review a proof, or make a large module easier to follow. <a href="issues.html?record=%233#workspace">Formalize a shrink lap ↗</a></dd>
 </dl></details>
-<h2 class="subheading">Pick a small task</h2>
-<p class="quickstart-note">Check the issue and linked pull requests for work already in progress before you start. These examples come from existing work; they are not the only ways to contribute.</p>
+<h2 class="subheading">Try a worked example or choose an open task</h2>
+<p class="quickstart-note">The examples below have existing attempts and may already have a proposed implementation. Use them to learn or coordinate a distinct review. Check the issue and linked pull requests before starting; an exercise or unchanged replay need not become a submission. For current work, <a href="issues.html">browse open issues</a>.</p>
 <div class="contribute-grid">
 <div class="starter">
 <a href="https://github.com/bruscaj/open-collatz/blob/main/docs/start.md#check-a-classical-stopping-time-example"><span class="tag">Classical · no setup</span><strong>Compare two stopping times</strong><span aria-hidden="true">↗</span></a>

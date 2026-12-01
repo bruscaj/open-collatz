@@ -19,7 +19,7 @@ test('all pages load without script or policy errors', async ({page}) => {
     window.policyErrors = [];
     document.addEventListener('securitypolicyviolation', event => window.policyErrors.push(event.effectiveDirective));
   });
-  for (const file of ['index', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases']) {
+  for (const file of ['index', 'library', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases']) {
     await page.goto(file + '.html', {waitUntil:'networkidle'});
     await expect(page.locator('h1')).toBeVisible();
     expect(await page.evaluate(() => window.policyErrors)).toEqual([]);
@@ -345,7 +345,7 @@ test('rendered code blocks can be scrolled by keyboard', async ({page}) => {
 test('local page and paper links resolve to existing files and anchors', async ({page, baseURL}) => {
   await page.route('https://api.github.com/**', route => route.abort());
   await page.route('https://raw.githubusercontent.com/**', route => route.abort());
-  const files = ['index', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases'];
+  const files = ['index', 'library', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases'];
   const anchors = new Map(), links = [];
   for (const file of files) {
     await page.goto(file + '.html', {waitUntil:'networkidle'});
@@ -433,4 +433,39 @@ test('continuous paper scrolling and zoom retain the current page', async ({page
   await page.locator('#paper-zoom').selectOption('2');
   await expect(page.locator('#paper-page')).toHaveValue('2');
   await expect.poll(() => page.locator('#paper-surface').evaluate(element => element.scrollWidth > element.clientWidth)).toBe(true);
+});
+
+test('library and community pathways remain usable on mobile and without JavaScript', async ({browser, baseURL}) => {
+  const context = await browser.newContext({javaScriptEnabled:false, viewport:{width:320,height:800}});
+  try {
+    const page = await context.newPage();
+    await page.goto(new URL('index.html', baseURL).href);
+    await page.getByRole('navigation', {name:'Main navigation'}).getByRole('link', {name:'Library',exact:true}).click();
+    await expect(page.getByRole('heading',{name:'Mathematical library',exact:true})).toBeVisible();
+    await expect(page.getByRole('link',{name:'Read REL-03 ↗'})).toHaveAttribute('href','claims.html?record=REL-03#workspace');
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    await page.getByRole('navigation', {name:'Main navigation'}).getByRole('link', {name:'Community',exact:true}).click();
+    await expect(page.getByRole('heading',{name:'Community and contributions'})).toBeVisible();
+    await page.getByRole('navigation',{name:'Contribution routes'}).getByRole('link',{name:'Submit',exact:true}).click();
+    await expect(page.locator('#submissions')).toBeVisible();
+    await expect(page.locator('#submissions a').first()).toHaveAttribute('href', /issues\/new\?template=research-question\.yml$/);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  } finally {
+    await context.close();
+  }
+});
+
+test('claim contribution links preserve the claim ID without granting publication', async ({page}) => {
+  const revision = 'a'.repeat(40);
+  await page.route('https://api.github.com/repos/bruscaj/open-collatz/commits/main', route => route.fulfill({json:{sha:revision}}));
+  await page.route('https://raw.githubusercontent.com/bruscaj/open-collatz/' + revision + '/claims.json', route => route.fulfill({json:{claims:[{id:'REL-03',title:'Finite parity words',evidence_status:'partial',artifacts:[]}]}}));
+  await page.goto('claims.html?record=REL-03#workspace');
+  await expect(page.locator('#record[open]')).toBeVisible();
+  await page.getByRole('link',{name:'Review this claim',exact:true}).click();
+  await expect(page.locator('#claim-context-link')).toHaveText('REL-03');
+  await expect(page.locator('#claim-context-link')).toHaveAttribute('href','claims.html?record=REL-03#workspace');
+  await expect(page.locator('#review')).toBeVisible();
+  await expect(page.locator('#agent-submission')).toHaveValue('local');
+  await page.goto('contribute.html?claim=%3Cscript%3E#review');
+  await expect(page.locator('#claim-context')).toBeHidden();
 });

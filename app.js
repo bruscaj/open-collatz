@@ -227,6 +227,14 @@ function showRecord(row) {
   if (row.details) {
     for (const [label, value] of row.details) body.append(element("h3", label), element("p", value));
     for (const path of row.artifacts || []) body.append(resultLink(path, sectionLink(path, row.revision)));
+    if (currentView === "claims") {
+      const context = "contribute.html?claim=" + encodeURIComponent(row.id);
+      body.append(element("h3", "Contribute to this result"),
+        element("p", "Choose a scoped review, formalization or library improvement; check existing work before starting."),
+        resultLink("Review this claim", context + "#review"),
+        resultLink("Check or extend Lean coverage", context + "#formalize"),
+        resultLink("Improve the library", context + "#synthesis"));
+    }
   } else {
     body.append(renderRecordText(row.searchText || "See the source for the full record.", row.href));
   }

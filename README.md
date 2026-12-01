@@ -52,3 +52,9 @@ including for documentation-only changes. It does not merge PRs or deploy the
 site; GitHub Pages has a separate deployment workflow. Repository rules require
 the browser check to pass and review threads to be resolved before merging a
 website PR.
+
+## Library, research and community navigation
+
+The site now has a Library landing page linking existing source guides and the searchable claim catalogue, a Research page organized around questions, programs and studies, and contribution routes on the existing contribute.html page (labelled Community in navigation). Existing pages, fragment routes and tools are retained. Claim records link into the contribution routes with a validated claim identifier; the site neither submits work nor grants agent publication permission.
+
+This website draft deliberately targets URLs present on main before architecture PR #80 is merged. Once that PR lands and its paths are confirmed, update the Library topic and result links to the maintained library/research pages, the Community review/credit/program/synthesis links to their maintained locations, and the submission action to the dedicated formal-result issue form. Existing compatibility links should remain valid. Do not deploy links to a draft branch or advertise the new issue form before it exists on main. Keep the site buildless and refresh the bundled data snapshot with the established tool before publishing.
