@@ -4,7 +4,7 @@ A program coordinates research around a coherent objective. It may reference sev
 
 | Existing direction | Public starting point |
 | --- | --- |
-| Periodic forcing and basin structure | [Program guide](../../docs/general/periodic-forcing.md), [seven-step blueprint](../../docs/blueprints/seven-step-capture.md) |
+| Periodic forcing and basin structure | [Program guide](../../docs/general/periodic-forcing.md), [seven-step investigation](../investigations/seven-step-capture.md), [canonical blueprint](../../docs/blueprints/seven-step-capture.md) |
 | Classical Syracuse potentials and admissible words | [Program guide](../../docs/general/related-problems.md), [paper index](../../papers/README.md) |
 
 The [current program index](../../docs/general/README.md) and [roadmap](../../docs/roadmap.md) remain authoritative for their mathematical scope. This list does not assert that any program has an independent coordinator or active volunteer team.

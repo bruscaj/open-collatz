@@ -18,4 +18,4 @@ Read the [contributor guide](../.github/CONTRIBUTING.md) before publishing chang
 
 ## Project development
 
-The [architecture decision](architecture.md) and [maturity roadmap](ROADMAP.md) are proposals under review. They define the planned transition from a research release to an accessible collective library and distributed research community. They do not activate new infrastructure or promise review capacity.
+The [architecture decision](architecture.md) and [maturity roadmap](ROADMAP.md) are proposals under review. They define the planned transition from a research release to an accessible collective library and distributed research community. They do not activate new infrastructure or promise review capacity. See the [migration inventory](migration-inventory.md) and [first contributor pilot](pilot.md) for the current implementation checkpoints.

@@ -4,7 +4,7 @@ An investigation is a durable entry point into a mathematical question, study or
 
 | Type | Existing starting point |
 | --- | --- |
-| Precise open problem | [Seven-step capture and alternatives](../../docs/problems/README.md) |
+| Precise open problem | [Seven-step capture dossier](seven-step-capture.md), [existing problem index](../../docs/problems/README.md) |
 | Open proof route | [Seven-step capture blueprint](../../docs/blueprints/seven-step-capture.md) |
 | Exploratory study | [Perturbation distance](../../docs/tracks/perturbation-distance.md), [forcing words](../../docs/tracks/forcing-words.md) |
 | Reusable method | [Basin algebra](../../docs/tracks/basin-algebra.md), [theory and studies](../../docs/theory/README.md) |

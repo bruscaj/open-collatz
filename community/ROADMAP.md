@@ -32,6 +32,13 @@ Open Collatz is an open mathematical library and research community: explore Col
 
 The readiness tests are proposed, not claims that they have passed.
 
+## Draft implementation checkpoint
+
+- Navigation roots, [architecture decision](architecture.md) and [migration inventory](migration-inventory.md) are in the draft. No canonical research artifacts have moved.
+- First concrete prototypes: [classical dynamics topic](../library/topics/classical-dynamics.md), [REL-21 result](../library/results/REL-21.md), and [seven-step capture investigation](../research/investigations/seven-step-capture.md).
+- The formal-result issue form and [mock intake / user trial plan](pilot.md) are drafted. No external submission, independent review or live user test is claimed.
+- Next: review these pages and run the checks, test actual contributor journeys and then align the site. Do not deploy draft-only links.
+
 ## Initial implementation backlog
 
 | Stage | Work | Acceptance |

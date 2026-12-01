@@ -6,7 +6,7 @@ The collective library is the maintained reading layer of Open Collatz: definiti
 
 | Topic | Source |
 | --- | --- |
-| Classical Collatz and Syracuse dynamics | [Research directions and literature](../docs/research-directions.md) |
+| Classical Collatz and Syracuse dynamics | [Start with classical dynamics](topics/classical-dynamics.md), [research directions and literature](../docs/research-directions.md) |
 | Periodically forced dynamics | [Program guide](../docs/general/periodic-forcing.md) |
 | Perturbation distance and trajectory fusion | [Track and mathematics](../docs/tracks/perturbation-distance.md) |
 | Guarded branches and basin algebra | [Track and mathematics](../docs/tracks/basin-algebra.md) |
@@ -15,6 +15,8 @@ The collective library is the maintained reading layer of Open Collatz: definiti
 | Finite-information potentials and admissible words | [Research papers](../papers/README.md) and [related problems](../docs/general/related-problems.md) |
 
 ## Follow a result
+
+Try the first result-page prototype: [REL-21 — seven-step capture and the B1 reduction](results/REL-21.md). It links the precise statement to formal evidence, limitations, review and the open investigation.
 
 Use the [claim catalogue](../claims.json) for result-specific evidence and limits, the [formalization guide](../docs/formalization/README.md) for Lean coverage, and the [reproduction guide](../docs/reproduce.md) for checks and receipts. A finite check, a written argument, a conditional theorem and a Lean-checked statement have different scopes. Human review is recorded separately.
 
