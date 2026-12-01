@@ -12,6 +12,11 @@ on:
       - 'scripts/test_catalogue_discovery.py'
       - 'scripts/dependency_discovery.py'
       - 'scripts/test_dependency_discovery.py'
+      - 'scripts/research_allocation.py'
+      - 'scripts/test_research_allocation.py'
+      - 'scripts/test_distribution_integration.py'
+      - 'scripts/research_state/model.py'
+      - 'research/state/pilots/**'
       - 'scripts/formalization_frontier.py'
       - 'scripts/formalization_links.py'
       - 'library/formalization-links.json'
@@ -29,6 +34,25 @@ jobs:
       - run: python3 -m unittest discover -s scripts -p test_refresh_site_snapshot.py
       - run: python3 -m unittest discover -s scripts -p test_catalogue_discovery.py
       - run: python3 -m unittest discover -s scripts -p test_dependency_discovery.py
+      - run: python3 -m unittest discover -s scripts -p test_research_allocation.py
+      # Transitional read-only integration test until the research-state pilot is merged.
+      # Never fetch a moving branch or execute this checkout in the publication job.
+      - name: Check out pinned research-state pilot
+        if: github.event_name == 'pull_request' && hashFiles('scripts/research_state/model.py') == ''
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: f8122d59e3bc52dd305085d5c3bc4ed8716a2d0f
+          path: .integration/research-state
+          persist-credentials: false
+          sparse-checkout: |
+            scripts/research_state/model.py
+            research/state/pilots/rel03.json
+            research/state/pilots/rel21.json
+          sparse-checkout-cone-mode: false
+      - name: Check combined distribution interfaces
+        env:
+          RESEARCH_STATE_REQUIRED: ${{ github.event_name == 'pull_request' }}
+        run: python3 -m unittest discover -s scripts -p test_distribution_integration.py
   refresh:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: test

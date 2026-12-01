@@ -77,3 +77,7 @@ GitHub-first remains the default. Defer paid runners, organization migration, da
 ## Formalization discovery adapter
 
 The [formalization discovery projection](../library/formalization-links.md#read-only-discovery-projection) joins the read-only result/artifact relationships to explicit related research obligations when the research-state pilot is present. It exports source-linked suggestions rather than assignments. Neither a missing link nor a supporting/partial link proves that a corresponding formal proof is absent. Check existing source and overlap before writing new proof code. Readiness, reservations, review and task acceptance remain in the existing coordination layer. Do not mirror suggestions as new queue entries.
+
+### Budgeted portfolio preview
+
+The [resource-aware allocation pilot](allocation.md) adds exact bounded what-if portfolio optimization over source-mapped research reductions. It accounts for AND-premise complementarity, alternative routes, shared roots and separate resource budgets. Only explicitly priced obligations and root weights enter the scenario; no real cost or proof success is predicted. The planner returns nondominated resource vectors among maximum conditional-value portfolios. All outputs remain nonclaimable. Keep exploratory work, review and deliberate replication outside the hypothetical proof-fact score.

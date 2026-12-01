@@ -108,6 +108,10 @@ def main():
                 [py, "scripts/test_catalogue_discovery.py"])
             run("dependency discovery regression tests",
                 [py, "scripts/test_dependency_discovery.py"])
+            run("research allocation regression tests",
+                [py, "scripts/test_research_allocation.py"])
+            run("optional research-state distribution integration",
+                [py, "scripts/test_distribution_integration.py"])
             run("formalization frontier projection",
                 [py, "scripts/formalization_frontier.py", "library/formalization-links.json",
                  "--claims", "claims.json"])

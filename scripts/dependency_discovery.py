@@ -3,6 +3,8 @@ import argparse
 from collections import defaultdict
 import json
 
+from research_allocation import close_routes
+
 
 def reference_reuse(claims, rows):
     """Separate bare name overlaps from shared, version-pinned artifact references.
@@ -52,24 +54,7 @@ def conditional_impact(campaign, claims, assumed, validate_campaign):
     routes = sorted((r for r in campaign['reductions'] if r['status'] == 'source-mapped'), key=lambda r: r['id'])
     excluded = sorted(r['id'] for r in campaign['reductions'] if r['status'] != 'source-mapped')
 
-    def close(seed):
-        known = set(seed)
-        fired = set()
-        witness = {}
-        changed = True
-        while changed:
-            changed = False
-            for route in routes:
-                if route['id'] not in fired and set(route['premises']) <= known:
-                    fired.add(route['id'])
-                    conclusion = route['conclusion']
-                    if conclusion not in known:
-                        known.add(conclusion)
-                        witness[conclusion] = route['id']
-                        changed = True
-        return known, fired, witness
-
-    baseline, active, _ = close(assumed)
+    baseline, active, _ = close_routes(routes, assumed)
     obligations = defaultdict(list)
     for o in campaign['obligations']:
         if o['kind'] in ('research', 'formalization') and o['state'] != 'withdrawn':
@@ -78,7 +63,7 @@ def conditional_impact(campaign, claims, assumed, validate_campaign):
     for statement, ids in sorted(obligations.items()):
         if statement in baseline:
             continue
-        known, fired, witness = close(baseline | {statement})
+        known, fired, witness = close_routes(routes, baseline | {statement})
         derived = known - baseline - {statement}
         candidates.append({'statement': statement, 'obligations': sorted(ids),
                            'newly_derived': sorted(derived), 'newly_derived_roots': sorted(derived & roots),
