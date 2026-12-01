@@ -4,8 +4,8 @@
   "files": [
     {
       "path": ".github/CONTRIBUTING.md",
-      "bytes": 8084,
-      "sha256": "457288581c4e702abd54da6f51709c2fd2a59650a85b8e01fb6f27a501747e28"
+      "bytes": 8439,
+      "sha256": "906340f35635f66b1126dcc65a754bd5a556888afa01407b18e0dea47318030f"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/agent-task.yml",
@@ -89,8 +89,8 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 5808,
-      "sha256": "918481327420ed7e928e14bdb8de25a061af9b189978b11c90b0103fde6ff7fb"
+      "bytes": 6170,
+      "sha256": "6fe79904779764c3c30710313826fd45b9b4acdd6eb5cb91a1270796f0061724"
     },
     {
       "path": "CHANGELOG.md",
@@ -824,8 +824,8 @@
     },
     {
       "path": "docs/agent-coordination.md",
-      "bytes": 3497,
-      "sha256": "6a8457ee68060fb5e8f1280b858f0178a5c4b76ea9899ed2f26b2274a229ae96"
+      "bytes": 3737,
+      "sha256": "4c938d36db1895e337b68983727c09ee13284268730dc4c920a989f9c63226e2"
     },
     {
       "path": "docs/agent-handoff.md",
@@ -851,6 +851,11 @@
       "path": "docs/blueprints/seven-step-capture.md",
       "bytes": 2160,
       "sha256": "b307531453806a861a05676a3e2a5c8fb66a6b65fb9a3652daea5ac5fa26ad03"
+    },
+    {
+      "path": "docs/branch-policy.md",
+      "bytes": 9710,
+      "sha256": "8f46db94ab0db9e1b7dc2e722cf619ddc01730045d649b531419804b6c48c80e"
     },
     {
       "path": "docs/formalization/README.md",

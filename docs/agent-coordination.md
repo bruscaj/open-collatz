@@ -42,7 +42,7 @@ attempt is active; do not silently take over or delete another contributor's wor
 Maintainers can use assignees to summarize active owners. Assignment is not proof
 of completion, nor an atomic reservation system.
 
-Use one branch/workspace per attempt. Start with one worker per contributor and a
+Use the [branch policy](branch-policy.md): one branch/workspace per distinct attempt, reused across sessions. Keep ordinary experiments local or in a fork; create shared branches only for approved maintainer work, a reviewable contribution, or an explicitly scoped integration. Start with one worker per contributor and a
 30–60 minute session. Parallel workers need different explicit scopes; do not let
 several workers push to the same branch. An agent may post only if its owner has
 authorized that specific publication mode. The website's local mode grants none.
