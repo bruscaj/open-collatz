@@ -699,3 +699,65 @@ test('formalization discovery preserves original credit and distinguishes refere
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   } finally { await context.close(); }
 });
+
+
+function discoverySnapshot() {
+  const revision = 'a'.repeat(40);
+  const claims = [
+    {id:'REL-1',title:'Finite parity test',evidence_status:'historical',lean_coverage:'Supporting lemma only',limitations:'Not a full theorem',lean_declarations:['Example.lift']},
+    {id:'REL-O3-H1',title:'Depth-one package',evidence_status:'checked package',lean_coverage:'Historical proof package',limitations:'Only depth one',lean_declarations:['Example.depth']},
+    {id:'UPDATE-REGISTER',title:'<img src=x onerror=alert(1)>',evidence_status:'research register',lean_coverage:'Some historical proofs are recorded',limitations:'Not a proof inventory'},
+  ];
+  const source = {kind:'git',repository:'example/math',commit:'b'.repeat(40),path:'Proof.lean',locator:'Example.lift'};
+  const result = {id:'REL-1',authors:{names:['Original Author']},citation:'Example citation',source:{kind:'publication',url:'javascript:alert(1)'}};
+  const artifact = {id:'proof-a',source,credit:{names:['Formal Author']},proof:{status:'historical-inventory'}};
+  const link = {result:'REL-1',artifact:'proof-a',coverage:'supporting',assessment:{status:'source-inspected'},scope:'Dyadic lift',limits:'No global theorem',mapping_credit:{names:['Mapper']}};
+  const rows = claims.map((c,i) => ({claim_id:c.id,index_category:['linked','named-only','record-only'][i],
+    named_declaration_count:i<2?1:0,formalization_link_count:i===0?1:0,has_result_reference:i===0,
+    suggested_action:['inspect-indexed-relationships','inspect-catalogued-declarations','inspect-recorded-coverage'][i],claimable:false}));
+  return {capturedAt:'2026-12-01T11:00:00Z',revision,comments:[],contributors:[],
+    views:{issues:[],pulls:[],releases:[],claims:{claims},formalization_frontier:{schema:1,
+      kind:'formalization-discovery-preview',publication_enabled:false,reservation_enabled:false,proof_verification_performed:false,
+      related_obligations:[],catalogue_sha256:'b'.repeat(64),claims_sha256:'c'.repeat(64),
+      results:[{result,formalizations:[{link,artifact}]}],claim_frontier:rows}}};
+}
+
+test('formalization discovery searches the saved catalogue without inventing missing proofs', async ({page}) => {
+  await page.setViewportSize({width:320,height:800});
+  await page.route('**/site-data.json', route => route.fulfill({json:discoverySnapshot()}));
+  await page.goto('formal.html#formal-frontier');
+  await expect(page.locator('#discovery-status')).toContainText('Saved source revision aaaaaaaaaaaa');
+  await expect(page.locator('#discovery-count')).toHaveText('3 of 3 records');
+  const card = page.locator('[data-discovery-claim="REL-1"]');
+  await card.locator('summary').click();
+  await expect(card).toContainText('Original authors: Original Author');
+  await expect(card).toContainText('Formalization credit: Formal Author');
+  await expect(card).toContainText('Mapping credit: Mapper');
+  await expect(card).toContainText('No global theorem');
+  await expect(card.locator('a[href^="javascript:"]')).toHaveCount(0);
+  await expect(card.getByRole('link',{name:'Pinned formal source ↗'})).toHaveAttribute('href','https://github.com/example/math/blob/'+'b'.repeat(40)+'/Proof.lean');
+  await page.selectOption('#discovery-category','record-only');
+  await expect(page.locator('#discovery-count')).toHaveText('1 of 3 records');
+  const register = page.locator('[data-discovery-claim="UPDATE-REGISTER"]');
+  await expect(register.locator('h3')).toHaveText('<img src=x onerror=alert(1)>');
+  await expect(register.locator('img')).toHaveCount(0);
+  await register.locator('summary').click();
+  await expect(register).toContainText('Some historical proofs are recorded');
+  await expect(register).toContainText('Not a reserved task');
+  await page.selectOption('#discovery-category','all');
+  await page.fill('#discovery-query','depth one');
+  await expect(page.locator('#discovery-count')).toHaveText('1 of 3 records');
+  await expect(page.locator('[data-discovery-claim="REL-O3-H1"]')).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
+test('formalization discovery falls back when the saved index is inconsistent', async ({page}) => {
+  const snapshot = discoverySnapshot();
+  snapshot.views.formalization_frontier.claim_frontier[0].claimable = true;
+  await page.route('**/site-data.json', route => route.fulfill({json:snapshot}));
+  await page.goto('formal.html#formal-frontier');
+  await expect(page.locator('#discovery-status')).toContainText('compatible saved discovery snapshot is unavailable');
+  await expect(page.locator('#discovery-controls')).toBeHidden();
+  await expect(page.locator('[data-discovery-claim]')).toHaveCount(0);
+  await expect(page.locator('#formalization-preview [data-formal-result]')).toHaveCount(2);
+});

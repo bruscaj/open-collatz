@@ -10,6 +10,8 @@
 <title>Formal mathematics · Open Collatz</title>
 <link rel="icon" href="favicon-v3.png" type="image/png">
 <link rel="stylesheet" href="style.css?v=library-community-3">
+<script src="snapshot.js?v=2" defer></script>
+<script src="formalization-discovery.js?v=1" defer></script>
 <script src="navigation.js?v=keyboard-1" defer></script>
 </head>
 <body>
@@ -24,7 +26,7 @@
 <div class="section-title"><h1 id="formal-title">Formal mathematics</h1><a href="library.html">Mathematical library ↗</a></div>
 <p class="page-intro">We are building a shared body of definitions, reusable lemmas and theorems in Lean. Formal mathematics is a way to develop new research as well as verify written arguments. You can contribute original formal work, extend a proof, improve foundations or participate without Lean. The Collatz conjecture remains open.</p>
 <div class="quick-start"><a class="button primary" href="#formal-projects">Browse Lean projects</a><a class="button" href="contribute.html#formal-research">Develop mathematics in Lean</a><a class="button" href="contribute.html#formal-submission">Submit a formalized result</a></div>
-<nav class="library-jump" aria-label="Formal mathematics sections"><a href="#formal-projects">Projects and declarations</a><a href="#formal-examples">From theorem to research</a><a href="#formal-coverage">Result coverage and gaps</a><a href="#formal-contributions">Contribution routes</a><a href="#formal-evidence">Evidence and reuse</a></nav>
+<nav class="library-jump" aria-label="Formal mathematics sections"><a href="#formal-projects">Projects and declarations</a><a href="#formal-examples">From theorem to research</a><a href="#formal-frontier">Search the research catalogue</a><a href="#formal-coverage">Result coverage examples</a><a href="#formal-contributions">Contribution routes</a><a href="#formal-evidence">Evidence and reuse</a></nav>
 <h2 class="subheading" id="formal-projects">Projects and declarations</h2>
 <p class="about-copy">Choose by mathematical subject, then read the pinned project guide and its declaration inventory. The 13 existing projects have independent build environments; they are not one importable Lean package. The <a href="https://github.com/bruscaj/open-collatz/blob/main/library/formal-mathematics.md">maintained formal mathematics guide</a> explains their scopes, toolchains and integration policy.</p>
 <div class="pathway-grid">
@@ -52,6 +54,17 @@
 <article class="pathway"><p class="kicker">REL-21 · Proved reduction, open target</p><h3>Reduce a global capture question</h3><p><code>global_capture_iff_final_obligation</code> identifies an exact remaining normalized capture proposition. That proposition remains open. This theorem makes the next research obligation precise.</p><a href="https://github.com/bruscaj/open-collatz/blob/main/library/results/REL-21.md">Exact equivalence and limits ↗</a><a href="research.html#programs">Research questions ↗</a><a href="https://github.com/bruscaj/open-collatz/blob/main/lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean">Lean reduction source ↗</a></article>
 </div>
 <p class="quickstart-note">These are existing examples of mathematical reuse and proof development, not newly proved results or assigned tasks.</p>
+<h2 class="subheading" id="formal-frontier">Explore the formalization frontier</h2>
+<p class="about-copy">Browse every record in the saved claim catalogue. Structured links, named declarations and records requiring scope inspection describe the navigation metadata, not theorem correctness or missing proofs. Some records summarize already verified packages, draft arguments or research registers. Read the actual evidence and limits before proposing work.</p>
+<p id="discovery-status" role="status">The full searchable saved catalogue requires JavaScript. The source-pinned examples below and the <a href="claims.html">claim catalogue</a> are available separately.</p>
+<div id="discovery-controls" hidden>
+  <div class="pathway" style="overflow-wrap:anywhere">
+    <p><label for="discovery-query">Search claims, declarations and recorded coverage</label><br><input type="search" id="discovery-query" style="width:100%;max-width:32rem;box-sizing:border-box" placeholder="For example, parity or inverse depth"></p>
+    <p><label for="discovery-category">Index category</label><br><select id="discovery-category" style="max-width:100%"><option value="all">All records</option><option value="linked">Structured links</option><option value="named-only">Named declarations only</option><option value="record-only">Inspect recorded coverage</option></select></p>
+    <p id="discovery-count" role="status"></p>
+  </div>
+</div>
+<div class="pathway-grid" id="discovery-list"></div>
 <h2 class="subheading" id="formal-coverage">Browse mathematical results and formalizations</h2>
 <p class="about-copy">The original result and each formal artifact retain separate credit. A correspondence link records the exact scope and evidence, not a blanket verdict on the theorem. These two examples and three relationships are a static pilot view of the maintained <a href="https://github.com/bruscaj/open-collatz/blob/main/library/formalization-links.json">source-linked records ↗</a>. The catalogue is not exhaustive.</p>
 <div class="pathway-grid" id="formalization-preview" data-source-revision="fc946983e6eb3ed05fd56511128cdd5c6bb51119" data-catalogue-sha256="196056c69ecf09fb281aba7fb9a193a926273803c10a3c8cb2f43704354d859e">
