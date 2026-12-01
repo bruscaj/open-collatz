@@ -102,6 +102,11 @@ def main():
             run("formalization links and canonical claim references",
                 [py, "scripts/formalization_links.py", "library/formalization-links.json",
                  "--claims", "claims.json"])
+            run("formalization frontier regression tests",
+                [py, "scripts/test_formalization_frontier.py"])
+            run("formalization frontier projection",
+                [py, "scripts/formalization_frontier.py", "library/formalization-links.json",
+                 "--claims", "claims.json"])
             run("one/two-pair exhaustive census", [py, imp / "small.py"], imp / "small.json")
             run("eight signed layers and endpoint populations",
                 [py, imp / "six_impulses/eight_frontier.py"], imp / "six_impulses/eight_frontier.json")

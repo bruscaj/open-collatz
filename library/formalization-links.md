@@ -53,3 +53,24 @@ python3 scripts/formalization_links.py library/formalization-links.json --claims
 The validator checks closed field sets, IDs, lexical source pins, credit provenance shape, duplicate relationships, coverage/assessment consistency and presence of receipt and axioms for claimed historical or reproduced proofs. It rejects sorryAx in those proof statuses. It does not fetch sources, establish authorship, authenticate receipts, check an axiom allowlist, elaborate Lean, prove an implication or authorize publication. The CLI prints metadata status only. The existing release verifier runs these checks without changing mathematical evidence requirements.
 
 For the [research-state pilot #85](https://github.com/bruscaj/open-collatz/pull/85), consume the result and artifact references as distinct typed objects and correspondence links as non-closure edges. Do not overload the existing single optional formal_source field or translate supporting/partial/unassessed links into source-mapped proof reductions. Keep this initial schema read-only and versioned; reconcile cross-campaign identity and source supersession before enabling external imports. Choir/OPN exporters and the website should preserve both credit records and the scope/assessment axes. Their production integration is deferred, not implemented in this PR.
+
+## Read-only discovery projection
+
+Generate a portable view with [formalization_frontier.py](../scripts/formalization_frontier.py):
+
+```sh
+python3 scripts/formalization_frontier.py library/formalization-links.json --claims claims.json
+```
+
+The output preserves every result, original citation and ordered byline, pinned artifact, separate proof credit, coverage, assessment, limits, mapper credit and AI disclosure. Suggestions are per relationship: assess correspondence, inspect relevance, inspect an open statement, inspect existing evidence, inspect a documented limit or review exact scope. A result with no indexed artifact suggests searching for existing references, not asserting that no formalization exists. Even a fully matching historical proof is not automatically a new proof run or a claim acceptance. Canonical JSON input hashes distinguish previews; they are not proof receipts.
+
+After combining the research-state pilot (#85) with this draft, the same tool can explicitly associate a campaign obligation with a related result:
+
+```sh
+python3 scripts/formalization_frontier.py library/formalization-links.json --claims claims.json \
+  --campaign research/state/pilots/rel03.json --bind REL-03=formalize-prefix
+```
+
+The optional adapter imports the existing campaign validator, requires an explicit result/obligation binding and a matching canonical claim reference in the obligation or its statement evidence, rejects withdrawn obligations and preserves the exact proposed statement and acceptance criterion. It hashes the loaded campaign, does not change the campaign, and does not infer theorem identity, readiness, priority, reservations or closure. Without #85 installed, campaign mode fails explicitly. The branch-independent unit tests exercise the projection and the validated-campaign interface with a synthetic validator. A joint-checkout test against the actual #85 validator remains required before treating the combined integration as verified. No live queue is activated.
+
+The website companion #84 can display the existing pilot references and scope limits without JavaScript. Publication waits until the source forms and records are merged. A displayed candidate is not a ready task; contributors check live issues, existing declarations and overlap.

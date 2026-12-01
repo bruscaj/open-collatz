@@ -784,8 +784,8 @@
     },
     {
       "path": "community/ROADMAP.md",
-      "bytes": 13407,
-      "sha256": "07e61f31969962aa7b643064c2909d70c452a0715e5ee845a67ec709ba36483b"
+      "bytes": 14097,
+      "sha256": "91e5988f295159d9c6aa40128656cd6015c83de056719fcb10a1a5c067673c24"
     },
     {
       "path": "community/architecture.md",
@@ -799,8 +799,8 @@
     },
     {
       "path": "community/distribution.md",
-      "bytes": 11653,
-      "sha256": "9fa0f5e64c8fb8acf9bb9065c37e9edc6379b3c5476272ae1c3f624a1c3fb057"
+      "bytes": 12305,
+      "sha256": "997b1e49b3ee6c355558d0246f322083ffd8005260c7ccad1f4331ba8da3f599"
     },
     {
       "path": "community/migration-inventory.md",
@@ -3604,8 +3604,8 @@
     },
     {
       "path": "library/formalization-links.md",
-      "bytes": 7150,
-      "sha256": "0273d01d53710d537057ff99b7bcab4867948ad65d695375c8a9b278d71c8478"
+      "bytes": 9434,
+      "sha256": "7a047f01991613f2cca092348dec03432b4a01fa64a8bba711329ba1172c002a"
     },
     {
       "path": "library/results/REL-03.md",
@@ -3893,6 +3893,11 @@
       "sha256": "384503bd094143704f06f73ad963270a68f2a69987f1d0bdc5d3b7621c947e90"
     },
     {
+      "path": "scripts/formalization_frontier.py",
+      "bytes": 5112,
+      "sha256": "b94415450b115d85c6fe30b4f427a0d0ba00c9dec5277d1923eb793f64d5922e"
+    },
+    {
       "path": "scripts/formalization_links.py",
       "bytes": 7133,
       "sha256": "979f83da2ba1868d10d06d9f3e53a5fe26f492c16f7b0b727c00867f3fe57d92"
@@ -3918,6 +3923,11 @@
       "sha256": "aab69c6b59d6665f6797774458955e45a8acc6b4eb93c16c5e08acf1d9cd666e"
     },
     {
+      "path": "scripts/test_formalization_frontier.py",
+      "bytes": 4806,
+      "sha256": "76f944d2664eeea76e208d81f129a931abd719b86834a2e72139f28f576c3587"
+    },
+    {
       "path": "scripts/test_formalization_links.py",
       "bytes": 4316,
       "sha256": "d348345ab200678a5dcb1fadd4194b473045ae04046030acaf6cbe37bb459a87"
@@ -3929,8 +3939,8 @@
     },
     {
       "path": "scripts/verify.py",
-      "bytes": 14930,
-      "sha256": "11e5a76f94556c50614cf283917c98cf24b272b58c8df0f83ee74021a86a7568"
+      "bytes": 15245,
+      "sha256": "471910bb1bc40857d291192693b59c1ec482690107b490a75a8af23e3a17609e"
     },
     {
       "path": "scripts/volunteer/Dockerfile.lean",
