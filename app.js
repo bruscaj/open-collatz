@@ -55,10 +55,11 @@ const views = {
       revision, href: sectionLink(item.manuscript || "claims.json", revision),
       details: [
         ["Record type", item.record_type],
-        ["Statement", item.statement || ({
+        [item.statement ? "Recorded statement" : "Reading summary", item.statement || ({
           "REL-21": "For the fixed seven-step word, every safe phased state is captured if and only if every positive B1 launch (height 6t−1, phase one) outside the five sufficient guards is captured. Universal capture of that remainder is open.",
           "REL-23": "In every fixed arithmetic progression of t ≥ 2, the parameters for which B(t) and B(t−1) reach the same state after equally many updates have relative natural density one."
         })[item.id]],
+        ["Statement availability", item.statement ? "" : "No standalone statement is supplied in this record. Read the original source for the exact theorem, definitions and hypotheses."],
         ["Source revision", revision],
         ["Evidence", item.evidence_status],
         ["Independent human review", item.human_reviews?.length ? item.human_reviews.map(r => [r.reviewer,r.revision,r.scope,r.outcome,r.url].join(" · ")).join("\n") : "Awaiting a recorded independent review."],
@@ -227,6 +228,15 @@ function showRecord(row) {
   if (row.details) {
     for (const [label, value] of row.details) body.append(element("h3", label), element("p", value));
     for (const path of row.artifacts || []) body.append(resultLink(path, sectionLink(path, row.revision)));
+    if (currentView === "claims") {
+      const context = "contribute.html?claim=" + encodeURIComponent(row.id) +
+        (/^[0-9a-f]{40}$/.test(row.revision || "") ? "&revision=" + row.revision : "");
+      body.append(element("h3", "Contribute to this result"),
+        element("p", "Choose a scoped review, formalization or library improvement; check existing work before starting."),
+        resultLink("Review this claim", context + "#review"),
+        resultLink("Check or extend Lean coverage", context + "#formalize"),
+        resultLink("Improve the library", context + "#synthesis"));
+    }
   } else {
     body.append(renderRecordText(row.searchText || "See the source for the full record.", row.href));
   }
@@ -441,7 +451,8 @@ async function selectView(name, initial = new URLSearchParams(), refresh = false
     const target = requested && rows.find(row => row.id === requested);
     if (target) showRecord(target);
     else if (requested) {
-      boardStatus.textContent = "This record is outside the current list.";
+      boardStatus.textContent = "This record is outside the current list or saved snapshot.";
+      if (name === "claims") boardStatus.append(" ", resultLink("Read the source claim catalogue ↗", view.source));
       if (name === "issues" && /^#\d+$/.test(requested)) boardStatus.append(" ", resultLink("Open issue " + requested + " on GitHub ↗", repo + "/issues/" + requested.slice(1)));
     }
   } catch {

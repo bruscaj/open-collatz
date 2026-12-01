@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data: blob:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f7f5">
+<meta name="description" content="Read a worked two-clock common-future certificate for the fixed seven-step forced Collatz map.">
+<title>Common futures and basin algebra · Open Collatz</title>
+<link rel="icon" href="favicon-v3.png" type="image/png">
+<link rel="stylesheet" href="style.css?v=library-community-3">
+<script src="navigation.js?v=keyboard-1" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="shell top">
+<a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a>
+<nav aria-label="Main navigation"><a href="./">Home</a><a href="library.html" aria-current="location">Library</a><a href="research.html">Research</a><a href="papers.html">Papers</a><a href="forum.html">Forum</a><a href="contribute.html">Community</a></nav>
+<a class="repo" href="https://github.com/bruscaj/open-collatz">GitHub ↗</a>
+</header>
+<main id="main">
+<section class="section shell" aria-labelledby="basins-title">
+<p class="quickstart-note"><a href="library.html">Library</a> / Common futures and basin algebra · <a href="https://github.com/bruscaj/open-collatz/blob/main/library/topics/common-futures.md">Maintained mathematical notes ↗</a></p>
+<div class="section-title"><h1 id="basins-title">Common futures and basin algebra</h1></div>
+<p class="page-intro">Two different starting values can have the same eventual trajectory. This is a powerful way to reduce a capture question to a smaller starting value, provided we preserve the full state and the assumptions of the reduction.</p>
+<nav class="library-jump" aria-label="Topic sections"><a href="#common-future">Common futures</a><a href="#two-clocks">Two-clock example</a><a href="#whole-ray">Whole-ray proof</a><a href="#global-capture">Global capture</a></nav>
+
+<section class="pathway" id="common-future" aria-labelledby="common-title">
+<h2 id="common-title">1. Meeting at different times</h2>
+<p>Two starts x and y for a deterministic map F share a future if F<sup>a</sup>(x) = F<sup>b</sup>(y) for some nonnegative integers a and b. Once they meet, they evolve identically.</p>
+<p>In ordinary Collatz, 3 → 10 → 5. The starts 3 and 5 meet after two and zero updates, respectively. Both eventually enter the same forward-invariant target cycle.</p>
+<p>The two clocks need not agree. Common futures form an equivalence relation: for transitivity, advance two meetings along their shared middle trajectory until their clocks agree. The existing <a href="https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/lean/frontier/CoverAlgebra.lean">formal cover algebra</a> proves the general coalescence and guarded-composition properties.</p>
+</section>
+
+<section class="pathway" id="two-clocks" aria-labelledby="two-clock-title">
+<h2 id="two-clock-title">2. A meeting in the forced system</h2>
+<p>The seven-step forced map applies the shortcut map and then the current impulse from (0, 0, 1, −1, 0, 1, −1). Phase advances after every tick. Matching height alone is not enough: the same physical height at different phases can have a different next height.</p>
+<p>For this example use normalized height z = n + 1 − H<sub>p</sub>, with H = (0, 0, 0, 1, 0, 0, 1). A B1 launch with parameter t starts at normalized state (6t, 1). Its physical height is 6t − 1.</p>
+<div class="orbit-table-wrap"><table class="orbit-table">
+<caption>Example: source parameter 19 and smaller partner parameter 16. All displayed checkpoints have phase one.</caption>
+<thead><tr><th scope="col">Updates</th><th scope="col">Source height</th><th scope="col">Partner height</th></tr></thead>
+<tbody><tr><th scope="row">0</th><td>114</td><td>96</td></tr>
+<tr><th scope="row">7</th><td>75</td><td>183</td></tr>
+<tr><th scope="row">14</th><td>147</td><td>—</td></tr>
+<tr><th scope="row">21</th><td>32</td><td>—</td></tr>
+<tr><th scope="row">28</th><td>183</td><td>—</td></tr></tbody></table></div>
+<p>The source reaches normalized height <strong>183</strong> after 28 ticks, while its smaller partner reaches the same phased state after 7. From there they have an identical future. The dashes above mean that we stop showing the partner at its meeting time.</p>
+<details class="contribution-template" id="basin-traces"><summary>Read the exact trajectories</summary>
+<p><strong>Source, 28 ticks</strong></p><p class="orbit-values" tabindex="0" aria-label="Source normalized trajectory">114 → 171 → 86 → 43 → 22 → 33 → 50 → 75 → 38 → 57 → 86 → 129 → 65 → 98 → 147 → 74 → 111 → 167 → 84 → 126 → 63 → 32 → 48 → 72 → 36 → 54 → 81 → 122 → 183</p>
+<p><strong>Partner, 7 ticks</strong></p><p class="orbit-values" tabindex="0" aria-label="Partner normalized trajectory">96 → 144 → 216 → 108 → 162 → 243 → 365 → 183</p>
+<p class="quickstart-note">This is an illustration of the existing two-clock identity. The entire affine family is justified below, rather than inferred from this example.</p></details>
+</section>
+
+<section class="pathway" id="whole-ray" aria-labelledby="whole-ray-title">
+<h2 id="whole-ray-title">3. From one example to an infinite family</h2>
+<p>The existing basin-frontier proof gives the following source and partner parameters for every integer v ≥ 0:</p>
+<p><strong>t = 268435456v + 19</strong><br><strong>u = 204073344v + 16</strong></p>
+<p>Both meet at normalized height 2324522934v + 183 in phase one, after the same respective clocks of 28 and 7. Also t − u = 64362112v + 3 is strictly positive.</p>
+<details class="contribution-template"><summary>How the affine certificate works</summary>
+<p>Write each normalized height as Av + B. When A is even, its parity is B modulo 2 throughout the ray. With s = B modulo 2 and m = 3 if s = H<sub>p</sub>, otherwise 1, the next affine pair is (mA/2, (mB+s)/2). Advance the phase too.</p>
+<p>Checking every input coefficient is even and all states remain positive verifies the two legal affine histories for every v ≥ 0. Comparing their final coefficients, intercepts and phases gives the common future. A finite number of sampled seeds alone would not prove this identity.</p>
+</details>
+<p>Read the <a href="https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/certificates/frontier/basin_frontier/PROOF.md">existing whole-ray proof (Section 5.1)</a> and the <a href="claims.html?record=REL-23#workspace">current REL-23 record</a>. The claim record includes other components as well. The ray is an established written reduction, not a new formal proof and not unconditional capture of the smaller partner.</p>
+</section>
+
+<section class="pathway" id="global-capture" aria-labelledby="global-capture-title">
+<h2 id="global-capture-title">4. Why global capture is still open</h2>
+<p>If every positive B1 parameter t either reaches the target cycle directly or meets the phased future of some positive B1 parameter u smaller than t, strong induction would establish capture of all B1 launches. The existing formal entry reduction then implies global capture for this fixed forced map.</p>
+<p>This ray covers only a subfamily of the remaining progression t ≡ 19 (mod 128), not all of it. A finite or density-one collection of sound rules is not necessarily a complete decreasing cover. The original Collatz conjecture is also not settled by this approach.</p>
+<a href="claims.html?record=REL-21#workspace">Read the formal reduction and limits ↗</a>
+<a href="https://github.com/bruscaj/open-collatz/issues/7">Read the remaining B1 obligation ↗</a>
+<a href="https://github.com/bruscaj/open-collatz/pull/31">Related whole-ray review PR ↗</a>
+<p class="quickstart-note">The example already has related review work. For a different contribution, consider guarded composition or a precise obstruction under <a href="https://github.com/bruscaj/open-collatz/issues/19">basin algebra #19</a>, after checking current attempts. No task is reserved or confirmed available here.</p>
+</section>
+</section>
+</main>
+<footer class="shell footer"><span>Open-Collatz contributors</span><nav aria-label="Project links"><a href="contribute.html#about">About</a><a href="https://github.com/bruscaj/open-collatz/blob/main/.github/CONTRIBUTING.md">Contributor guide ↗</a><a href="https://github.com/bruscaj/open-collatz">GitHub</a></nav></footer>
+</body>
+</html>

@@ -52,3 +52,21 @@ including for documentation-only changes. It does not merge PRs or deploy the
 site; GitHub Pages has a separate deployment workflow. Repository rules require
 the browser check to pass and review threads to be resolved before merging a
 website PR.
+
+## Library, research and community navigation
+
+The site now has a Library landing page linking existing source guides and the searchable claim catalogue, a Research page organized around questions, programs and studies, and contribution routes on the existing contribute.html page (labelled Community in navigation). Existing pages, fragment routes and tools are retained. Claim records link into the contribution routes with a validated claim identifier; the site neither submits work nor grants agent publication permission.
+
+**Release ordering:** This final website draft links to the maintained source paths and the dedicated formalized-result form introduced by architecture PR #80. Merge #80 first; before merging this website PR, verify the new Markdown paths and form are present on main and that the GitHub issue chooser renders the optional choices correctly. Existing compatibility links remain valid. No links target a draft branch. Do not deploy until these checks and the required Website checks pass; refresh the bundled data snapshot with the established publication tool. The site remains buildless.
+
+The Library also includes a bounded ordinary/shortcut orbit comparison. It computes with BigInt, accepts at most 18 decimal digits and stops each trace at 1 or 1,000 updates. The chart uses a shared height scale but each map's own clock. The fixed seed-27 table remains readable without JavaScript. Run the arithmetic and browser tests before publishing; the explorer is educational, not new convergence evidence.
+
+Claim-specific contribution links preserve a validated 40-character source revision when available. The review template is a local, copyable draft, not a review or submission; its pinned registry link is separate from the current catalogue view.
+
+See [user-journey and adversarial QA review](docs/ux-qa.md) for findings, fixes, remaining usability tests and release gates.
+
+A finite parity-word reading section provides a signed worked example and a bounded source-pinned formalization candidate. It is an educational view of existing mathematics, not a new result or a claim that the task is available. After #80 lands, link its maintained detailed topic and result pages instead of duplicating the full exposition.
+
+Common futures and basin algebra has a dedicated static reading page, linked from Library and Research. It explains an existing two-clock whole-ray certificate, distinguishes normalized and physical coordinates, and links the open global obligation. The topic does not introduce a second evidence registry or an unclaimed research task.
+
+The initial public pilot supports four equally legitimate intentions: understand, investigate, strengthen, or submit independent mathematics. The formalized-result route goes directly to the existing GitHub issue workflow; it does not add a separate database, site form handler, login or automatic proof execution. Author-selected requests are considered separately and no acceptance or reviewer availability is promised. Actual user testing and external verification are later pilot gates, not a reason to hold this modest release indefinitely.

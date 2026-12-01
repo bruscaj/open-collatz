@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data: blob:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f7f5">
+<meta name="description" content="Definitions, mathematical results, proofs, and open questions about Collatz-type dynamics.">
+<title>Mathematical library · Open Collatz</title>
+<link rel="icon" href="favicon-v3.png" type="image/png">
+<link rel="stylesheet" href="style.css?v=library-community-3">
+<script src="navigation.js?v=keyboard-1" defer></script>
+<script type="module" src="orbit-explorer.mjs?v=2"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="shell top">
+<a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a>
+<nav aria-label="Main navigation"><a href="./">Home</a><a href="library.html" aria-current="page">Library</a><a href="research.html">Research</a><a href="papers.html">Papers</a><a href="forum.html">Forum</a><a href="contribute.html">Community</a></nav>
+<a class="repo" href="https://github.com/bruscaj/open-collatz">GitHub ↗</a>
+</header>
+<main id="main">
+<section class="section shell library-section" aria-labelledby="library-title">
+<div class="section-title"><h1 id="library-title">Mathematical library</h1><a href="claims.html">All results and proofs ↗</a></div>
+<p class="page-intro">Read mathematical explanations, locate exact results and their evidence, and find the next useful question. The Collatz conjecture remains open. <a href="#orbit-explorer">Start with an interactive example</a> or <a href="claims.html">search by result, claim ID or Lean declaration</a>.</p>
+<nav class="library-jump" aria-label="Library sections"><a href="#topics">Topics</a><a href="#orbit-explorer">Orbit explorer</a><a href="#parity-words">Parity words</a><a href="basins.html">Common futures</a><a href="#results">Selected results</a><a href="#evidence">Evidence and verification</a></nav>
+
+<h2 class="subheading" id="topics">Topics</h2>
+<div class="pathway-grid">
+<article class="pathway"><p class="kicker">Start here</p><h3>Classical dynamics</h3><p>For a positive integer, apply n/2 if n is even and 3n + 1 if n is odd. Does every orbit reach 1?</p><a href="#orbit-explorer">Compare ordinary and shortcut orbits ↓</a><a href="https://github.com/bruscaj/open-collatz/blob/main/library/topics/classical-dynamics.md">Read the classical dynamics guide ↗</a><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/research-directions.md#classical-3n--1-dynamics">Definitions and research questions ↗</a></article>
+<article class="pathway"><p class="kicker">Research topic</p><h3>Periodic forcing</h3><p>Study how a prescribed cyclic sequence of impulses changes trajectories, capture and basin structure. The forcing phase is part of the state.</p><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/general/periodic-forcing.md">Read the program guide ↗</a><a href="research.html#trajectory-comparison">Compare forced trajectories ↗</a></article>
+<article class="pathway"><p class="kicker">Reusable mathematics</p><h3>Parity words and inverse dynamics</h3><p>Finite input parity words, affine branches, predecessors and common futures connect different approaches to the dynamics.</p><a href="#parity-words">Read a worked parity example ↓</a><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/theory/README.md">Theory and studies ↗</a><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/tracks/inverse-dynamics.md">Inverse dynamics ↗</a></article>
+<article class="pathway"><p class="kicker">Reusable mathematics</p><h3>Common futures and basin algebra</h3><p>Two trajectories can meet at different times. An exact affine identity can reduce an entire progression to smaller starting parameters.</p><a href="basins.html">Read the worked two-clock example ↗</a><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/tracks/basin-algebra.md">Research track ↗</a></article>
+<article class="pathway"><p class="kicker">Research topic</p><h3>Syracuse potentials and arithmetic entropy</h3><p>Investigate finite-information potentials and admissible words. Read each result with its own model, assumptions and evidence.</p><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/general/related-problems.md">Read the program guide ↗</a><a href="papers.html">Read the manuscripts ↗</a></article>
+</div>
+
+<section id="orbit-explorer" class="orbit-explorer" aria-labelledby="explore-title">
+<h2 class="subheading" id="explore-title">Explore an orbit</h2>
+<p class="about-copy">Compare the ordinary map with the shortcut map, which combines an odd step with the following even step. They have different clocks: a shortcut step on an odd number is two ordinary steps.</p>
+<div class="orbit-controls">
+<label for="explore-seed">Starting integer <input id="explore-seed" type="text" inputmode="numeric" value="27" autocomplete="off" aria-describedby="explore-status" disabled></label>
+<button id="explore-compute" class="button primary" type="button" disabled>Compare orbits</button>
+<div class="orbit-presets" aria-label="Example starting values"><span>Try</span><button type="button" data-explore-seed="3" disabled>3</button><button type="button" data-explore-seed="7" disabled>7</button><button type="button" data-explore-seed="27" disabled>27</button><button type="button" data-explore-seed="97" disabled>97</button><button type="button" data-explore-seed="837799" disabled>837799</button></div>
+</div>
+<p id="explore-status" class="quickstart-note" role="status">Worked example: seed 27. Enable JavaScript to choose another positive integer (up to 18 digits).</p>
+<div id="explore-results">
+<div class="orbit-table-wrap"><table class="orbit-table">
+<caption>Exact orbit statistics, using each map's own clock</caption>
+<thead><tr><th scope="col">Measure</th><th scope="col">Ordinary</th><th scope="col">Shortcut</th></tr></thead>
+<tbody>
+<tr><th scope="row">Updates computed</th><td id="explore-ordinary-steps">111</td><td id="explore-shortcut-steps">70</td></tr>
+<tr><th scope="row">Highest computed height</th><td id="explore-ordinary-peak">9232</td><td id="explore-shortcut-peak">4616</td></tr>
+<tr><th scope="row">First descent below start</th><td id="explore-ordinary-descent">96</td><td id="explore-shortcut-descent">59</td></tr>
+<tr><th scope="row">Outcome</th><td id="explore-ordinary-end">Reached 1</td><td id="explore-shortcut-end">Reached 1</td></tr>
+</tbody></table></div>
+<figure class="orbit-chart" id="explore-figure" hidden>
+<svg id="explore-chart" viewBox="0 0 600 190" role="img" aria-label="Orbit comparison" hidden>
+<path d="M24 20 V164 H576" fill="none" stroke="currentColor" stroke-opacity=".55"/>
+<path d="M24 20 H576 M24 92 H576" fill="none" stroke="currentColor" stroke-opacity=".15"/>
+<polyline id="explore-ordinary-line" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline id="explore-shortcut-line" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<text x="24" y="182" fill="currentColor" font-size="12">0</text><text x="576" y="182" fill="currentColor" font-size="12" text-anchor="end">Updates</text>
+</svg>
+<figcaption>Shared plot scale: height 0 to <span id="explore-chart-max">9232</span>; up to <span id="explore-chart-steps">111</span> updates. Ordinary = solid; shortcut = dashed. Equal horizontal positions need not represent the same physical time.</figcaption>
+</figure>
+<details id="explore-traces" hidden><summary>Read the exact trajectories</summary>
+<p><strong>Ordinary</strong></p><p class="orbit-values" id="explore-ordinary-trace" tabindex="0" aria-label="Exact ordinary trajectory"></p>
+<p><strong>Shortcut</strong></p><p class="orbit-values" id="explore-shortcut-trace" tabindex="0" aria-label="Exact shortcut trajectory"></p>
+</details>
+</div>
+<p class="quickstart-note">This is a bounded educational computation, not a proof of convergence or a research submission. Compare with the <a href="https://github.com/bruscaj/open-collatz/blob/main/docs/start.md#check-a-classical-stopping-time-example">stopping-time example</a>, then read <a href="research.html#open-questions">the open questions</a>.</p>
+</section>
+
+<section class="pathway" id="parity-words" aria-labelledby="parity-title">
+<p class="kicker">Mathematical reading · finite parity words</p><h2 id="parity-title">One parity word describes infinitely many starts</h2>
+<p>Instead of following one integer, fix the first few parity choices. For the shortcut map, three input parities select one residue class modulo 8. The same finite correspondence holds when we fix a cyclic impulse word and a launch phase in the signed model.</p>
+<p><strong>Example.</strong> Use the impulses (1, 0, −1), starting at phase zero. Each step applies the shortcut map and then adds the current impulse. Here are two starts with the same odd, odd, even input parities:</p>
+<div class="orbit-table-wrap"><table class="orbit-table">
+<caption>Three steps; parity is read before each update</caption>
+<thead><tr><th scope="col">Start</th><th scope="col">After 1</th><th scope="col">After 2</th><th scope="col">After 3</th></tr></thead>
+<tbody><tr><th scope="row">5</th><td>9</td><td>14</td><td>6</td></tr><tr><th scope="row">13</th><td>21</td><td>32</td><td>15</td></tr></tbody>
+</table></div>
+<p>The same calculation works for every start of the form 8q + 5: its successive heights are <strong>12q + 9, 18q + 14, 9q + 6</strong>. The parities remain 110 for every integer q. This is a whole arithmetic progression, not a finite sample.</p>
+<details class="contribution-template"><summary>Why does every parity word select a unique residue?</summary>
+<p>The existing signed lift lemma says that starts differing by 2<sup>j</sup>u have heights differing by c<sub>j</sub>u after j steps, for an odd positive integer c<sub>j</sub> (the same multiplier for all integer u, for fixed reference start). If two starts differ by 2<sup>L</sup>q, the height difference at time j before L is even, so their input parities agree.</p>
+<p>Now split a residue class modulo 2<sup>j</sup> into its two lifts modulo 2<sup>j+1</sup>. After j steps, representatives differing by 2<sup>j</sup> have an odd height difference. Exactly one lift has each next parity. Induct from the empty word modulo 1.</p>
+<p>This is a written derivation from the formal lift lemma, not a new checked proof of the whole correspondence.</p>
+</details>
+<details class="contribution-template" id="parity-table"><summary>See all eight residue classes</summary>
+<div class="orbit-table-wrap"><table class="orbit-table">
+<caption>Signed starts 8q + r; impulses (1, 0, −1), phase zero. Output height after three steps.</caption>
+<thead><tr><th scope="col">r</th><th scope="col">Input parities</th><th scope="col">Output height</th></tr></thead>
+<tbody><tr><th scope="row">0</th><td><code>010</code></td><td>3q</td></tr>
+<tr><th scope="row">1</th><td><code>111</code></td><td>27q + 7</td></tr>
+<tr><th scope="row">2</th><td><code>001</code></td><td>3q + 1</td></tr>
+<tr><th scope="row">3</th><td><code>101</code></td><td>9q + 4</td></tr>
+<tr><th scope="row">4</th><td><code>011</code></td><td>9q + 7</td></tr>
+<tr><th scope="row">5</th><td><code>110</code></td><td>9q + 6</td></tr>
+<tr><th scope="row">6</th><td><code>000</code></td><td>q</td></tr>
+<tr><th scope="row">7</th><td><code>100</code></td><td>3q + 2</td></tr></tbody>
+</table></div>
+<p>Try deriving one row by substituting 8q + r and checking the input parities. This is a learning exercise, not a request for a duplicate research result.</p>
+</details>
+<p class="quickstart-note">The written finite correspondence and the recorded formal lift lemma have different coverage. Finite parity words do not establish positive realization of arbitrary infinite words or global capture.</p>
+<a href="https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/papers/periodic_forcing/tex/foundations.tex">Written proposition and proof ↗</a><a href="https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/lean/inverse/Collatz/Admissibility.lean">Read the signed parity-lift Lean source ↗</a><a href="claims.html?record=REL-03#workspace">Current REL-03 record ↗</a><a href="contribute.html?claim=REL-03&amp;revision=06e8d93207411941a134d4dbc3608b48d49e7f8a#formalize">See a bounded formalization candidate ↗</a>
+</section>
+
+<h2 class="subheading" id="results">Selected results</h2>
+<p class="about-copy">These examples illustrate how to read and contribute to a result. Their summaries reflect the source catalogue inspected for this site revision; follow the current record and exact evidence before citing a status.</p><noscript><p>Interactive claim records require JavaScript. Read the <a href="https://github.com/bruscaj/open-collatz/blob/main/claims.json">source catalogue directly</a>, or use the written-source links below.</p></noscript>
+<div class="pathway-grid">
+<article class="pathway"><p class="kicker">REL-03 · Partial formal coverage</p><h3>Finite parity words</h3><p>A finite parity word selects a residue class and an affine iterate. The existing Lean lift lemma covers part of the written result; consult the record for the missing formal coverage.</p><a href="claims.html?record=REL-03#workspace">Read REL-03 ↗</a><a href="https://github.com/bruscaj/open-collatz/blob/main/papers/periodic_forcing/tex/foundations.tex">Written proposition and proof ↗</a><a href="https://github.com/bruscaj/open-collatz/blob/main/library/results/REL-03.md">Read the mathematical statement and coverage ↗</a><a href="contribute.html?claim=REL-03#formalize">Explore formalization ↗</a></article>
+<article class="pathway"><p class="kicker">REL-21 · Formal reduction</p><h3>Seven-step capture</h3><p>The global capture question for the specified forced map reduces to an explicit complementary family. Universal capture on that remainder remains open.</p><a href="claims.html?record=REL-21#workspace">Read REL-21 ↗</a><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/blueprints/seven-step-capture.md">Exact reduction and open obligation ↗</a><a href="https://github.com/bruscaj/open-collatz/blob/main/library/results/REL-21.md">Read the exact formal equivalence ↗</a><a href="contribute.html?claim=REL-21#review">Review the result ↗</a></article>
+</div>
+<p><a class="button" href="claims.html">Browse the searchable result catalogue</a></p>
+
+<h2 class="subheading" id="evidence">Evidence and verification</h2>
+<div class="pathway-grid">
+<article class="pathway"><h3>Formal mathematics</h3><p>Lean declarations establish their exact statements under their recorded assumptions. A conditional theorem is not a proof of its hypothesis.</p><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/formalization/README.md">Formalization guide ↗</a><a href="https://github.com/bruscaj/open-collatz/blob/main/lean/inventory.json">Recorded declaration inventory ↗</a></article>
+<article class="pathway"><h3>Computations and certificates</h3><p>Finite exact computations, supporting certificates and reproducibility checks have explicit domains and limits.</p><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/reproduce.md">Reproduction guide ↗</a><a href="https://github.com/bruscaj/open-collatz/tree/main/certificates">Certificate sources ↗</a></article>
+<article class="pathway"><h3>Review and synthesis</h3><p>Independent human review is recorded separately from Lean and CI. Corrections, better explanations and connections between results improve the library.</p><a href="contribute.html#review">Review a statement ↗</a><a href="contribute.html#synthesis">Improve the library ↗</a><a href="contribute.html#formal-submission">Submit a formalized result ↗</a></article>
+</div>
+<p class="quickstart-note">Source documents and exact evidence remain in the public repository. The searchable catalogue uses the current or a dated saved source revision.</p>
+</section>
+</main>
+<footer class="shell footer"><span>Open-Collatz contributors</span><nav aria-label="Project links"><a href="contribute.html#about">About</a><a href="https://github.com/bruscaj/open-collatz/blob/main/.github/CONTRIBUTING.md">Contributor guide ↗</a><a href="https://github.com/bruscaj/open-collatz">GitHub</a></nav></footer>
+</body>
+</html>

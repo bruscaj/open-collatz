@@ -10,13 +10,13 @@
 <title>Results &amp; proofs · Open Collatz</title>
 <link rel="icon" href="favicon-v3.png" type="image/png">
 <link rel="stylesheet" href="vendor/pdfjs/text-layer.css">
-<link rel="stylesheet" href="style.css?v=agent-1">
+<link rel="stylesheet" href="style.css?v=library-community-3">
 
 <script src="tasks.js?v=agent-1" defer></script>
 <script src="vendor/markdown-it/markdown-it.min.js?v=15.0.3" defer></script>
 <script src="record-text.js?v=keyboard-scroll-2" defer></script>
 <script src="snapshot.js?v=2" defer></script>
-<script src="app.js?v=snapshot-1" defer></script>
+<script src="app.js?v=library-community-3" defer></script>
 
 <script src="reader.js?v=review-1" defer></script>
 <script src="navigation.js?v=keyboard-1" defer></script>
@@ -25,7 +25,7 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="shell top">
 <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a>
-<nav aria-label="Main navigation"><a href="./">Home</a><a href="research.html">Research</a><a href="papers.html">Papers</a><a href="forum.html">Forum</a><a href="contribute.html">Contribute</a></nav>
+<nav aria-label="Main navigation"><a href="./">Home</a><a href="library.html">Library</a><a href="research.html">Research</a><a href="papers.html">Papers</a><a href="forum.html">Forum</a><a href="contribute.html">Community</a></nav>
 <a class="repo" href="https://github.com/bruscaj/open-collatz">GitHub ↗</a>
 </header>
 <main id="main">
@@ -41,19 +41,19 @@
 <section id="workspace" class="workspace" aria-labelledby="workspace-title">
 
 <div class="section-title"><div><h1 id="workspace-title">Results &amp; proofs</h1></div></div>
-<p class="page-intro">Results with their assumptions, supporting work, and proof status. A Lean proof covers only the statement listed, not every claim in the surrounding paper.</p>
+<p class="page-intro">Results with their assumptions, supporting work, and proof status. A Lean proof covers only the statement listed, not every claim in the surrounding paper. <a href="library.html">Read by mathematical topic</a>, or open a result to find review and formalization routes.</p>
 <div class="board">
 
 <div class="board-controls" id="board-controls">
-<label class="board-search">Search <kbd aria-hidden="true">/</kbd><input id="board-query" type="search" aria-keyshortcuts="/" placeholder="Title, issue number, or keyword"></label>
-<label class="board-filter">Filter <select id="board-filter" aria-label="Filter current view"><option value="">All open issues</option></select></label>
+<label class="board-search">Search <kbd aria-hidden="true">/</kbd><input id="board-query" type="search" aria-keyshortcuts="/" placeholder="Claim ID, result, or Lean declaration"></label>
+<label class="board-filter">Filter <select id="board-filter" aria-label="Filter current view"><option value="">All evidence statuses</option></select></label>
 </div>
-<div class="board-meta"><p id="board-status" role="status">Loading open work from GitHub…</p><a id="board-source" href="https://github.com/bruscaj/open-collatz/issues">GitHub issues ↗</a></div>
+<div class="board-meta"><p id="board-status" role="status">Loading the claim catalogue…</p><a id="board-source" href="https://github.com/bruscaj/open-collatz/blob/main/claims.json">Source claim catalogue ↗</a></div>
 <div id="activity-feed" hidden></div>
 <label class="saved-filter"><input type="checkbox" id="saved-only"> Saved on this device</label>
 <ul id="board-results" class="board-results"></ul>
 <button id="board-more" type="button" class="button board-more" hidden>Show more</button>
-<noscript><p class="board-empty">Browse <a href="https://github.com/bruscaj/open-collatz/issues">issues</a>, <a href="https://github.com/bruscaj/open-collatz/blob/main/claims.json">claims</a>, <a href="https://github.com/bruscaj/open-collatz/pulls">pull requests</a>, and <a href="https://github.com/bruscaj/open-collatz/releases">releases</a> directly on GitHub.</p></noscript>
+<noscript><p class="board-empty">Interactive claim search requires JavaScript. Read the <a href="https://github.com/bruscaj/open-collatz/blob/main/claims.json">source claim catalogue on GitHub</a> or the <a href="library.html">Library topic and result links</a>.</p></noscript>
 </div>
 </section>
 

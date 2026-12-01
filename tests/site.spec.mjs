@@ -1,4 +1,5 @@
 import {test, expect} from '@playwright/test';
+import {compareOrbits, tracePoints} from '../orbit-math.mjs';
 import {checkSecurity} from '../tools/check-security.mjs';
 import {checkDataFallback} from '../tools/check-data-fallback.mjs';
 
@@ -19,7 +20,7 @@ test('all pages load without script or policy errors', async ({page}) => {
     window.policyErrors = [];
     document.addEventListener('securitypolicyviolation', event => window.policyErrors.push(event.effectiveDirective));
   });
-  for (const file of ['index', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases']) {
+  for (const file of ['index', 'library', 'basins', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases']) {
     await page.goto(file + '.html', {waitUntil:'networkidle'});
     await expect(page.locator('h1')).toBeVisible();
     expect(await page.evaluate(() => window.policyErrors)).toEqual([]);
@@ -345,7 +346,7 @@ test('rendered code blocks can be scrolled by keyboard', async ({page}) => {
 test('local page and paper links resolve to existing files and anchors', async ({page, baseURL}) => {
   await page.route('https://api.github.com/**', route => route.abort());
   await page.route('https://raw.githubusercontent.com/**', route => route.abort());
-  const files = ['index', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases'];
+  const files = ['index', 'library', 'basins', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases'];
   const anchors = new Map(), links = [];
   for (const file of files) {
     await page.goto(file + '.html', {waitUntil:'networkidle'});
@@ -433,4 +434,203 @@ test('continuous paper scrolling and zoom retain the current page', async ({page
   await page.locator('#paper-zoom').selectOption('2');
   await expect(page.locator('#paper-page')).toHaveValue('2');
   await expect.poll(() => page.locator('#paper-surface').evaluate(element => element.scrollWidth > element.clientWidth)).toBe(true);
+});
+
+test('library and community pathways remain usable on mobile and without JavaScript', async ({browser, baseURL}) => {
+  const context = await browser.newContext({javaScriptEnabled:false, viewport:{width:320,height:800}});
+  try {
+    const page = await context.newPage();
+    await page.goto(new URL('index.html', baseURL).href);
+    await page.getByRole('navigation', {name:'Main navigation'}).getByRole('link', {name:'Library',exact:true}).click();
+    await expect(page.getByRole('heading',{name:'Mathematical library',exact:true})).toBeVisible();
+    await expect(page.getByRole('link',{name:'Read REL-03 ↗'})).toHaveAttribute('href','claims.html?record=REL-03#workspace');
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    await page.getByRole('navigation', {name:'Main navigation'}).getByRole('link', {name:'Community',exact:true}).click();
+    await expect(page.getByRole('heading',{name:'Community and contributions'})).toBeVisible();
+    await page.getByRole('navigation',{name:'Contribution routes'}).getByRole('link',{name:'Submit',exact:true}).click();
+    await expect(page.locator('#submissions')).toBeVisible();
+    await expect(page.locator('#submissions a').first()).toHaveAttribute('href', /issues\/new\?template=research-question\.yml$/);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  } finally {
+    await context.close();
+  }
+});
+
+test('claim contribution links preserve the claim ID without granting publication', async ({page}) => {
+  const revision = 'a'.repeat(40);
+  await page.route('https://api.github.com/repos/bruscaj/open-collatz/commits/main', route => route.fulfill({json:{sha:revision}}));
+  await page.route('https://raw.githubusercontent.com/bruscaj/open-collatz/' + revision + '/claims.json', route => route.fulfill({json:{claims:[{id:'REL-03',title:'Finite parity words',evidence_status:'partial',artifacts:[]}]}}));
+  await page.goto('claims.html?record=REL-03#workspace');
+  await expect(page.locator('#record[open]')).toBeVisible();
+  await page.getByRole('link',{name:'Review this claim',exact:true}).click();
+  await expect(page.locator('#claim-context-link')).toHaveText('REL-03');
+  await expect(page.locator('#claim-context-link')).toHaveAttribute('href','claims.html?record=REL-03#workspace');
+  await expect(page.locator('#claim-revision-link')).toHaveAttribute('href','https://github.com/bruscaj/open-collatz/blob/' + revision + '/claims.json');
+  await expect(page.locator('#review-draft')).toHaveValue(/Review target: REL-03/);
+  await expect(page.locator('#review-draft')).toHaveValue(new RegExp(revision));
+  await expect(page.locator('#review')).toBeVisible();
+  await expect(page.locator('#agent-submission')).toHaveValue('local');
+  await page.goto('contribute.html?claim=%3Cscript%3E#review');
+  await expect(page.locator('#claim-context')).toBeHidden();
+});
+
+test('orbit explorer arithmetic is exact and bounded', () => {
+  const result = compareOrbits('27');
+  expect(result.ordinary.steps).toBe(111);
+  expect(result.shortcut.steps).toBe(70);
+  expect(result.ordinary.peak).toBe(9232n);
+  expect(result.shortcut.peak).toBe(4616n);
+  expect(result.ordinary.firstDescent).toBe(96);
+  expect(result.shortcut.firstDescent).toBe(59);
+  const example = compareOrbits('3');
+  expect(example.ordinary.values).toEqual([3n,10n,5n,16n,8n,4n,2n,1n]);
+  expect(example.shortcut.values).toEqual([3n,5n,8n,4n,2n,1n]);
+  expect(compareOrbits('1').ordinary.steps).toBe(0);
+  expect(compareOrbits('27', 5).ordinary.reachedOne).toBe(false);
+  expect(compareOrbits('27', 5).shortcut.steps).toBe(5);
+  for (const bad of ['0','-1','2.5','1e6','<script>','1234567890123456789']) {
+    expect(() => compareOrbits(bad)).toThrow(RangeError);
+  }
+  const large = compareOrbits('999999999999999999', 20);
+  expect(large.ordinary.values[1]).toBe(2999999999999999998n);
+  const max = large.ordinary.peak > large.shortcut.peak ? large.ordinary.peak : large.shortcut.peak;
+  expect(tracePoints(large.ordinary.values,20,max)).not.toMatch(/NaN|Infinity/);
+});
+
+test('orbit explorer works at small viewport with exact traces and invalid input', async ({page}) => {
+  await page.setViewportSize({width:320,height:800});
+  await page.goto('library.html#orbit-explorer');
+  await expect(page.locator('#explore-ordinary-steps')).toHaveText('111');
+  await expect(page.locator('#explore-shortcut-steps')).toHaveText('70');
+  await page.locator('[data-explore-seed="3"]').click();
+  await expect(page.locator('#explore-ordinary-descent')).toHaveText('6');
+  await expect(page.locator('#explore-shortcut-descent')).toHaveText('4');
+  await page.locator('#explore-traces summary').click();
+  await expect(page.locator('#explore-ordinary-trace')).toHaveText('3 → 10 → 5 → 16 → 8 → 4 → 2 → 1');
+  await page.locator('#explore-seed').fill('0');
+  await page.locator('#explore-seed').press('Enter');
+  await expect(page.locator('#explore-results')).toBeHidden();
+  await expect(page.locator('#explore-seed')).toHaveAttribute('aria-invalid','true');
+  await page.locator('#explore-seed').fill('1');
+  await page.locator('#explore-compute').click();
+  await expect(page.locator('#explore-ordinary-end')).toHaveText('Reached 1');
+  await expect(page.locator('#explore-ordinary-steps')).toHaveText('0');
+  await expect(page.locator('#explore-figure')).toBeHidden();
+  await expect(page.locator('#explore-shortcut-descent')).toHaveText('Not applicable');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
+test('claim context rejects invalid source revision and keeps review template usable', async ({page}) => {
+  await page.goto('contribute.html?claim=REL-03&revision=bad%2Fpath#review');
+  await expect(page.locator('#claim-context-link')).toHaveText('REL-03');
+  await expect(page.locator('#claim-context-revision')).toBeHidden();
+  await expect(page.locator('#claim-context-unpinned')).toBeVisible();
+  await expect(page.locator('#review-draft')).toHaveValue(/Source revision: full commit SHA/);
+  await expect(page.locator('#agent-submission')).toHaveValue('local');
+});
+
+test('orbit explorer rejects excess digits instead of silently shortening the seed', async ({page}) => {
+  await page.goto('library.html#orbit-explorer');
+  const seed = page.locator('#explore-seed');
+  await seed.fill('9999999999999999999');
+  await expect(seed).toHaveValue('9999999999999999999');
+  await expect(page.locator('#explore-results')).toBeHidden();
+  await seed.press('Enter');
+  await expect(page.locator('#explore-status')).toContainText('at most 18 digits');
+  await expect(seed).toHaveAttribute('aria-invalid','true');
+  await seed.fill('999999999999999999');
+  await page.locator('#explore-compute').click();
+  await expect(page.locator('#explore-status')).toContainText('Starting value 999999999999999999');
+  await expect(page.locator('#explore-results')).toBeVisible();
+});
+
+test('claim contribution routes respect the selected claim and copy an unsubmitted review', async ({page}) => {
+  const revision = 'b'.repeat(40);
+  await page.goto('contribute.html?claim=REL-21&revision=' + revision + '#review');
+  for (const id of ['formalize-claim-link','review-claim-link','synthesis-claim-link']) {
+    await expect(page.locator('#' + id)).toHaveAttribute('href','claims.html?record=REL-21#workspace');
+  }
+  await expect(page.locator('#review-template')).toHaveAttribute('open','');
+  await expect(page.locator('#review-draft')).toHaveValue(/Actual reviewed revision and file/);
+  await page.evaluate(() => {
+    Object.defineProperty(navigator, 'clipboard', {configurable:true,value:{writeText:async () => {throw new Error('denied');}}});
+  });
+  await page.locator('#copy-review').click();
+  await expect(page.locator('#review-copy-status')).toContainText('manually');
+  await expect(page.locator('#review-draft')).toBeFocused();
+  await expect(page.locator('#agent-submission')).toHaveValue('local');
+});
+
+test('research page distinguishes scoped O3 prime answer from unresolved conjectures', async ({page}) => {
+  await page.goto('research.html');
+  const article = page.locator('article').filter({hasText:'How often must a potential fail to decrease?'});
+  await expect(article).toContainText('machine-checked algorithmic answer');
+  await expect(article).toContainText('not independent human expert acceptance');
+  await expect(article.getByRole('link',{name:'Read the result and limits ↗'})).toHaveAttribute('href','claims.html?record=REL-EXT-O3PRIME#workspace');
+  await expect(page.getByRole('heading',{name:'Does every orbit reach 1?'})).toBeVisible();
+});
+
+test('claim catalogue offers a precise source fallback without standalone statements', async ({page}) => {
+  const revision = 'c'.repeat(40);
+  await page.route('https://api.github.com/repos/bruscaj/open-collatz/commits/main', route => route.fulfill({json:{sha:revision}}));
+  await page.route('https://raw.githubusercontent.com/bruscaj/open-collatz/' + revision + '/claims.json', route => route.fulfill({json:{claims:[{id:'REL-03',title:'Finite parity words',evidence_status:'partial',artifacts:[]}]}}));
+  await page.goto('claims.html?record=REL-03#workspace');
+  await expect(page.locator('#record-body')).toContainText('No standalone statement is supplied in this record.');
+  await page.goto('claims.html?record=UNKNOWN#workspace');
+  await expect(page.locator('#board-status')).toContainText('outside the current list');
+  await expect(page.locator('#board-status a')).toHaveAttribute('href','https://github.com/bruscaj/open-collatz/blob/main/claims.json');
+});
+
+test('finite parity reading connects a worked example to scoped formalization', async ({page}) => {
+  await page.setViewportSize({width:320,height:800});
+  await page.goto('library.html#parity-words');
+  const reading = page.locator('#parity-words');
+  await expect(reading.getByRole('heading',{name:'One parity word describes infinitely many starts'})).toBeVisible();
+  await page.locator('#parity-table summary').click();
+  await expect(page.locator('#parity-table tbody tr')).toHaveCount(8);
+  await expect(page.locator('#parity-table tbody tr').nth(5)).toContainText('110');
+  await expect(page.locator('#parity-table tbody tr').nth(5)).toContainText('9q + 6');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await reading.getByRole('link',{name:'See a bounded formalization candidate ↗'}).click();
+  await expect(page.locator('#claim-context-link')).toHaveText('REL-03');
+  await expect(page.locator('#claim-revision-link')).toHaveText('06e8d93207411941a134d4dbc3608b48d49e7f8a');
+  await expect(page.locator('#parity-formalization-example')).toHaveAttribute('open','');
+  await expect(page.locator('#parity-formalization-example')).toContainText('not a reserved or confirmed-ready task');
+  await expect(page.locator('#agent-submission')).toHaveValue('local');
+});
+
+test('common futures reading preserves phase clocks and whole-ray limits without JavaScript', async ({browser, baseURL}) => {
+  const context = await browser.newContext({javaScriptEnabled:false,viewport:{width:320,height:800}});
+  try {
+    const page = await context.newPage();
+    await page.goto(new URL('library.html',baseURL).href);
+    await page.getByRole('link',{name:'Read the worked two-clock example ↗'}).click();
+    await expect(page.getByRole('heading',{name:'Common futures and basin algebra',exact:true})).toBeVisible();
+    await expect(page.locator('#two-clocks')).toContainText('after 28 ticks');
+    await expect(page.locator('#two-clocks')).toContainText('after 7');
+    await page.locator('#basin-traces summary').click();
+    await expect(page.getByLabel('Partner normalized trajectory')).toHaveText('96 → 144 → 216 → 108 → 162 → 243 → 365 → 183');
+    await expect(page.locator('#global-capture')).toContainText('not all of it');
+    await expect(page.locator('#global-capture a[href*="pull/31"]')).toBeVisible();
+    await expect(page.locator('#whole-ray a[href*="/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/"]')).toHaveCount(1);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  } finally { await context.close(); }
+});
+
+test('independent formalized-result route is distinct and readable without JavaScript', async ({browser, baseURL}) => {
+  const context = await browser.newContext({javaScriptEnabled:false,viewport:{width:320,height:800}});
+  try {
+    const page = await context.newPage();
+    await page.goto(new URL('index.html',baseURL).href);
+    await page.getByRole('link',{name:'Submit a formalized result ↗',exact:true}).click();
+    const section = page.locator('#formal-submission');
+    await expect(section.getByRole('heading',{name:'Submit a formalized result',exact:true})).toBeVisible();
+    await expect(section.getByRole('link',{name:'Open the formalized-result form on GitHub ↗'})).toHaveAttribute('href','https://github.com/bruscaj/open-collatz/issues/new?template=formal-result.yml');
+    await expect(section).toContainText('do not need to move your project');
+    await expect(section).toContainText('optional and separate');
+    await expect(section).toContainText('none guarantees acceptance');
+    await expect(page.locator('#submissions a').first()).toHaveAttribute('href', /issues\/new\?template=research-question\.yml$/);
+    await expect(page.locator('#formalize')).toContainText('Formalize existing mathematics');
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  } finally { await context.close(); }
 });
