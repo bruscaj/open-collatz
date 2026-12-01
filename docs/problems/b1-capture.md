@@ -1,9 +1,7 @@
 # Seven-step B1 capture
 
-**Target.** Prove capture of every positive B1 parameter outside the five sufficient guards for the fixed seven-step map.
+The maintained investigation summary is [Seven-step capture](../../research/investigations/seven-step-capture.md). It includes the precise remaining obligation, proved dependencies, alternative approaches, and a bounded contribution specification.
 
-**Current evidence.** The [proof blueprint](../blueprints/seven-step-capture.md) names the exact Lean obligation and the proved guarded reductions.
+**Status: open.** The universal complementary B1 capture proposition has not been proved.
 
-**Next attempt.** Try one subprogression and prove capture or a common phased future with a smaller positive B1 parameter. Record both clocks and verify the guard against the exact complement.
-
-[Discussion and task #7](https://github.com/bruscaj/open-collatz/issues/7) · [Attempt template](attempt-template.md)
+[Discussion and task #7](https://github.com/bruscaj/open-collatz/issues/7) · [Canonical proof blueprint](../blueprints/seven-step-capture.md) · [Attempt template](attempt-template.md).

@@ -47,4 +47,17 @@ The table covers all 46 manifest-listed documentation paths. It does not assert 
 4. Rebuild the manifest and run the documentation link checker; use the full suite for source, script, deletion, or uncertain changes per existing CI policy. Do not change verification scope to accelerate a migration.
 5. Keep separate changes for the website branch and validate its data-source and navigation contracts. Do not deploy links to draft-only pages.
 
-The current draft establishes steps 1 and the high-level inventory. A full dependency/inbound-link inventory and physical migration are still pending.
+## First editorial migration batch
+
+| Previous path | Maintained destination | Compatibility |
+| --- | --- | --- |
+| `docs/review.md` | [community/review.md](review.md) | Old title and both section headings retained as pointers. Policy content unchanged. |
+| `docs/reuse-and-credit.md` | [community/reuse-and-credit.md](reuse-and-credit.md) | Old title retained; links to the full policy. |
+| `docs/propose-program.md` | [community/propose-program.md](propose-program.md) | Old title and issue form link retained. The new guide points to the new program index. |
+| `docs/problems/b1-capture.md` | [research/investigations/seven-step-capture.md](../research/investigations/seven-step-capture.md) | Old title, open status, task, blueprint and attempt links retained. |
+
+The review and reuse policies have been transferred without substantive changes. The program proposal guide changes only navigation links; the existing program-page template remains at its previous path. The B1 summary now has one maintained dossier, while the formal proof blueprint and registry remain canonical for the mathematics.
+
+The sampled gh-pages research and contribute pages and the existing proposal issue form still reference old documentation URLs. Preserve these compatibility paths; do not deploy new draft-only URLs. Other historical links and unknown inbound references are protected by retaining the old files and headings. This is not an exhaustive audit of all external links, script consumers or website assets. Further moves require a separate dependency check.
+
+The first batch is staged in the draft, pending repository checks and review. No mathematical artifact, manuscript, Lean file, certificate or receipt has moved.

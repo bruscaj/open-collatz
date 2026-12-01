@@ -36,7 +36,7 @@ To test what the intake requires, use our own existing REL-21 as a **mock extern
 - Source: [pinned public commit](https://github.com/bruscaj/open-collatz/tree/06e8d93207411941a134d4dbc3608b48d49e7f8a); `lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean`, declaration `Collatz.SevenStepCertificate.global_capture_iff_final_obligation`.
 - Toolchain: Lean 4.24.0; [frontier pin](https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/lean/frontier/lean-toolchain).
 - Reproduction: see [Lean guide](../lean/README.md#reproduce-the-checks), including the clean inventory audit. The [pinned inventory](https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/lean/inventory.json) records propext, Quot.sound, Classical.choice for that declaration. Source and stored inventory were inspected for this dry run; no fresh Lean execution took place.
-- Attribution and reuse: existing Open-Collatz contributors, with AI assistance disclosed in project sources; see [reuse and credit](../docs/reuse-and-credit.md).
+- Attribution and reuse: existing Open-Collatz contributors, with AI assistance disclosed in project sources; see [reuse and credit](reuse-and-credit.md).
 - Limits: not unconditional capture, not ordinary Collatz convergence, not independent human acceptance. See the [result page](../library/results/REL-21.md).
 
 The fields can be populated from existing public artifacts. Next, test a genuinely independent submission with author consent, a reviewed source revision and a safe verification environment. This mock intake establishes neither independent authorship nor the success of the external verification workflow.

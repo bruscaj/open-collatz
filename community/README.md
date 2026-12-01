@@ -7,14 +7,14 @@ Open Collatz welcomes mathematicians, students, hobbyists, programmers and peopl
 | Explore the mathematics | [Interactive starter exercise](https://opencollatz.com/contribute.html#first-orbit), [library](../library/README.md) |
 | Formalize an existing result or definition | [Lean guide](../docs/formalization/README.md), [standing issue #23](https://github.com/bruscaj/open-collatz/issues/23) |
 | Submit my own result or Lean project | [External result intake](submissions.md) |
-| Review a mathematical argument | [Review guide](../docs/review.md), [standing issue #22](https://github.com/bruscaj/open-collatz/issues/22) |
+| Review a mathematical argument | [Review guide](review.md), [standing issue #22](https://github.com/bruscaj/open-collatz/issues/22) |
 | Improve explanations, references or mathematical organization | [Synthesis workflow](synthesis.md) |
 | Investigate a problem | [Research](../research/README.md), [starter tasks](../docs/start.md) |
-| Discuss ideas or propose a program | [Discussions](https://github.com/bruscaj/open-collatz/discussions), [program proposals](../docs/propose-program.md) |
+| Discuss ideas or propose a program | [Discussions](https://github.com/bruscaj/open-collatz/discussions), [program proposals](propose-program.md) |
 | Use my own AI agent | [AI contributor guide](../docs/ai-contributors.md), [agent instructions](../AGENTS.md) |
 | Donate machine resources | [Disabled volunteer pilot and prerequisites](../docs/volunteer-compute.md) |
 
-Read the [contributor guide](../.github/CONTRIBUTING.md) before publishing changes. Check the current issue and PRs for overlap; an open issue is not necessarily an unclaimed task. Reviews, documented failures and negative results are valuable. No contribution needs to solve the original conjecture. See [credit and reuse](../docs/reuse-and-credit.md).
+Read the [contributor guide](../.github/CONTRIBUTING.md) before publishing changes. Check the current issue and PRs for overlap; an open issue is not necessarily an unclaimed task. Reviews, documented failures and negative results are valuable. No contribution needs to solve the original conjecture. See [credit and reuse](reuse-and-credit.md).
 
 ## Find a first contribution
 
@@ -23,7 +23,7 @@ Choose by what you want to accomplish, not by which software you use. Estimates 
 | Starting route | Useful output | Where to go |
 | --- | --- | --- |
 | Learn, 5–15 min | Understand a trajectory or compare clocks; keep local | [Classical dynamics](../library/topics/classical-dynamics.md) |
-| Read and check, 15–30 min | Identify the scope of a known result; report only a useful correction or gap | [REL-21](../library/results/REL-21.md) and [review guide](../docs/review.md) |
+| Read and check, 15–30 min | Identify the scope of a known result; report only a useful correction or gap | [REL-21](../library/results/REL-21.md) and [review guide](review.md) |
 | Formalize, bounded session | Locate a matching theorem or make progress on a specific documented gap | [REL-03](../library/results/REL-03.md), [formalization guide](../docs/formalization/README.md) |
 | Bring your own result | Prepare one source-pinned mathematical submission | [Submission workflow](submissions.md) |
 | Synthesize or investigate | Improve an existing topic or work on a precise open question | [Synthesis](synthesis.md), [capture dossier](../research/investigations/seven-step-capture.md) |

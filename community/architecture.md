@@ -1,6 +1,6 @@
 # Architecture decision: navigation first, shared evidence infrastructure
 
-Status: proposed, first transition step. The existing repository is the source of truth; this change adds navigation and planning, not a relocation of mathematical artifacts.
+Status: proposed, staged transition. The existing repository is the source of truth; this draft adds navigation, pilot pages and a small editorial relocation. No mathematical evidence artifacts are relocated.
 
 ## Decision
 

@@ -89,8 +89,8 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 5803,
-      "sha256": "6ac6196eed5e87393e863f137e10442439a4efb8ff0b647fc088df4a8ef17707"
+      "bytes": 5808,
+      "sha256": "918481327420ed7e928e14bdb8de25a061af9b189978b11c90b0103fde6ff7fb"
     },
     {
       "path": "CHANGELOG.md",
@@ -114,8 +114,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9307,
-      "sha256": "6f6e29a695d0631dc33f6bade9e3758161110a5e8cdfa8be7297e88e460fb29c"
+      "bytes": 7601,
+      "sha256": "94600ab300b8bc689234a9e921adeaefd193ae3757ce295be39aa250b72b3bc6"
     },
     {
       "path": "certificates/exposition/examples.json",
@@ -769,33 +769,48 @@
     },
     {
       "path": "community/README.md",
-      "bytes": 3654,
-      "sha256": "08b69a3965c48d64632095e71851513972634ec4cd0cc4ea64a2ef59fba99cf5"
+      "bytes": 3622,
+      "sha256": "9621cd3154ebd9f45e3cbee2baa15f068116c07fa6f8a04154433f53a3b4f53c"
     },
     {
       "path": "community/ROADMAP.md",
-      "bytes": 9324,
-      "sha256": "b8b2d48cbac3618b2393d2b3503f2152206b3aeabcb90c8be46c18b578ae3de4"
+      "bytes": 9672,
+      "sha256": "029995a122ae3e87fedf69688253248d48f9df5058411fc86fb5c8014b14f4ec"
     },
     {
       "path": "community/architecture.md",
-      "bytes": 4032,
-      "sha256": "d37d86ef542b873bb65d7f8d0e53154617ec09af401b546cab4303f7af296563"
+      "bytes": 4066,
+      "sha256": "0aeb2e6711af70c07137842b5bf34d49247ff4f24b92635fa761bb73f786bf23"
     },
     {
       "path": "community/migration-inventory.md",
-      "bytes": 5263,
-      "sha256": "11ded1832e080bc33b65d3f458a5f8f76cb746d57ad4de854161be3e0337a960"
+      "bytes": 6828,
+      "sha256": "eb8c75ff7bd66f9c127ba2043815fb4b52c12fd3040be71382c41955875b6725"
     },
     {
       "path": "community/pilot.md",
-      "bytes": 5359,
-      "sha256": "3a4aba34bd410a472442a292c3e0784372631a7cc58343bc7870c418f184f25e"
+      "bytes": 5351,
+      "sha256": "e3f2abc6f6ea0789c8a692e61f01eb0b6d326772d36839710427ec0b6362cca7"
+    },
+    {
+      "path": "community/propose-program.md",
+      "bytes": 2472,
+      "sha256": "0d04f54225bb05ac5d4a428bf10a8bf38f753a431a00b4702d6ec74e49777e51"
+    },
+    {
+      "path": "community/reuse-and-credit.md",
+      "bytes": 1413,
+      "sha256": "4fb58c8657b36b07e3cc99facec4f7df0d1c5fe1024f478fc8f448380d16dfda"
+    },
+    {
+      "path": "community/review.md",
+      "bytes": 5407,
+      "sha256": "a46d063701fbc79c500c81c98718687aa60275645241f07929c6f2d79df63c24"
     },
     {
       "path": "community/submissions.md",
-      "bytes": 3440,
-      "sha256": "716ad26f889105d6bb5f31448866529813f5ed3691dc23f0d7dead793bbbf07e"
+      "bytes": 3424,
+      "sha256": "8f1b6072cbcfaf1f9a1ec365a515c1d6939d695bfc7c2ddd5fa7dc8d0ee0b47e"
     },
     {
       "path": "community/synthesis.md",
@@ -804,8 +819,8 @@
     },
     {
       "path": "docs/README.md",
-      "bytes": 4196,
-      "sha256": "19dec104d32af39ab5355eb7ac8ab8916f99f176872d533ace04657fff39955c"
+      "bytes": 4209,
+      "sha256": "689735f305bfc1d3ab32a02b64b9ce4c19b06535823a85e22fa4f3049ad5a6f7"
     },
     {
       "path": "docs/agent-coordination.md",
@@ -879,8 +894,8 @@
     },
     {
       "path": "docs/problems/b1-capture.md",
-      "bytes": 609,
-      "sha256": "05bc117ce79ebab66a71049747ed91d079513e2a20c76f6ea016c9ac82b3f76e"
+      "bytes": 552,
+      "sha256": "dec210ab1e34600eb93d56c83d0917a3a531e74d4ac7309ba7e650a6a97fddf9"
     },
     {
       "path": "docs/problems/capture-alternatives.md",
@@ -914,8 +929,8 @@
     },
     {
       "path": "docs/propose-program.md",
-      "bytes": 2451,
-      "sha256": "aeab6cb5828d8dc566aa85220edb78bf93e9e33c2154390b46b47e3567c8f0fc"
+      "bytes": 360,
+      "sha256": "aa3366b7b5ead38e9c16550d71073580ec65d6c5dd95fae70b247dfca25b2eae"
     },
     {
       "path": "docs/quickstarts/README.md",
@@ -964,13 +979,13 @@
     },
     {
       "path": "docs/reuse-and-credit.md",
-      "bytes": 1413,
-      "sha256": "4fb58c8657b36b07e3cc99facec4f7df0d1c5fe1024f478fc8f448380d16dfda"
+      "bytes": 269,
+      "sha256": "67dc3b516112ef9f1b448c893d843951d6d4d902cabee8b047b790a0944f70c3"
     },
     {
       "path": "docs/review.md",
-      "bytes": 5407,
-      "sha256": "a46d063701fbc79c500c81c98718687aa60275645241f07929c6f2d79df63c24"
+      "bytes": 560,
+      "sha256": "e944fd82ed661b5518e59e71894be8f2b194635546d71770d461753166856da4"
     },
     {
       "path": "docs/roadmap.md",
@@ -3804,8 +3819,8 @@
     },
     {
       "path": "research/programs/README.md",
-      "bytes": 1779,
-      "sha256": "9664fbc8ccb81724e09d1d3785810673a5234ea1e5e40b8566bd93e45b68c384"
+      "bytes": 1784,
+      "sha256": "9d947bbdc883f7d409b1c607c52d0b4dfe10baf476096af1969124ee6c22921e"
     },
     {
       "path": "scripts/agent-pilot/README.md",

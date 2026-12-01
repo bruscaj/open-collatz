@@ -38,6 +38,7 @@ The readiness tests are proposed, not claims that they have passed.
 - First concrete prototypes: [classical dynamics topic](../library/topics/classical-dynamics.md), [REL-21 result](../library/results/REL-21.md), and [seven-step capture investigation](../research/investigations/seven-step-capture.md).
 - The formal-result issue form and [mock intake / user trial plan](pilot.md) are drafted. No external submission, independent review or live user test is claimed.
 - A second result prototype, [REL-03](../library/results/REL-03.md), now illustrates partial formal coverage and a specific missing-multiplier candidate. The [contribution routes](README.md#find-a-first-contribution) distinguish local exercises, source mappings, reviews, new proofs and independent submissions. Existing starter guides flag overlapping PRs.
+- The first [editorial migration batch](migration-inventory.md#first-editorial-migration-batch) consolidates review, credit, program proposals and the B1 summary in their intended homes, retaining legacy paths and headings. The root README now directs visitors to the three maintained entry points rather than repeating the contribution catalogue.
 - Next: review these pages and run the checks, confirm candidate readiness with a maintainer, test actual contributor journeys and then align the site. Do not deploy draft-only links.
 
 ## Initial implementation backlog

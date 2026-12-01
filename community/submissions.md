@@ -11,7 +11,7 @@ This is a proposed pilot intake using existing GitHub issues and PRs. It does no
 | Formal result | Exact statement, named Lean declaration, public pinned source, dependencies, reproduction instructions and axiom information. |
 | New program | A question, related work and a checkable first task; a meaningful Lean seed is encouraged. |
 
-A dedicated [formal-result issue form](../.github/ISSUE_TEMPLATE/formal-result.yml) is included in the architecture draft; it becomes available in GitHub's issue chooser after merge. Use the existing [research-question form](https://github.com/bruscaj/open-collatz/issues/new?template=research-question.yml) or [program proposal process](../docs/propose-program.md) for other submissions. For a new formal result, include the following information in the issue:
+A dedicated [formal-result issue form](../.github/ISSUE_TEMPLATE/formal-result.yml) is included in the architecture draft; it becomes available in GitHub's issue chooser after merge. Use the existing [research-question form](https://github.com/bruscaj/open-collatz/issues/new?template=research-question.yml) or [program proposal process](propose-program.md) for other submissions. For a new formal result, include the following information in the issue:
 
 - Mathematical statement, exact model, domain and iteration conventions; motivation and scope.
 - Public repository URL and full commit SHA, file and fully qualified theorem name, and pinned Lean version/dependencies.
@@ -24,7 +24,7 @@ Independent authors can keep their repositories. Do not copy or execute third-pa
 
 Registration means the work is relevant and discoverable. Reproduction means a specific pinned artifact was checked. Statement-equivalence review asks whether the formal theorem actually proves the advertised mathematical statement. Human proof review and novelty assessment are separate. Integration means the project agrees to maintain a particular record or reusable result. None of these decisions implies all the others.
 
-For a formal result, inspect the exact elaborated statement, imports, permitted transitive axioms and proof closure; no unresolved `sorry` or unapproved axioms in the claimed proof. Record exactly which theorem and revision were checked, not a blanket endorsement of the repository. A successful build alone is insufficient. Existing [review standards](../docs/review.md) apply.
+For a formal result, inspect the exact elaborated statement, imports, permitted transitive axioms and proof closure; no unresolved `sorry` or unapproved axioms in the claimed proof. Record exactly which theorem and revision were checked, not a blanket endorsement of the repository. A successful build alone is insufficient. Existing [review standards](review.md) apply.
 
 Record accepted results through the existing claim catalogue or a linked external reference, with the author's credit and consent where applicable; avoid copying an entire project. Defer bulk ingestion and automatic external CI until a real intake pilot demonstrates a safe, sustainable workflow.
 
