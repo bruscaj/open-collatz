@@ -74,8 +74,8 @@
     },
     {
       "path": ".github/workflows/site-snapshot.yml",
-      "bytes": 3046,
-      "sha256": "c7e6a7963c0dcf100f8cc56fb67ce8970c151818f163c05d7eba009c7ebf2a9d"
+      "bytes": 2387,
+      "sha256": "e67b90bc01de3cfaa284bc4f24381f9d37a32530100e06efbaf1458a1095ba5e"
     },
     {
       "path": ".github/workflows/verify.yml",
@@ -784,13 +784,13 @@
     },
     {
       "path": "community/ROADMAP.md",
-      "bytes": 16356,
-      "sha256": "cf3e35e0b3346991d6f6b0bdbc819865281bbc8a87a7378644daa97ac8591031"
+      "bytes": 17229,
+      "sha256": "91edc1310ab574237e0bac26b37ec3fc3aefc3993d398c2b09e355a32512f407"
     },
     {
       "path": "community/allocation.md",
-      "bytes": 6568,
-      "sha256": "a60fb400f4bca155a8c97227e75abc9276182d531f4c7a1f8268edaf1ba9fe54"
+      "bytes": 6482,
+      "sha256": "5553b276ce02fc8dcb9128333f1b1f136940870e0b39fd74286abb5de7c9829b"
     },
     {
       "path": "community/architecture.md",
@@ -814,8 +814,8 @@
     },
     {
       "path": "community/pilot.md",
-      "bytes": 6468,
-      "sha256": "7a6e3eaa3ea034b4773a17a0e22b7a5e5248ca3ccc887271e2523a00946763d9"
+      "bytes": 12362,
+      "sha256": "b1036e9e8dceb8fb547320b7dd67980f0b8d193c77e866f5dd12f0ab8c002129"
     },
     {
       "path": "community/propose-program.md",
@@ -3614,8 +3614,8 @@
     },
     {
       "path": "library/formalization-links.md",
-      "bytes": 14553,
-      "sha256": "d74b137a3ecdc37617fed28a9b71e527d0386e496445c7591b75d149ddb5c838"
+      "bytes": 15075,
+      "sha256": "c5e46a5b318af07ac2c54734468f9ec5468fa2b16da653a1c0d86817c233c086"
     },
     {
       "path": "library/results/REL-03.md",
@@ -3873,6 +3873,56 @@
       "sha256": "9d947bbdc883f7d409b1c607c52d0b4dfe10baf476096af1969124ee6c22921e"
     },
     {
+      "path": "research/state/README.md",
+      "bytes": 13420,
+      "sha256": "5a3d7ecb8c69e7c3f4d9d81436b069b387de39338c0967b5f3a619ce154e7d84"
+    },
+    {
+      "path": "research/state/choir/README.md",
+      "bytes": 13182,
+      "sha256": "7c60aac46c504cc2f95a900c07225c539947aa9ae7daa855fb86d0dfa08ae32c"
+    },
+    {
+      "path": "research/state/choir/native-wire-smoke.json",
+      "bytes": 8402,
+      "sha256": "67e15187acaf6041223c360d8768f7746430e4ba757d1987642540b644adfada"
+    },
+    {
+      "path": "research/state/lean/README.md",
+      "bytes": 9742,
+      "sha256": "c7d6f9a7762ed0b74629fac085be4f6c893bccfc962a5cf23ce8c87d444dab64"
+    },
+    {
+      "path": "research/state/lean/common-futures-blueprint.md",
+      "bytes": 4446,
+      "sha256": "b67c03f8fb6c1d226402baef233b70a2efd34eaf7bef6a6397c059a631e3e690"
+    },
+    {
+      "path": "research/state/lean/common_futures.json",
+      "bytes": 1311,
+      "sha256": "6e8e3436eb09a7444ae75a72919630133ed0285b7fd6ed2590c080caa91c4b14"
+    },
+    {
+      "path": "research/state/lean/inventory_excerpt.json",
+      "bytes": 6200,
+      "sha256": "ee151b5aae55f3e3ec3501de02beccac0a8caee7384d03df1819145ba5b77414"
+    },
+    {
+      "path": "research/state/opn/README.md",
+      "bytes": 6886,
+      "sha256": "77a462dbda28563fae808a8b44a9a36049ce95d01318c1dbbd531eabd379a1d8"
+    },
+    {
+      "path": "research/state/pilots/rel03.json",
+      "bytes": 2631,
+      "sha256": "fc01745a8eba0e24c25a00f3dac8bcf2f8a22eaf18d1af54c5d6058fca8ce329"
+    },
+    {
+      "path": "research/state/pilots/rel21.json",
+      "bytes": 8114,
+      "sha256": "be8e8fe329dfea77781eb9cab32d1636e52458e55c4089dd2f89f526a1d11938"
+    },
+    {
       "path": "scripts/agent-pilot/README.md",
       "bytes": 4198,
       "sha256": "9342b51f022e8a7270b67f823675cba662c5a2bc23f03e54e4ee07a01c6de21e"
@@ -3943,6 +3993,46 @@
       "sha256": "9a160d935abbd9a2ee7018c5d5cae438ee832c1d9b633c80a060690bc4b276ad"
     },
     {
+      "path": "scripts/research_state/choir_bridge.py",
+      "bytes": 14815,
+      "sha256": "6c94e8f2144ff9fe6cf03c2847b009397c239dc69aa3f42dd2ef962f18a317ef"
+    },
+    {
+      "path": "scripts/research_state/lean_bridge.py",
+      "bytes": 20615,
+      "sha256": "43612354cf33157e1b4d488729962ae6a001b6062bf46a8cd941e65fc0a7a76d"
+    },
+    {
+      "path": "scripts/research_state/model.py",
+      "bytes": 11310,
+      "sha256": "a7954dd44b94bedb84cb4d12f9f0c4fd713acb533ef6e70f6083ad8531368f73"
+    },
+    {
+      "path": "scripts/research_state/opn_bridge.py",
+      "bytes": 3018,
+      "sha256": "2d5139a94cf42b5b93af844d908507c179ac20864b4d1301ec7db1ba732f64e5"
+    },
+    {
+      "path": "scripts/research_state/test_choir_bridge.py",
+      "bytes": 8321,
+      "sha256": "18cb0336e8ac792040cbb3a83fe20c60b4cd5245ceff795cc9e662036cc151cf"
+    },
+    {
+      "path": "scripts/research_state/test_lean_bridge.py",
+      "bytes": 12879,
+      "sha256": "0c504c9b2e5801828f6393eb2275f73a7ecf63ec7b227a532d6c39731d3964cf"
+    },
+    {
+      "path": "scripts/research_state/test_model.py",
+      "bytes": 5583,
+      "sha256": "0a2709ee1dd565181292969ea77788b861c486ed253de29162347dcd1d63abe6"
+    },
+    {
+      "path": "scripts/research_state/test_opn_bridge.py",
+      "bytes": 3376,
+      "sha256": "f9654b292cbe54d272e35e7edb5a565c7024f351fa06c3e7b7a1c7397015927d"
+    },
+    {
       "path": "scripts/scoped_ci.py",
       "bytes": 5348,
       "sha256": "aab69c6b59d6665f6797774458955e45a8acc6b4eb93c16c5e08acf1d9cd666e"
@@ -3959,8 +4049,8 @@
     },
     {
       "path": "scripts/test_distribution_integration.py",
-      "bytes": 3473,
-      "sha256": "5b1851e75273b50d0e51ae8681ed62a056350a166efe16afa1f9068b7befc2c4"
+      "bytes": 3162,
+      "sha256": "e59122b889252bbf3d66d6415fea5e6fb0c3af7e902f460203915a2e8451dc38"
     },
     {
       "path": "scripts/test_formalization_frontier.py",
@@ -3984,8 +4074,8 @@
     },
     {
       "path": "scripts/verify.py",
-      "bytes": 15732,
-      "sha256": "abc14ef70fcade24d7bd7f6c066130cbd35552817612ffcd048f159df5018d3b"
+      "bytes": 16178,
+      "sha256": "c65be87a992efa6213c7527d58b2c9b20ed2313f098dd75272f30ba8abe0763f"
     },
     {
       "path": "scripts/volunteer/Dockerfile.lean",

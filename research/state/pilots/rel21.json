@@ -1,0 +1,217 @@
+{
+  "schema": 1,
+  "campaign": {
+    "id": "rel21-seven-step",
+    "title": "Seven-step capture (source-mapping pilot)",
+    "question": "Can every positive normalized phased state be captured for the fixed word (0,0,1,-1,0,1,-1)?",
+    "roots": [
+      "global-capture"
+    ]
+  },
+  "statements": [
+    {
+      "id": "global-capture",
+      "statement": "For every phase p and natural z > 0, Captured (p,z), in the pinned normalized seven-step dynamics.",
+      "evidence": []
+    },
+    {
+      "id": "b1-capture",
+      "statement": "The exact proposition Collatz.SevenStepCertificate.B1Obligation in the pinned frontier project.",
+      "evidence": []
+    },
+    {
+      "id": "complement-capture",
+      "statement": "For every natural t > 0 with not B1SelfCertified t, Captured (.p1,6*t).",
+      "evidence": [],
+      "formal_source": {
+        "repository": "bruscaj/open-collatz",
+        "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+        "path": "lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean",
+        "declaration": "Collatz.SevenStepCertificate.B1FinalObligation"
+      }
+    },
+    {
+      "id": "complement-progress",
+      "statement": "Candidate: every positive t outside B1SelfCertified is captured or coalesces (with both clocks) with a strictly smaller positive B1 parameter. Requires a separate exact statement and proof of the assembly.",
+      "evidence": []
+    }
+  ],
+  "reductions": [
+    {
+      "id": "b1-to-global",
+      "conclusion": "global-capture",
+      "premises": [
+        "b1-capture"
+      ],
+      "status": "source-mapped",
+      "evidence": [
+        "entry-assembly"
+      ],
+      "scope": "Pinned conditional entry theorem; does not establish the premise."
+    },
+    {
+      "id": "complement-to-b1",
+      "conclusion": "b1-capture",
+      "premises": [
+        "complement-capture"
+      ],
+      "status": "source-mapped",
+      "evidence": [
+        "induction-assembly"
+      ],
+      "scope": "Pinned conditional strong induction; complement remains open."
+    },
+    {
+      "id": "complement-to-global",
+      "conclusion": "global-capture",
+      "premises": [
+        "complement-capture"
+      ],
+      "status": "source-mapped",
+      "evidence": [
+        "global-assembly"
+      ],
+      "scope": "Pinned conditional theorem; an alternate cut with fewer assembly steps, not a different proved conclusion."
+    },
+    {
+      "id": "candidate-progress",
+      "conclusion": "complement-capture",
+      "premises": [
+        "complement-progress"
+      ],
+      "status": "candidate",
+      "evidence": [
+        "investigation"
+      ],
+      "scope": "Candidate research direction; assembly not checked or represented as an accepted route."
+    }
+  ],
+  "obligations": [
+    {
+      "id": "capture-complement",
+      "statement": "complement-capture",
+      "kind": "research",
+      "state": "open",
+      "acceptance": "Resolve the exact pinned B1FinalObligation for all positive complementary t, or submit a precisely scoped partial result. No bounded search suffices.",
+      "evidence": [
+        "global-assembly",
+        "guard-obstruction"
+      ],
+      "issue": 7
+    },
+    {
+      "id": "review-equivalence",
+      "statement": "global-capture",
+      "kind": "review",
+      "state": "candidate",
+      "acceptance": "Map the normalized equivalence and conditional physical transfer to exact hypotheses, with pinned declarations; independent human review is separate.",
+      "evidence": [
+        "global-assembly"
+      ],
+      "issue": 22
+    },
+    {
+      "id": "investigate-descent",
+      "statement": "complement-progress",
+      "kind": "research",
+      "state": "candidate",
+      "acceptance": "Specify a new guard and both coalescence clocks, a common phased endpoint, and strictly smaller positive original B1 parameter; check overlap and prove the claimed scope.",
+      "evidence": [
+        "investigation"
+      ],
+      "issue": 15
+    }
+  ],
+  "evidence": [
+    {
+      "id": "entry-assembly",
+      "kind": "historical-lean",
+      "source": {
+        "repository": "bruscaj/open-collatz",
+        "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+        "path": "lean/frontier/Collatz/SevenStepCertificate/B1Entry.lean",
+        "declaration": "Collatz.SevenStepCertificate.global_capture_of_b1_alone"
+      },
+      "scope": "B1Obligation implies global normalized capture; historical inventory only.",
+      "attribution": "Open Collatz contributors; original attribution in pinned repository history. Imported metadata, not a new proof or review.",
+      "claim_id": "REL-21",
+      "assurance": {
+        "repository": "bruscaj/open-collatz",
+        "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+        "path": "lean/inventory.json"
+      }
+    },
+    {
+      "id": "induction-assembly",
+      "kind": "historical-lean",
+      "source": {
+        "repository": "bruscaj/open-collatz",
+        "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+        "path": "lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean",
+        "declaration": "Collatz.SevenStepCertificate.full_b1_of_final_obligation"
+      },
+      "scope": "B1FinalObligation implies B1Obligation; historical inventory only.",
+      "attribution": "Open Collatz contributors; original attribution in pinned repository history. Imported metadata, not a new proof or review.",
+      "claim_id": "REL-21",
+      "assurance": {
+        "repository": "bruscaj/open-collatz",
+        "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+        "path": "lean/inventory.json"
+      }
+    },
+    {
+      "id": "global-assembly",
+      "kind": "historical-lean",
+      "source": {
+        "repository": "bruscaj/open-collatz",
+        "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+        "path": "lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean",
+        "declaration": "Collatz.SevenStepCertificate.global_capture_iff_final_obligation"
+      },
+      "scope": "Equivalence of global normalized capture and B1FinalObligation; historical inventory only. Physical transfer is separately conditional.",
+      "attribution": "Open Collatz contributors; original attribution in pinned repository history. Imported metadata, not a new proof or review.",
+      "claim_id": "REL-21",
+      "assurance": {
+        "repository": "bruscaj/open-collatz",
+        "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+        "path": "lean/inventory.json"
+      }
+    },
+    {
+      "id": "guard-obstruction",
+      "kind": "obstruction",
+      "source": {
+        "repository": "bruscaj/open-collatz",
+        "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+        "path": "claims.json"
+      },
+      "scope": "REL-21 records t \u2261 19 mod 128 outside the five guards. This obstructs the existing guard cover, not capture.",
+      "attribution": "Open Collatz contributors; original attribution in pinned repository history. Imported metadata, not a new proof or review.",
+      "claim_id": "REL-21"
+    },
+    {
+      "id": "investigation",
+      "kind": "proposal",
+      "source": {
+        "repository": "bruscaj/open-collatz",
+        "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+        "path": "research/investigations/seven-step-capture.md"
+      },
+      "scope": "Public dossier identifies new guards, smaller-partner rules and precise obstructions as directions. Candidate only.",
+      "attribution": "Open Collatz contributors; original attribution in pinned repository history. Imported metadata, not a new proof or review.",
+      "claim_id": "REL-21"
+    }
+  ],
+  "attempts": [
+    {
+      "id": "imported-guard-gap",
+      "obligation": "capture-complement",
+      "outcome": "obstruction",
+      "summary": "Imported recorded guard-coverage obstruction, not a newly executed experiment or an actual uncaptured trajectory.",
+      "evidence": [
+        "guard-obstruction"
+      ],
+      "attribution": "Open Collatz contributors; original attribution in pinned repository history. Imported metadata, not a new proof or review."
+    }
+  ]
+}

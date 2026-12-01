@@ -96,3 +96,7 @@ The optional tool first calls the existing campaign validator, then forward-chai
 ### Resource-aware planning
 
 See the [allocation pilot](../community/allocation.md) for exact bounded portfolio optimization over the same source-mapped closure rules. It compares explicitly supplied hypothetical costs and root weights without treating unpriced tasks as free or candidate routes as established. A new combined-interface regression uses the actual pinned REL-03 and REL-21 campaigns; after #85 is integrated, it uses the current local validator and fixtures. This does not change the standalone discovery data format or published task authority.
+
+### Integrated source candidate
+
+The consolidated draft #87 includes #85 and #86. The local model and both real campaign fixtures are installed in this candidate; the combined-interface test is now required rather than optional. Earlier notes about separate drafts and a transitional sparse checkout describe the historical development sequence. The proof registry, original source pins and approval boundaries are unchanged. Full release and native external gate verification remain separate from these metadata checks.

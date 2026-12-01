@@ -1,6 +1,5 @@
-"""Check the optional joint research-state interface against real pilot files."""
+"""Check the integrated research-state interface against real pilot files."""
 import importlib.util
-import os
 from pathlib import Path
 import unittest
 
@@ -15,12 +14,10 @@ ROOT = Path(__file__).resolve().parents[1]
 class DistributionIntegration(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        pilot = ROOT if (ROOT / 'scripts/research_state/model.py').is_file() else ROOT / '.integration/research-state'
+        pilot = ROOT
         model_path = pilot / 'scripts/research_state/model.py'
         if not model_path.is_file():
-            if os.environ.get('RESEARCH_STATE_REQUIRED') == 'true':
-                raise RuntimeError('required research-state integration checkout missing')
-            raise unittest.SkipTest('research-state pilot not installed; standalone discovery remains available')
+            raise RuntimeError('integrated research-state model missing')
         spec = importlib.util.spec_from_file_location('integration_research_state_model', model_path)
         cls.model = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(cls.model)

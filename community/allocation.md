@@ -58,7 +58,7 @@ The output includes the scenario and input digests, baseline reachability, expli
 
 ## Integration and future work
 
-The transition CI test checks out the exact #85 model and its two pilot files in a separate read-only job when the model is not already installed. After combining the drafts, prefer the local integrated model and remove the transitional pinned checkout. Test the actual association, conditional closure and synthetic portfolio against the pinned examples. At merge, regenerate the union manifest and retain both release-verification hooks; do not overwrite one branch's additions with the other's.
+The consolidated source candidate installs the #85 model and both pilot files locally. The lightweight read-only snapshot test and existing full release verifier exercise the actual association, conditional closure and synthetic portfolio against the full registry. The transitional sparse checkout is retired; both release-verification hooks and the union manifest are retained. Final-head CI remains required.
 
 No solver result authorizes assignment, execution, contributor spending, merging, external submission or proof acceptance. A human or agent can inspect the portfolio, choose a bounded deliverable, check overlap and readiness, and then use the existing coordination process. A zero conditional value says nothing about the exploratory or educational value of an attempt.
 
