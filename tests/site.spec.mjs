@@ -667,3 +667,35 @@ test('formal mathematics routes expose reusable projects and original research w
     expect(page.url()).toContain('formal.html#formal-potentials');
   } finally { await context.close(); }
 });
+
+
+test('formalization discovery preserves original credit and distinguishes references without JavaScript', async ({browser, baseURL}) => {
+  const context = await browser.newContext({javaScriptEnabled:false,viewport:{width:320,height:800}});
+  try {
+    const page = await context.newPage();
+    await page.goto(new URL('formal.html#formal-coverage',baseURL).href);
+    const preview = page.locator('#formalization-preview');
+    await expect(preview).toHaveAttribute('data-catalogue-sha256','196056c69ecf09fb281aba7fb9a193a926273803c10a3c8cb2f43704354d859e');
+    await expect(preview.locator('[data-formal-result]')).toHaveCount(2);
+    await expect(preview.locator('[data-formal-link]')).toHaveCount(3);
+    const parity = preview.locator('[data-formal-result="REL-03"]');
+    await expect(parity).toContainText('By Open-Collatz contributors');
+    await expect(parity).toContainText('Individual attribution unrecorded');
+    await expect(parity).toContainText('Supporting correspondence');
+    await expect(parity).toContainText('not established by this declaration');
+    await expect(parity.getByRole('link',{name:'Pinned Lean source ↗'})).toHaveAttribute('href', /\/blob\/06e8d93207411941a134d4dbc3608b48d49e7f8a\/lean\/inverse\/Collatz\/Admissibility\.lean$/);
+    const capture = preview.locator('[data-formal-result="REL-21"]');
+    await expect(capture.locator('[data-formal-link]')).toHaveCount(2);
+    await expect(capture).toContainText('The universal complement proposition is open');
+    await expect(capture).toContainText('not a confirmed-ready formalization task');
+    await expect(page.locator('#formalization-preview + p')).toContainText('not reserved or confirmed-ready tasks');
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    await page.getByRole('link',{name:'Link an existing formalization',exact:true}).click();
+    const intake = page.locator('#formalization-link');
+    await expect(intake.getByRole('heading',{name:'Link an existing formalization'})).toBeVisible();
+    await expect(intake).toContainText('No new proof or fresh Lean run is required');
+    await expect(intake.getByRole('link',{name:'Open the formalization-link form on GitHub ↗'})).toHaveAttribute('href','https://github.com/bruscaj/open-collatz/issues/new?template=formalization-link.yml');
+    await expect(page.locator('#submissions').getByRole('link',{name:'Submit an independent written or computational result ↗'})).toHaveAttribute('href','https://github.com/bruscaj/open-collatz/issues/new?template=independent-result.yml');
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  } finally { await context.close(); }
+});

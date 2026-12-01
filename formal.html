@@ -24,7 +24,7 @@
 <div class="section-title"><h1 id="formal-title">Formal mathematics</h1><a href="library.html">Mathematical library ↗</a></div>
 <p class="page-intro">We are building a shared body of definitions, reusable lemmas and theorems in Lean. Formal mathematics is a way to develop new research as well as verify written arguments. You can contribute original formal work, extend a proof, improve foundations or participate without Lean. The Collatz conjecture remains open.</p>
 <div class="quick-start"><a class="button primary" href="#formal-projects">Browse Lean projects</a><a class="button" href="contribute.html#formal-research">Develop mathematics in Lean</a><a class="button" href="contribute.html#formal-submission">Submit a formalized result</a></div>
-<nav class="library-jump" aria-label="Formal mathematics sections"><a href="#formal-projects">Projects and declarations</a><a href="#formal-examples">From theorem to research</a><a href="#formal-contributions">Contribution routes</a><a href="#formal-evidence">Evidence and reuse</a></nav>
+<nav class="library-jump" aria-label="Formal mathematics sections"><a href="#formal-projects">Projects and declarations</a><a href="#formal-examples">From theorem to research</a><a href="#formal-coverage">Result coverage and gaps</a><a href="#formal-contributions">Contribution routes</a><a href="#formal-evidence">Evidence and reuse</a></nav>
 <h2 class="subheading" id="formal-projects">Projects and declarations</h2>
 <p class="about-copy">Choose by mathematical subject, then read the pinned project guide and its declaration inventory. The 13 existing projects have independent build environments; they are not one importable Lean package. The <a href="https://github.com/bruscaj/open-collatz/blob/main/library/formal-mathematics.md">maintained formal mathematics guide</a> explains their scopes, toolchains and integration policy.</p>
 <div class="pathway-grid">
@@ -52,10 +52,59 @@
 <article class="pathway"><p class="kicker">REL-21 · Proved reduction, open target</p><h3>Reduce a global capture question</h3><p><code>global_capture_iff_final_obligation</code> identifies an exact remaining normalized capture proposition. That proposition remains open. This theorem makes the next research obligation precise.</p><a href="https://github.com/bruscaj/open-collatz/blob/main/library/results/REL-21.md">Exact equivalence and limits ↗</a><a href="research.html#programs">Research questions ↗</a><a href="https://github.com/bruscaj/open-collatz/blob/main/lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean">Lean reduction source ↗</a></article>
 </div>
 <p class="quickstart-note">These are existing examples of mathematical reuse and proof development, not newly proved results or assigned tasks.</p>
+<h2 class="subheading" id="formal-coverage">Browse mathematical results and formalizations</h2>
+<p class="about-copy">The original result and each formal artifact retain separate credit. A correspondence link records the exact scope and evidence, not a blanket verdict on the theorem. These two examples and three relationships are a static pilot view of the maintained <a href="https://github.com/bruscaj/open-collatz/blob/main/library/formalization-links.json">source-linked records ↗</a>. The catalogue is not exhaustive.</p>
+<div class="pathway-grid" id="formalization-preview" data-source-revision="fc946983e6eb3ed05fd56511128cdd5c6bb51119" data-catalogue-sha256="196056c69ecf09fb281aba7fb9a193a926273803c10a3c8cb2f43704354d859e">
+<article class="pathway" data-formal-result="REL-03">
+<p class="kicker">REL-03 · Source-linked pilot</p>
+<h3>Finite parity words and affine branches</h3>
+<p><strong>By Open-Collatz contributors</strong> — original manuscript byline.</p>
+<p><a href="https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/papers/periodic_forcing/tex/foundations.tex">Original mathematical source (prop:affine-parity) ↗</a> · <a href="https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/papers/periodic_forcing/paper.tex">Byline and citation source ↗</a></p>
+<details class="contribution-template"><summary>Result-specific citation</summary><p style="overflow-wrap:anywhere">Open-Collatz contributors. Periodic forcing of the shortcut Collatz map (2026), proposition Finite parity words. Pinned manuscript revision 06e8d93207411941a134d4dbc3608b48d49e7f8a. Classical parity coding credited to the cited literature.</p></details>
+<h4>Linked formal artifacts</h4>
+<div data-formal-link="rel03-parity-lift" class="contribution-template">
+<p><strong>Supporting correspondence</strong> · Source-inspected · Historical inventory</p>
+<p><code style="overflow-wrap:anywhere">Collatz.Physical.signed_parity_lift</code></p>
+<p>Formalization authors: Individual attribution unrecorded in the inspected sources.</p>
+<p>Dyadic input lifts preserve final phase and have a positive odd affine multiplier in the signed continued model.</p><p><strong>Limit:</strong> The full finite parity-word/residue bijection and exact power-of-three multiplier are not established by this declaration.</p>
+<p><a href="https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/lean/inverse/Collatz/Admissibility.lean">Pinned Lean source ↗</a> · <a href="https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/lean/inventory.json">Historical evidence ↗</a> · <a href="https://github.com/bruscaj/open-collatz/blob/f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502/library/results/REL-03.md">Correspondence source ↗</a></p>
+<details><summary>Credit and verification scope</summary><p>Mapping credit: Open-Collatz contributors (project-level only). ChatGPT-assisted source inspection and metadata mapping; no fresh Lean execution or independent human review.</p><p>Toolchain: leanprover/lean4:v4.24.0. Recorded axioms: propext, Quot.sound. MIT; preserve original notices. Individual formalization byline not established by the inspected sources.</p></details>
+</div>
+<p><strong>Candidate:</strong> Search for an equivalent prefix-parity preservation lemma. If none is found, consider formalizing the bounded specification. Check current overlap and readiness first.</p><a href="contribute.html?claim=REL-03&amp;revision=06e8d93207411941a134d4dbc3608b48d49e7f8a#formalize">Inspect the bounded candidate ↗</a>
+</article>
+<article class="pathway" data-formal-result="REL-21">
+<p class="kicker">REL-21 · Source-linked pilot</p>
+<h3>Seven-step capture and the B1 reduction</h3>
+<p><strong>By Open-Collatz contributors</strong> — original manuscript byline.</p>
+<p><a href="https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/papers/periodic_forcing/tex/frontier.tex">Original mathematical source (thm:b1-complement) ↗</a> · <a href="https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/papers/periodic_forcing/paper.tex">Byline and citation source ↗</a></p>
+<details class="contribution-template"><summary>Result-specific citation</summary><p style="overflow-wrap:anywhere">Open-Collatz contributors. Periodic forcing of the shortcut Collatz map (2026), B1-complement theorem. Pinned manuscript revision 06e8d93207411941a134d4dbc3608b48d49e7f8a.</p></details>
+<h4>Linked formal artifacts</h4>
+<div data-formal-link="rel21-normalized-component" class="contribution-template">
+<p><strong>Partial correspondence</strong> · Source-inspected · Historical inventory</p>
+<p><code style="overflow-wrap:anywhere">Collatz.SevenStepCertificate.global_capture_iff_final_obligation</code></p>
+<p>Formalization authors: Individual attribution unrecorded in the inspected sources.</p>
+<p>Exact normalized equivalence between global capture and B1FinalObligation; a component of the physical-language theorem.</p><p><strong>Limit:</strong> Normalized equivalence alone is not the full physical-language statement. The universal complement proposition is open.</p>
+<p><a href="https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean">Pinned Lean source ↗</a> · <a href="https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/lean/inventory.json">Historical evidence ↗</a> · <a href="https://github.com/bruscaj/open-collatz/blob/f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502/library/results/REL-21.md">Correspondence source ↗</a></p>
+<details><summary>Credit and verification scope</summary><p>Mapping credit: Open-Collatz contributors (project-level only). ChatGPT-assisted source inspection and metadata mapping; no fresh Lean execution or independent human review.</p><p>Toolchain: leanprover/lean4:v4.24.0. Recorded axioms: propext, Quot.sound, Classical.choice. MIT; preserve original notices. Individual formalization byline not established by the inspected sources.</p></details>
+</div>
+<div data-formal-link="rel21-physical-direction" class="contribution-template">
+<p><strong>Partial correspondence</strong> · Source-inspected · Historical inventory</p>
+<p><code style="overflow-wrap:anywhere">Collatz.SevenStepCertificate.global_safe_physical_capture_of_final_obligation</code></p>
+<p>Formalization authors: Individual attribution unrecorded in the inspected sources.</p>
+<p>Forward physical transfer assuming B1FinalObligation and PhysicalSafe.</p><p><strong>Limit:</strong> Does not remove the remaining hypothesis or establish the reverse implication by this declaration alone. No ordinary Collatz result.</p>
+<p><a href="https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean">Pinned Lean source ↗</a> · <a href="https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/lean/inventory.json">Historical evidence ↗</a> · <a href="https://github.com/bruscaj/open-collatz/blob/f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502/library/results/REL-21.md">Correspondence source ↗</a></p>
+<details><summary>Credit and verification scope</summary><p>Mapping credit: Open-Collatz contributors (project-level only). ChatGPT-assisted source inspection and metadata mapping; no fresh Lean execution or independent human review.</p><p>Toolchain: leanprover/lean4:v4.24.0. Recorded axioms: propext, Quot.sound, Classical.choice. MIT; preserve original notices. Individual formalization byline not established by the inspected sources.</p></details>
+</div>
+<p><strong>Candidate:</strong> Review the precise correspondence between the normalized equivalence, physical transfer and written theorem. The remaining capture obligation is open, not a confirmed-ready formalization task.</p><a href="https://github.com/bruscaj/open-collatz/issues/22">Coordinate correspondence review ↗</a>
+</article>
+</div>
+<p class="quickstart-note">Historical inventory and source inspection are not fresh proof verification or independent human review. Partial coverage and missing catalogue links do not prove the absence of a formalization. These are suggestions, not reserved or confirmed-ready tasks. <a href="https://github.com/bruscaj/open-collatz/blob/main/library/formalization-links.md">Read the relationship and discovery policy ↗</a>.</p>
+<p><a class="button" href="contribute.html#formalization-link">Link an existing formalization</a></p>
 <h2 class="subheading" id="formal-contributions">Contribute formal mathematics</h2>
 <div class="pathway-grid">
 <article class="pathway"><h3>Develop new mathematics in Lean</h3><p>Start with a definition, precise conjecture or small theorem. Build a new argument directly in Lean; record unresolved propositions separately from checked proofs.</p><a href="contribute.html#formal-research">Start a formal research contribution ↗</a></article>
 <article class="pathway"><h3>Formalize existing mathematics</h3><p>Match a written result to its exact statement and existing declarations, or formalize one missing step.</p><a href="contribute.html#formalize">Find a formalization candidate ↗</a></article>
+<article class="pathway"><h3>Link an existing formalization</h3><p>Found a public Lean proof of known mathematics? Cite the original result and existing formal artifact, credit their authors separately and describe any unassessed correspondence. You do not need to write or rerun the proof.</p><a href="contribute.html#formalization-link">Prepare a formalization link ↗</a></article>
 <article class="pathway"><h3>Build reusable foundations</h3><p>Improve a shared definition, lemma, interface or module boundary. Explain the later mathematical work it supports, and check version and model compatibility.</p><a href="contribute.html#formal-foundations">Propose a shared library contribution ↗</a></article>
 <article class="pathway"><h3>Submit independent formal work</h3><p>Already have a Lean result? Keep it in your repository. You may separately request registration, verification, integration or collaboration.</p><a href="contribute.html#formal-submission">Prepare a formalized-result submission ↗</a></article>
 </div>
