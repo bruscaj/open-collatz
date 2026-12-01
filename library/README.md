@@ -10,7 +10,7 @@ The collective library is the maintained reading layer of Open Collatz: definiti
 | Periodically forced dynamics | [Program guide](../docs/general/periodic-forcing.md) |
 | Finite parity words and affine dynamics | [Read the worked topic](topics/finite-parity-words.md), [REL-03](results/REL-03.md) |
 | Perturbation distance and trajectory fusion | [Track and mathematics](../docs/tracks/perturbation-distance.md) |
-| Guarded branches and basin algebra | [Track and mathematics](../docs/tracks/basin-algebra.md) |
+| Common futures and basin algebra | [Read the worked two-clock example](topics/common-futures.md), [track and mathematics](../docs/tracks/basin-algebra.md) |
 | Inverse dynamics and pressure | [Track and mathematics](../docs/tracks/inverse-dynamics.md) |
 | Forcing words and synchronization | [Track and mathematics](../docs/tracks/forcing-words.md) |
 | Finite-information potentials and admissible words | [Research papers](../papers/README.md) and [related problems](../docs/general/related-problems.md) |

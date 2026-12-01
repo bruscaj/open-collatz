@@ -34,6 +34,10 @@ This is an equivalence in normalized coordinates. A positive B1 parameter t laun
 
 The pinned frontier toolchain is Lean 4.24.0. The saved inventory is historical evidence, not a fresh build performed for this page. For clean replay and inventory comparison use the [existing Lean verification instructions](../../lean/README.md#reproduce-the-checks). The separate development updates in the public paper are not automatically included in this pinned formal theorem.
 
+## Learn the reduction mechanism
+
+The [common-futures topic](../topics/common-futures.md) derives an existing whole-ray example and distinguishes a legal smaller-partner rule from a complete cover. The example is a reduction, not a proof of the remaining proposition.
+
 ## Contribute
 
 - Review the exact statement and proof, including the coordinate translation and direction of the physical implication. Report scope and revision using [independent review #22](https://github.com/bruscaj/open-collatz/issues/22).

@@ -11,6 +11,7 @@ A small pilot should establish that the new organization helps actual people. Do
 | Lean contributor | Open [REL-21](../library/results/REL-21.md), find the exact declaration and pinned axioms. | Do they avoid reproving an existing theorem? |
 | Independent reviewer | Compare the normalized equivalence to the physical-language summary and state the direction and conditions of each implication. | Does the resulting review have a precise scope, source revision and outcome? |
 | Independent author | Prepare a [formal-result submission](submissions.md) without relocating their project. | Can they supply an exact statement and immutable proof source? |
+| Mathematical reader | Read the [common-futures topic](../library/topics/common-futures.md) and explain why a smaller B1 partner suffices only conditionally. | Can they distinguish matching phase, a whole-ray reduction, and a total induction cover? |
 | Library editor | Read the [finite parity topic](../library/topics/finite-parity-words.md) and its linked result; identify a missing definition, incorrect inference or unnecessary duplication. | Can they explain the distinction between the odd multiplier and the exact multiplier, and propose a source-linked improvement? |
 
 Use [existing contributor pilot #26](https://github.com/bruscaj/open-collatz/issues/26) to coordinate a small consenting trial when the draft is reviewed. Track completion, time spent finding the task, setup/coordination friction, review burden and integration outcome. Do not turn the exercises into research spam.

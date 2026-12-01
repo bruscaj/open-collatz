@@ -774,8 +774,8 @@
     },
     {
       "path": "community/ROADMAP.md",
-      "bytes": 10258,
-      "sha256": "e6955b9277b3f04cf7b782847e69d291196409e3a4ae00cd3d26d8665fb13fd8"
+      "bytes": 10556,
+      "sha256": "4dddbfb4ba36bc2499febde89d0523c6ea6a827b794fdf48dc797f50eeb8a743"
     },
     {
       "path": "community/architecture.md",
@@ -789,8 +789,8 @@
     },
     {
       "path": "community/pilot.md",
-      "bytes": 5580,
-      "sha256": "dc8681ddf83c92e63c8c16632b6cd9f626b4975c887a756d530ff327159f6c57"
+      "bytes": 5832,
+      "sha256": "1fcc5da63bc3653dc8fee76b861a6e66760a924d64bd93779f5840cb117cb5b7"
     },
     {
       "path": "community/propose-program.md",
@@ -814,8 +814,8 @@
     },
     {
       "path": "community/synthesis.md",
-      "bytes": 3785,
-      "sha256": "c8fde890be4a5a0fe5ba625bedc491b85bc904f15f6fc5e80d148456e5f6bb5a"
+      "bytes": 4576,
+      "sha256": "3776993c70ae5a3a49abecf328b0109ee4bb77b259c53c459b7768746f56d76e"
     },
     {
       "path": "docs/README.md",
@@ -3574,8 +3574,8 @@
     },
     {
       "path": "library/README.md",
-      "bytes": 2775,
-      "sha256": "a03aa0864b8e4ded29b2c5cab5431067bbd2a54fdc8ffc6803ccf8ac6564c907"
+      "bytes": 2836,
+      "sha256": "635b5db7666b675e78bef5cd0b883b24ab0c4d7e8c6747efefb5d13f40c54f93"
     },
     {
       "path": "library/results/REL-03.md",
@@ -3584,8 +3584,8 @@
     },
     {
       "path": "library/results/REL-21.md",
-      "bytes": 3705,
-      "sha256": "15c35f74ce7cbf3a3d43a6353ddc41b10b873b9883f1cb195b1debd7d8536bdb"
+      "bytes": 3974,
+      "sha256": "f9996ac77eaea8af6b9de684c2af3fb93bc990d6608b58d6271c76e98314aa05"
     },
     {
       "path": "library/topics/classical-dynamics.md",
@@ -3593,9 +3593,14 @@
       "sha256": "2b411f32ebe30e04c581f1c9f306d5e4e737945352041c1b52e9ca37931b729d"
     },
     {
+      "path": "library/topics/common-futures.md",
+      "bytes": 6760,
+      "sha256": "8cdba43874442e2bdec92954c70af43a25c30f587bb2da7e525f6669fe021018"
+    },
+    {
       "path": "library/topics/finite-parity-words.md",
-      "bytes": 6610,
-      "sha256": "0849471caa015212a1a9325e54056e6b7079a0eaebb1876090c12efed239159f"
+      "bytes": 6606,
+      "sha256": "cf66d5ffa5ad30536245ee1521c2ec953c44c6cb2adbc53b7451abff16ae8e84"
     },
     {
       "path": "paper.pdf",
@@ -3819,8 +3824,8 @@
     },
     {
       "path": "research/investigations/seven-step-capture.md",
-      "bytes": 4149,
-      "sha256": "d1124f7c14d6a98ef241b0622fa70ababe2dc9afaf07ca54674ab3f2779a9b25"
+      "bytes": 4340,
+      "sha256": "53ab47ca7dd9695bd06cd00698900b73aefd4913b06e1cabaf9ca57fa087ea2d"
     },
     {
       "path": "research/programs/README.md",

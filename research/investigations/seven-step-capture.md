@@ -35,7 +35,7 @@ The [canonical blueprint](../../docs/blueprints/seven-step-capture.md) links the
 - Review alternative sufficient conditions in [#8](https://github.com/bruscaj/open-collatz/issues/8) and [#13](https://github.com/bruscaj/open-collatz/issues/13).
 - Establish a precise obstruction to a proposed class of certificates, rather than repeating bounded searches with no mathematical endpoint.
 
-A smaller height at a different phase is not by itself a valid B1 induction partner. The source and partner must have the stated domains, the same phased future and, for a B1 reduction, a strictly smaller positive original parameter.
+The [worked common-futures topic](../../library/topics/common-futures.md) shows how a two-clock identity produces a sound whole-ray reduction and why this does not prove the full complement. A smaller height at a different phase is not by itself a valid B1 induction partner. The source and partner must have the stated domains, the same phased future and, for a B1 reduction, a strictly smaller positive original parameter.
 
 ## One bounded first contribution
 

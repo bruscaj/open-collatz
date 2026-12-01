@@ -31,3 +31,7 @@ Examples of valuable synthesis include identifying duplicate lemmas, proving equ
 **What is still missing:** the candidate's compiled formal statement/proof, a comprehensive overlap search, a human assessment of the exposition, and a genuinely independent contributor completing a follow-on task. No readiness gate has been passed by this editorial cycle alone.
 
 Ask an uninvolved reader to find the exact hypothesis and smallest next step using the topic and result pages. If this fails, revise the maintained pages rather than add another parallel summary. When a real contribution lands, record a concise source-linked change here or in the maintained investigation, not a second task database.
+
+## Second editorial synthesis checkpoint
+
+The [common-futures topic](../library/topics/common-futures.md) connects the existing formal coalescence and guarded-rule algebra, REL-23's written two-clock ray and the REL-21 conditional induction. It preserves three distinct scopes: finite replay, whole-ray identity, and universal coverage. The 35 affine steps were replayed using both normalized and signed coordinates, including symbolic parity and positivity checks. The public source already contains the identity; this is an explanatory integration, not a newly discovered theorem. The next useful research route is a scoped composition or obstruction under #19; the published two-clock replay already has related PR #31. Human review and a real follow-on contribution remain outstanding.

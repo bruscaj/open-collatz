@@ -41,6 +41,7 @@ The readiness tests are proposed, not claims that they have passed.
 - The first [editorial migration batch](migration-inventory.md#first-editorial-migration-batch) consolidates review, credit, program proposals and the B1 summary in their intended homes, retaining legacy paths and headings. The root README now directs visitors to the three maintained entry points rather than repeating the contribution catalogue.
 - The [website companion draft #81](https://github.com/bruscaj/open-collatz/pull/81) implements the public navigation, exact bounded orbit comparison and claim-aware contribution routes. Its earlier browser checkpoints passed; latest-head checks and deployment remain separate.
 - A [first synthesis checkpoint](synthesis.md#first-completed-editorial-synthesis-checkpoint) produces a substantive [finite parity topic](../library/topics/finite-parity-words.md) and narrows the REL-03 proof-development interface. It has not received independent human review or a fresh Lean build.
+- A second [editorial synthesis checkpoint](synthesis.md#second-editorial-synthesis-checkpoint) explains common futures, the existing two-clock ray and the conditional induction. The website companion exposes the same reading-to-research route; it does not advertise the example as unclaimed work.
 - Next: review these pages and run the checks, confirm candidate readiness with a maintainer, test actual contributor journeys and coordinate website cutover. Do not deploy draft-only links.
 
 ## Initial implementation backlog

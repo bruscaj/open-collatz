@@ -87,7 +87,7 @@ The candidate may already have an equivalent proof outside the named public inve
 
 Finite affine branches are useful in inverse dynamics, comparing trajectories, designing certificates and reducing open problems to arithmetic progressions. The correspondence does **not** imply that every infinite parity word has a positive integer realization or that a branch family covers all seeds with a terminating descent argument.
 
-For connections, see the [inverse dynamics track](../../docs/tracks/inverse-dynamics.md), the [basin algebra track](../../docs/tracks/basin-algebra.md), and the [seven-step capture investigation](../../research/investigations/seven-step-capture.md).
+For connections, see the [inverse dynamics track](../../docs/tracks/inverse-dynamics.md), the [common futures and basin algebra](common-futures.md), and the [seven-step capture investigation](../../research/investigations/seven-step-capture.md).
 
 ### Evidence and attribution
 
