@@ -26,8 +26,9 @@ test('finite parity reading: exact descent sets agree with direct signed iterati
 });
 test('finite parity reading: slope and actual finite descent are different quantities',()=>{
   const atlas=buildAtlas(2,schedules.classical);
-  expect(atlas.map(x=>x.descent.kind)).toEqual(['all','all','all','none']);
+  expect(atlas.map(x=>x.descent.kind)).toEqual(['all','some','all','none']);
   expect(atlas[0].descent.qMin).toBe(1n);
+  expect(atlas[1].descent.intervals).toEqual([{lo:1n,hi:null}]); // seed 1 never strictly descends
   const c=finiteDescent(prefixFamily('',schedules.classical));
   expect(c.kind).toBe('none');
   expect(()=>buildAtlas(9)).toThrow(RangeError);
