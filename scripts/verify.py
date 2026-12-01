@@ -91,6 +91,12 @@ def main():
         try:
             report["manifest_files"] = check_manifest()
             print(f"PASS manifest ({report['manifest_files']} files)", flush=True)
+            run("research-state pilot regression tests",
+                [py, "-m", "unittest", "discover", "-s", "scripts/research_state", "-p", "test_*.py"])
+            for fixture in ("rel03", "rel21"):
+                run(f"research-state canonical claim references: {fixture}",
+                    [py, "scripts/research_state/model.py", f"research/state/pilots/{fixture}.json",
+                     "--claims", "claims.json", "validate"])
             run("external candidate register and exact finite foundations",
                 [py, "certificates/external_problems/verify.py"])
             run("external assurance metadata hostile controls",

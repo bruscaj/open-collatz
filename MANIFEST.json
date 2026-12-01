@@ -3833,6 +3833,51 @@
       "sha256": "9d947bbdc883f7d409b1c607c52d0b4dfe10baf476096af1969124ee6c22921e"
     },
     {
+      "path": "research/state/README.md",
+      "bytes": 11980,
+      "sha256": "0dfe79401250b0f03225f4403929ae44f750ebf543d5e2d573a2367b402073e7"
+    },
+    {
+      "path": "research/state/choir/README.md",
+      "bytes": 13182,
+      "sha256": "7c60aac46c504cc2f95a900c07225c539947aa9ae7daa855fb86d0dfa08ae32c"
+    },
+    {
+      "path": "research/state/choir/native-wire-smoke.json",
+      "bytes": 8402,
+      "sha256": "67e15187acaf6041223c360d8768f7746430e4ba757d1987642540b644adfada"
+    },
+    {
+      "path": "research/state/lean/README.md",
+      "bytes": 9742,
+      "sha256": "c7d6f9a7762ed0b74629fac085be4f6c893bccfc962a5cf23ce8c87d444dab64"
+    },
+    {
+      "path": "research/state/lean/common-futures-blueprint.md",
+      "bytes": 4446,
+      "sha256": "b67c03f8fb6c1d226402baef233b70a2efd34eaf7bef6a6397c059a631e3e690"
+    },
+    {
+      "path": "research/state/lean/common_futures.json",
+      "bytes": 1311,
+      "sha256": "6e8e3436eb09a7444ae75a72919630133ed0285b7fd6ed2590c080caa91c4b14"
+    },
+    {
+      "path": "research/state/lean/inventory_excerpt.json",
+      "bytes": 6200,
+      "sha256": "ee151b5aae55f3e3ec3501de02beccac0a8caee7384d03df1819145ba5b77414"
+    },
+    {
+      "path": "research/state/pilots/rel03.json",
+      "bytes": 2631,
+      "sha256": "fc01745a8eba0e24c25a00f3dac8bcf2f8a22eaf18d1af54c5d6058fca8ce329"
+    },
+    {
+      "path": "research/state/pilots/rel21.json",
+      "bytes": 8114,
+      "sha256": "be8e8fe329dfea77781eb9cab32d1636e52458e55c4089dd2f89f526a1d11938"
+    },
+    {
       "path": "scripts/agent-pilot/README.md",
       "bytes": 4198,
       "sha256": "9342b51f022e8a7270b67f823675cba662c5a2bc23f03e54e4ee07a01c6de21e"
@@ -3878,6 +3923,36 @@
       "sha256": "785eeaf80587761aeb13d22e6a358469146206cdd1d0111e0463e0c3abfe0737"
     },
     {
+      "path": "scripts/research_state/choir_bridge.py",
+      "bytes": 14815,
+      "sha256": "6c94e8f2144ff9fe6cf03c2847b009397c239dc69aa3f42dd2ef962f18a317ef"
+    },
+    {
+      "path": "scripts/research_state/lean_bridge.py",
+      "bytes": 20615,
+      "sha256": "43612354cf33157e1b4d488729962ae6a001b6062bf46a8cd941e65fc0a7a76d"
+    },
+    {
+      "path": "scripts/research_state/model.py",
+      "bytes": 11288,
+      "sha256": "6a6f72b09e6b74d135ac50c7f5af64bb550168901e08f5dc9edeb5754180c09c"
+    },
+    {
+      "path": "scripts/research_state/test_choir_bridge.py",
+      "bytes": 8321,
+      "sha256": "18cb0336e8ac792040cbb3a83fe20c60b4cd5245ceff795cc9e662036cc151cf"
+    },
+    {
+      "path": "scripts/research_state/test_lean_bridge.py",
+      "bytes": 12879,
+      "sha256": "0c504c9b2e5801828f6393eb2275f73a7ecf63ec7b227a532d6c39731d3964cf"
+    },
+    {
+      "path": "scripts/research_state/test_model.py",
+      "bytes": 4878,
+      "sha256": "9d134df26e7ac93bedfeb4c31f6c46c156f5f73cb451ff6a796b99c08700ef39"
+    },
+    {
       "path": "scripts/scoped_ci.py",
       "bytes": 5348,
       "sha256": "aab69c6b59d6665f6797774458955e45a8acc6b4eb93c16c5e08acf1d9cd666e"
@@ -3889,8 +3964,8 @@
     },
     {
       "path": "scripts/verify.py",
-      "bytes": 14599,
-      "sha256": "fa392fdf94134d0a66bd26376043f6d74ffc8be7a308dead337d00c54711b142"
+      "bytes": 15045,
+      "sha256": "98bb5288ebc449829e437bb7cecd5d277a7f2da115905c7a2a6ee949847dcf41"
     },
     {
       "path": "scripts/volunteer/Dockerfile.lean",
