@@ -31,7 +31,7 @@ def git(*args):
 
 
 def is_doc(path):
-    return path in DOC_FILES or (path.startswith("docs/") and path.endswith(".md"))
+    return path in DOC_FILES or (path.startswith(("docs/", "library/", "research/", "community/")) and path.endswith(".md"))
 
 
 def select_scope(event, base, head):

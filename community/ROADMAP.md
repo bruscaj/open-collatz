@@ -1,0 +1,62 @@
+# Open Collatz development roadmap
+
+Status: proposed. The levels measure operational readiness, not mathematical progress toward solving Collatz. Preserve broad mathematical scope while limiting active commitments and infrastructure to actual demand.
+
+## Product and contribution design
+
+Open Collatz is an open mathematical library and research community: explore Collatz-type dynamics, submit independently developed mathematics, verify and review results, and investigate open questions together. The library is the enduring product; discovery and synthesis improve it. Human and agent contributors may use their own tools.
+
+| Visitor intention | First useful action | Durable output or next step |
+| --- | --- | --- |
+| Learn or explore | Try an exact trajectory or inverse-dynamics example | Read its mathematical explanation; known exercises are not research submissions. |
+| Understand what is known | Browse a topic or claim | See its exact scope, evidence, Lean coverage and unresolved questions. |
+| Formalize | Choose one genuinely ready statement | Locate an existing matching theorem or submit a checked lemma. |
+| Submit a result | Provide an exact statement and pinned source | Registered or reviewed evidence, with credit and explicit limits. |
+| Review | Choose a precise claim or proof step | Scoped, revision-pinned review, correction or obstruction. |
+| Build the library | Improve a topic, source or mathematical relationship | A reviewed consolidation rather than duplicate documents. |
+| Research | Choose an investigation or discuss a new approach | Partial result, counterexample, proof, or useful handoff. |
+| Use an agent | Copy a bounded brief for a tool the contributor controls | Local result or explicitly authorized draft PR. |
+| Coordinate a program | Propose an objective and first task | Active program only when a coordinator and review capacity exist. |
+| Donate compute | Inspect a bounded reproducible workload | Opt-in result receipt; pilot remains disabled until validated. |
+
+## Levels and exit gates
+
+| Level | Deliverables | Exit gate |
+| --- | --- | --- |
+| 0. Public research repository (current baseline) | Existing papers, claim records, Lean projects, exact certificates, discussions and starter tasks. | Inventory existing public assets and preserve the evidence gates. |
+| 1. Accessible mathematical library | Navigation roots, polished topic and result pages, stable IDs and sources, two small exact interactive explorations, program and investigation indexes. | A newcomer, mathematician and Lean user can find relevant material and the actual mathematical frontier without reading the whole repository. No existing reproduction path breaks. |
+| 2. Contribution-ready community | Ready Lean tasks, external-result intake, scoped reviews, synthesis, attribution and clear discussion routes. | A small consenting trial completes one formalization/mapping, one external result intake, one independent human review and one synthesis contribution. Record setup friction and maintainer time. |
+| 3. Collaborative research laboratory | One active Polymath-style program, compressed state, discussions, bounded tasks and shared coordination; trial a Lean-seeded proposal. | Several contribution/review/synthesis cycles complete; someone besides the founder coordinates a bounded part; review queue stays manageable. |
+| 4. Distributed research network | Real opt-in volunteer pilot, external proof registrations and a small Choir/Lean Blueprint interoperability trial where useful. | Real end-to-end volunteer sessions and external result integration succeed without relaxing security, proof or statement-equivalence requirements. |
+| 5. Sustainable community | Independent program stewardship, shared review leadership and continued consolidation. | Several programs can operate with demonstrated maintainers and a manageable review and synthesis load. |
+
+The readiness tests are proposed, not claims that they have passed.
+
+## Initial implementation backlog
+
+| Stage | Work | Acceptance |
+| --- | --- | --- |
+| A: organize | Add navigation roots, inventory and migration rules, preserve technical paths and CI. | No duplicated canonical mathematical source; manifest and links checked. |
+| B: prototype | Consolidate one existing topic and one investigation; prototype a claim page linking precise statement, evidence, Lean, review and open gap. | An uninvolved reader can identify scope and next task. |
+| C: contribute | Prepare a small set of ready formalization/review/synthesis tasks from the existing issues; pilot external result intake. | Search existing declarations and active PRs first; every task has public inputs and a reviewable stopping point. |
+| D: experience | On gh-pages, use the existing site and brief builder to present Library, Research, Community and an obvious Explore/Contribute path. Polish trajectory exploration and a second explorer connected to real mathematics. | No new authentication or hosted model service; first-time visitors can do a useful activity without setup. |
+| E: test | Invite a limited group (suggested 3-5 participants spanning several journeys). Observe first-use friction, duplicate work, review latency and whether results are integrated. | Fix observed blockers before broader recruitment. |
+| F: expand | Trial one active program and distributed formalization/compute only when ready. | Meet the Level 3/4 gates; preserve volunteer consent, limits and reproducibility. |
+
+The current [contributor pilot](https://github.com/bruscaj/open-collatz/issues/26), [formalization](https://github.com/bruscaj/open-collatz/issues/23), [module organization](https://github.com/bruscaj/open-collatz/issues/24), [independent review](https://github.com/bruscaj/open-collatz/issues/22) and [disabled volunteer coordination](https://github.com/bruscaj/open-collatz/issues/37) are existing work. Reuse these standing indexes rather than duplicating their tasks. Check open PRs before preparing new tasks.
+
+## Capacity, critique and safeguards
+
+A broad topic scope is not a promise of staffed programs. Keep discussions open within project standards; initially limit active coordination to one program, and expand only with consenting coordinators and reviewers. Start with small submissions, make review limits explicit, and pause new task recruitment if pending review or synthesis grows faster than it can be handled. Credit corrections, negative results, review and synthesis as well as proofs. Do not incentivize volume with theorem or commit leaderboards.
+
+Lean is a valuable technical filter but does not establish novelty, importance or statement equivalence. Keep idea, literature, written-argument and review routes open without Lean; emphasize formal submissions for exact technical verification. Keep external repositories external by default. Avoid privileged execution of external code.
+
+Continuous compression is the condition for scaling: update source-linked topic and program summaries, preserve archival provenance and exact evidence, and make mathematical generalization a first-class task. Do not maintain a second task database.
+
+## Defer
+
+Custom accounts, social network, browser proof editor, hosted AI gateway, graph database, autonomous scheduling, general-purpose publication archive and large-scale volunteer computation. Revisit only when a concrete user need and sustainable owner are demonstrated. The existing volunteer coordinator remains disabled; see its [activation and safety criteria](../docs/volunteer-compute.md). Test rather than assume compatibility with Choir, Lean Blueprint, Mathlib, or external registries. Use the [related project survey](../docs/related-projects.md) and inspect upstream requirements before adopting dependencies.
+
+## Evaluate
+
+Track time to find a useful contribution, successful first contributions, unresolved review backlog, duplicate attempts, independent review coverage, time for a returning reader to understand the frontier, and maintainer intervention. Do not turn these into a single mathematical progress score. User research is still needed; the journeys and gates are planning hypotheses, not measured results.

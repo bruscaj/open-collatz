@@ -1,0 +1,14 @@
+# Programs
+
+A program coordinates research around a coherent objective. It may reference several investigations and mathematical topics without owning duplicate copies of the statements or proofs.
+
+| Existing direction | Public starting point |
+| --- | --- |
+| Periodic forcing and basin structure | [Program guide](../../docs/general/periodic-forcing.md), [seven-step blueprint](../../docs/blueprints/seven-step-capture.md) |
+| Classical Syracuse potentials and admissible words | [Program guide](../../docs/general/related-problems.md), [paper index](../../papers/README.md) |
+
+The [current program index](../../docs/general/README.md) and [roadmap](../../docs/roadmap.md) remain authoritative for their mathematical scope. This list does not assert that any program has an independent coordinator or active volunteer team.
+
+A program can start from a question, a study or an independently developed result. Use the existing [program proposal process](../../docs/propose-program.md). A meaningful Lean seed (formal definitions and a relevant checked lemma) is encouraged, not required. Before activating coordinated work, identify a consenting coordinator, a bounded first task, review capacity and a concise current-state summary. Keep the first trial to one active collaborative program; a second requires demonstrated capacity. Other research remains discoverable without a staffing commitment.
+
+A program page should grow only as needed: objective, scope and definitions, current state, open questions and dependencies, discussions, contribution opportunities, evidence and review. Use the [existing program template](../../docs/general/program-template.md) rather than inventing a parallel task tracker.

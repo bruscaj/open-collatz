@@ -1,0 +1,25 @@
+# Mathematical library
+
+The collective library is the maintained reading layer of Open Collatz: definitions, examples, known results, open gaps and links to evidence. It is not a separate copy of the research papers or formal proofs. This first index points to existing public sources; topic pages will be consolidated incrementally.
+
+## Start reading
+
+| Topic | Source |
+| --- | --- |
+| Classical Collatz and Syracuse dynamics | [Research directions and literature](../docs/research-directions.md) |
+| Periodically forced dynamics | [Program guide](../docs/general/periodic-forcing.md) |
+| Perturbation distance and trajectory fusion | [Track and mathematics](../docs/tracks/perturbation-distance.md) |
+| Guarded branches and basin algebra | [Track and mathematics](../docs/tracks/basin-algebra.md) |
+| Inverse dynamics and pressure | [Track and mathematics](../docs/tracks/inverse-dynamics.md) |
+| Forcing words and synchronization | [Track and mathematics](../docs/tracks/forcing-words.md) |
+| Finite-information potentials and admissible words | [Research papers](../papers/README.md) and [related problems](../docs/general/related-problems.md) |
+
+## Follow a result
+
+Use the [claim catalogue](../claims.json) for result-specific evidence and limits, the [formalization guide](../docs/formalization/README.md) for Lean coverage, and the [reproduction guide](../docs/reproduce.md) for checks and receipts. A finite check, a written argument, a conditional theorem and a Lean-checked statement have different scopes. Human review is recorded separately.
+
+For an open question or ongoing investigation, use [Research](../research/README.md). To correct, formalize, review or consolidate a result, use [Community](../community/README.md).
+
+## How the library grows
+
+Start with a coherent topic page, not a record for every sentence. Give exact conventions, worked examples, claim IDs and sources, known obstructions and open questions. Prefer a stable claim ID and references over copying a theorem or proof into several pages. When improving a topic, follow the [synthesis protocol](../community/synthesis.md). Retain source history and attribution. No claim changes status merely because it appears here.

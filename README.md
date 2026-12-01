@@ -8,6 +8,16 @@ Our long-term goal is a public body of research that anyone can inspect, reprodu
 
 [Explore the project site](https://opencollatz.com/) · [Find a first task](docs/start.md) · [Read the contributor guide](.github/CONTRIBUTING.md) · [Join the discussion](https://github.com/bruscaj/open-collatz/discussions)
 
+## Start here
+
+| Explore the project | What you will find |
+| --- | --- |
+| [Library](library/README.md) | Mathematical topics, results, definitions and evidence |
+| [Research](research/README.md) | Programs, investigations, open questions and studies |
+| [Community](community/README.md) | Formalize in Lean, submit a result, review, synthesize or join research |
+
+See the proposed [development roadmap](community/ROADMAP.md) and [architecture](community/architecture.md). These navigation indexes preserve the existing public sources and evidence paths.
+
 ## Research goals and contributions
 
 We are building four connected parts of the project.
