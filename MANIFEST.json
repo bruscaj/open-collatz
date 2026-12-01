@@ -18,6 +18,11 @@
       "sha256": "2a6a3c9a7936d3d556b713e8b9ca3c9c787fa59e4297b304989b502c94cbaca6"
     },
     {
+      "path": ".github/ISSUE_TEMPLATE/formalization-link.yml",
+      "bytes": 3024,
+      "sha256": "d2daa409d76eb396acbea7c24b3e7c40500ea2a3f3610953b1ecf69dacf1a3fe"
+    },
+    {
       "path": ".github/ISSUE_TEMPLATE/independent-result.yml",
       "bytes": 3398,
       "sha256": "5e11fcf6ffaba9171a01f8ba7f14c089d56df4e9001098a52aaec82590fd63cc"
@@ -789,8 +794,8 @@
     },
     {
       "path": "community/attribution-record.md",
-      "bytes": 3728,
-      "sha256": "a1286b478e6ddb7a1cfc22236f72816a04544b4c5b2a8b372bafcfefdb7c81e7"
+      "bytes": 4413,
+      "sha256": "37ad6d0cb35c7af68dd27f7df065c623f8747435235d86b7267bd68e0bdc2953"
     },
     {
       "path": "community/distribution.md",
@@ -824,8 +829,8 @@
     },
     {
       "path": "community/submissions.md",
-      "bytes": 5104,
-      "sha256": "31aec74ae17db5a62a3208252c4c7514d08d1252d1c59c3e728ab9cb04572e1d"
+      "bytes": 6413,
+      "sha256": "3a8eb9e85a90befc4122a6dd5d5a8bd68046708f0027a7fbe97d4f5cdee7df0c"
     },
     {
       "path": "community/synthesis.md",
@@ -869,8 +874,8 @@
     },
     {
       "path": "docs/formalization/README.md",
-      "bytes": 4301,
-      "sha256": "757413e2ec1795ee0bcbb8ac6e6d89fa371edd47b8777ed43c8d3f09373e8b2f"
+      "bytes": 5125,
+      "sha256": "b0984f10bf6ed58137746e61d5ce0cb0985c690a1450762c3f0b763ac9d4d158"
     },
     {
       "path": "docs/general/README.md",
@@ -3593,14 +3598,24 @@
       "sha256": "635b5db7666b675e78bef5cd0b883b24ab0c4d7e8c6747efefb5d13f40c54f93"
     },
     {
+      "path": "library/formalization-links.json",
+      "bytes": 8963,
+      "sha256": "196056c69ecf09fb281aba7fb9a193a926273803c10a3c8cb2f43704354d859e"
+    },
+    {
+      "path": "library/formalization-links.md",
+      "bytes": 7150,
+      "sha256": "0273d01d53710d537057ff99b7bcab4867948ad65d695375c8a9b278d71c8478"
+    },
+    {
       "path": "library/results/REL-03.md",
-      "bytes": 6528,
-      "sha256": "d042b67dc72a1b38756b841988efa129eec11aa705593db764b895684035200c"
+      "bytes": 7082,
+      "sha256": "c77f352c498812fbc667efbbfe28eb7277b259c7dcd1568f98dc686b72b302ed"
     },
     {
       "path": "library/results/REL-21.md",
-      "bytes": 3974,
-      "sha256": "f9996ac77eaea8af6b9de684c2af3fb93bc990d6608b58d6271c76e98314aa05"
+      "bytes": 4529,
+      "sha256": "412cad5abf6fd3ee065204bdd3e34ec016b38dfe317d0aea3851ea9cbed57fe1"
     },
     {
       "path": "library/topics/classical-dynamics.md",
@@ -3878,6 +3893,11 @@
       "sha256": "384503bd094143704f06f73ad963270a68f2a69987f1d0bdc5d3b7621c947e90"
     },
     {
+      "path": "scripts/formalization_links.py",
+      "bytes": 7133,
+      "sha256": "979f83da2ba1868d10d06d9f3e53a5fe26f492c16f7b0b727c00867f3fe57d92"
+    },
+    {
       "path": "scripts/refresh-site-snapshot.py",
       "bytes": 2961,
       "sha256": "e93ff86d5793ee922310a3b895d5819fa7030e0df49defd4e4b5eeca68913e7c"
@@ -3898,14 +3918,19 @@
       "sha256": "aab69c6b59d6665f6797774458955e45a8acc6b4eb93c16c5e08acf1d9cd666e"
     },
     {
+      "path": "scripts/test_formalization_links.py",
+      "bytes": 4316,
+      "sha256": "d348345ab200678a5dcb1fadd4194b473045ae04046030acaf6cbe37bb459a87"
+    },
+    {
       "path": "scripts/test_refresh_site_snapshot.py",
       "bytes": 2633,
       "sha256": "d258e38a2650847d08553521dca86cfde3c7befaf4ece11d349460433e1d61cb"
     },
     {
       "path": "scripts/verify.py",
-      "bytes": 14599,
-      "sha256": "fa392fdf94134d0a66bd26376043f6d74ffc8be7a308dead337d00c54711b142"
+      "bytes": 14930,
+      "sha256": "11e5a76f94556c50614cf283917c98cf24b272b58c8df0f83ee74021a86a7568"
     },
     {
       "path": "scripts/volunteer/Dockerfile.lean",

@@ -6,6 +6,10 @@ Required for new curated written, computational and formal results under the [au
 
 Display **By [original author byline]** immediately below the title, followed by the result-specific citation and source link. Preserve order and spelling, including any genuine group byline. Use agreed public names, handles or pseudonyms; do not infer private identities. Show formalization, computation, review and other scoped credits separately. A generalization has its own agreed authorship and cites its predecessors; formalizing an existing theorem does not replace its original authors.
 
+## Separate formalization credit
+
+A written or formal-first mathematical result can be connected to many formal artifacts, and one formal declaration can support several results. Preserve the mathematical authors and original source; separately record formalization authors (or the documented credit, with unknown individual attribution left explicit), declaration version, and the contributor who found or assessed the relationship. An existing formalization may be referenced without claiming to have written or reproduced it. Use the [formalization-link model](../library/formalization-links.md); do not copy the mathematical byline into the formalization credit field by default.
+
 ## Copyable record
 
 Use these fields in the curated result page or linked record and retain them in research-state exports. This is an editorial field contract, not a machine-enforced schema. Placeholders are not valid curated records.

@@ -97,6 +97,11 @@ def main():
                 [py, "certificates/external_problems/test_status.py"])
             run("external assurance metadata hostile controls under optimized Python",
                 [py, "-O", "certificates/external_problems/test_status.py"])
+            run("formalization link metadata regression tests",
+                [py, "scripts/test_formalization_links.py"])
+            run("formalization links and canonical claim references",
+                [py, "scripts/formalization_links.py", "library/formalization-links.json",
+                 "--claims", "claims.json"])
             run("one/two-pair exhaustive census", [py, imp / "small.py"], imp / "small.json")
             run("eight signed layers and endpoint populations",
                 [py, imp / "six_impulses/eight_frontier.py"], imp / "six_impulses/eight_frontier.json")

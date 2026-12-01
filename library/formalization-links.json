@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "results": [
+    {
+      "id": "REL-03",
+      "source": {
+        "kind": "git",
+        "repository": "bruscaj/open-collatz",
+        "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+        "path": "papers/periodic_forcing/tex/foundations.tex",
+        "locator": "prop:affine-parity"
+      },
+      "authors": {
+        "status": "documented",
+        "names": [
+          "Open-Collatz contributors"
+        ],
+        "basis": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+          "path": "papers/periodic_forcing/paper.tex",
+          "locator": "author byline"
+        }
+      },
+      "citation": "Open-Collatz contributors. Periodic forcing of the shortcut Collatz map (2026), proposition Finite parity words. Pinned manuscript revision 06e8d93207411941a134d4dbc3608b48d49e7f8a. Classical parity coding credited to the cited literature."
+    },
+    {
+      "id": "REL-21",
+      "source": {
+        "kind": "git",
+        "repository": "bruscaj/open-collatz",
+        "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+        "path": "papers/periodic_forcing/tex/frontier.tex",
+        "locator": "thm:b1-complement"
+      },
+      "authors": {
+        "status": "documented",
+        "names": [
+          "Open-Collatz contributors"
+        ],
+        "basis": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+          "path": "papers/periodic_forcing/paper.tex",
+          "locator": "author byline"
+        }
+      },
+      "citation": "Open-Collatz contributors. Periodic forcing of the shortcut Collatz map (2026), B1-complement theorem. Pinned manuscript revision 06e8d93207411941a134d4dbc3608b48d49e7f8a."
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "signed-parity-lift",
+      "source": {
+        "kind": "git",
+        "repository": "bruscaj/open-collatz",
+        "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+        "path": "lean/inverse/Collatz/Admissibility.lean",
+        "locator": "Collatz.Physical.signed_parity_lift"
+      },
+      "toolchain": "leanprover/lean4:v4.24.0",
+      "credit": {
+        "status": "unrecorded",
+        "names": []
+      },
+      "proof": {
+        "status": "historical-inventory",
+        "receipt": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+          "path": "lean/inventory.json",
+          "locator": "Collatz.Physical.signed_parity_lift"
+        },
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "reuse": "MIT; preserve original notices. Individual formalization byline not established by the inspected sources."
+    },
+    {
+      "id": "normalized-capture-equivalence",
+      "source": {
+        "kind": "git",
+        "repository": "bruscaj/open-collatz",
+        "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+        "path": "lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean",
+        "locator": "Collatz.SevenStepCertificate.global_capture_iff_final_obligation"
+      },
+      "toolchain": "leanprover/lean4:v4.24.0",
+      "credit": {
+        "status": "unrecorded",
+        "names": []
+      },
+      "proof": {
+        "status": "historical-inventory",
+        "receipt": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+          "path": "lean/inventory.json",
+          "locator": "Collatz.SevenStepCertificate.global_capture_iff_final_obligation"
+        },
+        "axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ]
+      },
+      "reuse": "MIT; preserve original notices. Individual formalization byline not established by the inspected sources."
+    },
+    {
+      "id": "conditional-physical-capture",
+      "source": {
+        "kind": "git",
+        "repository": "bruscaj/open-collatz",
+        "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+        "path": "lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean",
+        "locator": "Collatz.SevenStepCertificate.global_safe_physical_capture_of_final_obligation"
+      },
+      "toolchain": "leanprover/lean4:v4.24.0",
+      "credit": {
+        "status": "unrecorded",
+        "names": []
+      },
+      "proof": {
+        "status": "historical-inventory",
+        "receipt": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+          "path": "lean/inventory.json",
+          "locator": "Collatz.SevenStepCertificate.global_safe_physical_capture_of_final_obligation"
+        },
+        "axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ]
+      },
+      "reuse": "MIT; preserve original notices. Individual formalization byline not established by the inspected sources."
+    }
+  ],
+  "links": [
+    {
+      "id": "rel03-parity-lift",
+      "result": "REL-03",
+      "artifact": "signed-parity-lift",
+      "coverage": "supporting",
+      "scope": "Dyadic input lifts preserve final phase and have a positive odd affine multiplier in the signed continued model.",
+      "limits": "The full finite parity-word/residue bijection and exact power-of-three multiplier are not established by this declaration.",
+      "assessment": {
+        "status": "source-inspected",
+        "source": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "library/results/REL-03.md",
+          "locator": "What Lean currently supports"
+        }
+      },
+      "mapping_credit": {
+        "status": "project-level-only",
+        "names": [
+          "Open-Collatz contributors"
+        ],
+        "basis": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "README.md",
+          "locator": "project attribution and AI disclosure"
+        }
+      },
+      "ai_assistance": "ChatGPT-assisted source inspection and metadata mapping; no fresh Lean execution or independent human review."
+    },
+    {
+      "id": "rel21-normalized-component",
+      "result": "REL-21",
+      "artifact": "normalized-capture-equivalence",
+      "coverage": "partial",
+      "scope": "Exact normalized equivalence between global capture and B1FinalObligation; a component of the physical-language theorem.",
+      "limits": "Normalized equivalence alone is not the full physical-language statement. The universal complement proposition is open.",
+      "assessment": {
+        "status": "source-inspected",
+        "source": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "library/results/REL-21.md",
+          "locator": "Exact formal statement"
+        }
+      },
+      "mapping_credit": {
+        "status": "project-level-only",
+        "names": [
+          "Open-Collatz contributors"
+        ],
+        "basis": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "README.md",
+          "locator": "project attribution and AI disclosure"
+        }
+      },
+      "ai_assistance": "ChatGPT-assisted source inspection and metadata mapping; no fresh Lean execution or independent human review."
+    },
+    {
+      "id": "rel21-physical-direction",
+      "result": "REL-21",
+      "artifact": "conditional-physical-capture",
+      "coverage": "partial",
+      "scope": "Forward physical transfer assuming B1FinalObligation and PhysicalSafe.",
+      "limits": "Does not remove the remaining hypothesis or establish the reverse implication by this declaration alone. No ordinary Collatz result.",
+      "assessment": {
+        "status": "source-inspected",
+        "source": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "library/results/REL-21.md",
+          "locator": "Exact formal statement"
+        }
+      },
+      "mapping_credit": {
+        "status": "project-level-only",
+        "names": [
+          "Open-Collatz contributors"
+        ],
+        "basis": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "README.md",
+          "locator": "project attribution and AI disclosure"
+        }
+      },
+      "ai_assistance": "ChatGPT-assisted source inspection and metadata mapping; no fresh Lean execution or independent human review."
+    }
+  ]
+}

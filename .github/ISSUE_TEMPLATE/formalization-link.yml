@@ -1,0 +1,61 @@
+name: Link an existing formalization
+description: Connect a mathematical result to an existing formal declaration without needing to write or rerun a proof.
+title: "[Formalization link] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Finding a public formal proof and linking it to mathematics is a contribution. You do not need to be an author, copy the library, or reproduce the proof. An unassessed link is not proof verification.
+        Issues are public. Do not include private identities, credentials or material you cannot share.
+  - type: textarea
+    id: result
+    attributes:
+      label: Original mathematical result
+      description: Give the authors or documented byline, original citation and version, exact theorem or claim ID, hypotheses and model conventions.
+    validations:
+      required: true
+  - type: textarea
+    id: formalization
+    attributes:
+      label: Existing formal artifact and credit
+      description: Give the public repository, full commit SHA, path, named declaration and toolchain if known. Cite documented formalization authors or project credit separately; leave unknown individual attribution explicit.
+    validations:
+      required: true
+  - type: dropdown
+    id: coverage
+    attributes:
+      label: Proposed relationship
+      options:
+        - Unassessed (possible correspondence)
+        - Equivalent (same mathematical statement)
+        - Stronger (formal statement implies target)
+        - Partial (specific component)
+        - Supporting (lemma used in a proof)
+        - Related (no asserted implication)
+    validations:
+      required: true
+  - type: textarea
+    id: correspondence
+    attributes:
+      label: Scope and limitations of the correspondence
+      description: Identify the precise matching statement or component, differences in hypotheses and conventions, and what remains unchecked. An unassessed link may simply state not checked.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Available evidence (optional)
+      description: Link any existing build or axiom report, proof receipt or statement review. If you did not reproduce the proof, say so. Do not claim a new check from a cited source.
+    validations:
+      required: false
+  - type: textarea
+    id: credit
+    attributes:
+      label: Your mapping contribution and reuse terms
+      description: Public preferred credit for finding or assessing the link, sources, known terms or unknown terms, material AI assistance and actual human checks. Do not claim authorship of another person's mathematics or proof.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        A source-linked listing is distinct from a proof build, a correspondence review, an independent human review, and integration. Listing an existing public reference does not require author membership or permission to cite. Copying material or executing code requires separate checks and authorization.
