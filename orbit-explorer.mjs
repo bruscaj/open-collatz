@@ -1,10 +1,8 @@
-import {compareOrbits, tracePoints} from "./orbit-math.mjs";
+import {compareOrbits} from "./orbit-math.mjs";
 
 const seedInput = document.querySelector("#explore-seed");
 const compute = document.querySelector("#explore-compute");
 const status = document.querySelector("#explore-status");
-const chart = document.querySelector("#explore-chart");
-const figure = document.querySelector("#explore-figure");
 const results = document.querySelector("#explore-results");
 const traces = document.querySelector("#explore-traces");
 
@@ -31,17 +29,8 @@ function update() {
   }
   seedInput.removeAttribute("aria-invalid");
   const {seed, ordinary, shortcut} = comparison;
-  const maxSteps = Math.max(ordinary.steps, shortcut.steps);
-  const maxPeak = ordinary.peak > shortcut.peak ? ordinary.peak : shortcut.peak;
   showTrace("ordinary", ordinary, seed);
   showTrace("shortcut", shortcut, seed);
-  document.querySelector("#explore-ordinary-line").setAttribute("points", tracePoints(ordinary.values, maxSteps, maxPeak));
-  document.querySelector("#explore-shortcut-line").setAttribute("points", tracePoints(shortcut.values, maxSteps, maxPeak));
-  document.querySelector("#explore-chart-max").textContent = maxPeak.toString();
-  document.querySelector("#explore-chart-steps").textContent = String(maxSteps);
-  chart.setAttribute("aria-label", "Ordinary and shortcut orbit heights, starting at " + seed + ". Each line uses its own iteration clock; shared maximum height " + maxPeak + ".");
-  chart.hidden = maxSteps === 0;
-  figure.hidden = maxSteps === 0;
   traces.hidden = false;
   results.hidden = false;
   status.textContent = "Starting value " + seed + ". Exact integer steps; each map stops at its first visit to 1 or at 1,000 updates.";

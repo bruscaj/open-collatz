@@ -531,3 +531,12 @@ button.row-title { font-size:1rem; line-height:1.5; }
   .forced-inputs > label { flex:1 1 45%; }
   .forced-inputs input { width:100%; }
 }
+
+/* Shared-tail diagrams describe clocks rather than approximate heights. */
+#intersect-seeds { width:min(23rem,100%); }
+#intersect-pairs button { min-height:40px; font-size:.78rem; padding:.3rem .4rem; }
+#intersect-pairs button[aria-pressed="true"] { border:2px solid var(--accent); font-weight:600; }
+.intersection-detail { border-block-start:1px solid var(--line); margin-top:1.15rem; padding-top:.8rem; }
+.intersection-detail h3 { font:500 1.1rem/1.4 var(--mono); }
+#intersect-state { display:block; overflow-wrap:anywhere; font:.85rem/1.5 var(--mono); margin:.6rem 0; }
+@media(max-width:500px) { #intersect-seeds { width:100%; } #intersect-pairs button { font-size:.7rem; padding:.2rem; min-width:0; max-width:100%; } }
