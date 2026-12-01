@@ -8,6 +8,7 @@ The collective library is the maintained reading layer of Open Collatz: definiti
 | --- | --- |
 | Classical Collatz and Syracuse dynamics | [Start with classical dynamics](topics/classical-dynamics.md), [research directions and literature](../docs/research-directions.md) |
 | Periodically forced dynamics | [Program guide](../docs/general/periodic-forcing.md) |
+| Finite parity words and affine dynamics | [Read the worked topic](topics/finite-parity-words.md), [REL-03](results/REL-03.md) |
 | Perturbation distance and trajectory fusion | [Track and mathematics](../docs/tracks/perturbation-distance.md) |
 | Guarded branches and basin algebra | [Track and mathematics](../docs/tracks/basin-algebra.md) |
 | Inverse dynamics and pressure | [Track and mathematics](../docs/tracks/inverse-dynamics.md) |

@@ -8,4 +8,8 @@ Research is the working layer of Open Collatz: programs coordinate people, while
 - [Open questions](../docs/open-questions.md): the current public catalogue and linked issues.
 - [Community](../community/README.md): contribute, review, formalize, propose or synthesize.
 
+## From existing mathematics to a research task
+
+The [finite parity synthesis](../community/synthesis.md#first-completed-editorial-synthesis-checkpoint) illustrates a first source-linked integration cycle. Read the [mathematical topic](../library/topics/finite-parity-words.md) and the [exact remaining formalization candidate](../library/results/REL-03.md#one-bounded-formalization-candidate). This is an editorial clarification, not a new verified mathematical result or a live availability queue.
+
 These indexes are the first navigation step, not new mathematical claims or task assignments. GitHub issues and linked PRs remain the live coordination record; inspect current activity before starting a task. Existing source files and evidence stay at their original paths during this transition.

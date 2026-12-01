@@ -774,8 +774,8 @@
     },
     {
       "path": "community/ROADMAP.md",
-      "bytes": 9672,
-      "sha256": "029995a122ae3e87fedf69688253248d48f9df5058411fc86fb5c8014b14f4ec"
+      "bytes": 10258,
+      "sha256": "e6955b9277b3f04cf7b782847e69d291196409e3a4ae00cd3d26d8665fb13fd8"
     },
     {
       "path": "community/architecture.md",
@@ -789,8 +789,8 @@
     },
     {
       "path": "community/pilot.md",
-      "bytes": 5351,
-      "sha256": "e3f2abc6f6ea0789c8a692e61f01eb0b6d326772d36839710427ec0b6362cca7"
+      "bytes": 5580,
+      "sha256": "dc8681ddf83c92e63c8c16632b6cd9f626b4975c887a756d530ff327159f6c57"
     },
     {
       "path": "community/propose-program.md",
@@ -814,8 +814,8 @@
     },
     {
       "path": "community/synthesis.md",
-      "bytes": 2163,
-      "sha256": "af6e3e7a468684b11ead65f1a471e88c926bfff6c4caeb3c190e46779001d6ca"
+      "bytes": 3785,
+      "sha256": "c8fde890be4a5a0fe5ba625bedc491b85bc904f15f6fc5e80d148456e5f6bb5a"
     },
     {
       "path": "docs/README.md",
@@ -854,8 +854,8 @@
     },
     {
       "path": "docs/formalization/README.md",
-      "bytes": 4129,
-      "sha256": "eb905e94be48283f5e75612a983c576ab395f4c75c8bd89b57d2a3786a36d55f"
+      "bytes": 4301,
+      "sha256": "757413e2ec1795ee0bcbb8ac6e6d89fa371edd47b8777ed43c8d3f09373e8b2f"
     },
     {
       "path": "docs/general/README.md",
@@ -3574,13 +3574,13 @@
     },
     {
       "path": "library/README.md",
-      "bytes": 2645,
-      "sha256": "e7154f0c999254106e699b272dfcb62361634e3071b62fe000f6480372be398e"
+      "bytes": 2775,
+      "sha256": "a03aa0864b8e4ded29b2c5cab5431067bbd2a54fdc8ffc6803ccf8ac6564c907"
     },
     {
       "path": "library/results/REL-03.md",
-      "bytes": 4656,
-      "sha256": "e1ef0ce8d3226d619c97d00c9b367f818f4219f5aa6c02ed48f7405f530fc8ac"
+      "bytes": 6528,
+      "sha256": "d042b67dc72a1b38756b841988efa129eec11aa705593db764b895684035200c"
     },
     {
       "path": "library/results/REL-21.md",
@@ -3591,6 +3591,11 @@
       "path": "library/topics/classical-dynamics.md",
       "bytes": 3291,
       "sha256": "2b411f32ebe30e04c581f1c9f306d5e4e737945352041c1b52e9ca37931b729d"
+    },
+    {
+      "path": "library/topics/finite-parity-words.md",
+      "bytes": 6610,
+      "sha256": "0849471caa015212a1a9325e54056e6b7079a0eaebb1876090c12efed239159f"
     },
     {
       "path": "paper.pdf",
@@ -3804,8 +3809,8 @@
     },
     {
       "path": "research/README.md",
-      "bytes": 1130,
-      "sha256": "71e186ff4be2a585eb53846166884d4fc2e00aaffbdd0f4ce37f431df3d37c12"
+      "bytes": 1631,
+      "sha256": "510e59cc0a284b5969ac8e5fa6cfd837a6d5160a87cde79f4f01f4b810f6c4f4"
     },
     {
       "path": "research/investigations/README.md",

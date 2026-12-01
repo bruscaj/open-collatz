@@ -34,7 +34,17 @@ The [pinned declaration inventory](https://github.com/bruscaj/open-collatz/blob/
 
 The claim catalogue explicitly does not document a full formal proof of the parity-word/residue bijection or the identification of the multiplier with the exact power of 3. These are distinct targets. Other modules may contain reusable or equivalent lemmas: check current main and active work before deciding what to prove.
 
-## One concrete formalization candidate
+## One bounded formalization candidate
+
+The [finite parity topic](../topics/finite-parity-words.md#4-why-every-word-occurs-on-exactly-one-residue-class) makes explicit a written reduction: the existing odd-multiplier lemma suffices for the finite residue-bijection argument without identifying its multiplier as a power of three.
+
+**First interface target (mathematical specification):** Fix a signed physical forcing word w, phase i, integer n, integer q and natural j,L with j<L. The height at time j from n+2^L q has the same parity as the height at time j from n. Use the existing lift theorem at length j, rewriting the start displacement as 2^j times (2^(L-j) q). This is a small modular-arithmetic lemma; do not require a new orbit-counting definition for this task.
+
+**Source and acceptance.** Start at the pinned `Collatz.Physical.signed_parity_lift` in `lean/inverse/Collatz/Admissibility.lean` and use the existing `Word`, `Clock`, `run` and `step` definitions. Check the named inventory and current source for an equivalent result. A source-mapping report with exact type and any mismatch is useful; a new proof must build and pass the appropriate axiom and inventory checks. No claim about the full bijection, infinite words, positivity or global capture follows. This is a proposed specification, not a compiled Lean signature.
+
+**Overlap/readiness:** At baseline 06e8d93, the public claim explicitly records the missing full bijection, and a name-based scan of all 825 named legacy inventory entries returned 59 parity/lift/odd-count/residue/cylinder matches, including the signed lift and specialized residue results. This is not a semantic search of all declarations or private lemmas. The formalization standing issue and current open PR titles were inspected; no specific reservation is inferred. Recheck source and coordinate before claiming a task.
+
+## Follow-on candidate: exact multiplier
 
 Identify the multiplier in the dyadic-lift statement with the product of the parity factors along the length-k reference orbit, equivalently 3 raised to the number of odd physical inputs. Define or reuse the orbit count using the exact `step w`, phase and signed integer conventions. A possible statement is:
 

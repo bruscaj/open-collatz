@@ -15,7 +15,7 @@ For each change, report the claim ID, exact declaration, toolchain, scope, build
 ## Choose a formalization task
 
 - **Map an existing theorem:** [REL-21](../../library/results/REL-21.md) provides a source-linked equivalence and a separate conditional physical transfer. Identify the exact statement rather than reprove it.
-- **Extend partial coverage:** [REL-03](../../library/results/REL-03.md) identifies an exact affine-multiplier candidate supported by an existing signed lift lemma. Check current declarations and overlap before treating it as missing.
+- **Extend partial coverage:** [REL-03](../../library/results/REL-03.md#one-bounded-formalization-candidate) identifies a smaller prefix-preservation candidate supported by the existing signed lift lemma. The [written bridge](../../library/topics/finite-parity-words.md) explains why oddness suffices for the residue-bijection argument. Check current declarations and overlap before treating it as missing.
 - **Learn using an existing example:** [issue #3](https://github.com/bruscaj/open-collatz/issues/3) has related PRs #30 and #33. Use its [agent brief](https://opencollatz.com/contribute.html?task=3#agent-briefs) or [plain-text version](https://github.com/bruscaj/open-collatz/blob/gh-pages/agent-brief-lean.txt) for a local exercise or coordinated review, not as an unclaimed proof task.
 
 For a new task, use standing [issue #23](https://github.com/bruscaj/open-collatz/issues/23) and the [bounded task checklist](../agent-task-checklist.md). Distinguish formal statements of open conjectures from proofs. Record whether the result was found, newly proved, partially addressed, or blocked. A source mapping and a precise coverage gap can be useful without adding any Lean files.

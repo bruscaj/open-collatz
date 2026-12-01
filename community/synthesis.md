@@ -20,4 +20,14 @@ Submit a focused PR, identify the previous summary and the changed claims, and r
 
 Examples of valuable synthesis include identifying duplicate lemmas, proving equivalence of two formulations, consolidating several special cases under one general theorem, or isolating an exact obstruction. These mathematical changes require their own proof or evidence. A purely editorial improvement need not invent a new result.
 
-Pilot this on a single investigation. Ask an uninvolved reader to identify its exact frontier and next useful step from the revised page. Compare with the prior navigation before extending the workflow.
+## First completed editorial synthesis checkpoint
+
+**Input revision:** public mathematics at [06e8d93](https://github.com/bruscaj/open-collatz/tree/06e8d93207411941a134d4dbc3608b48d49e7f8a). Inputs: the manuscript's finite-parity proposition, REL-03, the signed lift source, and the recorded Lean inventory.
+
+**Output:** [Finite parity words and affine dynamics](../library/topics/finite-parity-words.md) now contains one readable mathematical derivation linking the existing odd multiplier lemma to the written residue-bijection argument. The result page links to it rather than copying the derivation. The [REL-03 candidate](../library/results/REL-03.md#one-bounded-formalization-candidate) is narrowed from an exact-multiplier extension to a prefix-preservation interface for this proof route. The exact multiplier remains a separate follow-on target.
+
+**What changed mathematically:** the written crosswalk exposes which property the residue proof actually needs (oddness, not the exact power of three). No existing theorem or assurance record changed, and no new formal proof or novelty is claimed. The finite example table was checked by signed integer replay; the argument is subject to human review.
+
+**What is still missing:** the candidate's compiled formal statement/proof, a comprehensive overlap search, a human assessment of the exposition, and a genuinely independent contributor completing a follow-on task. No readiness gate has been passed by this editorial cycle alone.
+
+Ask an uninvolved reader to find the exact hypothesis and smallest next step using the topic and result pages. If this fails, revise the maintained pages rather than add another parallel summary. When a real contribution lands, record a concise source-linked change here or in the maintained investigation, not a second task database.
