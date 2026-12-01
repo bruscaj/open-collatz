@@ -74,8 +74,8 @@
     },
     {
       "path": ".github/workflows/site-snapshot.yml",
-      "bytes": 1252,
-      "sha256": "ee3ee372957bd6d449c7b7b3918f494da71ed62e101b03c9862cc1da92428912"
+      "bytes": 1573,
+      "sha256": "80851a35153e058f2cc11dc2c25e7a7b5bed827ce3aa13a7e96476c0faba4eee"
     },
     {
       "path": ".github/workflows/verify.yml",
@@ -784,8 +784,8 @@
     },
     {
       "path": "community/ROADMAP.md",
-      "bytes": 14097,
-      "sha256": "91e5988f295159d9c6aa40128656cd6015c83de056719fcb10a1a5c067673c24"
+      "bytes": 14750,
+      "sha256": "4933acd50311f482624e7d1299ec715f8b24edf805af4928fecbc6989baa18a6"
     },
     {
       "path": "community/architecture.md",
@@ -3604,8 +3604,8 @@
     },
     {
       "path": "library/formalization-links.md",
-      "bytes": 9434,
-      "sha256": "7a047f01991613f2cca092348dec03432b4a01fa64a8bba711329ba1172c002a"
+      "bytes": 11254,
+      "sha256": "bff60cd923e5c6b8b4cc96f8e28bc7e3fcc22dd85217691134e129b60e5dbc17"
     },
     {
       "path": "library/results/REL-03.md",
@@ -3893,9 +3893,14 @@
       "sha256": "384503bd094143704f06f73ad963270a68f2a69987f1d0bdc5d3b7621c947e90"
     },
     {
+      "path": "scripts/catalogue_discovery.py",
+      "bytes": 3177,
+      "sha256": "34dff8f2ea4f702e4c0824aade58aa3669ea66b7fea10ceda3a145dda79fb3f0"
+    },
+    {
       "path": "scripts/formalization_frontier.py",
-      "bytes": 5112,
-      "sha256": "b94415450b115d85c6fe30b4f427a0d0ba00c9dec5277d1923eb793f64d5922e"
+      "bytes": 4945,
+      "sha256": "828beca8550303c4de784f213fc24e119da63214d8c53183f63ea87e8f8bd9d0"
     },
     {
       "path": "scripts/formalization_links.py",
@@ -3904,8 +3909,8 @@
     },
     {
       "path": "scripts/refresh-site-snapshot.py",
-      "bytes": 2961,
-      "sha256": "e93ff86d5793ee922310a3b895d5819fa7030e0df49defd4e4b5eeca68913e7c"
+      "bytes": 3570,
+      "sha256": "bf80b3d6bd02cab0d9a6287424712cfb737fdcd01798eb1534447bf7700fc272"
     },
     {
       "path": "scripts/refresh_manifest.py",
@@ -3923,6 +3928,11 @@
       "sha256": "aab69c6b59d6665f6797774458955e45a8acc6b4eb93c16c5e08acf1d9cd666e"
     },
     {
+      "path": "scripts/test_catalogue_discovery.py",
+      "bytes": 4174,
+      "sha256": "0ecad255ae99668fa9efe15652de2abe556d2a39752b62a2ce08b6976f8a30f9"
+    },
+    {
       "path": "scripts/test_formalization_frontier.py",
       "bytes": 4806,
       "sha256": "76f944d2664eeea76e208d81f129a931abd719b86834a2e72139f28f576c3587"
@@ -3934,13 +3944,13 @@
     },
     {
       "path": "scripts/test_refresh_site_snapshot.py",
-      "bytes": 2633,
-      "sha256": "d258e38a2650847d08553521dca86cfde3c7befaf4ece11d349460433e1d61cb"
+      "bytes": 4701,
+      "sha256": "a8571635a837126a5339aed94c119573fcbab2762c688ce1208978f6ecd2a829"
     },
     {
       "path": "scripts/verify.py",
-      "bytes": 15245,
-      "sha256": "471910bb1bc40857d291192693b59c1ec482690107b490a75a8af23e3a17609e"
+      "bytes": 15362,
+      "sha256": "a19f4271763d3dbad402b1b2c9325ff2f45a2d577fe956104a41ed74ffd4f9d1"
     },
     {
       "path": "scripts/volunteer/Dockerfile.lean",

@@ -1,16 +1,10 @@
 """Read-only discovery projection; never decides proof coverage or task readiness."""
 import argparse
-import hashlib
 import json
 from pathlib import Path
 
 from formalization_links import Invalid, load, validate
-
-
-def digest(doc):
-    """Hash canonical JSON, not a Git blob or proof receipt."""
-    return hashlib.sha256(json.dumps(doc, sort_keys=True, separators=(",", ":"),
-                                     ensure_ascii=False, allow_nan=False).encode("utf-8")).hexdigest()
+from catalogue_discovery import claim_frontier, digest
 
 
 def action(link, artifact):
@@ -41,6 +35,7 @@ def project(catalogue, claims):
             'publication_enabled': False, 'reservation_enabled': False,
             'proof_verification_performed': False, 'catalogue_sha256': digest(catalogue),
             'claims_sha256': digest(claims), 'results': rows,
+            'claim_frontier': claim_frontier(claims, rows),
             'related_obligations': []}
 
 

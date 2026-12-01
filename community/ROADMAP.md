@@ -91,3 +91,7 @@ See [reuse and precise citations](reuse-and-credit.md#open-reuse-and-precise-cit
 ### Formalization discovery checkpoint
 
 The [formalization-link records and read-only projection](../library/formalization-links.md#read-only-discovery-projection) support source lookup, correspondence assessment and documented-scope exploration. The optional campaign adapter is deliberately dependency-aware: #87 provides the projection; #85 supplies its own validator and obligations after integration. Test the combined checkout and preserve both release-verifier hooks. Website draft #84 may show the pinned pilot view after source release. Confirm current overlap and readiness before activating any tasks. This is a discovery pilot, not production scheduling or new proof evidence.
+
+### Catalogue-wide discovery checkpoint
+
+Generate navigation metadata for every canonical claim, not only the two initially mapped results. Preserve the canonical evidence wording and distinguish indexed relationships from declaration-name references and records requiring scope inspection. Integrate the projection into the existing source-pinned public snapshot publisher; do not introduce a separate database or new write authority. The site must display saved revision and limitations, distinguish unindexed from unproved, and degrade to the existing static examples if a compatible snapshot is unavailable. Publication and readiness remain gated.

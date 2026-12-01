@@ -8,6 +8,12 @@ on:
       - '.github/workflows/site-snapshot.yml'
       - 'scripts/refresh-site-snapshot.py'
       - 'scripts/test_refresh_site_snapshot.py'
+      - 'scripts/catalogue_discovery.py'
+      - 'scripts/test_catalogue_discovery.py'
+      - 'scripts/formalization_frontier.py'
+      - 'scripts/formalization_links.py'
+      - 'library/formalization-links.json'
+      - 'claims.json'
 permissions:
   contents: read
 jobs:
@@ -19,6 +25,7 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m unittest discover -s scripts -p test_refresh_site_snapshot.py
+      - run: python3 -m unittest discover -s scripts -p test_catalogue_discovery.py
   refresh:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: test
