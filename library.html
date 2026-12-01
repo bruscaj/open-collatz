@@ -9,8 +9,9 @@
 <meta name="description" content="Definitions, mathematical results, proofs, and open questions about Collatz-type dynamics.">
 <title>Mathematical library · Open Collatz</title>
 <link rel="icon" href="favicon-v3.png" type="image/png">
-<link rel="stylesheet" href="style.css?v=library-community-1">
+<link rel="stylesheet" href="style.css?v=library-community-2">
 <script src="navigation.js?v=keyboard-1" defer></script>
+<script type="module" src="orbit-explorer.mjs?v=1"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -23,15 +24,52 @@
 <section class="section shell library-section" aria-labelledby="library-title">
 <div class="section-title"><h1 id="library-title">Mathematical library</h1><a href="claims.html">All results and proofs ↗</a></div>
 <p class="page-intro">Read mathematical explanations, locate exact results and their evidence, and find the next useful question. The Collatz conjecture remains open.</p>
-<nav class="library-jump" aria-label="Library sections"><a href="#topics">Topics</a><a href="#results">Selected results</a><a href="#evidence">Evidence and verification</a></nav>
+<nav class="library-jump" aria-label="Library sections"><a href="#topics">Topics</a><a href="#orbit-explorer">Orbit explorer</a><a href="#results">Selected results</a><a href="#evidence">Evidence and verification</a></nav>
 
 <h2 class="subheading" id="topics">Topics</h2>
 <div class="pathway-grid">
-<article class="pathway"><p class="kicker">Start here</p><h3>Classical dynamics</h3><p>For a positive integer, apply n/2 if n is even and 3n + 1 if n is odd. Does every orbit reach 1?</p><a href="contribute.html#first-orbit">Try a classical orbit ↗</a><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/research-directions.md#classical-3n--1-dynamics">Definitions and research questions ↗</a></article>
+<article class="pathway"><p class="kicker">Start here</p><h3>Classical dynamics</h3><p>For a positive integer, apply n/2 if n is even and 3n + 1 if n is odd. Does every orbit reach 1?</p><a href="#orbit-explorer">Compare ordinary and shortcut orbits ↓</a><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/research-directions.md#classical-3n--1-dynamics">Definitions and research questions ↗</a></article>
 <article class="pathway"><p class="kicker">Research topic</p><h3>Periodic forcing</h3><p>Study how a prescribed cyclic sequence of impulses changes trajectories, capture and basin structure. The forcing phase is part of the state.</p><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/general/periodic-forcing.md">Read the program guide ↗</a><a href="research.html#trajectory-comparison">Compare forced trajectories ↗</a></article>
 <article class="pathway"><p class="kicker">Reusable mathematics</p><h3>Parity words and inverse dynamics</h3><p>Finite input parity words, affine branches, predecessors and common futures connect different approaches to the dynamics.</p><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/theory/README.md">Theory and studies ↗</a><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/tracks/inverse-dynamics.md">Inverse dynamics ↗</a></article>
 <article class="pathway"><p class="kicker">Research topic</p><h3>Syracuse potentials and arithmetic entropy</h3><p>Investigate finite-information potentials and admissible words. Read each result with its own model, assumptions and evidence.</p><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/general/related-problems.md">Read the program guide ↗</a><a href="papers.html">Read the manuscripts ↗</a></article>
 </div>
+
+<section id="orbit-explorer" class="orbit-explorer" aria-labelledby="explore-title">
+<h2 class="subheading" id="explore-title">Explore an orbit</h2>
+<p class="about-copy">Compare the ordinary map with the shortcut map, which combines an odd step with the following even step. They have different clocks: a shortcut step on an odd number is two ordinary steps.</p>
+<div class="orbit-controls">
+<label for="explore-seed">Starting integer <input id="explore-seed" type="text" inputmode="numeric" maxlength="18" value="27" autocomplete="off" disabled></label>
+<button id="explore-compute" class="button primary" type="button" disabled>Compare orbits</button>
+<div class="orbit-presets" aria-label="Example starting values"><span>Try</span><button type="button" data-explore-seed="3" disabled>3</button><button type="button" data-explore-seed="7" disabled>7</button><button type="button" data-explore-seed="27" disabled>27</button><button type="button" data-explore-seed="97" disabled>97</button><button type="button" data-explore-seed="837799" disabled>837799</button></div>
+</div>
+<p id="explore-status" class="quickstart-note" role="status">Worked example: seed 27. Enable JavaScript to choose another positive integer (up to 18 digits).</p>
+<div id="explore-results">
+<div class="orbit-table-wrap"><table class="orbit-table">
+<caption>Exact orbit statistics, using each map's own clock</caption>
+<thead><tr><th scope="col">Measure</th><th scope="col">Ordinary</th><th scope="col">Shortcut</th></tr></thead>
+<tbody>
+<tr><th scope="row">Updates computed</th><td id="explore-ordinary-steps">111</td><td id="explore-shortcut-steps">70</td></tr>
+<tr><th scope="row">Maximum height</th><td id="explore-ordinary-peak">9232</td><td id="explore-shortcut-peak">4616</td></tr>
+<tr><th scope="row">First descent below start</th><td id="explore-ordinary-descent">96</td><td id="explore-shortcut-descent">59</td></tr>
+<tr><th scope="row">Outcome</th><td id="explore-ordinary-end">Reached 1</td><td id="explore-shortcut-end">Reached 1</td></tr>
+</tbody></table></div>
+<figure class="orbit-chart">
+<svg id="explore-chart" viewBox="0 0 600 190" role="img" aria-label="Orbit comparison" hidden>
+<path d="M24 20 V164 H576" fill="none" stroke="currentColor" stroke-opacity=".55"/>
+<path d="M24 20 H576 M24 92 H576" fill="none" stroke="currentColor" stroke-opacity=".15"/>
+<polyline id="explore-ordinary-line" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline id="explore-shortcut-line" fill="none" stroke="var(--accent)" stroke-width="2" stroke-dasharray="5 3" stroke-linejoin="round"/>
+<text x="24" y="182" fill="currentColor" font-size="12">0</text><text x="576" y="182" fill="currentColor" font-size="12" text-anchor="end">Updates</text>
+</svg>
+<figcaption>Shared plot scale: height 0 to <span id="explore-chart-max">9232</span>; up to <span id="explore-chart-steps">111</span> updates. Ordinary = solid; shortcut = dashed. Equal horizontal positions need not represent the same physical time.</figcaption>
+</figure>
+<details id="explore-traces" hidden><summary>Read the exact trajectories</summary>
+<p><strong>Ordinary</strong></p><p class="orbit-values" id="explore-ordinary-trace"></p>
+<p><strong>Shortcut</strong></p><p class="orbit-values" id="explore-shortcut-trace"></p>
+</details>
+</div>
+<p class="quickstart-note">This is a bounded educational computation, not a proof of convergence or a research submission. Compare with the <a href="https://github.com/bruscaj/open-collatz/blob/main/docs/start.md#check-a-classical-stopping-time-example">stopping-time example</a>, then read <a href="research.html#open-questions">the open questions</a>.</p>
+</section>
 
 <h2 class="subheading" id="results">Selected results</h2>
 <p class="about-copy">These are entry points into the source-linked claim catalogue, not independent copies of the mathematical record.</p>

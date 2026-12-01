@@ -11,7 +11,7 @@ export default defineConfig({
   projects: [
     {name: 'chromium', use: {...devices['Desktop Chrome']}},
     {name: 'webkit', use: {...devices['Desktop Safari']},
-     grep: /GitHub failure cases|all pages load|all manuscripts render|mobile reader|quickstart routes|broader research|agent briefs preserve|long record details|stalled remote|rendered code blocks|body of a manuscript card|long forum posts|forum falls back|manuscript table of contents|continuous paper scrolling/},
+     grep: /GitHub failure cases|all pages load|all manuscripts render|mobile reader|quickstart routes|broader research|agent briefs preserve|long record details|stalled remote|rendered code blocks|body of a manuscript card|long forum posts|forum falls back|manuscript table of contents|continuous paper scrolling|library and community pathways|claim contribution links|claim context rejects|orbit explorer/},
   ],
   webServer: {
     command: 'python3 -m http.server 8765 --bind 127.0.0.1',

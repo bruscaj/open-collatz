@@ -1,4 +1,5 @@
 import {test, expect} from '@playwright/test';
+import {compareOrbits, tracePoints} from '../orbit-math.mjs';
 import {checkSecurity} from '../tools/check-security.mjs';
 import {checkDataFallback} from '../tools/check-data-fallback.mjs';
 
@@ -464,8 +465,65 @@ test('claim contribution links preserve the claim ID without granting publicatio
   await page.getByRole('link',{name:'Review this claim',exact:true}).click();
   await expect(page.locator('#claim-context-link')).toHaveText('REL-03');
   await expect(page.locator('#claim-context-link')).toHaveAttribute('href','claims.html?record=REL-03#workspace');
+  await expect(page.locator('#claim-revision-link')).toHaveAttribute('href','https://github.com/bruscaj/open-collatz/blob/' + revision + '/claims.json');
+  await expect(page.locator('#review-draft')).toHaveValue(/Review target: REL-03/);
+  await expect(page.locator('#review-draft')).toHaveValue(new RegExp(revision));
   await expect(page.locator('#review')).toBeVisible();
   await expect(page.locator('#agent-submission')).toHaveValue('local');
   await page.goto('contribute.html?claim=%3Cscript%3E#review');
   await expect(page.locator('#claim-context')).toBeHidden();
+});
+
+test('orbit explorer arithmetic is exact and bounded', () => {
+  const result = compareOrbits('27');
+  expect(result.ordinary.steps).toBe(111);
+  expect(result.shortcut.steps).toBe(70);
+  expect(result.ordinary.peak).toBe(9232n);
+  expect(result.shortcut.peak).toBe(4616n);
+  expect(result.ordinary.firstDescent).toBe(96);
+  expect(result.shortcut.firstDescent).toBe(59);
+  const example = compareOrbits('3');
+  expect(example.ordinary.values).toEqual([3n,10n,5n,16n,8n,4n,2n,1n]);
+  expect(example.shortcut.values).toEqual([3n,5n,8n,4n,2n,1n]);
+  expect(compareOrbits('1').ordinary.steps).toBe(0);
+  expect(compareOrbits('27', 5).ordinary.reachedOne).toBe(false);
+  expect(compareOrbits('27', 5).shortcut.steps).toBe(5);
+  for (const bad of ['0','-1','2.5','1e6','<script>','1234567890123456789']) {
+    expect(() => compareOrbits(bad)).toThrow(RangeError);
+  }
+  const large = compareOrbits('999999999999999999', 20);
+  expect(large.ordinary.values[1]).toBe(2999999999999999998n);
+  const max = large.ordinary.peak > large.shortcut.peak ? large.ordinary.peak : large.shortcut.peak;
+  expect(tracePoints(large.ordinary.values,20,max)).not.toMatch(/NaN|Infinity/);
+});
+
+test('orbit explorer works at small viewport with exact traces and invalid input', async ({page}) => {
+  await page.setViewportSize({width:320,height:800});
+  await page.goto('library.html#orbit-explorer');
+  await expect(page.locator('#explore-ordinary-steps')).toHaveText('111');
+  await expect(page.locator('#explore-shortcut-steps')).toHaveText('70');
+  await page.locator('[data-explore-seed="3"]').click();
+  await expect(page.locator('#explore-ordinary-descent')).toHaveText('6');
+  await expect(page.locator('#explore-shortcut-descent')).toHaveText('4');
+  await page.locator('#explore-traces summary').click();
+  await expect(page.locator('#explore-ordinary-trace')).toHaveText('3 → 10 → 5 → 16 → 8 → 4 → 2 → 1');
+  await page.locator('#explore-seed').fill('0');
+  await page.locator('#explore-seed').press('Enter');
+  await expect(page.locator('#explore-results')).toBeHidden();
+  await expect(page.locator('#explore-seed')).toHaveAttribute('aria-invalid','true');
+  await page.locator('#explore-seed').fill('1');
+  await page.locator('#explore-compute').click();
+  await expect(page.locator('#explore-ordinary-end')).toHaveText('Reached 1');
+  await expect(page.locator('#explore-ordinary-steps')).toHaveText('0');
+  await expect(page.locator('#explore-shortcut-descent')).toHaveText('Not applicable');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+});
+
+test('claim context rejects invalid source revision and keeps review template usable', async ({page}) => {
+  await page.goto('contribute.html?claim=REL-03&revision=bad%2Fpath#review');
+  await expect(page.locator('#claim-context-link')).toHaveText('REL-03');
+  await expect(page.locator('#claim-context-revision')).toBeHidden();
+  await expect(page.locator('#claim-context-unpinned')).toBeVisible();
+  await expect(page.locator('#review-draft')).toHaveValue(/Source revision: full commit SHA/);
+  await expect(page.locator('#agent-submission')).toHaveValue('local');
 });

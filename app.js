@@ -228,7 +228,8 @@ function showRecord(row) {
     for (const [label, value] of row.details) body.append(element("h3", label), element("p", value));
     for (const path of row.artifacts || []) body.append(resultLink(path, sectionLink(path, row.revision)));
     if (currentView === "claims") {
-      const context = "contribute.html?claim=" + encodeURIComponent(row.id);
+      const context = "contribute.html?claim=" + encodeURIComponent(row.id) +
+        (/^[0-9a-f]{40}$/.test(row.revision || "") ? "&revision=" + row.revision : "");
       body.append(element("h3", "Contribute to this result"),
         element("p", "Choose a scoped review, formalization or library improvement; check existing work before starting."),
         resultLink("Review this claim", context + "#review"),

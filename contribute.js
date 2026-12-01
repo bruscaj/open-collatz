@@ -48,10 +48,25 @@ document.querySelector("#orbit-reset").addEventListener("click", () => {
 
 /* Carry a stable claim identifier from the result catalogue; never interpret
    query-string content as markup or a destination URL. */
-const requestedClaim = new URLSearchParams(location.search).get("claim");
+const contextParams = new URLSearchParams(location.search);
+const requestedClaim = contextParams.get("claim");
+const requestedRevision = contextParams.get("revision");
 if (requestedClaim && /^[A-Za-z0-9][A-Za-z0-9._-]{0,99}$/.test(requestedClaim)) {
   const claimLink = document.querySelector("#claim-context-link");
   claimLink.textContent = requestedClaim;
   claimLink.href = "claims.html?record=" + encodeURIComponent(requestedClaim) + "#workspace";
   document.querySelector("#claim-context").hidden = false;
+  const draft = document.querySelector("#review-draft");
+  const hasRevision = /^[0-9a-f]{40}$/.test(requestedRevision || "");
+  draft.value = draft.value.replace("Review target: claim ID and exact statement or proof step",
+    "Review target: " + requestedClaim + " — [exact statement or proof step]");
+  if (hasRevision) {
+    const revisionLink = document.querySelector("#claim-revision-link");
+    revisionLink.textContent = requestedRevision;
+    revisionLink.href = "https://github.com/bruscaj/open-collatz/blob/" + requestedRevision + "/claims.json";
+    document.querySelector("#claim-context-revision").hidden = false;
+    document.querySelector("#claim-context-unpinned").hidden = true;
+    draft.value = draft.value.replace("Source revision: full commit SHA and file/declaration",
+      "Source revision: " + requestedRevision + " — [file/declaration]");
+  }
 }
