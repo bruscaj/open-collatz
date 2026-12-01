@@ -68,7 +68,46 @@ Ordinary outside contributors work in forks. Limit shared-repository write acces
 - Review automatically deleting merged head branches in GitHub Settings > General > Pull Requests. Enable it only after resolving active stacked PRs and ensuring permanent/service refs cannot be deleted. This setting does not clean existing branches or enforce deletion in a contributor's fork.
 - Prefer these native access controls and review over a regex gate for fork branch names. No new CI workflow, scheduled janitor, push restriction, or paid GitHub plan is required by this policy.
 
-The [GitHub ruleset documentation](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets) and [head-branch cleanup documentation](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-the-automatic-deletion-of-branches) describe the relevant settings. The repository API access used to prepare this policy did not expose protection/ruleset settings or branch deletion; no live setting has been verified or modified.
+The [GitHub ruleset documentation](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets) and [head-branch cleanup documentation](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-the-automatic-deletion-of-branches) describe the relevant settings. A follow-up read-only audit of the repository's live rulesets and branch metadata on December 1, 2026 found:
+
+| Branch | Actual ruleset | Required status checks | Remaining action |
+| --- | --- | --- | --- |
+| main | [Research review and verification](https://github.com/bruscaj/open-collatz/rules/28351342), active | evidence and nine external verification contexts | Retain unchanged |
+| gh-pages | [Website review and browser checks](https://github.com/bruscaj/open-collatz/rules/28388957), active | browser | Retain unchanged |
+| site-data | No protection indicated by branch metadata | None | Add deletion/force-push protection |
+| volunteer-state | No protection indicated by branch metadata | None | Add deletion/force-push protection |
+
+Both existing rulesets require PRs and review-thread resolution, prohibit deletion and non-fast-forward updates, have no listed bypass actors, and require zero approving reviews. The default branch is main; automatic head-branch deletion and automatic merging are disabled; merge commits are allowed. Do not replace the two rulesets or reduce existing verification checks. Classic branch protection details were inaccessible to the integration (403), but the individual active rulesets were read successfully. The two generated-state writers on main use direct Contents API PUT updates with the current blob SHA, so do not impose PR requirements, restrict ordinary fast-forward updates, or grant bypass rights to them.
+
+### Minimal remaining settings change
+
+A maintainer with repository administration write permission may create one additional active branch ruleset named Generated state branch safety in [Settings > Rulesets](https://github.com/bruscaj/open-collatz/settings/rules), matching exactly site-data and volunteer-state. Enable only Restrict deletions and Block force pushes. Leave bypass actors empty, other restrictions disabled, and existing rulesets untouched. Alternatively, from an authenticated local GitHub CLI session, first check for an existing rule with the same scope/name; if absent, use the [repository rulesets API](https://docs.github.com/en/rest/repos/rules#create-a-repository-ruleset):
+
+```sh
+gh api repos/bruscaj/open-collatz/rulesets \
+  --jq '.[] | {id,name,enforcement}'
+# Run once, only if no equivalent rule already exists.
+gh api --method POST repos/bruscaj/open-collatz/rulesets --input - <<'JSON'
+{
+  "name": "Generated state branch safety",
+  "target": "branch",
+  "enforcement": "active",
+  "bypass_actors": [],
+  "conditions": {
+    "ref_name": {
+      "include": ["refs/heads/site-data", "refs/heads/volunteer-state"],
+      "exclude": []
+    }
+  },
+  "rules": [
+    {"type": "deletion"},
+    {"type": "non_fast_forward"}
+  ]
+}
+JSON
+```
+
+Inspect the returned rule ID and reread its configuration. Observe the next normal snapshot-publisher run for successful update; do not enable the volunteer pilot just to test a settings change. The rule protects history but does not make these branches writable only by their automation: existing repository write permissions still apply. No need to add a creation restriction or a naming-regex rule; ordinary contributors lack upstream write access by default. Keep automatic deletion off until the open stacked and historical branches have been reconciled. These are the only proposed live settings changes at this scale. The connected GitHub tools expose ruleset reads but no ruleset mutation; the additional rule has not been created.
 
 ## Initial maintenance review (2026-12-01)
 

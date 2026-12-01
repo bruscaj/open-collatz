@@ -854,8 +854,8 @@
     },
     {
       "path": "docs/branch-policy.md",
-      "bytes": 9710,
-      "sha256": "8f46db94ab0db9e1b7dc2e722cf619ddc01730045d649b531419804b6c48c80e"
+      "bytes": 13015,
+      "sha256": "2a39847c01742cbcdbe0e8a0965ceda8518f9ace3f3463204dd57cffaf3d2e86"
     },
     {
       "path": "docs/formalization/README.md",
