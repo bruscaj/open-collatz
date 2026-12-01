@@ -14,8 +14,8 @@
     },
     {
       "path": ".github/ISSUE_TEMPLATE/formal-result.yml",
-      "bytes": 2495,
-      "sha256": "cccd4b0c3da64a4e139e897e15e72e1f5bd013d4b82c71bf5d514dccb125d8df"
+      "bytes": 3115,
+      "sha256": "e9c3ea7ddee4610625e2d533c2ef3690c538da875d1dc54899ec294ab340712d"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/research-program.yml",
@@ -769,13 +769,13 @@
     },
     {
       "path": "community/README.md",
-      "bytes": 3622,
-      "sha256": "9621cd3154ebd9f45e3cbee2baa15f068116c07fa6f8a04154433f53a3b4f53c"
+      "bytes": 4052,
+      "sha256": "b563794987f666c0f47c05f0586f29cbdf09c9f95f242895fe2d56c0839211ff"
     },
     {
       "path": "community/ROADMAP.md",
-      "bytes": 10556,
-      "sha256": "4dddbfb4ba36bc2499febde89d0523c6ea6a827b794fdf48dc797f50eeb8a743"
+      "bytes": 12482,
+      "sha256": "ed2f1d823ee3b8bd2b3ec7c686f9c19b7aef87acbd818f0e1eba2b6221df015f"
     },
     {
       "path": "community/architecture.md",
@@ -789,8 +789,8 @@
     },
     {
       "path": "community/pilot.md",
-      "bytes": 5832,
-      "sha256": "1fcc5da63bc3653dc8fee76b861a6e66760a924d64bd93779f5840cb117cb5b7"
+      "bytes": 6468,
+      "sha256": "7a6e3eaa3ea034b4773a17a0e22b7a5e5248ca3ccc887271e2523a00946763d9"
     },
     {
       "path": "community/propose-program.md",
@@ -809,8 +809,8 @@
     },
     {
       "path": "community/submissions.md",
-      "bytes": 3424,
-      "sha256": "8f1b6072cbcfaf1f9a1ec365a515c1d6939d695bfc7c2ddd5fa7dc8d0ee0b47e"
+      "bytes": 4098,
+      "sha256": "d8fdda6481b2b805a32d4e85d1b7253b607a558ebd99b88937bae076ba26b1ba"
     },
     {
       "path": "community/synthesis.md",

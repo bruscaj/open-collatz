@@ -1,4 +1,4 @@
-name: Submit a formal mathematical result
+name: Submit a formalized result
 description: Share one precisely stated Collatz-related Lean result with pinned proof sources.
 title: "[Formal result] "
 body:
@@ -43,13 +43,23 @@ body:
       description: Authors or preferred credit, licence, AI assistance and what was checked independently.
     validations:
       required: true
+  - type: checkboxes
+    id: participation
+    attributes:
+      label: What would you like to happen?
+      description: Select any routes you want to request. None guarantees acceptance or authorizes external execution. If none is selected, the issue is an initial inquiry only.
+      options:
+        - label: Consider listing this result in the library as a source-linked external reference.
+        - label: Request independent verification or statement correspondence review.
+        - label: Discuss integration with the shared mathematical or Lean library.
+        - label: Find collaborators to extend the result.
   - type: textarea
     id: review
     attributes:
-      label: Requested next step
-      description: For example statement comparison, independent replay, library integration or a follow-on research question.
+      label: Additional context or requested next step
+      description: For example which theorem to compare, scope of requested review, or limits on further use.
     validations:
-      required: true
+      required: false
   - type: markdown
     attributes:
       value: |

@@ -6,12 +6,15 @@ Status: proposed. The levels measure operational readiness, not mathematical pro
 
 Open Collatz is an open mathematical library and research community: explore Collatz-type dynamics, submit independently developed mathematics, verify and review results, and investigate open questions together. The library is the enduring product; discovery and synthesis improve it. Human and agent contributors may use their own tools.
 
+The four entry intentions are **understand**, **investigate**, **strengthen**, and **submit independent mathematics**. Treat a reader's mathematical curiosity and an already motivated contributor's work as equally legitimate starting points. Organize discovery by mathematical questions; the current forcing program is one direction, not a prerequisite. Develop accessible reading, individual contribution and knowledge integration concurrently. The readiness levels below are evidence gates, not sequential requirements to finish a complete library before accepting work. Optimize for useful mathematics and maintainability, not traffic or recruitment volume.
+
 | Visitor intention | First useful action | Durable output or next step |
 | --- | --- | --- |
 | Learn or explore | Try an exact trajectory or inverse-dynamics example | Read its mathematical explanation; known exercises are not research submissions. |
 | Understand what is known | Browse a topic or claim | See its exact scope, evidence, Lean coverage and unresolved questions. |
 | Formalize | Choose one genuinely ready statement | Locate an existing matching theorem or submit a checked lemma. |
-| Submit a result | Provide an exact statement and pinned source | Registered or reviewed evidence, with credit and explicit limits. |
+| Submit an independent formalized result | Provide an exact statement and pinned source; opt into registration, verification, integration or collaboration | A triaged request; any later registration, checking and integration are distinct and credited. |
+| Share written mathematics | Provide a reviewable claim, observation or obstruction | A scoped discussion, correction or evidence-linked contribution. |
 | Review | Choose a precise claim or proof step | Scoped, revision-pinned review, correction or obstruction. |
 | Build the library | Improve a topic, source or mathematical relationship | A reviewed consolidation rather than duplicate documents. |
 | Research | Choose an investigation or discuss a new approach | Partial result, counterexample, proof, or useful handoff. |
@@ -43,6 +46,12 @@ The readiness tests are proposed, not claims that they have passed.
 - A [first synthesis checkpoint](synthesis.md#first-completed-editorial-synthesis-checkpoint) produces a substantive [finite parity topic](../library/topics/finite-parity-words.md) and narrows the REL-03 proof-development interface. It has not received independent human review or a fresh Lean build.
 - A second [editorial synthesis checkpoint](synthesis.md#second-editorial-synthesis-checkpoint) explains common futures, the existing two-clock ray and the conditional induction. The website companion exposes the same reading-to-research route; it does not advertise the example as unclaimed work.
 - Next: review these pages and run the checks, confirm candidate readiness with a maintainer, test actual contributor journeys and coordinate website cutover. Do not deploy draft-only links.
+
+## Initial release versus mature community
+
+Merge a modest pilot when the current source and website changes pass the required gates, review threads are resolved, contribution routes are accurate, and the founder accepts the limited initial triage capacity. This does not require an existing contributor cohort or a finished library. It is an invitation to use the existing mathematics and contribute independently, not a claim that distributed collaboration is established.
+
+First merge the repository reorganization (PR #80), then verify the new formalized-result issue form and maintained source paths on main. Merge the website companion (#81) only after the links and its own required checks pass. Refresh the bundled site snapshot using its existing publication procedure. Keep the volunteer pilot disabled and defer autonomous orchestration, bulk external execution, and additional infrastructure. Record actual user feedback before moving beyond the individual-contribution pilot.
 
 ## Initial implementation backlog
 

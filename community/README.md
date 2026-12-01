@@ -6,7 +6,8 @@ Open Collatz welcomes mathematicians, students, hobbyists, programmers and peopl
 | --- | --- |
 | Explore the mathematics | [Interactive starter exercise](https://opencollatz.com/contribute.html#first-orbit), [library](../library/README.md) |
 | Formalize an existing result or definition | [Lean guide](../docs/formalization/README.md), [standing issue #23](https://github.com/bruscaj/open-collatz/issues/23) |
-| Submit my own result or Lean project | [External result intake](submissions.md) |
+| Submit a formalized result from my own project | [Formalized-result form](https://github.com/bruscaj/open-collatz/issues/new?template=formal-result.yml), [independent intake and opt-in choices](submissions.md) |
+| Share a written argument, observation or counterexample | [Submission routes](submissions.md) |
 | Review a mathematical argument | [Review guide](review.md), [standing issue #22](https://github.com/bruscaj/open-collatz/issues/22) |
 | Improve explanations, references or mathematical organization | [Synthesis workflow](synthesis.md) |
 | Investigate a problem | [Research](../research/README.md), [starter tasks](../docs/start.md) |
@@ -18,7 +19,7 @@ Read the [contributor guide](../.github/CONTRIBUTING.md) before publishing chang
 
 ## Find a first contribution
 
-Choose by what you want to accomplish, not by which software you use. Estimates depend on familiarity and setup; there is no obligation to publish an exercise.
+Choose by what you want to accomplish, not by which software you use. If you already know which mathematical question interests you, start with [Research](../research/README.md); you need not choose an existing forcing task or learn Lean to investigate classical Collatz. Estimates depend on familiarity and setup; there is no obligation to publish an exercise.
 
 | Starting route | Useful output | Where to go |
 | --- | --- | --- |

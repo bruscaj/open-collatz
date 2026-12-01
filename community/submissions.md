@@ -11,12 +11,16 @@ This is a proposed pilot intake using existing GitHub issues and PRs. It does no
 | Formal result | Exact statement, named Lean declaration, public pinned source, dependencies, reproduction instructions and axiom information. |
 | New program | A question, related work and a checkable first task; a meaningful Lean seed is encouraged. |
 
-A dedicated [formal-result issue form](../.github/ISSUE_TEMPLATE/formal-result.yml) is included in the architecture draft; it becomes available in GitHub's issue chooser after merge. Use the existing [research-question form](https://github.com/bruscaj/open-collatz/issues/new?template=research-question.yml) or [program proposal process](propose-program.md) for other submissions. For a new formal result, include the following information in the issue:
+Use the [formalized-result issue form](https://github.com/bruscaj/open-collatz/issues/new?template=formal-result.yml) to share one independently developed formal result ([form source](../.github/ISSUE_TEMPLATE/formal-result.yml)). The proof may remain in its own repository. Use the existing [research-question form](https://github.com/bruscaj/open-collatz/issues/new?template=research-question.yml) or [program proposal process](propose-program.md) for other submissions. For a new formal result, include the following information in the issue:
 
 - Mathematical statement, exact model, domain and iteration conventions; motivation and scope.
 - Public repository URL and full commit SHA, file and fully qualified theorem name, and pinned Lean version/dependencies.
 - Reproduction command, observed build results, transitive axioms and limits. Identify any remaining placeholders or unproved assumptions. Do not describe a conjecture statement as a proved theorem.
 - Related work and existing claim IDs, authorship, reuse licence, AI assistance, and what independent review is requested.
+
+## Choose your level of involvement
+
+An author may request source-linked registration, independent verification or statement correspondence review, integration with the shared library, or collaboration on a follow-on result. These are separate, optional requests; none implies the others. If no route is selected, treat the issue as an initial inquiry. Obtain agreement before undertaking integration or coordinated follow-on work. An issue is public on submission, not automatically a curated record or a commitment to review. Existing licences and author credit remain in force.
 
 Independent authors can keep their repositories. Do not copy or execute third-party material without checking its licence, provenance and trust boundary. External code is untrusted; do not run arbitrary build scripts with project secrets, privileged CI credentials or access to a volunteer's home directory.
 
