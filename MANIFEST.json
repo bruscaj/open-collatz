@@ -63,6 +63,11 @@
       "sha256": "50c943164031268d6072f8be779855b6050611cf2f16f48852d576a5fa422e05"
     },
     {
+      "path": ".github/workflows/framework-starter-smoke.yml",
+      "bytes": 5625,
+      "sha256": "7aa8c595cfdaaeb7e3a200da19730755cf1d3125af060356e4f4c8e86eb3df44"
+    },
+    {
       "path": ".github/workflows/overview.yml",
       "bytes": 1582,
       "sha256": "7d600c43b5ac48c87cf90edaf352d09641aba07871bba63ac07d96dba68cb802"
@@ -3874,8 +3879,13 @@
     },
     {
       "path": "research/state/README.md",
-      "bytes": 13420,
-      "sha256": "5a3d7ecb8c69e7c3f4d9d81436b069b387de39338c0967b5f3a619ce154e7d84"
+      "bytes": 13712,
+      "sha256": "dd02570883cbaeb74200a7cb3431f560c0044728dcc26c430e2e9f19ebb75480"
+    },
+    {
+      "path": "research/state/START_HERE.md",
+      "bytes": 6037,
+      "sha256": "b2f0bb11499a83a41b6fdbf4a08c1fb5a9ef5109c7e4b1f989e1418a5cb68637"
     },
     {
       "path": "research/state/choir/README.md",
@@ -3906,6 +3916,11 @@
       "path": "research/state/lean/inventory_excerpt.json",
       "bytes": 6200,
       "sha256": "ee151b5aae55f3e3ec3501de02beccac0a8caee7384d03df1819145ba5b77414"
+    },
+    {
+      "path": "research/state/lean/starter-workflow-example.yml",
+      "bytes": 5625,
+      "sha256": "7aa8c595cfdaaeb7e3a200da19730755cf1d3125af060356e4f4c8e86eb3df44"
     },
     {
       "path": "research/state/opn/README.md",
