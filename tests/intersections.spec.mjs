@@ -1,5 +1,5 @@
 import {test,expect} from '@playwright/test';
-import {compareSeeds,sharedTail,pairCSV} from '../orbit-intersections.mjs';
+import {compareSeeds,sharedTail,pairCSV,localMerger} from '../orbit-intersections.mjs';
 
 test('orbit explorer: intersections use exact bounded clocks and distinguish terminal meetings',()=>{
   const c=compareSeeds('27,97,31,41');
@@ -10,7 +10,13 @@ test('orbit explorer: intersections use exact bounded clocks and distinguish ter
   expect(compareSeeds('3 7',false,1).pairs[0].meeting).toBeNull();
   expect(sharedTail([8n,4n,2n,1n],[4n,2n,1n])).toEqual({i:1,j:0,value:4n,sharedSteps:2});
   for(const bad of ['1','1 01','0 2','-1 2','1 1234567890123456789','1 2 3 4 5 6 7 8 9']) expect(()=>compareSeeds(bad)).toThrow(RangeError);
-  expect(pairCSV(c.traces[0],c.traces[1],c.pairs[0].meeting)).toContain('0,6,94,13,94');
+  const csv=pairCSV(c.traces[0],c.traces[1],c.pairs[0].meeting,false,1000);
+  expect(csv).toContain('map,maximum_ticks,seed_a,seed_b,clock_origin');
+  expect(csv).toContain('0,6,94,13,94,ordinary,1000,27,97,meeting');
+  const local=localMerger(c.traces[0],c.traces[1],c.pairs[0].meeting);
+  expect(local.shared.map(n=>n.value)).toEqual([94n,47n,142n,71n]);
+  expect(local.a.at(-1).value).toBe(31n);
+  expect(local.b.at(-1).value).toBe(188n);
   expect(pairCSV(c.traces[0],c.traces[1],c.pairs[0].meeting)).toContain('-13,,,0,97');
 });
 
@@ -19,6 +25,8 @@ test('orbit explorer: mobile multi-seed task and exact shared-tail inspection',a
   await page.goto('library.html#orbit-explorer');
   await expect(page.locator('#intersect-summary')).toContainText('Shared value 94 at launch ticks 6 and 13');
   await expect(page.locator('#intersect-pairs tr')).toHaveCount(6);
+  await expect(page.locator('#intersect-graph [data-relative="0"] text')).toHaveText('94');
+  await expect(page.locator('#intersect-graph [data-relative="1"] text')).toHaveText('47');
   await page.locator('#intersect-clock').focus();
   await page.locator('#intersect-clock').press('ArrowRight');
   await expect(page.locator('#intersect-state')).toContainText('A: tick 7, height 47');

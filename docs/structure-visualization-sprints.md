@@ -27,3 +27,7 @@ Scoped browser tests exercise both tools at 320 px, keyboard navigation of share
 ## Next
 
 Test actual research tasks rather than counting controls: reproduce the 27/97 merger and extract selected data; derive the 110 cylinder and predict both children; verify a different phase and signed trajectory; decide whether each graphic beats its corresponding table. Then investigate a source-pinned affine certificate inspector and inverse-branch view only if these tools satisfy their acceptance criteria. Continue broader navigation/typography and contribution-path audits without unnecessary new dashboards.
+
+## Sprint 5 — visual critic follow-up
+
+The original full-tail diagram compressed important pre-merger behavior whenever the common suffix was long. Replace it with a directed local graph of actual integer states, up to three ticks either side of the selected shared value, with a single common path. Keep the full clock inspector separately. The local graph uses bounded width rather than scaling by total tail length, with horizontal scrolling on narrow screens and full exact values in inspector/CSV. This is a concrete visual mutation, not another chart. Include the map, maximum tick bound, both seeds and clock origin in the CSV itself; previously copied data depended on surrounding page context. Add arithmetic and browser regression fixtures. Visual and final browser validation still outstanding.

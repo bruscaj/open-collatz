@@ -37,14 +37,26 @@ export function compareSeeds(text, shortcut=false, limit=1000) {
   return {traces,pairs,shortcut,limit};
 }
 
-export function pairCSV(a,b,meeting) {
+// Keep the local graph proportional to a fixed number of updates, not the full tail.
+export function localMerger(a,b,meeting,radius=3) {
+  if(!meeting)return null;
+  if(!Number.isInteger(radius)||radius<0||radius>6)throw new RangeError("Invalid graph radius.");
+  const {i,j,sharedSteps}=meeting;
+  const incoming=(values,clock)=>Array.from({length:Math.min(radius,clock)},(_,k)=>{
+    const relative=k-Math.min(radius,clock); return {relative,value:values[clock+relative]};
+  });
+  return {a:incoming(a.values,i),b:incoming(b.values,j),
+    shared:Array.from({length:Math.min(radius,sharedSteps)+1},(_,relative)=>({relative,value:a.values[i+relative]}))};
+}
+
+export function pairCSV(a,b,meeting,shortcut=false,limit=1000) {
   const oa=meeting?.i ?? 0, ob=meeting?.j ?? 0;
   const start=-Math.max(oa,ob), end=Math.max(a.values.length-1-oa,b.values.length-1-ob);
-  const rows=["relative_tick,a_tick,a_height,b_tick,b_height"];
+  const rows=["relative_tick,a_tick,a_height,b_tick,b_height,map,maximum_ticks,seed_a,seed_b,clock_origin"];
   for (let t=start;t<=end;t++) {
     const i=t+oa,j=t+ob,va=a.values[i],vb=b.values[j];
     rows.push([t,va===undefined?"":i,va===undefined?"":String(va),
-      vb===undefined?"":j,vb===undefined?"":String(vb)].join(","));
+      vb===undefined?"":j,vb===undefined?"":String(vb),shortcut?"shortcut":"ordinary",limit,a.seed,b.seed,meeting?"meeting":"launch"].join(","));
   }
   return rows.join("\n");
 }
