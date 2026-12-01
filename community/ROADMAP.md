@@ -95,3 +95,7 @@ The [formalization-link records and read-only projection](../library/formalizati
 ### Catalogue-wide discovery checkpoint
 
 Generate navigation metadata for every canonical claim, not only the two initially mapped results. Preserve the canonical evidence wording and distinguish indexed relationships from declaration-name references and records requiring scope inspection. Integrate the projection into the existing source-pinned public snapshot publisher; do not introduce a separate database or new write authority. The site must display saved revision and limitations, distinguish unindexed from unproved, and degrade to the existing static examples if a compatible snapshot is unavailable. Publication and readiness remain gated.
+
+### Reference reuse and conditional allocation checkpoint
+
+The read-only discovery projection now distinguishes repeated declaration names from shared immutable artifacts; the first actual shared reference connects the O3′ headline to its optimization package. The optional research-state impact preview evaluates what would follow from hypothetical completion of one obligation using only explicit source-mapped AND/OR reductions. This is structural conditional reachability, not proof progress or a readiness score. Use the evidence, costs, independent-review needs and current overlap separately before recommending work. Preserve the existing queue as the only reservation authority. See [formalization links](../library/formalization-links.md#shared-references-and-conditional-research-impact).

@@ -36,6 +36,21 @@ class Links(unittest.TestCase):
             self.doc["links"].append(link)
         validate(self.doc, self.claims)
 
+    def test_all_canonical_id_families_require_registry_membership(self):
+        for ident in ("REL-O3-H1", "REL-EXT-O3PRIME", "DRAFT-70-X", "UPDATE-REGISTER"):
+            d = copy.deepcopy(self.doc)
+            d["results"][0]["id"] = ident
+            d["links"][0]["result"] = ident
+            with self.subTest(ident=ident):
+                validate(d, {"claims": [{"id": ident}]})
+                with self.assertRaises(Invalid):
+                    validate(d, self.claims)
+        d = copy.deepcopy(self.doc)
+        d["results"][0]["id"] = "external-existing"
+        d["links"][0]["result"] = "external-existing"
+        with self.assertRaises(Invalid):
+            validate(d, {"claims": [{"id": "external-existing"}]})
+
     def test_publication_source(self):
         self.doc["results"][0]["source"] = {"kind": "publication", "url": "https://example.org/paper", "version": "v1", "locator": "Theorem 2"}
         validate(self.doc, self.claims)

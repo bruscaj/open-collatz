@@ -2,6 +2,7 @@ import copy
 import unittest
 
 from catalogue_discovery import claim_frontier, digest, validate_public_projection
+from dependency_discovery import reference_reuse
 
 
 class CatalogueDiscovery(unittest.TestCase):
@@ -13,7 +14,10 @@ class CatalogueDiscovery(unittest.TestCase):
             {'id': 'UPDATE-REGISTER'},
         ]}
         self.rows = [{'result': {'id': 'REL-1', 'authors': {'names': ['A']}},
-                      'formalizations': [{'link': {'coverage': 'supporting'}}]},
+                      'formalizations': [{'artifact': {'id': 'a', 'source': {'repository': 'a/b', 'commit': 'a' * 40,
+                                         'path': 'P.lean', 'locator': 'A.t'}},
+                                          'link': {'id': 'l', 'result': 'REL-1', 'artifact': 'a',
+                                                   'coverage': 'supporting', 'assessment': {'status': 'source-inspected'}}}]},
                      {'result': {'id': 'UPDATE-REGISTER'}, 'formalizations': []},
                      {'result': {'id': 'external-theorem'}, 'formalizations': []}]
 
@@ -22,7 +26,8 @@ class CatalogueDiscovery(unittest.TestCase):
                 'publication_enabled': False, 'reservation_enabled': False,
                 'proof_verification_performed': False, 'related_obligations': [],
                 'catalogue_sha256': 'a' * 64, 'claims_sha256': digest(self.claims),
-                'results': self.rows, 'claim_frontier': claim_frontier(self.claims, self.rows)}
+                'results': self.rows, 'claim_frontier': claim_frontier(self.claims, self.rows),
+                'reference_reuse': reference_reuse(self.claims, self.rows)}
 
     def test_complete_ordered_navigation(self):
         before = copy.deepcopy((self.claims, self.rows))
@@ -63,7 +68,8 @@ class CatalogueDiscovery(unittest.TestCase):
                      lambda v: v['claim_frontier'].pop(),
                      lambda v: v['claim_frontier'][0].update(claimable=True),
                      lambda v: v['claim_frontier'][1].update(index_category='linked'),
-                     lambda v: v.update(related_obligations=[{}])]:
+                     lambda v: v.update(related_obligations=[{}]),
+                     lambda v: v['reference_reuse'].update(logical_dependency_inferred=True)]:
             candidate = copy.deepcopy(view)
             edit(candidate)
             with self.subTest(candidate=candidate), self.assertRaises(ValueError):

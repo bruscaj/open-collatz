@@ -106,6 +106,8 @@ def main():
                 [py, "scripts/test_formalization_frontier.py"])
             run("catalogue discovery regression tests",
                 [py, "scripts/test_catalogue_discovery.py"])
+            run("dependency discovery regression tests",
+                [py, "scripts/test_dependency_discovery.py"])
             run("formalization frontier projection",
                 [py, "scripts/formalization_frontier.py", "library/formalization-links.json",
                  "--claims", "claims.json"])

@@ -5,6 +5,7 @@ from pathlib import Path
 
 from formalization_links import Invalid, load, validate
 from catalogue_discovery import claim_frontier, digest
+from dependency_discovery import reference_reuse
 
 
 def action(link, artifact):
@@ -36,6 +37,7 @@ def project(catalogue, claims):
             'proof_verification_performed': False, 'catalogue_sha256': digest(catalogue),
             'claims_sha256': digest(claims), 'results': rows,
             'claim_frontier': claim_frontier(claims, rows),
+            'reference_reuse': reference_reuse(claims, rows),
             'related_obligations': []}
 
 

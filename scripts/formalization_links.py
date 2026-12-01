@@ -85,8 +85,11 @@ def validate(doc, claims=None):
     links = index(doc["links"], ("result", "artifact", "coverage", "scope", "limits", "assessment", "mapping_credit", "ai_assistance"))
     claim_ids = None if claims is None else {c["id"] for c in claims["claims"]}
     for ident, row in results.items():
-        need(re.fullmatch(r"REL-[0-9]+|external-[a-z0-9-]+", ident), "unknown result ID form")
-        need(claim_ids is None or not ident.startswith("REL-") or ident in claim_ids, "unknown canonical claim")
+        external = re.fullmatch(r"external-[a-z0-9]+(?:-[a-z0-9]+)*", ident)
+        canonical = re.fullmatch(r"[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)+", ident)
+        need(external or canonical, "unknown result ID form")
+        if claim_ids is not None:
+            need(ident not in claim_ids if external else ident in claim_ids, "external ID collision or unknown canonical claim")
         source(row["source"])
         credit(row["authors"], authors=True)
         string(row["citation"])

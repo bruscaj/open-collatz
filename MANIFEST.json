@@ -74,8 +74,8 @@
     },
     {
       "path": ".github/workflows/site-snapshot.yml",
-      "bytes": 1573,
-      "sha256": "80851a35153e058f2cc11dc2c25e7a7b5bed827ce3aa13a7e96476c0faba4eee"
+      "bytes": 1747,
+      "sha256": "483d10180d5656e68c7968c3f05848a99ebc2371433287349b04665eb497c941"
     },
     {
       "path": ".github/workflows/verify.yml",
@@ -784,8 +784,8 @@
     },
     {
       "path": "community/ROADMAP.md",
-      "bytes": 14750,
-      "sha256": "4933acd50311f482624e7d1299ec715f8b24edf805af4928fecbc6989baa18a6"
+      "bytes": 15553,
+      "sha256": "c25cadf86fdc8096a34a9ab9882e9025fcd88b276e6d44f832c0b1cb2033f7a8"
     },
     {
       "path": "community/architecture.md",
@@ -3599,13 +3599,13 @@
     },
     {
       "path": "library/formalization-links.json",
-      "bytes": 8963,
-      "sha256": "196056c69ecf09fb281aba7fb9a193a926273803c10a3c8cb2f43704354d859e"
+      "bytes": 15416,
+      "sha256": "1c76e1e2842a13baaaf288574000c3b67c451000d7ff3641f3731d2237f3f6a7"
     },
     {
       "path": "library/formalization-links.md",
-      "bytes": 11254,
-      "sha256": "bff60cd923e5c6b8b4cc96f8e28bc7e3fcc22dd85217691134e129b60e5dbc17"
+      "bytes": 13990,
+      "sha256": "109c390028fcc7cfcaa535ae7dbb87d913a459a490b2cb45e4e3edcfcd772098"
     },
     {
       "path": "library/results/REL-03.md",
@@ -3894,18 +3894,23 @@
     },
     {
       "path": "scripts/catalogue_discovery.py",
-      "bytes": 3177,
-      "sha256": "34dff8f2ea4f702e4c0824aade58aa3669ea66b7fea10ceda3a145dda79fb3f0"
+      "bytes": 3318,
+      "sha256": "029eba4effd5db74b46443c3ccd865934968127e253806a8e25f4960ebd48f85"
+    },
+    {
+      "path": "scripts/dependency_discovery.py",
+      "bytes": 5769,
+      "sha256": "10e8b299aca6383c1d0ec6ec6d746c2e773f6830acd98abe78be70daee149fa7"
     },
     {
       "path": "scripts/formalization_frontier.py",
-      "bytes": 4945,
-      "sha256": "828beca8550303c4de784f213fc24e119da63214d8c53183f63ea87e8f8bd9d0"
+      "bytes": 5056,
+      "sha256": "41aa464a785658251ec1a71b37b69666507d41a8e1291542a8b1f1c18cd01941"
     },
     {
       "path": "scripts/formalization_links.py",
-      "bytes": 7133,
-      "sha256": "979f83da2ba1868d10d06d9f3e53a5fe26f492c16f7b0b727c00867f3fe57d92"
+      "bytes": 7301,
+      "sha256": "4a4cad24ca3e0c7a684a082d78c247994dd6e6d78f8091992e679206f1f9129b"
     },
     {
       "path": "scripts/refresh-site-snapshot.py",
@@ -3929,8 +3934,13 @@
     },
     {
       "path": "scripts/test_catalogue_discovery.py",
-      "bytes": 4174,
-      "sha256": "0ecad255ae99668fa9efe15652de2abe556d2a39752b62a2ce08b6976f8a30f9"
+      "bytes": 4734,
+      "sha256": "63fda8710000049bc8402ba88e5b8e3b8cf28648c8bc1d32e25a661afab57730"
+    },
+    {
+      "path": "scripts/test_dependency_discovery.py",
+      "bytes": 5438,
+      "sha256": "bcdf742f0797d4a62588d0ff921e255b67f01978b6e963a97f776cfe452851f2"
     },
     {
       "path": "scripts/test_formalization_frontier.py",
@@ -3939,8 +3949,8 @@
     },
     {
       "path": "scripts/test_formalization_links.py",
-      "bytes": 4316,
-      "sha256": "d348345ab200678a5dcb1fadd4194b473045ae04046030acaf6cbe37bb459a87"
+      "bytes": 5050,
+      "sha256": "0e8e7972c0d725ec18c90fa40a22bb7aca10cb5e65fec45e37bc40cd2d855f8c"
     },
     {
       "path": "scripts/test_refresh_site_snapshot.py",
@@ -3949,8 +3959,8 @@
     },
     {
       "path": "scripts/verify.py",
-      "bytes": 15362,
-      "sha256": "a19f4271763d3dbad402b1b2c9325ff2f45a2d577fe956104a41ed74ffd4f9d1"
+      "bytes": 15481,
+      "sha256": "0acfd5d60359fa289e65779f94d2013b0e53a1a6fbc4d75e383653e82509231c"
     },
     {
       "path": "scripts/volunteer/Dockerfile.lean",

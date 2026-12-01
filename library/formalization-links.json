@@ -48,6 +48,54 @@
         }
       },
       "citation": "Open-Collatz contributors. Periodic forcing of the shortcut Collatz map (2026), B1-complement theorem. Pinned manuscript revision 06e8d93207411941a134d4dbc3608b48d49e7f8a."
+    },
+    {
+      "id": "REL-EXT-O3PRIME",
+      "source": {
+        "kind": "git",
+        "repository": "bruscaj/open-collatz",
+        "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+        "path": "papers/external_problems/O3_SOURCE_MAP.md",
+        "locator": "Explicit source request: determine the depth-h infimum"
+      },
+      "authors": {
+        "status": "documented",
+        "names": [
+          "Open-Collatz contributors"
+        ],
+        "basis": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "papers/external_problems/README.md",
+          "locator": "Published package byline, 28 November 2026"
+        }
+      },
+      "citation": "Open-Collatz contributors. O3′: exact source requests and proved answers (2026), algorithmic determination. Original problem: Nicholas G. Polson and Vadim Sokolov, On the Collatz Conjecture: Martingales, Momentum and Continued Fractions, edition 1 v1.4.0, prob:ch11:o3p (source 5840497a23fc0d64127b850aea68862d7c93f2b7)."
+    },
+    {
+      "id": "REL-O3-OPTIMIZATION",
+      "source": {
+        "kind": "git",
+        "repository": "bruscaj/open-collatz",
+        "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+        "path": "lean/external_optimization/OPTIMIZATION_PROOF.md",
+        "locator": "§11 and target ComputableDyadicApproximation"
+      },
+      "authors": {
+        "status": "documented",
+        "names": [
+          "Open-Collatz contributors"
+        ],
+        "basis": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "papers/external_problems/README.md",
+          "locator": "Published package byline, 28 November 2026"
+        }
+      },
+      "citation": "Open-Collatz contributors. Certified finite optimization for the literal O3′ density infimum (2026), section 11 and ComputableDyadicApproximation. Source problem and inherited finite cycle criterion credited to Polson–Sokolov; see the companion's source and attribution section."
     }
   ],
   "artifacts": [
@@ -142,6 +190,41 @@
         ]
       },
       "reuse": "MIT; preserve original notices. Individual formalization byline not established by the inspected sources."
+    },
+    {
+      "id": "o3-computable-dyadic-approximation",
+      "source": {
+        "kind": "git",
+        "repository": "bruscaj/open-collatz",
+        "commit": "b5dcda3404b14b43e1985c2e31219ce811e46881",
+        "path": "lean/external_optimization/OptimizationSolution.lean",
+        "locator": "ExternalO3OptimizationChallenge.computableDyadicApproximation"
+      },
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "credit": {
+        "status": "project-level-only",
+        "names": [
+          "Open-Collatz contributors"
+        ],
+        "basis": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "papers/external_problems/README.md",
+          "locator": "Published package byline, 28 November 2026"
+        }
+      },
+      "proof": {
+        "status": "reference-only",
+        "receipt": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "verification/external_optimization/CI_ARTIFACTS.json",
+          "locator": "Historical run 46111672437: all fifteen optimization targets; exact source pins"
+        }
+      },
+      "reuse": "MIT; historical package receipt inspected, including exact OptimizationSolution.lean digest. Individual theorem axiom list not independently extracted for this link; no fresh build or replay."
     }
   ],
   "links": [
@@ -240,6 +323,70 @@
         }
       },
       "ai_assistance": "ChatGPT-assisted source inspection and metadata mapping; no fresh Lean execution or independent human review."
+    },
+    {
+      "id": "o3-headline-computable",
+      "result": "REL-EXT-O3PRIME",
+      "artifact": "o3-computable-dyadic-approximation",
+      "coverage": "partial",
+      "scope": "Uniform computable certified rational brackets for the literal run-length-only infimum, the first of the three source requests.",
+      "limits": "Does not by itself prove vanishing or inverse-depth decay order, or provide closed forms, efficient runtime or global capture.",
+      "assessment": {
+        "status": "source-inspected",
+        "source": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "papers/external_problems/O3_SOURCE_MAP.md",
+          "locator": "Explicit source request: determine the depth-h infimum"
+        }
+      },
+      "mapping_credit": {
+        "status": "project-level-only",
+        "names": [
+          "Open-Collatz contributors"
+        ],
+        "basis": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "papers/external_problems/README.md",
+          "locator": "Published package byline, 28 November 2026"
+        }
+      },
+      "ai_assistance": "ChatGPT-assisted source and receipt mapping; no new mathematical proof or independent human review."
+    },
+    {
+      "id": "o3-optimization-computable",
+      "result": "REL-O3-OPTIMIZATION",
+      "artifact": "o3-computable-dyadic-approximation",
+      "coverage": "partial",
+      "scope": "One of fifteen required frozen targets: total computable exact finite numerator and a certified literal-infimum bracket at requested accuracy.",
+      "limits": "Does not individually establish all fifteen package targets, optional monotonicity, sharp constants, efficient runtime or human expert acceptance.",
+      "assessment": {
+        "status": "source-inspected",
+        "source": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "lean/external_optimization/OPTIMIZATION_PROOF.md",
+          "locator": "§11 and target ComputableDyadicApproximation"
+        }
+      },
+      "mapping_credit": {
+        "status": "project-level-only",
+        "names": [
+          "Open-Collatz contributors"
+        ],
+        "basis": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "papers/external_problems/README.md",
+          "locator": "Published package byline, 28 November 2026"
+        }
+      },
+      "ai_assistance": "ChatGPT-assisted source and receipt mapping; no new mathematical proof or independent human review."
     }
   ]
 }

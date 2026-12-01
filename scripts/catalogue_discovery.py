@@ -3,6 +3,8 @@ import hashlib
 import json
 import re
 
+from dependency_discovery import reference_reuse
+
 
 def digest(doc):
     return hashlib.sha256(json.dumps(doc, sort_keys=True, separators=(",", ":"),
@@ -56,6 +58,7 @@ def validate_public_projection(view, claims):
             or not isinstance(view.get('catalogue_sha256'), str)
             or not re.fullmatch(r'[0-9a-f]{64}', view['catalogue_sha256'])
             or view.get('claims_sha256') != digest(claims)
-            or view.get('claim_frontier') != claim_frontier(claims, view.get('results'))):
+            or view.get('claim_frontier') != claim_frontier(claims, view.get('results'))
+            or view.get('reference_reuse') != reference_reuse(claims, view.get('results'))):
         raise ValueError('inconsistent public formalization projection')
     return view
