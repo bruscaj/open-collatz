@@ -38,6 +38,8 @@ Use existing issue forms, [task checklist](../docs/agent-task-checklist.md), vol
 | Output | Expected artifacts, commands where applicable, evidence class, failure/partial handoff, attribution, applicable reuse terms, consent to publication |
 | Receipt | Exact packet/source revision, attempt ID, author/tool disclosure, outcome, artifact revision/hash, actual resource use when available, limitations and review links |
 
+Preserve original mathematical bylines, source revisions, scoped contributor roles and AI disclosure through worker receipts, adapter exports, handoffs and synthesis. A reservation owner, submitter or integrator is not automatically an author. Complete the [result attribution record](attribution-record.md) for curated results.
+
 No provider credentials, personal machine information, arbitrary shell command or hidden requirement is needed in a public packet. A contributor may keep work local until they choose to publish. Never execute embedded commands or arbitrary submitted code in the privileged coordinator. An external adapter may map packet fields to its native format; it may not manufacture evidence or promote an uncompiled signature into an admitted theorem.
 
 ## Lifecycle

@@ -7,9 +7,19 @@
 
 Third-party source material, dependencies, embedded quotations, and archived third-party verification artifacts retain their own terms. Preserve their notices and source credits. If the provenance of a particular artifact is unclear, ask before redistributing it. By submitting original material for inclusion, you offer it under the applicable project terms above and identify any material that comes with separate terms.
 
-Cite [Open Collatz](../CITATION.cff) under the collective name **Open-Collatz contributors**. Include the exact release tag or commit and, where applicable, the paper, section, or claim ID. Cite separately authored papers using their own bylines.
+Cite [Open Collatz](../CITATION.cff) under the collective name **Open-Collatz contributors** when using the project, collection or software as a whole. Cite individual mathematical results under their original author bylines. Include the exact release tag or commit and, where applicable, the paper, section, or claim ID. Cite separately authored papers using their own bylines.
 
 When incorporating a contribution, link the issue or PR and credit the contributor's preferred name or handle in the note, evidence record, or acknowledgments. This includes proofs, computational certificates, counterexamples, and independent reviews. Ask reviewers before naming them publicly. Discuss individual manuscript authorship with the people involved before submission.
+
+## Authorship and contribution credit
+
+**Independent results retain their original byline.** Listing, verification, formalization, review or integration does not transfer authorship to Open Collatz, its maintainers, or the submitter. Neither membership, exclusive publication, copyright assignment nor coauthorship is a condition of inclusion.
+
+Preserve the published or agreed author order and spelling, including a genuine group byline. For new work use the authors' preferred public names, handles or pseudonyms; ORCID is optional. Do not infer authorship from a GitHub login, commit history, maintainer role or AI transcript. An unresolved new byline remains pending. Agree on authorship before publishing jointly developed results; collective credit is appropriate for genuinely collective work by agreement, not a substitute for independent authorship.
+
+Give separate, source-linked credit for discovery, proof development, formalization, computation, review, literature and synthesis. Roles are nonexclusive and do not confer coauthorship. Disclose material AI assistance and actual human checks separately. Do not name a reviewer without their consent, expose private identities, or require legal names, affiliations or personal identifiers. Use the existing public byline for citations of published work; obtain agreement for new integration and collaborative publication where applicable.
+
+Before new curated inclusion, complete the [result attribution record](attribution-record.md) and display the original byline and citation near the result title. Preserve role credit and source revisions in the maintained record, including through revisions, exports and synthesis. Correct credit through the relevant issue or PR, retaining source history; pause disputed curated changes without suppressing ordinary mathematical discussion or accurate citation. Do not retrospectively invent names for legacy collectively credited results.
 
 ## Open reuse and precise citations
 

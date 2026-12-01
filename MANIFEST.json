@@ -14,8 +14,13 @@
     },
     {
       "path": ".github/ISSUE_TEMPLATE/formal-result.yml",
-      "bytes": 3115,
-      "sha256": "e9c3ea7ddee4610625e2d533c2ef3690c538da875d1dc54899ec294ab340712d"
+      "bytes": 4181,
+      "sha256": "2a6a3c9a7936d3d556b713e8b9ca3c9c787fa59e4297b304989b502c94cbaca6"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/independent-result.yml",
+      "bytes": 3398,
+      "sha256": "5e11fcf6ffaba9171a01f8ba7f14c089d56df4e9001098a52aaec82590fd63cc"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/research-program.yml",
@@ -44,8 +49,8 @@
     },
     {
       "path": ".github/pull_request_template.md",
-      "bytes": 990,
-      "sha256": "f4fc38e6de1fca6a817ed43b6ad7ee1fea34c4ffa1e01a10ca8a3af865efe13f"
+      "bytes": 1401,
+      "sha256": "0bf10efbebfc0fa62602cb3da35c8c1187e02e61f2a205696c346384c5c9a9d5"
     },
     {
       "path": ".github/workflows/forum.yml",
@@ -89,8 +94,8 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 5808,
-      "sha256": "918481327420ed7e928e14bdb8de25a061af9b189978b11c90b0103fde6ff7fb"
+      "bytes": 6352,
+      "sha256": "758fe24210bcd7f35253276194faddafe05e4d413d67f947288e71a2af7e82e4"
     },
     {
       "path": "CHANGELOG.md",
@@ -99,8 +104,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 323,
-      "sha256": "7e8d1bb07a1d5ac129cc5698c1d306a85dc59f4a4626d3a2469eb58b3c9931d0"
+      "bytes": 410,
+      "sha256": "974361cba83e257052fe3cd31ee50b8a090d40d99da14dc1ed1609146be4854e"
     },
     {
       "path": "LICENSE",
@@ -783,9 +788,14 @@
       "sha256": "0aeb2e6711af70c07137842b5bf34d49247ff4f24b92635fa761bb73f786bf23"
     },
     {
+      "path": "community/attribution-record.md",
+      "bytes": 3728,
+      "sha256": "a1286b478e6ddb7a1cfc22236f72816a04544b4c5b2a8b372bafcfefdb7c81e7"
+    },
+    {
       "path": "community/distribution.md",
-      "bytes": 11323,
-      "sha256": "4561a4ae49751c06683dfa9ec825756a17f63b1a2a40d0be0fe0321c06f807b4"
+      "bytes": 11653,
+      "sha256": "9fa0f5e64c8fb8acf9bb9065c37e9edc6379b3c5476272ae1c3f624a1c3fb057"
     },
     {
       "path": "community/migration-inventory.md",
@@ -804,18 +814,18 @@
     },
     {
       "path": "community/reuse-and-credit.md",
-      "bytes": 5116,
-      "sha256": "bdb5b8d554be45ba53b59f892f0b7ee6fd7da3e66a40a2336ca57c921f8ff0dc"
+      "bytes": 7190,
+      "sha256": "b3fec2e967361f85695049d84b6b3cfe3ff554214aa63b9b993d145e9952b401"
     },
     {
       "path": "community/review.md",
-      "bytes": 5407,
-      "sha256": "a46d063701fbc79c500c81c98718687aa60275645241f07929c6f2d79df63c24"
+      "bytes": 6002,
+      "sha256": "2865f1d6265f0264d11272870c181be83133dd297893676d96919a5a9fd12bf8"
     },
     {
       "path": "community/submissions.md",
-      "bytes": 4098,
-      "sha256": "d8fdda6481b2b805a32d4e85d1b7253b607a558ebd99b88937bae076ba26b1ba"
+      "bytes": 5104,
+      "sha256": "31aec74ae17db5a62a3208252c4c7514d08d1252d1c59c3e728ab9cb04572e1d"
     },
     {
       "path": "community/synthesis.md",
@@ -834,8 +844,8 @@
     },
     {
       "path": "docs/agent-handoff.md",
-      "bytes": 1451,
-      "sha256": "48f134e96750f46853c2acd46ebc8d2288fa161814cb0781d92deb2ae54abafe"
+      "bytes": 1699,
+      "sha256": "f27107ced32255c66804f6246aeb29138eb2eaa45f92ed748b0d20b443d69dda"
     },
     {
       "path": "docs/agent-task-checklist.md",

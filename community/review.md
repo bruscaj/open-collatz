@@ -44,6 +44,10 @@ Reviewer and AI assistance: record what the person actually checked
 
 An inconclusive review or correction is a legitimate outcome. A review of one lemma is not an endorsement of its parent theorem; an AI-only source comparison does not satisfy independent human review. Use the existing review record fields above after the review has been inspected and the reviewer consents.
 
+## Attribution gate for curated inclusion
+
+Check the [result attribution record](attribution-record.md): original byline and order, source version and citation, scoped roles, reuse terms and relevant consent. Check the byline and citation in the maintained public result view, not only in the PR. Do not substitute project credit for independent authorship or treat integration or review as coauthorship. Unresolved new authorship blocks the affected curated record, not ordinary discussion or citation of published work. An attribution correction does not change mathematical evidence status.
+
 ## Handling submission volume
 
 Issues and PRs are public before a maintainer sees them. Ask for a focused first contribution, link duplicates, and defer submissions when there is not enough review capacity; do not mark an idea as verified merely because it is public. If excessive activity becomes a problem, GitHub documents [temporary interaction limits and per-user concurrent PR limits](https://docs.github.com/en/communities/moderating-comments-and-conversations/limiting-interactions-in-your-repository). These controls restrict participation, so choose their scope and duration carefully. The PR limit does not limit issues or establish mathematical quality. This guide does not claim that either restriction is currently enabled.

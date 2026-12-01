@@ -50,6 +50,10 @@ close a parent issue merely because one subtask is complete.
 - For Lean, use the pinned toolchain and name the exact declaration and axioms. Preserve checked theorem coverage and note interface changes when splitting a module. Track formalization and module work through the [standing issues](docs/README.md#standing-work).
 - A useful attempt can end with a counterexample, a failed proof step, or a reproducible bound. Use the [attempt template](docs/problems/attempt-template.md) for a substantial attempt. Include attribution and disclose AI assistance in the PR.
 
+## Authorship and credit
+
+Follow the [authorship policy](community/reuse-and-credit.md#authorship-and-contribution-credit) and [result attribution record](community/attribution-record.md). Preserve original bylines, source revisions and scoped contributor roles when formalizing, adapting or synthesizing work. Distinguish authors, submitters, reviewers and AI assistance. Never infer authorship from agent sessions or commit history or replace an independent byline with project credit. Report unresolved authorship before curated inclusion.
+
 ## Verify and hand off
 
 Use the smallest existing check that covers the change. The [reproduction guide](README.md#reproduce) lists scoped commands and the full suite. Use `make check` for the quick release gate when feasible, `make paper` for manuscript changes, and the relevant pinned build and audit for Lean. Run `python3 scripts/refresh_manifest.py` after changes to public payload files. Preserve source-pinned receipts and report checks that ran, failed, or are still pending.
