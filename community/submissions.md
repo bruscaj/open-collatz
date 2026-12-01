@@ -18,6 +18,10 @@ Use the [formalized-result issue form](https://github.com/bruscaj/open-collatz/i
 - Reproduction command, observed build results, transitive axioms and limits. Identify any remaining placeholders or unproved assumptions. Do not describe a conjecture statement as a proved theorem.
 - Related work and existing claim IDs, authorship, reuse licence, AI assistance, and what independent review is requested.
 
+## Original formal research and reusable libraries
+
+A result does not need to originate in a written paper or our existing programs. Independently developed definitions, reusable lemmas, formal proof techniques and libraries relevant to Collatz-type dynamics are welcome. Submit one precise proved theorem or useful interface as the starting point, with its dependencies and downstream use. A proposed formal statement or a partial proof with holes belongs in the research-question route with its unresolved obligations explicitly stated. See the [formal mathematics map](../library/formal-mathematics.md) before proposing integration, especially where models or Lean toolchains differ.
+
 ## Choose your level of involvement
 
 An author may request source-linked registration, independent verification or statement correspondence review, integration with the shared library, or collaboration on a follow-on result. These are separate, optional requests; none implies the others. If no route is selected, treat the issue as an initial inquiry. Obtain agreement before undertaking integration or coordinated follow-on work. An issue is public on submission, not automatically a curated record or a commitment to review. Existing licences and author credit remain in force.

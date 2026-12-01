@@ -4,8 +4,8 @@
   "files": [
     {
       "path": ".github/CONTRIBUTING.md",
-      "bytes": 8084,
-      "sha256": "457288581c4e702abd54da6f51709c2fd2a59650a85b8e01fb6f27a501747e28"
+      "bytes": 9158,
+      "sha256": "27c897c4287596efba4c8a390173d0becb724a056ef1870a501159ca400924eb"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/agent-task.yml",
@@ -114,8 +114,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7601,
-      "sha256": "94600ab300b8bc689234a9e921adeaefd193ae3757ce295be39aa250b72b3bc6"
+      "bytes": 7955,
+      "sha256": "cf1e123fb03a99b37bf4450c3fc6c8dfd98a16986b60f592ec6e6ab16d3ef406"
     },
     {
       "path": "certificates/exposition/examples.json",
@@ -769,8 +769,8 @@
     },
     {
       "path": "community/README.md",
-      "bytes": 4052,
-      "sha256": "b563794987f666c0f47c05f0586f29cbdf09c9f95f242895fe2d56c0839211ff"
+      "bytes": 4480,
+      "sha256": "9e31e48b1b12f34d3c03ee9825eb114158a1f1344a28e558670efdf7534f6108"
     },
     {
       "path": "community/ROADMAP.md",
@@ -779,8 +779,8 @@
     },
     {
       "path": "community/architecture.md",
-      "bytes": 4066,
-      "sha256": "0aeb2e6711af70c07137842b5bf34d49247ff4f24b92635fa761bb73f786bf23"
+      "bytes": 4831,
+      "sha256": "e80973f25b33b38f488590327d63ec9a4b06adf119f8dd8719ca6943a1f898a9"
     },
     {
       "path": "community/migration-inventory.md",
@@ -809,8 +809,8 @@
     },
     {
       "path": "community/submissions.md",
-      "bytes": 4098,
-      "sha256": "d8fdda6481b2b805a32d4e85d1b7253b607a558ebd99b88937bae076ba26b1ba"
+      "bytes": 4786,
+      "sha256": "955f09579e573fd430c41dedc06e3f402ae0f5a813c2184279a4c69b1b30952b"
     },
     {
       "path": "community/synthesis.md",
@@ -854,8 +854,8 @@
     },
     {
       "path": "docs/formalization/README.md",
-      "bytes": 4301,
-      "sha256": "757413e2ec1795ee0bcbb8ac6e6d89fa371edd47b8777ed43c8d3f09373e8b2f"
+      "bytes": 4768,
+      "sha256": "ca80cff991f6c5abef4167fc70b12879c2145acfacb44a911382f90fd733df6d"
     },
     {
       "path": "docs/general/README.md",
@@ -3574,8 +3574,13 @@
     },
     {
       "path": "library/README.md",
-      "bytes": 2836,
-      "sha256": "635b5db7666b675e78bef5cd0b883b24ab0c4d7e8c6747efefb5d13f40c54f93"
+      "bytes": 3304,
+      "sha256": "f3211669730f50e93b6ed678d4824d3d8219e285acf1feef0ef48e3b930ec310"
+    },
+    {
+      "path": "library/formal-mathematics.md",
+      "bytes": 11775,
+      "sha256": "247b63801aa1abf2d34dc9e7179469e8bc928c5dbb5536705682f2f8d85015f9"
     },
     {
       "path": "library/results/REL-03.md",
@@ -3814,8 +3819,8 @@
     },
     {
       "path": "research/README.md",
-      "bytes": 1631,
-      "sha256": "510e59cc0a284b5969ac8e5fa6cfd837a6d5160a87cde79f4f01f4b810f6c4f4"
+      "bytes": 2321,
+      "sha256": "64e6ffee2fadbb835937faca636bd994e7e0d3b7b1ee419061a87ff8f195e4dc"
     },
     {
       "path": "research/investigations/README.md",

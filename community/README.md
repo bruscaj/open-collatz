@@ -5,7 +5,9 @@ Open Collatz welcomes mathematicians, students, hobbyists, programmers and peopl
 | I want to... | Start here |
 | --- | --- |
 | Explore the mathematics | [Interactive starter exercise](https://opencollatz.com/contribute.html#first-orbit), [library](../library/README.md) |
+| Develop new mathematics directly in Lean | [Formal mathematics](../library/formal-mathematics.md), [Research](../research/README.md), [standing issue #23](https://github.com/bruscaj/open-collatz/issues/23) |
 | Formalize an existing result or definition | [Lean guide](../docs/formalization/README.md), [standing issue #23](https://github.com/bruscaj/open-collatz/issues/23) |
+| Improve reusable formal foundations | [Formal mathematics and integration](../library/formal-mathematics.md#build-reusable-foundations), [module organization #24](https://github.com/bruscaj/open-collatz/issues/24) |
 | Submit a formalized result from my own project | [Formalized-result form](https://github.com/bruscaj/open-collatz/issues/new?template=formal-result.yml), [independent intake and opt-in choices](submissions.md) |
 | Share a written argument, observation or counterexample | [Submission routes](submissions.md) |
 | Review a mathematical argument | [Review guide](review.md), [standing issue #22](https://github.com/bruscaj/open-collatz/issues/22) |

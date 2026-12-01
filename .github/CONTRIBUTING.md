@@ -6,6 +6,12 @@ See the [documentation hub](../docs/README.md) for problem attempts, theory stud
 
 The [broader questions guide](../docs/research-directions.md) introduces directions beyond the existing tracks. To organize a new direction, [propose a research program](../docs/propose-program.md); a finished proof is not required.
 
+## Choose your contribution route
+
+Lean is a way to discover and build mathematics, not just an audit of written proofs. Use the [formal mathematics map](../library/formal-mathematics.md) to find reusable definitions and declarations, identify a missing theorem or interface, or start new formal-first research. Open statements and partial proofs should identify their unresolved obligations; they are not completed theorems. Contributions that do not use Lean are also welcome.
+
+If you have an independently developed Lean result, you can keep your own public repository. Use the [formalized-result form](https://github.com/bruscaj/open-collatz/issues/new?template=formal-result.yml) and [submission policy](../community/submissions.md) to provide an exact theorem, commit, named declaration, toolchain, evidence and credit. Request source-linked registration, review, integration or collaborators separately. You do not have to fork Open Collatz merely to submit this work. A conventional PR is appropriate for agreed changes to the maintained library or proof projects.
+
 ## From a research question to a pull request
 
 1. Pick an [open task](https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20is%3Aopen) or find a result in the [research roadmap](../docs/roadmap.md), [claim catalogue](../claims.json), or [papers index](../papers/README.md). Comment on the task if you are starting it. For a new problem, result, or substantial revision, open an issue with the exact question, map and domain where applicable, relevant sources, and a checkable first step. Small corrections can go straight to a pull request.
