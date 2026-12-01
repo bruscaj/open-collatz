@@ -1,12 +1,14 @@
 # Open Collatz documentation
 
+Start with [Library](../library/README.md), [Research](../research/README.md), or [Community](../community/README.md). This hub preserves the existing public documentation paths during the staged transition.
+
 The [roadmap](roadmap.md) describes the current priorities. The [open research catalogue](open-questions.md) gives scoped questions and first tasks. The [contributor guide](../.github/CONTRIBUTING.md) explains how to coordinate work and submit it for review.
 
 | What you want to do | Where to begin |
 | --- | --- |
 | Read a project-wide overview | [Research overview PDF](../paper.pdf) · [Source and build](../papers/overview/README.md) |
 | Make a first contribution | [Starter tasks and the pilot](start.md) |
-| Explore broader questions or suggest a program | [Collatz questions and directions](research-directions.md) · [Propose a program](propose-program.md) |
+| Explore broader questions or suggest a program | [Collatz questions and directions](research-directions.md) · [Propose a program](../community/propose-program.md) |
 | Find research programs and reproduce results | [Research programs](general/README.md) |
 | Pick a problem or continue a proof attempt | [Open problems and attempts](problems/README.md) |
 | Develop reusable mathematical tools | [Theory and studies](theory/README.md) |

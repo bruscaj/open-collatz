@@ -61,6 +61,8 @@ Maintainers can try the optional [OpenHands worker](../scripts/agent-pilot/READM
 | [Lean organization #24](https://github.com/bruscaj/open-collatz/issues/24) | One proposed module split with unchanged statements and passing relevant checks | Preserve imports, declaration names, proof coverage, and audit requirements. |
 | [Broader research directions](research-directions.md) | One checked source, precisely scoped question, or small [program proposal](propose-program.md) | Record the source and what was actually checked; a proposal is not a proof or an automatically accepted program. |
 
+**Overlap warning.** Existing PRs #30 and #33 address the shrink-lap starter, #32 the recurrence check, and #31 the two-clock rays. They were open at the architecture pilot baseline; inspect current activity instead of assuming these are free tasks. For a new scoped formalization candidate, see [REL-03](../library/results/REL-03.md), or use the [contribution routes](../community/README.md#find-a-first-contribution). Do not create duplicate research submissions for exercises.
+
 The starter commands and the pair baseline for the three-arm task refer to the historical baseline
 `bc757b01e18151e5c9705d54b478d9c2c0b62f3d`. Check current issue status and source
 before starting; this table does not reserve work. Advanced research tracks can

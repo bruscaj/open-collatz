@@ -13,6 +13,11 @@
       "sha256": "2cd19a31ed141efafd32566babb3916f71ff72a910af400e556fa2e37c9db4c0"
     },
     {
+      "path": ".github/ISSUE_TEMPLATE/formal-result.yml",
+      "bytes": 3115,
+      "sha256": "e9c3ea7ddee4610625e2d533c2ef3690c538da875d1dc54899ec294ab340712d"
+    },
+    {
       "path": ".github/ISSUE_TEMPLATE/research-program.yml",
       "bytes": 1638,
       "sha256": "3bd88e1469afa5d8299a33b607905d7581b271708df2631ddbdef8cef66808e8"
@@ -84,8 +89,8 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 5675,
-      "sha256": "2e970c34760e52eb33b0569f0c254f9b14703812bf05ed575e95eaa8c9a6e899"
+      "bytes": 5808,
+      "sha256": "918481327420ed7e928e14bdb8de25a061af9b189978b11c90b0103fde6ff7fb"
     },
     {
       "path": "CHANGELOG.md",
@@ -109,8 +114,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8750,
-      "sha256": "4542ebca143b4219e014fd4687979b2c47403d208b0bacc91abc3c328ae99fdd"
+      "bytes": 7601,
+      "sha256": "94600ab300b8bc689234a9e921adeaefd193ae3757ce295be39aa250b72b3bc6"
     },
     {
       "path": "certificates/exposition/examples.json",
@@ -763,9 +768,59 @@
       "sha256": "ab9d947a1a916dba942c4ccd24cb1649c688a657c0c739cb8c43c7e784e14000"
     },
     {
+      "path": "community/README.md",
+      "bytes": 4052,
+      "sha256": "b563794987f666c0f47c05f0586f29cbdf09c9f95f242895fe2d56c0839211ff"
+    },
+    {
+      "path": "community/ROADMAP.md",
+      "bytes": 12482,
+      "sha256": "ed2f1d823ee3b8bd2b3ec7c686f9c19b7aef87acbd818f0e1eba2b6221df015f"
+    },
+    {
+      "path": "community/architecture.md",
+      "bytes": 4066,
+      "sha256": "0aeb2e6711af70c07137842b5bf34d49247ff4f24b92635fa761bb73f786bf23"
+    },
+    {
+      "path": "community/migration-inventory.md",
+      "bytes": 6828,
+      "sha256": "eb8c75ff7bd66f9c127ba2043815fb4b52c12fd3040be71382c41955875b6725"
+    },
+    {
+      "path": "community/pilot.md",
+      "bytes": 6468,
+      "sha256": "7a6e3eaa3ea034b4773a17a0e22b7a5e5248ca3ccc887271e2523a00946763d9"
+    },
+    {
+      "path": "community/propose-program.md",
+      "bytes": 2472,
+      "sha256": "0d04f54225bb05ac5d4a428bf10a8bf38f753a431a00b4702d6ec74e49777e51"
+    },
+    {
+      "path": "community/reuse-and-credit.md",
+      "bytes": 1413,
+      "sha256": "4fb58c8657b36b07e3cc99facec4f7df0d1c5fe1024f478fc8f448380d16dfda"
+    },
+    {
+      "path": "community/review.md",
+      "bytes": 5407,
+      "sha256": "a46d063701fbc79c500c81c98718687aa60275645241f07929c6f2d79df63c24"
+    },
+    {
+      "path": "community/submissions.md",
+      "bytes": 4098,
+      "sha256": "d8fdda6481b2b805a32d4e85d1b7253b607a558ebd99b88937bae076ba26b1ba"
+    },
+    {
+      "path": "community/synthesis.md",
+      "bytes": 4576,
+      "sha256": "3776993c70ae5a3a49abecf328b0109ee4bb77b259c53c459b7768746f56d76e"
+    },
+    {
       "path": "docs/README.md",
-      "bytes": 3987,
-      "sha256": "436aaa790d3e62101f35e2f20d57939e5010cc4cb36f8f3af9c8292a0e153f13"
+      "bytes": 4209,
+      "sha256": "689735f305bfc1d3ab32a02b64b9ce4c19b06535823a85e22fa4f3049ad5a6f7"
     },
     {
       "path": "docs/agent-coordination.md",
@@ -789,8 +844,8 @@
     },
     {
       "path": "docs/ai-contributors.md",
-      "bytes": 8565,
-      "sha256": "fe7a15bcff7e72d50fe23588d79278e9785cc57621462edf837124ac8763c01f"
+      "bytes": 9046,
+      "sha256": "b2dfe19d4aed79cbe028afda08c5a464e113ac944fd839412f81fdf1266a214b"
     },
     {
       "path": "docs/blueprints/seven-step-capture.md",
@@ -799,8 +854,8 @@
     },
     {
       "path": "docs/formalization/README.md",
-      "bytes": 3317,
-      "sha256": "0ec7694b042215865a0035ffe1975129b5fa0831217b99118c7d889ee012d979"
+      "bytes": 4301,
+      "sha256": "757413e2ec1795ee0bcbb8ac6e6d89fa371edd47b8777ed43c8d3f09373e8b2f"
     },
     {
       "path": "docs/general/README.md",
@@ -839,8 +894,8 @@
     },
     {
       "path": "docs/problems/b1-capture.md",
-      "bytes": 609,
-      "sha256": "05bc117ce79ebab66a71049747ed91d079513e2a20c76f6ea016c9ac82b3f76e"
+      "bytes": 552,
+      "sha256": "dec210ab1e34600eb93d56c83d0917a3a531e74d4ac7309ba7e650a6a97fddf9"
     },
     {
       "path": "docs/problems/capture-alternatives.md",
@@ -874,8 +929,8 @@
     },
     {
       "path": "docs/propose-program.md",
-      "bytes": 2451,
-      "sha256": "aeab6cb5828d8dc566aa85220edb78bf93e9e33c2154390b46b47e3567c8f0fc"
+      "bytes": 360,
+      "sha256": "aa3366b7b5ead38e9c16550d71073580ec65d6c5dd95fae70b247dfca25b2eae"
     },
     {
       "path": "docs/quickstarts/README.md",
@@ -924,13 +979,13 @@
     },
     {
       "path": "docs/reuse-and-credit.md",
-      "bytes": 1413,
-      "sha256": "4fb58c8657b36b07e3cc99facec4f7df0d1c5fe1024f478fc8f448380d16dfda"
+      "bytes": 269,
+      "sha256": "67dc3b516112ef9f1b448c893d843951d6d4d902cabee8b047b790a0944f70c3"
     },
     {
       "path": "docs/review.md",
-      "bytes": 4216,
-      "sha256": "febeb2ea293a6cbdb38bdc0c39a02a50687654c20da4d0d8401b19678bd78259"
+      "bytes": 560,
+      "sha256": "e944fd82ed661b5518e59e71894be8f2b194635546d71770d461753166856da4"
     },
     {
       "path": "docs/roadmap.md",
@@ -944,8 +999,8 @@
     },
     {
       "path": "docs/start.md",
-      "bytes": 5218,
-      "sha256": "4859decd02a3b8f3e2f96ea15cb69c6422432e69865b98b5c9d30e9d6c023f52"
+      "bytes": 6185,
+      "sha256": "dca03a2d69c82d9809d1b2e207bae896fff120568dcd512652b8aa05ba14d1e6"
     },
     {
       "path": "docs/theory/README.md",
@@ -3518,6 +3573,36 @@
       "sha256": "8fe057c4152744deb153366698234d83176ecb32079e4207df5cbccf29d275fb"
     },
     {
+      "path": "library/README.md",
+      "bytes": 2836,
+      "sha256": "635b5db7666b675e78bef5cd0b883b24ab0c4d7e8c6747efefb5d13f40c54f93"
+    },
+    {
+      "path": "library/results/REL-03.md",
+      "bytes": 6528,
+      "sha256": "d042b67dc72a1b38756b841988efa129eec11aa705593db764b895684035200c"
+    },
+    {
+      "path": "library/results/REL-21.md",
+      "bytes": 3974,
+      "sha256": "f9996ac77eaea8af6b9de684c2af3fb93bc990d6608b58d6271c76e98314aa05"
+    },
+    {
+      "path": "library/topics/classical-dynamics.md",
+      "bytes": 3291,
+      "sha256": "2b411f32ebe30e04c581f1c9f306d5e4e737945352041c1b52e9ca37931b729d"
+    },
+    {
+      "path": "library/topics/common-futures.md",
+      "bytes": 6760,
+      "sha256": "8cdba43874442e2bdec92954c70af43a25c30f587bb2da7e525f6669fe021018"
+    },
+    {
+      "path": "library/topics/finite-parity-words.md",
+      "bytes": 6606,
+      "sha256": "cf66d5ffa5ad30536245ee1521c2ec953c44c6cb2adbc53b7451abff16ae8e84"
+    },
+    {
       "path": "paper.pdf",
       "bytes": 628023,
       "sha256": "1afd6cf32e7f64ea2dc2853da543d8b38d2fd3bd17ab9814002e1e5e76adbdfe"
@@ -3728,6 +3813,26 @@
       "sha256": "5f4e73486e7845c7183e420eb7b94c939ab2a5c4a5780211eb8b63421bd1e55a"
     },
     {
+      "path": "research/README.md",
+      "bytes": 1631,
+      "sha256": "510e59cc0a284b5969ac8e5fa6cfd837a6d5160a87cde79f4f01f4b810f6c4f4"
+    },
+    {
+      "path": "research/investigations/README.md",
+      "bytes": 1501,
+      "sha256": "33ff7effe9c3114e82aaee4253ddff773e4a2829c82f3d205181457288b843e6"
+    },
+    {
+      "path": "research/investigations/seven-step-capture.md",
+      "bytes": 4340,
+      "sha256": "53ab47ca7dd9695bd06cd00698900b73aefd4913b06e1cabaf9ca57fa087ea2d"
+    },
+    {
+      "path": "research/programs/README.md",
+      "bytes": 1784,
+      "sha256": "9d947bbdc883f7d409b1c607c52d0b4dfe10baf476096af1969124ee6c22921e"
+    },
+    {
       "path": "scripts/agent-pilot/README.md",
       "bytes": 4198,
       "sha256": "9342b51f022e8a7270b67f823675cba662c5a2bc23f03e54e4ee07a01c6de21e"
@@ -3764,8 +3869,8 @@
     },
     {
       "path": "scripts/refresh_manifest.py",
-      "bytes": 1734,
-      "sha256": "b682ad06a1d0f986ee1086bd6962d95d1eadd4642faa1a46d48f4ea348974811"
+      "bytes": 1770,
+      "sha256": "43e80dd83e820fb93a2aaa00cd1bf70a2b8db925212eee91273c48eb465a3f42"
     },
     {
       "path": "scripts/render_figures.py",
@@ -3774,8 +3879,8 @@
     },
     {
       "path": "scripts/scoped_ci.py",
-      "bytes": 5307,
-      "sha256": "e111666eac7f6a5608a26aed4c72442ef9f951f1670f1cb36871c437b42bdb20"
+      "bytes": 5348,
+      "sha256": "aab69c6b59d6665f6797774458955e45a8acc6b4eb93c16c5e08acf1d9cd666e"
     },
     {
       "path": "scripts/test_refresh_site_snapshot.py",

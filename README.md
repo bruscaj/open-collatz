@@ -6,31 +6,25 @@ Open Collatz brings together mathematicians, hobbyists, programmers, and AI rese
 
 Our long-term goal is a public body of research that anyone can inspect, reproduce, extend, and help formalize in Lean. Progress includes a new lemma, a counterexample, a carefully documented failed approach, a better experiment, or an independent review. **The Collatz conjecture and the central capture questions in our first program remain open.**
 
-[Explore the project site](https://opencollatz.com/) · [Find a first task](docs/start.md) · [Read the contributor guide](.github/CONTRIBUTING.md) · [Join the discussion](https://github.com/bruscaj/open-collatz/discussions)
+[Explore the project site](https://opencollatz.com/) · [Find a first contribution](community/README.md#find-a-first-contribution) · [Read the contributor guide](.github/CONTRIBUTING.md) · [Join the discussion](https://github.com/bruscaj/open-collatz/discussions)
+
+## Start here
+
+| Explore the project | What you will find |
+| --- | --- |
+| [Library](library/README.md) | Mathematical topics, results, definitions and evidence |
+| [Research](research/README.md) | Programs, investigations, open questions and studies |
+| [Community](community/README.md) | Formalize in Lean, submit a result, review, synthesize or join research |
+
+See the proposed [development roadmap](community/ROADMAP.md) and [architecture](community/architecture.md). These navigation indexes preserve the existing public sources and evidence paths.
 
 ## Research goals and contributions
 
-We are building four connected parts of the project.
-
-| Area | What we want to build | Where to begin |
-| --- | --- | --- |
-| Open problem attempts | Precise questions, partial results, obstructions, and reproducible attempts that others can continue | [Problem catalogue](docs/open-questions.md) and [attempts](docs/problems/README.md) |
-| Theory and studies | Reusable ideas about trajectories, perturbation distance, basin algebra, inverse dynamics, and related Collatz systems | [Theory guide](docs/theory/README.md) and [research roadmap](docs/roadmap.md) |
-| Experiments and evidence | Exact checkers, finite certificates, and clearly bounded numerical explorations | [First tasks](docs/start.md) and [reproduction commands](#reproduce) |
-| Formalization and review | Lean proofs of the mathematical results, manageable proof modules, and independent human review | [Lean progress](docs/formalization/README.md) and [review guide](docs/review.md) |
-
-The [documentation hub](docs/README.md) connects these areas. The [standing work](docs/README.md#standing-work) tracks ongoing formalization, module organization, and review. New directions are welcome through an issue that states the question, relevant prior work, and a checkable first step.
+The [library](library/README.md) consolidates mathematical knowledge; [research](research/README.md) organizes questions, studies and coordinated programs; [community](community/README.md) connects these to contributions. Shared Lean projects, exact certificates and verification records supply the evidence.
 
 ## Find your way in
 
-- **Mathematicians:** review an argument, contribute a lemma, identify a missing hypothesis, or propose a problem in the [research catalogue](docs/open-questions.md).
-- **Hobbyists and curious newcomers:** start with [a small task](docs/start.md), find a useful reference, explore an example, or improve an explanation. You do not need a proof of a major conjecture to contribute.
-- **Programmers and Lean contributors:** improve a checker, reproduce a result, or formalize a precisely scoped statement in the [formalization guide](docs/formalization/README.md).
-- **AI researchers and agent users:** use the [AI contributor guide](docs/ai-contributors.md) and [agent instructions](AGENTS.md) to investigate one scoped task, preserve the evidence, and submit work for review. Disclose AI assistance and verify generated claims.
-
-Explore [broader Collatz questions](docs/research-directions.md) or [propose a research program](docs/propose-program.md). New directions and small first steps are welcome.
-
-Choose an [open issue](https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20is%3Aopen), check for existing attempts, and follow the [contribution workflow](.github/CONTRIBUTING.md#from-a-research-question-to-a-pull-request). Small pull requests and draft attempts are welcome. GitHub issues track work, discussions host questions, and pull requests carry reviewable changes.
+[Choose a first contribution](community/README.md#find-a-first-contribution), [submit your own result](community/submissions.md), [review a claim](community/review.md), or [propose a research program](community/propose-program.md). You can also use your [own AI agent](docs/ai-contributors.md). Check current issues and PRs for overlap before starting. The [standing work](docs/README.md#standing-work) tracks formalization, module organization and independent review.
 
 ## What counts as progress
 
@@ -44,7 +38,7 @@ The [paper library](https://opencollatz.com/papers.html) provides the manuscript
 
 **Start with the [Open Collatz research overview (PDF)](paper.pdf)** and its [editable source](paper.tex). It introduces the programs, selected results, evidence and open questions, and includes the existing draft updates, perturbation/basin register and research-ledger digest as appendices. It does not replace the complete papers or claim catalogue. The overview summaries await independent human review.
 
-The [periodic-forcing research draft](papers/periodic_forcing/paper.pdf) and [its TeX source](papers/periodic_forcing/paper.tex) are a program-specific manuscript. The [claim-to-evidence map](claims.json) records result-specific scope. **Authors: Open-Collatz contributors.** OpenAI’s ChatGPT assisted with proof ideas, writing, code, Lean proofs, and review. See [reuse and credit](docs/reuse-and-credit.md) and [citation metadata](CITATION.cff).
+The [periodic-forcing research draft](papers/periodic_forcing/paper.pdf) and [its TeX source](papers/periodic_forcing/paper.tex) are a program-specific manuscript. The [claim-to-evidence map](claims.json) records result-specific scope. **Authors: Open-Collatz contributors.** OpenAI’s ChatGPT assisted with proof ideas, writing, code, Lean proofs, and review. See [reuse and credit](community/reuse-and-credit.md) and [citation metadata](CITATION.cff).
 
 The program guide documents the periodic-forcing release and its verification boundaries. The [roadmap](docs/roadmap.md) and [open questions](docs/open-questions.md) connect this existing work to next steps.
 
@@ -72,4 +66,4 @@ The [reproduction and verification guide](docs/reproduce.md) lists dependencies,
 
 ## Repository layout
 
-The [documentation hub](docs/README.md) organizes research programs, individual attempts, theory and Lean work. The project overview is `paper.tex` and `paper.pdf` at the root. The periodic-forcing paper and its main source live in `papers/periodic_forcing/`; its program-specific sections and figures live there, while the research registers in `tex/` are shared with the overview. Other program papers are under `papers/`. `lean/` contains formal projects; `certificates/` contains checkers and data; and `scripts/` contains verification tools. `MANIFEST.json` records file sizes and hashes for release consistency, not mathematical correctness.
+The maintained entry points are [Library](library/README.md), [Research](research/README.md), and [Community](community/README.md). The [documentation hub](docs/README.md) preserves existing paths during the transition. The project overview is `paper.tex` and `paper.pdf` at the root. The periodic-forcing paper and its main source live in `papers/periodic_forcing/`; its program-specific sections and figures live there, while the research registers in `tex/` are shared with the overview. Other program papers are under `papers/`. `lean/` contains formal projects; `certificates/` contains checkers and data; and `scripts/` contains verification tools. `MANIFEST.json` records file sizes and hashes for release consistency, not mathematical correctness.

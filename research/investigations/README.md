@@ -1,0 +1,14 @@
+# Investigations
+
+An investigation is a durable entry point into a mathematical question, study or method. Start with a concise page. Expand into a dossier only when the material warrants it. One investigation may be referenced by several programs; it does not need to move when a study produces a conjecture or a method becomes reusable theory.
+
+| Type | Existing starting point |
+| --- | --- |
+| Precise open problem | [Seven-step capture dossier](seven-step-capture.md), [existing problem index](../../docs/problems/README.md) |
+| Open proof route | [Seven-step capture blueprint](../../docs/blueprints/seven-step-capture.md) |
+| Exploratory study | [Perturbation distance](../../docs/tracks/perturbation-distance.md), [forcing words](../../docs/tracks/forcing-words.md) |
+| Reusable method | [Basin algebra](../../docs/tracks/basin-algebra.md), [theory and studies](../../docs/theory/README.md) |
+| Source-specific review targets | [M4, R8, R9 and O3-prime](../../docs/tracks/related-problems.md) |
+| Broader or unstaffed questions | [Research directions](../../docs/research-directions.md) |
+
+Use the [open-question catalogue](../../docs/open-questions.md) for tasks and the [attempt template](../../docs/problems/attempt-template.md) for a durable proof attempt or obstruction. Link the exact issue and source revision, state what was tried and what remains unknown. Avoid generating a new directory for every tentative idea; discussions can remain discussions until a durable record is useful.
