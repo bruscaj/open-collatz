@@ -616,3 +616,21 @@ test('common futures reading preserves phase clocks and whole-ray limits without
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   } finally { await context.close(); }
 });
+
+test('independent formalized-result route is distinct and readable without JavaScript', async ({browser, baseURL}) => {
+  const context = await browser.newContext({javaScriptEnabled:false,viewport:{width:320,height:800}});
+  try {
+    const page = await context.newPage();
+    await page.goto(new URL('index.html',baseURL).href);
+    await page.getByRole('link',{name:'Submit a formalized result ↗',exact:true}).click();
+    const section = page.locator('#formal-submission');
+    await expect(section.getByRole('heading',{name:'Submit a formalized result',exact:true})).toBeVisible();
+    await expect(section.getByRole('link',{name:'Open the formalized-result form on GitHub ↗'})).toHaveAttribute('href','https://github.com/bruscaj/open-collatz/issues/new?template=formal-result.yml');
+    await expect(section).toContainText('do not need to move your project');
+    await expect(section).toContainText('optional and separate');
+    await expect(section).toContainText('none guarantees acceptance');
+    await expect(page.locator('#submissions a').first()).toHaveAttribute('href', /issues\/new\?template=research-question\.yml$/);
+    await expect(page.locator('#formalize')).toContainText('Formalize existing mathematics');
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  } finally { await context.close(); }
+});
