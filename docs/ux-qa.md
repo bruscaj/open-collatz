@@ -1,0 +1,38 @@
+# Website QA and user-journey review
+
+Scope: the first two draft checkpoints of #81 and the linked architecture draft #80. The first two Website checks runs passed. This review uses separate simulated user perspectives, source inspection and an adversarial critic pass, not independent human usability research or an independently executed critic agent.
+
+## Round 1: Can users complete a meaningful first action?
+
+| Perspective | Walkthrough | Finding and response |
+| --- | --- | --- |
+| Curious visitor | Home to Library to orbit explorer | Mathematics should be a first-class entry point rather than hidden below activity. Added direct entry, explicit open-conjecture statement and bounded examples. |
+| Mathematician | Research to result to original source | Stale O3-prime copy presents a question with a recorded scoped answer as a new task. Corrected the scope and linked the source record. |
+| Lean contributor | Claim to formalization | The selected claim could lead to an unrelated REL-03 example. Carry the selected identifier into all three contribution routes. Real missing-theorem tasks still need readiness confirmation. |
+| Independent author | Community to submission | The existing question intake is accessible, but the formal-result form requires #80 to merge. Keep a single clear preparation checklist; switch only after confirming the form on main. |
+| Reviewer | Claim to review report | Template was closed on arrival and a supplied revision could be mistaken for a verified one. Open the template, make it copyable and distinguish supplied from actually reviewed revisions. |
+| Returning researcher | Home activity and Research | GitHub activity is not mathematical progress. Link to current claims and program status. A curated source-linked digest should summarize real developments, not create a second activity feed. |
+| Maintainer | Triage and cross-branch release | Repeated status text drifts. Keep the claim catalogue and maintained source guides authoritative. No new backend or task database. |
+
+## Round 2: Adversarial correctness and accessibility
+
+| Severity | Failure mode | Disposition |
+| --- | --- | --- |
+| High | Outdated O3-prime description misrepresents the recorded result or encourages duplicate work | Corrected to the stated run-length-only machine-checked algorithmic answer; distinguish historical assurance and lack of independent human acceptance. |
+| High | HTML maxlength can silently truncate a pasted 19-digit seed to a different integer | Removed maxlength; reject excess digits at computation. |
+| High | Old orbit statistics remain visible beside an edited seed | Hide until recomputed; call the maximum the highest computed height. |
+| High | Claim-specific routes point to unrelated examples or make a supplied revision seem authenticated | Use selected claim; distinguish revision supplied in a link from revision actually checked. |
+| High | Partial claim records lack standalone statements | Explicitly disclose absence and refer to the exact source. |
+| Medium | Missing or unavailable claim in a saved snapshot | Direct registry fallback; preserve existing data failure handling. |
+| Medium | No-JS or zero-update plot has a caption but no visible data | Hide empty figure; retain the worked table. |
+| Medium | Narrow navigation and long exact trajectories hinder access | Responsive header and keyboard-focusable trace containers. |
+| Medium | Historical starter tasks look unclaimed | Explicit labels and links to related PRs; retain overlap checks and local default. |
+| Medium | Historical source links, issue forms and external proof execution | Use current main paths until #80 lands. Do not execute code, accept claims or activate workers via the site. |
+
+## Round 3: Priorities and release gates
+
+Defer graph databases, leaderboards, hosted Lean editors, logins, new dashboards and orchestration features until actual users demonstrate a need. The Library is partly a source index, not a complete textbook or formalized mathematical library. This is acceptable for a pilot, not a reason to advertise it as complete.
+
+Before publishing, wait for required CI on the exact final head; inspect desktop and small-screen rendering, keyboard focus and no-JS behavior; confirm claim and submission paths after #80; refresh the existing snapshot. Run representative tasks with consenting people: can they identify what is open, what is verified, what action is useful, and what happens to their contribution? Measure completion and maintainer intervention, not clicks or issue counts.
+
+Do not mark either draft ready solely because the simulated critique is complete. Browser CI for the QA checkpoint, visual review, external intake, independent human review and actual contributor trials remain outstanding.

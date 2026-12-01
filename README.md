@@ -62,3 +62,5 @@ This website draft deliberately targets URLs present on main before architecture
 The Library also includes a bounded ordinary/shortcut orbit comparison. It computes with BigInt, accepts at most 18 decimal digits and stops each trace at 1 or 1,000 updates. The chart uses a shared height scale but each map's own clock. The fixed seed-27 table remains readable without JavaScript. Run the arithmetic and browser tests before publishing; the explorer is educational, not new convergence evidence.
 
 Claim-specific contribution links preserve a validated 40-character source revision when available. The review template is a local, copyable draft, not a review or submission; its pinned registry link is separate from the current catalogue view.
+
+See [user-journey and adversarial QA review](docs/ux-qa.md) for findings, fixes, remaining usability tests and release gates.
