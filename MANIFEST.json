@@ -4,8 +4,8 @@
   "files": [
     {
       "path": ".github/CONTRIBUTING.md",
-      "bytes": 8439,
-      "sha256": "906340f35635f66b1126dcc65a754bd5a556888afa01407b18e0dea47318030f"
+      "bytes": 8787,
+      "sha256": "7f601d522fcc0ee78b749adb4587988fc96cc25ef80310f386ca4ddd13158cca"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/agent-task.yml",
@@ -89,8 +89,8 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 6170,
-      "sha256": "6fe79904779764c3c30710313826fd45b9b4acdd6eb5cb91a1270796f0061724"
+      "bytes": 6683,
+      "sha256": "ae1deea4078a9848ec5bfcb3b46ba32d5a77fc938b82ce5b7a939b4d76643b71"
     },
     {
       "path": "CHANGELOG.md",
@@ -824,8 +824,8 @@
     },
     {
       "path": "docs/agent-coordination.md",
-      "bytes": 3737,
-      "sha256": "4c938d36db1895e337b68983727c09ee13284268730dc4c920a989f9c63226e2"
+      "bytes": 4175,
+      "sha256": "e7a671f1859cb953886bce79fcf0760315867fd65405f8b583a82f4fd1fe5507"
     },
     {
       "path": "docs/agent-handoff.md",
@@ -854,13 +854,13 @@
     },
     {
       "path": "docs/branch-policy.md",
-      "bytes": 13015,
-      "sha256": "2a39847c01742cbcdbe0e8a0965ceda8518f9ace3f3463204dd57cffaf3d2e86"
+      "bytes": 18033,
+      "sha256": "e811dc8e62e5bd525bb7bf55eab2b425197677535c52e4c5af04da7f8b28c5ad"
     },
     {
       "path": "docs/formalization/README.md",
-      "bytes": 4301,
-      "sha256": "757413e2ec1795ee0bcbb8ac6e6d89fa371edd47b8777ed43c8d3f09373e8b2f"
+      "bytes": 4817,
+      "sha256": "3ed82e1af1e7faaaa10f2cf2214f01a82b931ceda807fc473d0952b0785a8a79"
     },
     {
       "path": "docs/general/README.md",

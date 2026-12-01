@@ -20,6 +20,8 @@ For each change, report the claim ID, exact declaration, toolchain, scope, build
 
 For a new task, use standing [issue #23](https://github.com/bruscaj/open-collatz/issues/23) and the [bounded task checklist](../agent-task-checklist.md). Distinguish formal statements of open conjectures from proofs. Record whether the result was found, newly proved, partially addressed, or blocked. A source mapping and a precise coverage gap can be useful without adding any Lean files.
 
+Use the [integration-first branch policy](../branch-policy.md#lean-contributions-integrate-results-not-worker-branches). Local proof attempts can build and be handed off as scoped patches without a shared branch. A coherent batch has one integration owner and one candidate branch/PR when publication is needed. The final integrated build, statement and axiom checks apply to the actual merge candidate; isolated worker build results are preliminary evidence. Partial or conditional work remains explicitly scoped.
+
 A successful project build and `#print axioms` check are useful early evidence,
 but they do not update the release inventory automatically. For a new module,
 follow the [full Lean verification instructions](../../lean/README.md#reproduce-the-checks),
