@@ -56,6 +56,12 @@ if (requestedClaim && /^[A-Za-z0-9][A-Za-z0-9._-]{0,99}$/.test(requestedClaim)) 
   claimLink.textContent = requestedClaim;
   claimLink.href = "claims.html?record=" + encodeURIComponent(requestedClaim) + "#workspace";
   document.querySelector("#claim-context").hidden = false;
+  for (const id of ["formalize-claim-link", "review-claim-link", "synthesis-claim-link"]) {
+    const link = document.getElementById(id);
+    link.textContent = "Read " + requestedClaim + " in the current catalogue ↗";
+    link.setAttribute("href", claimLink.getAttribute("href"));
+  }
+  if (location.hash === "#review") document.querySelector("#review-template").open = true;
   const draft = document.querySelector("#review-draft");
   const hasRevision = /^[0-9a-f]{40}$/.test(requestedRevision || "");
   draft.value = draft.value.replace("Review target: claim ID and exact statement or proof step",
@@ -67,6 +73,21 @@ if (requestedClaim && /^[A-Za-z0-9][A-Za-z0-9._-]{0,99}$/.test(requestedClaim)) 
     document.querySelector("#claim-context-revision").hidden = false;
     document.querySelector("#claim-context-unpinned").hidden = true;
     draft.value = draft.value.replace("Source revision: full commit SHA and file/declaration",
-      "Source revision: " + requestedRevision + " — [file/declaration]");
+      "Source revision to inspect: " + requestedRevision + "\nActual reviewed revision and file/declaration: [complete after review]");
   }
 }
+
+const copyReview = document.querySelector("#copy-review");
+copyReview.disabled = false;
+copyReview.addEventListener("click", async () => {
+  const draft = document.querySelector("#review-draft");
+  const status = document.querySelector("#review-copy-status");
+  try {
+    await navigator.clipboard.writeText(draft.value);
+    status.textContent = "Copied. Complete the report in your own editor.";
+  } catch {
+    draft.focus();
+    draft.select();
+    status.textContent = "Select and copy the template manually.";
+  }
+});

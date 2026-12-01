@@ -4,6 +4,7 @@ const seedInput = document.querySelector("#explore-seed");
 const compute = document.querySelector("#explore-compute");
 const status = document.querySelector("#explore-status");
 const chart = document.querySelector("#explore-chart");
+const figure = document.querySelector("#explore-figure");
 const results = document.querySelector("#explore-results");
 const traces = document.querySelector("#explore-traces");
 
@@ -39,13 +40,20 @@ function update() {
   document.querySelector("#explore-chart-max").textContent = maxPeak.toString();
   document.querySelector("#explore-chart-steps").textContent = String(maxSteps);
   chart.setAttribute("aria-label", "Ordinary and shortcut orbit heights, starting at " + seed + ". Each line uses its own iteration clock; shared maximum height " + maxPeak + ".");
-  chart.hidden = false;
+  chart.hidden = maxSteps === 0;
+  figure.hidden = maxSteps === 0;
   traces.hidden = false;
   results.hidden = false;
   status.textContent = "Starting value " + seed + ". Exact integer steps; each map stops at its first visit to 1 or at 1,000 updates.";
 }
 
 compute.addEventListener("click", update);
+seedInput.addEventListener("input", () => {
+  // Never show old statistics beside a newly edited seed.
+  results.hidden = true;
+  seedInput.removeAttribute("aria-invalid");
+  status.textContent = "Choose Compare orbits to compute this input (positive integer, up to 18 digits).";
+});
 seedInput.addEventListener("keydown", event => {
   if (event.key === "Enter") {
     event.preventDefault();

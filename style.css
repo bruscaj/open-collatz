@@ -501,3 +501,17 @@ button.row-title { font-size:1rem; line-height:1.5; }
 #claim-context p { overflow-wrap:anywhere; margin:.25rem 0; }
 #claim-context [hidden],.orbit-explorer [hidden] { display:none; }
 @media(max-width:450px) { .orbit-table { font-size:.8rem; } .orbit-table :is(th,td) { padding:.5rem .25rem; } }
+
+/* QA: narrower navigation and keyboard-readable exact trajectories. */
+.top nav { min-width:0; }
+.quick-start { flex-wrap:wrap; }
+.orbit-values:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+@media(max-width:850px) {
+  .top { flex-wrap:wrap; }
+  .top nav { order:3; width:100%; }
+}
+@media(max-width:450px) {
+  .orbit-controls > label { flex:1 1 100%; }
+  .orbit-controls input { width:100%; }
+  .pathway { padding:.9rem; }
+}

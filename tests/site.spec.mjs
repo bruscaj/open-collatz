@@ -515,6 +515,7 @@ test('orbit explorer works at small viewport with exact traces and invalid input
   await page.locator('#explore-compute').click();
   await expect(page.locator('#explore-ordinary-end')).toHaveText('Reached 1');
   await expect(page.locator('#explore-ordinary-steps')).toHaveText('0');
+  await expect(page.locator('#explore-figure')).toBeHidden();
   await expect(page.locator('#explore-shortcut-descent')).toHaveText('Not applicable');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
@@ -526,4 +527,56 @@ test('claim context rejects invalid source revision and keeps review template us
   await expect(page.locator('#claim-context-unpinned')).toBeVisible();
   await expect(page.locator('#review-draft')).toHaveValue(/Source revision: full commit SHA/);
   await expect(page.locator('#agent-submission')).toHaveValue('local');
+});
+
+test('orbit explorer rejects excess digits instead of silently shortening the seed', async ({page}) => {
+  await page.goto('library.html#orbit-explorer');
+  const seed = page.locator('#explore-seed');
+  await seed.fill('9999999999999999999');
+  await expect(seed).toHaveValue('9999999999999999999');
+  await expect(page.locator('#explore-results')).toBeHidden();
+  await seed.press('Enter');
+  await expect(page.locator('#explore-status')).toContainText('at most 18 digits');
+  await expect(seed).toHaveAttribute('aria-invalid','true');
+  await seed.fill('999999999999999999');
+  await page.locator('#explore-compute').click();
+  await expect(page.locator('#explore-status')).toContainText('Starting value 999999999999999999');
+  await expect(page.locator('#explore-results')).toBeVisible();
+});
+
+test('claim contribution routes respect the selected claim and copy an unsubmitted review', async ({page}) => {
+  const revision = 'b'.repeat(40);
+  await page.goto('contribute.html?claim=REL-21&revision=' + revision + '#review');
+  for (const id of ['formalize-claim-link','review-claim-link','synthesis-claim-link']) {
+    await expect(page.locator('#' + id)).toHaveAttribute('href','claims.html?record=REL-21#workspace');
+  }
+  await expect(page.locator('#review-template')).toHaveAttribute('open','');
+  await expect(page.locator('#review-draft')).toHaveValue(/Actual reviewed revision and file/);
+  await page.evaluate(() => {
+    Object.defineProperty(navigator, 'clipboard', {configurable:true,value:{writeText:async () => {throw new Error('denied');}}});
+  });
+  await page.locator('#copy-review').click();
+  await expect(page.locator('#review-copy-status')).toContainText('manually');
+  await expect(page.locator('#review-draft')).toBeFocused();
+  await expect(page.locator('#agent-submission')).toHaveValue('local');
+});
+
+test('research page distinguishes scoped O3 prime answer from unresolved conjectures', async ({page}) => {
+  await page.goto('research.html');
+  const article = page.locator('article').filter({hasText:'How often must a potential fail to decrease?'});
+  await expect(article).toContainText('machine-checked algorithmic answer');
+  await expect(article).toContainText('not independent human expert acceptance');
+  await expect(article.getByRole('link',{name:'Read the result and limits ↗'})).toHaveAttribute('href','claims.html?record=REL-EXT-O3PRIME#workspace');
+  await expect(page.getByRole('heading',{name:'Does every orbit reach 1?'})).toBeVisible();
+});
+
+test('claim catalogue offers a precise source fallback without standalone statements', async ({page}) => {
+  const revision = 'c'.repeat(40);
+  await page.route('https://api.github.com/repos/bruscaj/open-collatz/commits/main', route => route.fulfill({json:{sha:revision}}));
+  await page.route('https://raw.githubusercontent.com/bruscaj/open-collatz/' + revision + '/claims.json', route => route.fulfill({json:{claims:[{id:'REL-03',title:'Finite parity words',evidence_status:'partial',artifacts:[]}]}}));
+  await page.goto('claims.html?record=REL-03#workspace');
+  await expect(page.locator('#record-body')).toContainText('No standalone statement is supplied in this record.');
+  await page.goto('claims.html?record=UNKNOWN#workspace');
+  await expect(page.locator('#board-status')).toContainText('outside the current list');
+  await expect(page.locator('#board-status a')).toHaveAttribute('href','https://github.com/bruscaj/open-collatz/blob/main/claims.json');
 });
