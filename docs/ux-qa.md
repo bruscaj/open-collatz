@@ -36,3 +36,11 @@ Defer graph databases, leaderboards, hosted Lean editors, logins, new dashboards
 Before publishing, wait for required CI on the exact final head; inspect desktop and small-screen rendering, keyboard focus and no-JS behavior; confirm claim and submission paths after #80; refresh the existing snapshot. Run representative tasks with consenting people: can they identify what is open, what is verified, what action is useful, and what happens to their contribution? Measure completion and maintainer intervention, not clicks or issue counts.
 
 Do not mark either draft ready solely because the simulated critique is complete. Browser CI for the QA checkpoint, visual review, external intake, independent human review and actual contributor trials remain outstanding.
+
+## Iteration 4: mathematical substance and a smaller next step
+
+The next pass concentrated on the mathematician, Lean contributor and returning reader. Added one self-contained finite-parity reading section with an exact worked example, a signed residue table and the written bridge from odd lift multiplier to unique residue extension. The associated candidate is deliberately narrower than the full theorem, linked to an immutable existing Lean source and the standing formalization issue. It is not advertised as ready or newly proved. This matches the editorial synthesis checkpoint in companion PR #80 without linking to any unmerged files.
+
+A returning reader now has a direct route from the homepage to existing program statuses. Do not introduce a second live progress feed; actual research digests should be updated only when source-linked developments warrant them. Continue with a real small user trial rather than adding unrelated controls.
+
+Earlier QA CI at cfe6a18 passed. This round adds a narrow-screen walkthrough of the parity reading to source-aware formalization, in both Chromium and WebKit. The final-head run and actual visual/user evaluation remain pending.

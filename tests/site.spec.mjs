@@ -580,3 +580,21 @@ test('claim catalogue offers a precise source fallback without standalone statem
   await expect(page.locator('#board-status')).toContainText('outside the current list');
   await expect(page.locator('#board-status a')).toHaveAttribute('href','https://github.com/bruscaj/open-collatz/blob/main/claims.json');
 });
+
+test('finite parity reading connects a worked example to scoped formalization', async ({page}) => {
+  await page.setViewportSize({width:320,height:800});
+  await page.goto('library.html#parity-words');
+  const reading = page.locator('#parity-words');
+  await expect(reading.getByRole('heading',{name:'One parity word describes infinitely many starts'})).toBeVisible();
+  await page.locator('#parity-table summary').click();
+  await expect(page.locator('#parity-table tbody tr')).toHaveCount(8);
+  await expect(page.locator('#parity-table tbody tr').nth(5)).toContainText('110');
+  await expect(page.locator('#parity-table tbody tr').nth(5)).toContainText('9q + 6');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  await reading.getByRole('link',{name:'See a bounded formalization candidate ↗'}).click();
+  await expect(page.locator('#claim-context-link')).toHaveText('REL-03');
+  await expect(page.locator('#claim-revision-link')).toHaveText('06e8d93207411941a134d4dbc3608b48d49e7f8a');
+  await expect(page.locator('#parity-formalization-example')).toHaveAttribute('open','');
+  await expect(page.locator('#parity-formalization-example')).toContainText('not a reserved or confirmed-ready task');
+  await expect(page.locator('#agent-submission')).toHaveValue('local');
+});

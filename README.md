@@ -64,3 +64,5 @@ The Library also includes a bounded ordinary/shortcut orbit comparison. It compu
 Claim-specific contribution links preserve a validated 40-character source revision when available. The review template is a local, copyable draft, not a review or submission; its pinned registry link is separate from the current catalogue view.
 
 See [user-journey and adversarial QA review](docs/ux-qa.md) for findings, fixes, remaining usability tests and release gates.
+
+A finite parity-word reading section provides a signed worked example and a bounded source-pinned formalization candidate. It is an educational view of existing mathematics, not a new result or a claim that the task is available. After #80 lands, link its maintained detailed topic and result pages instead of duplicating the full exposition.

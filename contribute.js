@@ -62,6 +62,7 @@ if (requestedClaim && /^[A-Za-z0-9][A-Za-z0-9._-]{0,99}$/.test(requestedClaim)) 
     link.setAttribute("href", claimLink.getAttribute("href"));
   }
   if (location.hash === "#review") document.querySelector("#review-template").open = true;
+  if (location.hash === "#formalize" && requestedClaim === "REL-03") document.querySelector("#parity-formalization-example").open = true;
   const draft = document.querySelector("#review-draft");
   const hasRevision = /^[0-9a-f]{40}$/.test(requestedRevision || "");
   draft.value = draft.value.replace("Review target: claim ID and exact statement or proof step",

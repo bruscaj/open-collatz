@@ -24,13 +24,13 @@
 <section class="section shell library-section" aria-labelledby="library-title">
 <div class="section-title"><h1 id="library-title">Mathematical library</h1><a href="claims.html">All results and proofs ↗</a></div>
 <p class="page-intro">Read mathematical explanations, locate exact results and their evidence, and find the next useful question. The Collatz conjecture remains open. <a href="#orbit-explorer">Start with an interactive example</a> or <a href="claims.html">search by result, claim ID or Lean declaration</a>.</p>
-<nav class="library-jump" aria-label="Library sections"><a href="#topics">Topics</a><a href="#orbit-explorer">Orbit explorer</a><a href="#results">Selected results</a><a href="#evidence">Evidence and verification</a></nav>
+<nav class="library-jump" aria-label="Library sections"><a href="#topics">Topics</a><a href="#orbit-explorer">Orbit explorer</a><a href="#parity-words">Parity words</a><a href="#results">Selected results</a><a href="#evidence">Evidence and verification</a></nav>
 
 <h2 class="subheading" id="topics">Topics</h2>
 <div class="pathway-grid">
 <article class="pathway"><p class="kicker">Start here</p><h3>Classical dynamics</h3><p>For a positive integer, apply n/2 if n is even and 3n + 1 if n is odd. Does every orbit reach 1?</p><a href="#orbit-explorer">Compare ordinary and shortcut orbits ↓</a><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/research-directions.md#classical-3n--1-dynamics">Definitions and research questions ↗</a></article>
 <article class="pathway"><p class="kicker">Research topic</p><h3>Periodic forcing</h3><p>Study how a prescribed cyclic sequence of impulses changes trajectories, capture and basin structure. The forcing phase is part of the state.</p><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/general/periodic-forcing.md">Read the program guide ↗</a><a href="research.html#trajectory-comparison">Compare forced trajectories ↗</a></article>
-<article class="pathway"><p class="kicker">Reusable mathematics</p><h3>Parity words and inverse dynamics</h3><p>Finite input parity words, affine branches, predecessors and common futures connect different approaches to the dynamics.</p><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/theory/README.md">Theory and studies ↗</a><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/tracks/inverse-dynamics.md">Inverse dynamics ↗</a></article>
+<article class="pathway"><p class="kicker">Reusable mathematics</p><h3>Parity words and inverse dynamics</h3><p>Finite input parity words, affine branches, predecessors and common futures connect different approaches to the dynamics.</p><a href="#parity-words">Read a worked parity example ↓</a><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/theory/README.md">Theory and studies ↗</a><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/tracks/inverse-dynamics.md">Inverse dynamics ↗</a></article>
 <article class="pathway"><p class="kicker">Research topic</p><h3>Syracuse potentials and arithmetic entropy</h3><p>Investigate finite-information potentials and admissible words. Read each result with its own model, assumptions and evidence.</p><a href="https://github.com/bruscaj/open-collatz/blob/main/docs/general/related-problems.md">Read the program guide ↗</a><a href="papers.html">Read the manuscripts ↗</a></article>
 </div>
 
@@ -69,6 +69,40 @@
 </details>
 </div>
 <p class="quickstart-note">This is a bounded educational computation, not a proof of convergence or a research submission. Compare with the <a href="https://github.com/bruscaj/open-collatz/blob/main/docs/start.md#check-a-classical-stopping-time-example">stopping-time example</a>, then read <a href="research.html#open-questions">the open questions</a>.</p>
+</section>
+
+<section class="pathway" id="parity-words" aria-labelledby="parity-title">
+<p class="kicker">Mathematical reading · finite parity words</p><h2 id="parity-title">One parity word describes infinitely many starts</h2>
+<p>Instead of following one integer, fix the first few parity choices. For the shortcut map, three input parities select one residue class modulo 8. The same finite correspondence holds when we fix a cyclic impulse word and a launch phase in the signed model.</p>
+<p><strong>Example.</strong> Use the impulses (1, 0, −1), starting at phase zero. Each step applies the shortcut map and then adds the current impulse. Here are two starts with the same odd, odd, even input parities:</p>
+<div class="orbit-table-wrap"><table class="orbit-table">
+<caption>Three steps; parity is read before each update</caption>
+<thead><tr><th scope="col">Start</th><th scope="col">After 1</th><th scope="col">After 2</th><th scope="col">After 3</th></tr></thead>
+<tbody><tr><th scope="row">5</th><td>9</td><td>14</td><td>6</td></tr><tr><th scope="row">13</th><td>21</td><td>32</td><td>15</td></tr></tbody>
+</table></div>
+<p>The same calculation works for every start of the form 8q + 5: its successive heights are <strong>12q + 9, 18q + 14, 9q + 6</strong>. The parities remain 110 for every integer q. This is a whole arithmetic progression, not a finite sample.</p>
+<details class="contribution-template"><summary>Why does every parity word select a unique residue?</summary>
+<p>The existing signed lift lemma says that starts differing by 2<sup>j</sup>u have heights differing by c<sub>j</sub>u after j steps, for an odd positive integer c<sub>j</sub> (the same multiplier for all integer u, for fixed reference start). If two starts differ by 2<sup>L</sup>q, the height difference at time j before L is even, so their input parities agree.</p>
+<p>Now split a residue class modulo 2<sup>j</sup> into its two lifts modulo 2<sup>j+1</sup>. After j steps, representatives differing by 2<sup>j</sup> have an odd height difference. Exactly one lift has each next parity. Induct from the empty word modulo 1.</p>
+<p>This is a written derivation from the formal lift lemma, not a new checked proof of the whole correspondence.</p>
+</details>
+<details class="contribution-template" id="parity-table"><summary>See all eight residue classes</summary>
+<div class="orbit-table-wrap"><table class="orbit-table">
+<caption>Signed starts 8q + r; impulses (1, 0, −1), phase zero. Output height after three steps.</caption>
+<thead><tr><th scope="col">r</th><th scope="col">Input parities</th><th scope="col">Output height</th></tr></thead>
+<tbody><tr><th scope="row">0</th><td><code>010</code></td><td>3q</td></tr>
+<tr><th scope="row">1</th><td><code>111</code></td><td>27q + 7</td></tr>
+<tr><th scope="row">2</th><td><code>001</code></td><td>3q + 1</td></tr>
+<tr><th scope="row">3</th><td><code>101</code></td><td>9q + 4</td></tr>
+<tr><th scope="row">4</th><td><code>011</code></td><td>9q + 7</td></tr>
+<tr><th scope="row">5</th><td><code>110</code></td><td>9q + 6</td></tr>
+<tr><th scope="row">6</th><td><code>000</code></td><td>q</td></tr>
+<tr><th scope="row">7</th><td><code>100</code></td><td>3q + 2</td></tr></tbody>
+</table></div>
+<p>Try deriving one row by substituting 8q + r and checking the input parities. This is a learning exercise, not a request for a duplicate research result.</p>
+</details>
+<p class="quickstart-note">The written finite correspondence and the recorded formal lift lemma have different coverage. Finite parity words do not establish positive realization of arbitrary infinite words or global capture.</p>
+<a href="https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/papers/periodic_forcing/tex/foundations.tex">Written proposition and proof ↗</a><a href="https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/lean/inverse/Collatz/Admissibility.lean">Read the signed parity-lift Lean source ↗</a><a href="claims.html?record=REL-03#workspace">Current REL-03 record ↗</a><a href="contribute.html?claim=REL-03&amp;revision=06e8d93207411941a134d4dbc3608b48d49e7f8a#formalize">See a bounded formalization candidate ↗</a>
 </section>
 
 <h2 class="subheading" id="results">Selected results</h2>
