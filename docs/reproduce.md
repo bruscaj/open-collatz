@@ -14,6 +14,41 @@ uncertain diff, use the full suite. Pushes to `main` and manual dispatches also
 run the full suite. The required `evidence` check reports the selected scope
 and confirms that every selected job passed.
 
+### Inverse-depth rate CI: cold dependency caches
+
+The required `external-rate` job retains the full eleven-target verifier and
+the unmodified full hostile-control harness. A successful cache download is
+not guaranteed. The earlier successful run
+[46551843875](https://github.com/bruscaj/open-collatz/actions/runs/46551843875)
+downloaded 2,071 Mathlib cache files and built the clean project in about 30
+seconds. In the cancelled attempt of
+[46554982546](https://github.com/bruscaj/open-collatz/actions/runs/46554982546),
+no cache files were downloaded, the clean build took about 1,405 seconds,
+the positive full assurance gates passed, and the 60-minute job budget expired
+during hostile fixtures. The required aggregate gate did not accept the
+incomplete run.
+
+The workflow now budgets 120 minutes and prepares the locked Mathlib module
+targets listed in `lean/external_rate/cache-imports.txt` in the job's dependency
+checkout. This uses Lake's standard explicit module targets. The existing
+verifier and mutation harness copy the pinned dependencies into separate
+temporary trees; they continue to compile all owned proof sources afresh.
+There is no new persistent or cross-PR cache, no changed compiler or dependency
+pin, and no reused owned proof output. The dependency preparation step fails
+if it produces root-project proof artifacts. Full source checks, proof-closure
+replay, frozen-statement comparison, axiom audits, and negative controls remain
+mandatory. An absent or failed dependency preparation still fails the job.
+
+The hostile-control step reports elapsed time and the latest command-log
+filename/size every 60 seconds while preserving the subprocess exit status.
+Artifacts include the workflow attempt number so a rerun does not overwrite a
+previous partial receipt. The checked source/tree receipt remains authoritative.
+Do not treat a progress message, a prepared dependency cache, or a partial
+artifact as a passed verification gate. Measure a real cold-cache CI run before
+applying the optimization to other packages; several other full jobs have a
+60-minute budget, while the pressure job already allows 120 minutes.
+
+
 
 Run commands from this repository's root. Requirements are Python 3.10 or later, Node.js 18 or later for the rational-shadow checker, a C++17 compiler for the exhaustive impulse censuses, Lean via elan with both pinned versions for formal checks, and a working TeX installation with `latexmk`, Latin Modern, AMS, geometry, microtype, graphicx, placeins, hyperref, cleveref, booktabs, and enumitem for the paper. Mathematical verification uses the Python standard library and does not download mathematical data. Building the paper uses the committed figure PDFs.
 
