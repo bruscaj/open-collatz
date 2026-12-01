@@ -566,3 +566,21 @@ button.row-title { font-size:1rem; line-height:1.5; }
 
 /* Home is a neutral orientation page; exploration is one peer pathway. */
 @media(min-width:761px) { .home-pathways { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+
+/* Atlas cells are equal-modulus infinite cylinders, not sampled integers. */
+.residue-atlas { margin:1.25rem 0; border-block:1px solid var(--line); padding-block:1rem; }
+.residue-atlas .forced-inputs { margin-block:.75rem; }
+.atlas-legend { display:flex; flex-wrap:wrap; gap:.5rem; font:.78rem/1.5 var(--mono); }
+.atlas-key { padding:.25rem .5rem; border:1px solid var(--line); }
+.atlas-grid { display:grid; grid-template-columns:repeat(16,minmax(0,1fr)); gap:4px; margin:.75rem 0; }
+.atlas-tile { min-width:0; min-height:35px; padding:.25rem .1rem; border:1px solid #9fa5ae; color:#202328; font:.78rem/1.4 var(--mono); }
+.atlas-all,.atlas-below { background:#dcebdd; }
+.atlas-some,.atlas-equal { background:#f5e9c7; }
+.atlas-none,.atlas-above { background:#e6e9f3; }
+.atlas-tile.atlas-related { box-shadow:inset 0 0 0 2px #202328; }
+.atlas-tile[aria-pressed="true"] { box-shadow:inset 0 0 0 3px var(--accent); font-weight:700; }
+.parity-descent-exact { padding:.65rem; border-inline-start:3px solid var(--accent); overflow-wrap:anywhere; }
+.parity-tree-parent { width:fit-content; max-width:100%; margin:.5rem auto 0; text-align:center; border:1px solid var(--line); padding:.6rem; font:.9rem/1.5 var(--mono); overflow-wrap:anywhere; }
+.parity-tree-edges { display:block; width:100%; max-height:40px; color:var(--muted); }
+@media(max-width:700px) { .atlas-grid { grid-template-columns:repeat(8,minmax(0,1fr)); } }
+@media(max-width:350px) { .atlas-grid { grid-template-columns:repeat(6,minmax(0,1fr)); } }

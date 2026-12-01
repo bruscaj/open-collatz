@@ -9,11 +9,11 @@
 <meta name="description" content="Definitions, mathematical results, proofs, and open questions about Collatz-type dynamics.">
 <title>Mathematical library · Open Collatz</title>
 <link rel="icon" href="favicon-v3.png" type="image/png">
-<link rel="stylesheet" href="style.css?v=local-graph-2">
+<link rel="stylesheet" href="style.css?v=parity-atlas-1">
 <script src="navigation.js?v=keyboard-1" defer></script>
 <script type="module" src="orbit-explorer.mjs?v=clock-table-3"></script>
 <script type="module" src="orbit-intersection-ui.mjs?v=local-graph-2"></script>
-<script type="module" src="parity-lab.mjs?v=1"></script>
+<script type="module" src="parity-lab.mjs?v=atlas-1"></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -136,9 +136,22 @@
 </div>
 <p id="parity-lab-status" class="quickstart-note" role="status">Example: 110 selects 8q + 5, with image 9q + 6 in three ticks. Enable JavaScript to change the family.</p>
 <div id="parity-lab-results" hidden>
+<section class="residue-atlas" aria-labelledby="atlas-title">
+<h3 id="atlas-title">Residue atlas</h3>
+<p>Each numbered tile is an entire class n ≡ r (mod 2<sup>k</sup>). Change the order to see how input parity words rearrange residue classes. Select a tile to inspect its exact affine trajectory below.</p>
+<div class="forced-inputs">
+<label>Atlas depth <select id="atlas-depth"><option>1</option><option>2</option><option>3</option><option>4</option><option selected>5</option><option>6</option><option>7</option><option>8</option></select></label>
+<label>Order <select id="atlas-order"><option value="residue">Residue number</option><option value="word">Input parity word</option></select></label>
+<label>Color by <select id="atlas-metric"><option value="descent">Exact descent within k ticks</option><option value="slope">Endpoint slope</option></select></label>
+</div>
+<div id="atlas-legend" class="atlas-legend"></div>
+<p id="atlas-counts" class="quickstart-note" role="status"></p>
+<div id="atlas-grid" class="atlas-grid" role="group" aria-label="Residue classes; arrow keys move between tiles"></div>
+<p class="quickstart-note">Outlined tiles are compatible with the selected prefix. Descent means an iterate strictly below the positive starting height; the forced model continues in signed integers. Endpoint slope is a coefficient comparison, not a descent test. Counts are numbers of equal-modulus classes, not empirical seed counts or a proof of convergence.</p>
+</section>
 <dl class="parity-summary"><div><dt>Parity prefix</dt><dd id="parity-result-word"></dd></div><div><dt>Starting family</dt><dd id="parity-result-class"></dd></div><div><dt>Image after k updates</dt><dd id="parity-result-image"></dd></div><div><dt>Exact change n′ − n</dt><dd id="parity-result-delta"></dd></div><div><dt>Multiplicative slope</dt><dd id="parity-result-slope"></dd></div></dl>
-<p class="quickstart-note">All formulas use integer q. A slope below one is not itself a proof of descent for every start, and a finite signed cylinder is not a positive global capture certificate.</p>
-<div class="parity-split"><p>Extend the prefix by one input parity:</p><div class="parity-children"><div><button type="button" class="button" id="parity-append-0">Append even (0)</button><p id="parity-child-0"></p></div><div><button type="button" class="button" id="parity-append-1">Append odd (1)</button><p id="parity-child-1"></p></div></div><button type="button" class="button" id="parity-back">Back one bit</button></div>
+<p id="parity-descent-exact" class="parity-descent-exact"></p><p class="quickstart-note">All formulas use integer q. A slope below one is not itself a proof of descent for every start, and a finite signed cylinder is not a positive global capture certificate.</p>
+<div class="parity-split"><p>Extend the prefix by one input parity:</p><div class="parity-tree-parent" id="parity-tree-parent"></div><svg class="parity-tree-edges" viewBox="0 0 320 40" aria-hidden="true"><path d="M160 0 V14 H80 V40 M160 14 H240 V40" fill="none" stroke="currentColor" stroke-width="1.2"/></svg><div class="parity-children"><div><button type="button" class="button" id="parity-append-0">Append even (0)</button><p id="parity-child-0"></p></div><div><button type="button" class="button" id="parity-append-1">Append odd (1)</button><p id="parity-child-1"></p></div></div><button type="button" class="button" id="parity-back">Back one bit</button></div>
 <div class="orbit-table-wrap"><table class="orbit-table"><caption>Exact affine trajectory of the selected family; q is fixed throughout.</caption><thead><tr><th scope="col">Tick</th><th scope="col">Height</th><th scope="col">Phase</th><th scope="col">Input parity</th></tr></thead><tbody id="parity-state-rows"></tbody></table></div>
 <details class="contribution-template"><summary>How the residue is refined at each prefix</summary><p>At depth j, the image is a<sub>j</sub>q + b<sub>j</sub> with a<sub>j</sub> odd. Splitting q into even and odd selects the next input parity. In this table q is reparameterized at each prefix, unlike the trajectory table above.</p>
 <div class="orbit-table-wrap"><table class="orbit-table"><caption>Nested cylinders and their prefix endpoints</caption><thead><tr><th scope="col">Prefix</th><th scope="col">Modulus</th><th scope="col">Residue</th><th scope="col">Image</th></tr></thead><tbody id="parity-lift-rows"></tbody></table></div></details>

@@ -1,4 +1,5 @@
 import {schedules,MAX_DEPTH,prefixFamily,residueFamily,affine} from "./parity-family.mjs";
+import {finiteDescent,describeDescent,buildAtlas} from "./parity-atlas.mjs";
 const $=id=>document.getElementById(id);
 const mode=$("parity-mode"),map=$("parity-model"),phase=$("parity-phase"),bits=$("parity-prefix"),depth=$("parity-depth"),residue=$("parity-residue");
 const status=$("parity-lab-status"),results=$("parity-lab-results");
@@ -56,7 +57,10 @@ function render(){
     caption.textContent="n = "+affine(child.modulus,child.residue)+" → "+affine(child.a,child.b);
   }
   $("parity-back").disabled=c.bits.length===0;
+  $("parity-descent-exact").textContent=describeDescent(finiteDescent(c));
+  $("parity-tree-parent").textContent=(c.bits||"∅")+" : "+affine(c.modulus,c.residue)+" → "+affine(c.a,c.b);
   results.hidden=false;
+  renderAtlas();
 }
 for(const element of [mode,map,phase,bits,depth,residue])element.disabled=false;
 mode.addEventListener("change",()=>{updateMode();dirty();});
@@ -70,4 +74,51 @@ $("parity-resolve").disabled=false;$("parity-resolve").addEventListener("click",
 function choose(prefix){mode.value="word";updateMode();bits.value=prefix;render();}
 for(const bit of [0,1])$("parity-append-"+bit).addEventListener("click",()=>{if(current&&current.bits.length<MAX_DEPTH)choose(current.bits+bit);});
 $("parity-back").addEventListener("click",()=>{if(current&&current.bits.length)choose(current.bits.slice(0,-1));});
+const atlasGrid=$("atlas-grid"),atlasDepth=$("atlas-depth"),atlasOrder=$("atlas-order"),atlasMetric=$("atlas-metric");
+let atlasCache=null;
+function renderAtlas(focusResidue=null){
+  if(!current)return;
+  const k=Number(atlasDepth.value),model=map.value,p=Number(phase.value),metric=atlasMetric.value;
+  const key=[k,model,p].join(":");
+  if(atlasCache?.key!==key)atlasCache={key,items:buildAtlas(k,schedules[model],p)};
+  const items=[...atlasCache.items];
+  if(atlasOrder.value==="word")items.sort((a,b)=>a.family.bits.localeCompare(b.family.bits));
+  const categories=metric==="descent"?[["all","All descend"],["some","Some descend"],["none","None descend"]]:
+    [["below","Slope < 1"],["equal","Slope = 1"],["above","Slope > 1"]];
+  const counts=Object.fromEntries(categories.map(([name])=>[name,0]));
+  const legend=$("atlas-legend");legend.replaceChildren();
+  for(const [key,label] of categories){
+    const span=document.createElement("span");span.className="atlas-key atlas-"+key;span.textContent=label;legend.append(span);
+  }
+  atlasGrid.replaceChildren();
+  for(const item of items){
+    const c=item.family,kind=metric==="descent"?item.descent.kind:item.slope;
+    counts[kind]++;
+    const button=document.createElement("button"),label=categories.find(([id])=>id===kind)[1];
+    button.type="button";button.className="atlas-tile atlas-"+kind;button.dataset.residue=String(c.residue);button.dataset.word=c.bits;
+    button.textContent=String(c.residue);
+    button.setAttribute("aria-label","Residue "+c.residue+", parity "+c.bits+", "+label);
+    button.title="r="+c.residue+" · "+c.bits+" · "+affine(c.a,c.b)+" · "+label;
+    if(c.bits.startsWith(current.bits)||current.bits.startsWith(c.bits))button.classList.add("atlas-related");
+    if(c.bits===current.bits)button.setAttribute("aria-pressed","true");
+    else button.setAttribute("aria-pressed","false");
+    button.tabIndex=-1;
+    button.addEventListener("click",()=>{choose(c.bits);atlasGrid.querySelector('[data-residue="'+c.residue+'"]')?.focus();});
+    atlasGrid.append(button);
+  }
+  const active=atlasGrid.querySelector('[data-residue="'+focusResidue+'"]')||
+    atlasGrid.querySelector('[aria-pressed="true"]')||atlasGrid.querySelector(".atlas-related")||atlasGrid.firstElementChild;
+  if(active)active.tabIndex=0;
+  $("atlas-counts").textContent=categories.map(([name,label])=>label+": "+counts[name]).join(" · ")+" · "+items.length+" classes";
+}
+atlasGrid.addEventListener("keydown",event=>{
+  const buttons=[...atlasGrid.querySelectorAll("button")],i=buttons.indexOf(event.target);
+  if(i<0)return;
+  const columns=getComputedStyle(atlasGrid).gridTemplateColumns.split(" ").length;
+  const offset={ArrowLeft:-1,ArrowRight:1,ArrowUp:-columns,ArrowDown:columns}[event.key];
+  let j=event.key==="Home"?0:event.key==="End"?buttons.length-1:offset!==undefined?i+offset:null;
+  if(j===null)return;event.preventDefault();j=Math.max(0,Math.min(buttons.length-1,j));
+  buttons[i].tabIndex=-1;buttons[j].tabIndex=0;buttons[j].focus();
+});
+for(const control of [atlasDepth,atlasOrder,atlasMetric])control.addEventListener("change",()=>renderAtlas());
 updatePhase();updateMode();render();

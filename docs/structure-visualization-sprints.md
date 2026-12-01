@@ -35,3 +35,11 @@ The original full-tail diagram compressed important pre-merger behavior whenever
 ## Sprint 6 — homepage information architecture
 
 User critique: the individual experiments should not be the first or most prominent thing on the home page. Remove the hero experiment CTA and direct experiment links from the home pathway grid. Preserve the original Library, Research and Community cards; add one peer Exploration card. At desktop width use a balanced two-by-two grid; narrow screens use the existing stacked layout. The modulo circle remains the identity element. A small static Exploration index organizes the existing tools by mathematical question, links to relevant reading, and reuses their existing canonical fragments instead of duplicating any computation. No top-navigation expansion at this checkpoint. Add desktop/mobile and no-JavaScript discovery regressions. Actual visual and user testing remain gates.
+
+## Sprint 7 — residue atlas and exact finite descent
+
+Add a complete bounded atlas at depths 1–8 to the existing parity lab. A cell is a residue class, not a seed. Reorder by residue or parity word, and color by exact descent or endpoint slope. Clicking a tile resolves its family; compatible prefixes are outlined. A small connected parent/child diagram replaces an isolated pair of next-bit controls. The atlas does not replace the exact formula or state table.
+
+For n=Mq+r>0, restrict q>=0 (q>=1 when r=0). Each exact affine iterate A_j q+B_j is below n precisely when (A_j-M)q+(B_j-r)<0. Over integer q this is an initial interval, terminal ray, all or none. Union over j=1..k gives at most two disjoint intervals; merge overlapping or adjacent rays. Classify all/some/none without sampling. In the signed forced model this is a descent statement, not a positivity/capture guarantee. Endpoint slope is displayed separately. Limit the atlas to 256 cells; use native buttons, keyboard movement and explicit labels/counts. No graph of every integer or unbounded tree.
+
+Tests compare interval membership to independent direct signed iteration and probe interval boundaries; add narrow-screen selection and keyboard regression. Keep the homepage unchanged. Browser and human visual acceptance remain pending.
