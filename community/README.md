@@ -6,10 +6,11 @@ Open Collatz welcomes mathematicians, students, hobbyists, programmers and peopl
 | --- | --- |
 | Explore the mathematics | [Interactive starter exercise](https://opencollatz.com/contribute.html#first-orbit), [library](../library/README.md) |
 | Develop new mathematics directly in Lean | [Formal mathematics](../library/formal-mathematics.md), [Research](../research/README.md), [standing issue #23](https://github.com/bruscaj/open-collatz/issues/23) |
+| Link an existing public formalization | [Link intake](https://github.com/bruscaj/open-collatz/issues/new?template=formalization-link.yml), [relationship and reference guide](../library/formalization-links.md) |
 | Formalize an existing result or definition | [Lean guide](../docs/formalization/README.md), [standing issue #23](https://github.com/bruscaj/open-collatz/issues/23) |
 | Improve reusable formal foundations | [Formal mathematics and integration](../library/formal-mathematics.md#build-reusable-foundations), [module organization #24](https://github.com/bruscaj/open-collatz/issues/24) |
 | Submit a formalized result from my own project | [Formalized-result form](https://github.com/bruscaj/open-collatz/issues/new?template=formal-result.yml), [independent intake and opt-in choices](submissions.md) |
-| Share a written argument, observation or counterexample | [Submission routes](submissions.md) |
+| Share a written argument, observation or counterexample | [Independent-result form](https://github.com/bruscaj/open-collatz/issues/new?template=independent-result.yml), [submission routes](submissions.md) |
 | Review a mathematical argument | [Review guide](review.md), [standing issue #22](https://github.com/bruscaj/open-collatz/issues/22) |
 | Improve explanations, references or mathematical organization | [Synthesis workflow](synthesis.md) |
 | Investigate a problem | [Research](../research/README.md), [starter tasks](../docs/start.md) |

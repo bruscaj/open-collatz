@@ -14,6 +14,10 @@ Use the [formal mathematics map](../../library/formal-mathematics.md) to browse 
 
 For each change, report the claim ID, exact declaration, toolchain, scope, build result, and axiom dependencies where relevant. For a module split, document the import changes and verify declaration and checker coverage.
 
+## Three ways to contribute formal mathematics
+
+You can create an original formal result, formalize an established theorem, or find and link an existing formal proof. All three are useful. For a new proof, use the [formal-result intake](https://github.com/bruscaj/open-collatz/issues/new?template=formal-result.yml). For an existing proof reference, use the [formalization-link intake](https://github.com/bruscaj/open-collatz/issues/new?template=formalization-link.yml); a link-only contribution does not require a new Lean run. Record the exact original result and citation, the formal artifact and its credit, the relationship and the limits. See the [relationship model](../../library/formalization-links.md). Do not convert a reference into a verified theorem or a full coverage claim without the appropriate evidence.
+
 ## Choose a formalization task
 
 - **Map an existing theorem:** [REL-21](../../library/results/REL-21.md) provides a source-linked equivalence and a separate conditional physical transfer. Identify the exact statement rather than reprove it.

@@ -25,8 +25,7 @@ parent issue remains open.
 
 **Next step:** one concrete action another contributor could take.
 
-**Credit and AI use:** prior work and source links, agent/model if known, what it
-did, and what the contributor checked independently.
+**Credit and AI use:** original mathematical byline and citation, prior work and source links, scoped contributor roles and reuse terms, agent/model if known, what it did, and what the contributor checked independently. Use the [result attribution record](../community/attribution-record.md) for new curated results. Preserve unresolved credit questions rather than inventing names.
 
 **Human review requested:** the precise statement or step needing review. An
 agent's self-check or a second agent's review is not independent human review.
