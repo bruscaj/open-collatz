@@ -1,0 +1,42 @@
+name: Refresh public website data
+on:
+  schedule:
+    - cron: '19 */4 * * *'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/site-snapshot.yml'
+      - 'scripts/refresh-site-snapshot.py'
+      - 'scripts/test_refresh_site_snapshot.py'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s scripts -p test_refresh_site_snapshot.py
+  refresh:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: test
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      issues: read
+      pull-requests: read
+    concurrency:
+      group: public-site-snapshot
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Publish a source-pinned snapshot to the data branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/refresh-site-snapshot.py --execute

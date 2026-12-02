@@ -1,7 +1,7 @@
 # External problems: M4/R8/R9 candidates and the run-length-only O3′ answer
 
-Jake S. Brusca, 28 November 2026. ChatGPT assisted with the research,
-proof drafts, code, writing and audit. This is a personal research project
+Open-Collatz contributors, 28 November 2026. ChatGPT assisted with the research,
+proof drafts, code, writing and audit. This is a collaborative research project
 and work in progress. Corrections and counterexamples are welcome.
 
 The run-length-only O3′ package now determines each finite-depth infimum by a total computable scheme of certified rational brackets, proves convergence to zero, and proves decay order 1/h. At depth one it additionally gives an exact series and nonattainment. These results address all three stated O3′ requests in the algorithmic sense, with source-pinned full independent machine-checker receipts. Closed formulas at every depth, sharp constants, practical numerical tables, novelty and independent human expert refereeing remain separate.

@@ -12,13 +12,15 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", type=Path, default=ROOT / "paper.pdf")
+    parser.add_argument("--output", type=Path, default=ROOT / "papers/periodic_forcing/paper.pdf")
     args = parser.parse_args()
     with tempfile.TemporaryDirectory(prefix="collatz-paper-") as directory:
         tmp = Path(directory)
-        shutil.copy2(ROOT / "paper.tex", tmp / "paper.tex")
-        shutil.copytree(ROOT / "tex", tmp / "tex")
-        shutil.copytree(ROOT / "figures", tmp / "figures")
+        shutil.copy2(ROOT / "papers/periodic_forcing/paper.tex", tmp / "paper.tex")
+        shutil.copytree(ROOT / "papers/periodic_forcing/tex", tmp / "tex")
+        for source in (ROOT / "tex").glob("*.tex"):
+            shutil.copy2(source, tmp / "tex" / source.name)
+        shutil.copytree(ROOT / "papers/periodic_forcing/figures", tmp / "figures")
         env = dict(os.environ)
         env["SOURCE_DATE_EPOCH"] = "1795651200"
         env["FORCE_SOURCE_DATE"] = "1"

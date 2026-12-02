@@ -1,0 +1,67 @@
+name: Submit a formalized result
+description: Share one precisely stated Collatz-related Lean result with pinned proof sources.
+title: "[Formal result] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        You may keep your proof in your own repository. This form is for one checkable mathematical contribution, not a claim of endorsement.
+        Issues are public; share only material you have permission to publish. Do not include credentials or unpublished private data.
+        For preliminary ideas or conjectures without a proof, use the research question form.
+  - type: textarea
+    id: statement
+    attributes:
+      label: Exact mathematical statement and relevance
+      description: Include map, domain, iteration conventions, hypotheses, conclusion, and why this result is useful.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Pinned proof source
+      description: Public repository URL, full commit SHA, file path, fully qualified declaration, pinned Lean version and dependencies.
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Reproduction and evidence
+      description: Commands actually run, build results, transitive axioms, unresolved placeholders or assumptions, and evidence links. Explicitly distinguish checks not run.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope, limitations and related work
+      description: State what the theorem does not establish. Link known related results and attempts; do not assume novelty.
+    validations:
+      required: true
+  - type: textarea
+    id: credit
+    attributes:
+      label: Attribution, reuse terms and AI assistance
+      description: Authors or preferred credit, licence, AI assistance and what was checked independently.
+    validations:
+      required: true
+  - type: checkboxes
+    id: participation
+    attributes:
+      label: What would you like to happen?
+      description: Select any routes you want to request. None guarantees acceptance or authorizes external execution. If none is selected, the issue is an initial inquiry only.
+      options:
+        - label: Consider listing this result in the library as a source-linked external reference.
+        - label: Request independent verification or statement correspondence review.
+        - label: Discuss integration with the shared mathematical or Lean library.
+        - label: Find collaborators to extend the result.
+  - type: textarea
+    id: review
+    attributes:
+      label: Additional context or requested next step
+      description: For example which theorem to compare, scope of requested review, or limits on further use.
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: |
+        Registration, mechanical verification, human review and mathematical integration are separate decisions.
+        No expert review or external execution is guaranteed. Do not ask maintainers or volunteers to run arbitrary code with privileged credentials.
