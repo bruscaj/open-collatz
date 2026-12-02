@@ -52,3 +52,29 @@ test('affine merger: independent direct replay and completeness on small paramet
     }
   }
 });
+
+test('affine merger: inspect complete rays and different clocks in the parity lab',async({page})=>{
+  await page.setViewportSize({width:320,height:800});
+  await page.goto('library.html#affine-merger-tool');
+  await expect(page.locator('#merger-start-a')).toHaveText('24t + 13 · phase 0');
+  await expect(page.locator('#merger-start-b')).toHaveText('16t + 9 · phase 2');
+  await expect(page.locator('#merger-end')).toHaveText('27t + 15 · phase 0 · clocks 3 / 4');
+  await expect(page.locator('#merger-rank')).toHaveText('Every t ≥ 0');
+  await expect(page.locator('#merger-traces tr')).toHaveCount(9);
+  await page.locator('#merger-phase').selectOption('0');
+  await expect(page.locator('#merger-result')).toBeHidden();
+  await page.locator('#merger-compute').click();
+  await expect(page.locator('#merger-status')).toContainText('different phases');
+  await page.locator('#parity-model').selectOption('classical');
+  await page.locator('#parity-prefix').fill('01');
+  await page.locator('#parity-resolve').click();
+  await page.locator('#merger-prefix').fill('1');
+  await page.locator('#merger-compute').click();
+  await expect(page.locator('#merger-start-a')).toHaveText('4t + 2 · phase 0');
+  await expect(page.locator('#merger-end')).toHaveText('3t + 2 · phase 0 · clocks 2 / 1');
+  await page.locator('#merger-prefix').fill('2');
+  await page.locator('#merger-compute').click();
+  await expect(page.locator('#merger-prefix')).toHaveAttribute('aria-invalid','true');
+  await expect(page.locator('#merger-result')).toBeHidden();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+});
