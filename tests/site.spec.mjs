@@ -319,7 +319,7 @@ test('newest valid public snapshot wins and the bundled copy remains a fallback'
 
 test('long record details can be scrolled using the keyboard', async ({page}) => {
   await page.goto('issues.html');
-  await page.locator('.board-row').first().click();
+  await page.locator('.board-row').first().getByRole('button').click();
   const details = page.locator('#record-body');
   await expect(details).toBeVisible();
   await details.evaluate(element => {
@@ -349,7 +349,8 @@ test('a stalled remote snapshot does not block the bundled fallback', async ({pa
 
 test('rendered code blocks can be scrolled by keyboard', async ({page}) => {
   await page.goto('issues.html');
-  await page.locator('.board-row').first().click();
+  await page.locator('.board-row').first().getByRole('button').click();
+  await expect(page.locator('#record-body')).toBeVisible();
   const code = page.locator('#record-body').locator('pre');
   await page.evaluate(() => {
     const rendered = renderRecordText('```\n' + 'x'.repeat(1000) + '\n```');
