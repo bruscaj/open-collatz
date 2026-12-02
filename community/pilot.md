@@ -2,6 +2,8 @@
 
 A small pilot should establish that the new organization helps actual people. Do not start broad recruitment yet. These are test scenarios and candidate task specifications; no tasks have been reserved, no volunteers have consented, and no user testing is claimed.
 
+For the current source/website cutover, evidence gates and first-round records, use the [pilot release checklist](pilot-release.md). The [announcement draft](pilot-announcement.md) is for a limited invitation after that checklist passes. The scenarios below remain the candidate exercises, rather than a new task queue.
+
 ## User journeys
 
 | Persona | Try this | Observe |

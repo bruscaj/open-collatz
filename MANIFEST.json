@@ -779,13 +779,13 @@
     },
     {
       "path": "community/README.md",
-      "bytes": 4804,
-      "sha256": "1168bcb05611a0f0f7197e07c90c5e6961737e6221c04c28974d8b1fe2b6c612"
+      "bytes": 4998,
+      "sha256": "a51a7b3d1f47e707d4780b9b193b26ae7ef5a4707d692f4b1391e250276a06a3"
     },
     {
       "path": "community/ROADMAP.md",
-      "bytes": 12482,
-      "sha256": "ed2f1d823ee3b8bd2b3ec7c686f9c19b7aef87acbd818f0e1eba2b6221df015f"
+      "bytes": 13146,
+      "sha256": "9d8623e25356115163833dcf6ff7206d5f0fd940c7bec3fafa3b6f1857094620"
     },
     {
       "path": "community/architecture.md",
@@ -803,9 +803,19 @@
       "sha256": "eb8c75ff7bd66f9c127ba2043815fb4b52c12fd3040be71382c41955875b6725"
     },
     {
+      "path": "community/pilot-announcement.md",
+      "bytes": 2288,
+      "sha256": "e3ffc786611ee4395fb07a7e21ec38d6ef011e4474ddc60df98951683e68bda5"
+    },
+    {
+      "path": "community/pilot-release.md",
+      "bytes": 11301,
+      "sha256": "106c6d97c481a5d352e10a686ae22716463c018b6fef3d768726f179ef3b94f1"
+    },
+    {
       "path": "community/pilot.md",
-      "bytes": 10466,
-      "sha256": "82fa5e5b0c84a51d008f17d28ad6a8aee10835466ee0458536719e0f93867d18"
+      "bytes": 10787,
+      "sha256": "492c6c116b132709ffbf9df62447dd96625ad58d310fe35e40f7fc2cd8c763b5"
     },
     {
       "path": "community/propose-program.md",
