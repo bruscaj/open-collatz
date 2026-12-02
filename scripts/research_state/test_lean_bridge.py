@@ -152,7 +152,8 @@ class SyntheticPinnedCheckoutTests(unittest.TestCase):
         files = b.prepare_files(self.data, self.excerpt, self.spec, "benchmark")
         self.assertEqual(files["Pilot.lean"].count("  sorry"), 5)
         self.assertNotIn("import Architect", files["Pilot.lean"])
-        self.assertNotIn("require LeanArchitect", files["lakefile.lean"])
+        self.assertNotIn("LeanArchitect", files["lakefile.toml"])
+        self.assertNotIn("lakefile.lean", files)
         self.assertFalse(json.loads(files["pilot.json"])["fresh_lean_build"])
 
     def test_blueprint_scaffold(self):
@@ -185,7 +186,7 @@ class SyntheticPinnedCheckoutTests(unittest.TestCase):
         baseline = b.prepare_files(self.data, self.excerpt, self.spec, "benchmark")
         experimental = b.prepare_files(self.data, self.excerpt, self.spec, "benchmark", b.EXPERIMENTAL_BENCHMARK_TOOLCHAIN)
         self.assertEqual(experimental["Pilot.lean"], baseline["Pilot.lean"])
-        self.assertEqual(experimental["lakefile.lean"], baseline["lakefile.lean"])
+        self.assertEqual(experimental["lakefile.toml"], baseline["lakefile.toml"])
         doc = json.loads(experimental["pilot.json"])
         self.assertEqual(doc["lean_version"], "4.24.0")
         self.assertEqual(doc["scratch_toolchain_status"], "experimental-port-not-built")

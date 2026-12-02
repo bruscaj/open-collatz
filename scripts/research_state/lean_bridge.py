@@ -267,6 +267,12 @@ def prepare_files(data, excerpt, spec, mode, benchmark_toolchain=None):
         lean = "\n\n".join(chunks) + "\n"
         note = "UNPROVED reproduction scaffold; exactly five intentional sorry placeholders. Never publish as mathematics or merge into a proof library. Run lake build to test elaboration, then use the selected framework's native task/fidelity/axiom gates. Historical source has solutions; measure workflow, not novel proof discovery."
     config += "\n@[default_target]\nlean_lib Pilot\n"
+    config_name = "lakefile.lean"
+    if mode == "benchmark":
+        # Choir's native comparator reads the protected base's TOML config.
+        # Keep the documentation overlay's LeanArchitect DSL separate.
+        config_name = "lakefile.toml"
+        config = 'name = "OpenCollatzPilot"\ndefaultTargets = ["Pilot"]\n\n[[lean_lib]]\nname = "Pilot"\n'
     pilot.update({"mode": mode, "fresh_lean_build": False, "native_adapter_tested": False,
                   "pilot_source_sha256": sha256(lean.encode()), "lakefile_sha256": sha256(config.encode())})
     pin = f"leanprover/lean4:v{pilot['lean_version']}"
@@ -275,7 +281,7 @@ def prepare_files(data, excerpt, spec, mode, benchmark_toolchain=None):
         pilot["scratch_toolchain_status"] = "experimental-port-not-built"
         pin = benchmark_toolchain
         note += " Experimental Lean 4.27.0 scratch port for Choir comparator testing; theorem text is unchanged, but actual elaboration and compatibility are unverified. The historical Lean version remains recorded separately."
-    return {"Pilot.lean": lean, "lakefile.lean": config, "lean-toolchain": pin + "\n",
+    return {"Pilot.lean": lean, config_name: config, "lean-toolchain": pin + "\n",
             "pilot.json": json.dumps(pilot, ensure_ascii=False, indent=2) + "\n",
             "README.md": f"# Isolated Open Collatz pilot\n\n{note}\n\nOriginal source: https://github.com/{excerpt['repository']}/blob/{excerpt['commit']}/{pilot['source']}. Retain the original source licence and credit. No production workflow or publication is enabled.\n"}
 

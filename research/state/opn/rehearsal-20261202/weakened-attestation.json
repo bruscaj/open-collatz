@@ -1,0 +1,99 @@
+{
+  "artifact_hash": "ce51198d45183372d30c7dd66cec8f51bdb0b3117e9bf4172bfb74eaed01cd15",
+  "automation": null,
+  "carried_by": null,
+  "diagnostic": {
+    "code": "proof-not-statement",
+    "details": {
+      "expected": "theorem OpnProp.and_swap : ∀ p q : Prop, p ∧ q → q ∧ p :=",
+      "got": "theorem OpnProp.and_swap : True := by",
+      "line": 3
+    },
+    "message": "Proof.lean diverges from Statement.lean at line 3 (header or signature)"
+  },
+  "first_failing_step": 2,
+  "footprint": null,
+  "gate_spec_hash": "73b92b53a66b9b167949732f78445ed922bc6e522c37820f530e711682a9aaf0",
+  "graph_commit": null,
+  "graph_id": "tutorial",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_sha": null,
+  "merge_commit": null,
+  "model_and_tooling": "undeclared",
+  "network_commit": "029533477f5ee7027443934bd2b0cf9609a3f947",
+  "node_id": "tutorial-and-swap",
+  "precheck_attestation": {
+    "hash": null,
+    "signature_kind": null
+  },
+  "review": null,
+  "runner": "local",
+  "schema": "attestation/v8",
+  "signature": {
+    "key_id": null,
+    "kind": "none",
+    "timestamp": "2026-12-02T22:36:13Z",
+    "value": null
+  },
+  "statement_hash": "749fdf4930d9a6c812065b01c54741fc473083a1dd036656dce09ee34426f14e",
+  "steps": [
+    {
+      "diagnostic": null,
+      "name": "toolchain",
+      "result": "pass",
+      "step": 1
+    },
+    {
+      "diagnostic": {
+        "code": "proof-not-statement",
+        "details": {
+          "expected": "theorem OpnProp.and_swap : ∀ p q : Prop, p ∧ q → q ∧ p :=",
+          "got": "theorem OpnProp.and_swap : True := by",
+          "line": 3
+        },
+        "message": "Proof.lean diverges from Statement.lean at line 3 (header or signature)"
+      },
+      "name": "paths",
+      "result": "fail",
+      "step": 2
+    },
+    {
+      "diagnostic": null,
+      "name": "kernel-replay",
+      "result": "skipped",
+      "step": 4
+    },
+    {
+      "diagnostic": null,
+      "name": "axioms",
+      "result": "skipped",
+      "step": 5
+    },
+    {
+      "diagnostic": null,
+      "name": "hazards",
+      "result": "skipped",
+      "step": 6
+    },
+    {
+      "diagnostic": null,
+      "name": "witness",
+      "result": "skipped",
+      "step": 7
+    },
+    {
+      "diagnostic": null,
+      "name": "deps",
+      "result": "skipped",
+      "step": 8
+    }
+  ],
+  "submitter": null,
+  "toolchain_hash": "f54d0bc916bf76a7fae460ce9d078ccd1f74aeb4fd12c4b6546bca28b6aa1c63",
+  "tooling": {
+    "harness": "codex-cli",
+    "model": "GPT-6 Astra Pro"
+  },
+  "trust_base": "kernel",
+  "verdict": "fail"
+}

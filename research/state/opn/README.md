@@ -1,6 +1,6 @@
 # Open Proof Network: isolated wire-format spike
 
-**Draft, offline only.** This is the next scoped step after the research-state and Choir pilot (#85). It is not a native admission or proof-assembly integration. No account, claim, token, HTTP request, external proposal, proof check, attestation or publication is created. Keep the canonical Open Collatz state and the existing review/credit policies authoritative; do not introduce another task queue.
+**Experimental, local only.** The original wire spike below remains pinned to its 2026-12-01 inputs. A separate [2026-12-02 native local rehearsal](../NATIVE_REHEARSAL_20261202.md#open-proof-network-native-local-evidence) uses the current tutorial's exact graph/tooling pins and records real local gate verdicts and unsigned attestations. It uses an exported graph with `--no-diff` to avoid cache traffic; submitted Git path-diff enforcement and hosted isolation are outside that evidence. No account, claim, token, hosted proof submission, external proposal or publication was created. Keep the canonical Open Collatz state and the existing review/credit policies authoritative; do not introduce another task queue.
 
 ## Inspected upstream contract (2026-12-01)
 
@@ -29,16 +29,16 @@ PY
 python -m unittest discover -s scripts/research_state -p 'test_opn_bridge.py' -v
 ```
 
-Local preflight before publication: six unit tests passed (exact native shape, statement drift, gate drift, invalid body table, missing snapshot, symlink escape). Tests use the actual tutorial statement and a synthetic gate fixture. A separate offline smoke test used the actual fetched bytes for both pinned files, matched both Git blob IDs, and generated proof SHA-256 `994692ab1ad9a492ac28a8eb2d88053c5fdf08354dedf3e87f50aafe98725f53`. No Lean executable or direct Git clone was available. Neither the precheck nor the authoritative gate ran. A passing local format test cannot be called a proof check.
+Earlier wire-spike preflight: six unit tests passed (exact native shape, statement drift, gate drift, invalid body table, missing snapshot, symlink escape). Tests use the actual tutorial statement and a synthetic gate fixture. A separate offline smoke test used the actual fetched bytes for both pinned files, matched both Git blob IDs, and generated proof SHA-256 `994692ab1ad9a492ac28a8eb2d88053c5fdf08354dedf3e87f50aafe98725f53`. No Lean executable or direct Git clone was available in that earlier run. Neither the hosted precheck nor the authoritative gate has run. The later local pregate has its own pinned receipt; a passing format test is still not proof evidence.
 
 ## Next admission/assembly milestones
 
 | Stage | Needed artifact and hostile control | State |
 | --- | --- | --- |
 | A: Wire format | Pinned tutorial proof bundle; reject statement/gate byte drift | Offline smoke tested |
-| B: Native gate | Pin isolated scratch graph and tooling, run native pregate and replay its verdict; wrong header, unsupported axiom, non-vacuity failure, undeclared dependency | Not run |
+| B: Native gate | Pin isolated scratch graph and tooling, run native pregate and replay its verdict; wrong header, unsupported axiom, non-vacuity failure, undeclared dependency | Tutorial local subset passed; wrong header and `sorryAx` rejected. Hosted isolation, Git path-diff enforcement, non-vacuity and undeclared-dependency controls remain pending |
 | C: Target admission | Curated exact Lean root, checked definitions, witness, provenance and independent fidelity review; reject wrong model/statement | Not implemented |
-| D: Partial assembly | Parent theorem with labelled holes, proved implication, correct local scopes, witnesses and explicit dependencies; reject a weakened parent and cyclic/redundant hole | Not implemented |
+| D: Partial assembly | Parent theorem with labelled holes, proved implication, correct local scopes, witnesses and explicit dependencies; reject a weakened parent and cyclic/redundant hole | Native tutorial assembly passed as `artifact-partial` with two named open holes. Common-futures admission, cyclic/redundant-hole controls and live child closure remain pending |
 | E: Closure | Reproduce upstream kernel-backed closure after verified child proofs; distinguish resolved target from unchecked prose | Not implemented |
 | F: Real comparison | Five common-futures theorems in the same isolated compatible environment as the GitHub baseline and Choir; compare successful checks, cost, duplicated work and reviewer effort | Not run |
 

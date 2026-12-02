@@ -2,6 +2,8 @@
 
 **Small starting point.** Use native framework workflows before investing in a custom planner, allocation engine, dashboard or scheduler. This is a maintainer rehearsal on established mathematics, not recruitment, an open problem claim or deployment. Keep existing proof projects and toolchains unchanged. The advanced research-state and allocation prototypes are optional, not prerequisites for participation.
 
+**2026-12-02 checkpoint:** [local native rehearsal and receipts](NATIVE_REHEARSAL_20261202.md). All five known answers build at 4.24.0 and 4.27.0 with the frozen types and historical axiom sets. Choir's native workspaces now generate, but its kernel gate is blocked by unavailable Landlock on this host; no accepted Choir contribution is claimed. OPN's tutorial passes the native offline local pregate, with explicit limits on Git diff enforcement and hosted isolation. Finish the host prerequisite and rejection controls before creating a real framework task. The small public pilot remains independent of this optional experiment.
+
 ## Choir: one scratch project, one task
 
 Prerequisites: local Git, authenticated GitHub CLI, Python, uv and elan/Lean. Use the [pinned Choir setup and playbooks](https://github.com/Weber-GeoML/Choir/tree/75bc39e40c55542d445653356778c21ada4a66ff/docs/agents). Select a new private scratch repository name explicitly; never use the production Open Collatz repository as the bootstrap target. Install the exact upstream Choir checkout, not a hand-copied overlay.
@@ -14,14 +16,14 @@ python3 scripts/research_state/lean_bridge.py --checkout . benchmark --experimen
 (cd "$seed" && lake build)
 ```
 
-This existing generator preserves the source licence, definitions and five exact historical printed statements. It intentionally includes five placeholders; successful elaboration is not a proof. The experimental scratch pin is Lean 4.27.0 because Choir's comparator requires at least 4.27 and an exact supported tag. See [the benchmark](lean/README.md) and [five-theorem blueprint](lean/common-futures-blueprint.md). A small one-off CI check of the scaffold and first known proof is requested; inspect its actual verdict before relying on the port.
+This existing generator preserves the source licence, definitions and five exact historical printed statements. It intentionally includes five placeholders; successful elaboration is not a proof. The experimental scratch pin is Lean 4.27.0 because Choir's comparator requires at least 4.27 and an exact supported tag. See [the benchmark](lean/README.md), [five-theorem blueprint](lean/common-futures-blueprint.md), and [observed replay](NATIVE_REHEARSAL_20261202.md). The benchmark now uses `lakefile.toml`, which Choir's native comparator requires. Its v4.27.0 comparator and exporter must be built separately; a strict Landlock probe must succeed before running that tagged comparator, whose `--best-effort` fallback is unacceptable here.
 
 After the scratch build succeeds, create a local seed commit. Include only source/configuration/credit files, never generated .lake files or secrets.
 
 ```sh
 printf '.lake/\n__pycache__/\n' > "$seed/.gitignore"
 git -C "$seed" init -b main
-git -C "$seed" add .gitignore Pilot.lean lakefile.lean lean-toolchain pilot.json README.md UPSTREAM-LICENSE
+git -C "$seed" add .gitignore Pilot.lean lakefile.toml lean-toolchain pilot.json README.md UPSTREAM-LICENSE
 git -C "$seed" commit -m "Frozen known-answer reproduction seed"
 ```
 
@@ -47,4 +49,4 @@ Use the native [quick start](https://openproofnetwork.org/docs/quick-start/) and
 
 Read the [paper](https://arxiv.org/abs/2610.11862v1) before deciding how to integrate it. LEVER is adaptive cost-aware AND/OR proof search, not a native task queue. A runnable official implementation has not been confirmed. Compare it or a clearly labelled paper-derived implementation on fixed small targets with the same source access, budgets and verification rules. Charge failed attempts and guidance costs. Keep experimental search theory outside the public contribution workflow until measured useful. Do not claim the existing hypothetical portfolio optimizer implements LEVER.
 
-**Status:** scratch workflow preparation only. No real Choir project, lease, worker PR, gate acceptance, external OPN submission, identity or new mathematical proof is created by this document. Start with one operator; measure whether a second contributor is actually useful. Existing ordinary GitHub and independent-result routes remain available.
+**Status:** local known-answer replay and bounded native local checks; full Choir acceptance and a contributor trial remain pending. No real Choir project, lease, worker PR, external OPN submission, identity or new mathematical result is created by this document. Start with one operator; measure whether a second contributor is actually useful. Existing ordinary GitHub and independent-result routes remain available.

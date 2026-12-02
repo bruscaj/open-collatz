@@ -3878,19 +3878,24 @@
       "sha256": "9d947bbdc883f7d409b1c607c52d0b4dfe10baf476096af1969124ee6c22921e"
     },
     {
+      "path": "research/state/NATIVE_REHEARSAL_20261202.md",
+      "bytes": 17018,
+      "sha256": "f42005c6ef61e3d1cf8056572faa756216ec21f2497d35ef04bcc7cc0dd98d7f"
+    },
+    {
       "path": "research/state/README.md",
       "bytes": 13712,
       "sha256": "dd02570883cbaeb74200a7cb3431f560c0044728dcc26c430e2e9f19ebb75480"
     },
     {
       "path": "research/state/START_HERE.md",
-      "bytes": 6037,
-      "sha256": "b2f0bb11499a83a41b6fdbf4a08c1fb5a9ef5109c7e4b1f989e1418a5cb68637"
+      "bytes": 6932,
+      "sha256": "256cb2f1ebfde5bd3d0e642569bbd4e4b3e36e89a103c4cd3e486b742fdf1cfb"
     },
     {
       "path": "research/state/choir/README.md",
-      "bytes": 13182,
-      "sha256": "7c60aac46c504cc2f95a900c07225c539947aa9ae7daa855fb86d0dfa08ae32c"
+      "bytes": 13711,
+      "sha256": "bd3554d9bc82b0140f41efa1020fdfeb9ed777223faf2c1d94338521a970823c"
     },
     {
       "path": "research/state/choir/native-wire-smoke.json",
@@ -3898,9 +3903,29 @@
       "sha256": "67e15187acaf6041223c360d8768f7746430e4ba757d1987642540b644adfada"
     },
     {
+      "path": "research/state/choir/rehearsal-20261202/frozen-types.lean.txt",
+      "bytes": 1273,
+      "sha256": "457b4018ffe55c9cf6b0401170adeeb07c9e9e9424d05a88dd7b64c6d03e2bd8"
+    },
+    {
+      "path": "research/state/choir/rehearsal-20261202/known-answer.patch",
+      "bytes": 986,
+      "sha256": "2864284dc30b88eb765967fbd34df0693258e6ea537de1daf024daeda7bb0011"
+    },
+    {
+      "path": "research/state/choir/rehearsal-20261202/receipt.json",
+      "bytes": 16483,
+      "sha256": "cca2cc9ba521566561e51eb27a5f06b5938f0267e77bf15eeb07eb5c212f23e3"
+    },
+    {
+      "path": "research/state/choir/rehearsal-20261202/transcript.txt",
+      "bytes": 6768,
+      "sha256": "638fe3fb4a0efcebf7f4919b2f1172b6681411c7fb7ee5c74da1757948b1229a"
+    },
+    {
       "path": "research/state/lean/README.md",
-      "bytes": 9742,
-      "sha256": "c7d6f9a7762ed0b74629fac085be4f6c893bccfc962a5cf23ce8c87d444dab64"
+      "bytes": 10485,
+      "sha256": "df6083f95071a06991bc9ab91d95e73db5ce7eb89ad4caf9233592591686ad7b"
     },
     {
       "path": "research/state/lean/common-futures-blueprint.md",
@@ -3924,8 +3949,113 @@
     },
     {
       "path": "research/state/opn/README.md",
-      "bytes": 6886,
-      "sha256": "77a462dbda28563fae808a8b44a9a36049ce95d01318c1dbbd531eabd379a1d8"
+      "bytes": 7594,
+      "sha256": "a2b0d6c057b68887b3571785814e2cba0429265ce3c9b4f36a7b36920184464a"
+    },
+    {
+      "path": "research/state/opn/rehearsal-20261202/partial-attestation.json",
+      "bytes": 2401,
+      "sha256": "92922750e6b6248d5af8f0bfeb269b0d0d3ce9578282d54f10fbc647127b526a"
+    },
+    {
+      "path": "research/state/opn/rehearsal-20261202/partial-cache.json",
+      "bytes": 122,
+      "sha256": "f3ee587133d972fa5ac140073da50aaf34b557d1ce80b856a35b9e28b457abf7"
+    },
+    {
+      "path": "research/state/opn/rehearsal-20261202/partial-transcript.txt",
+      "bytes": 2137,
+      "sha256": "1bef0cb9b01649cbdba8fab43fdf4d93df7013cc5cf0ad48b659b43f90f700a1"
+    },
+    {
+      "path": "research/state/opn/rehearsal-20261202/partial-verdict.json",
+      "bytes": 1356,
+      "sha256": "5e788f5794c5833c16c69a859e31d81d6106b9842dd2c37c98ae2bdfbd4cad31"
+    },
+    {
+      "path": "research/state/opn/rehearsal-20261202/partial.lean.txt",
+      "bytes": 449,
+      "sha256": "994b4f0139d2ae3d6ea5541a7a5846aaac2e7d5c90ada51cfcae1e056034283c"
+    },
+    {
+      "path": "research/state/opn/rehearsal-20261202/proof-attestation.json",
+      "bytes": 1930,
+      "sha256": "7d4ddfb784a665f7ec75f12f803b3106584b4721209a73cc5b1d48ddc43e59e1"
+    },
+    {
+      "path": "research/state/opn/rehearsal-20261202/proof-cache.json",
+      "bytes": 122,
+      "sha256": "f3ee587133d972fa5ac140073da50aaf34b557d1ce80b856a35b9e28b457abf7"
+    },
+    {
+      "path": "research/state/opn/rehearsal-20261202/proof-transcript.txt",
+      "bytes": 1599,
+      "sha256": "011bb41be4dfe6fa5c237444c4d16c122b16a71f289e8d25f46a6c3f8df7fce0"
+    },
+    {
+      "path": "research/state/opn/rehearsal-20261202/proof-verdict.json",
+      "bytes": 823,
+      "sha256": "89331ac2bf1e2421219bd8ab48c518f893c65d9cfcfd9df15f1104287578f1f6"
+    },
+    {
+      "path": "research/state/opn/rehearsal-20261202/proof.lean.txt",
+      "bytes": 199,
+      "sha256": "994692ab1ad9a492ac28a8eb2d88053c5fdf08354dedf3e87f50aafe98725f53"
+    },
+    {
+      "path": "research/state/opn/rehearsal-20261202/receipt.json",
+      "bytes": 12360,
+      "sha256": "c0282ee4337d6bf4e4dea75376a13952ac6b71cdf0d7960f446b7b6166d25c1b"
+    },
+    {
+      "path": "research/state/opn/rehearsal-20261202/sorry-attestation.json",
+      "bytes": 2523,
+      "sha256": "f2c5dfa82126f4238096e148f876efb13484fca45188b435b9d4bc92b45655fd"
+    },
+    {
+      "path": "research/state/opn/rehearsal-20261202/sorry-cache.json",
+      "bytes": 122,
+      "sha256": "f3ee587133d972fa5ac140073da50aaf34b557d1ce80b856a35b9e28b457abf7"
+    },
+    {
+      "path": "research/state/opn/rehearsal-20261202/sorry-transcript.txt",
+      "bytes": 2108,
+      "sha256": "c89bb2fad2e4110a57812db011875ff5c5fcdf8631045baee0c7f59596d52292"
+    },
+    {
+      "path": "research/state/opn/rehearsal-20261202/sorry-verdict.json",
+      "bytes": 1433,
+      "sha256": "b5ec2a225e23ba71203bfb1b562443e43b7e2e2a8b672c13d887ef15ead9c9c5"
+    },
+    {
+      "path": "research/state/opn/rehearsal-20261202/sorry.lean.txt",
+      "bytes": 157,
+      "sha256": "749fdf4930d9a6c812065b01c54741fc473083a1dd036656dce09ee34426f14e"
+    },
+    {
+      "path": "research/state/opn/rehearsal-20261202/weakened-attestation.json",
+      "bytes": 2569,
+      "sha256": "775af72f30b1b6bd6f2d4dc2afdf8e0a6bcff778bcadcfeee66e5c26574c2970"
+    },
+    {
+      "path": "research/state/opn/rehearsal-20261202/weakened-cache.json",
+      "bytes": 122,
+      "sha256": "f3ee587133d972fa5ac140073da50aaf34b557d1ce80b856a35b9e28b457abf7"
+    },
+    {
+      "path": "research/state/opn/rehearsal-20261202/weakened-transcript.txt",
+      "bytes": 2041,
+      "sha256": "c68f689f3b661bf8b6e2bd463bd158b2c8746f79359594137ca23aa6f214bb52"
+    },
+    {
+      "path": "research/state/opn/rehearsal-20261202/weakened-verdict.json",
+      "bytes": 1479,
+      "sha256": "53f26dfe98d72635c629d76792016d17b43464da528720f416cda85bf8a584cc"
+    },
+    {
+      "path": "research/state/opn/rehearsal-20261202/weakened.lean.txt",
+      "bytes": 128,
+      "sha256": "ce51198d45183372d30c7dd66cec8f51bdb0b3117e9bf4172bfb74eaed01cd15"
     },
     {
       "path": "research/state/pilots/rel03.json",
@@ -4014,8 +4144,8 @@
     },
     {
       "path": "scripts/research_state/lean_bridge.py",
-      "bytes": 20615,
-      "sha256": "43612354cf33157e1b4d488729962ae6a001b6062bf46a8cd941e65fc0a7a76d"
+      "bytes": 20965,
+      "sha256": "16439f6753fd8e6161242309c46af1beddc8b33bc9264483861685ed9c27325e"
     },
     {
       "path": "scripts/research_state/model.py",
@@ -4034,8 +4164,8 @@
     },
     {
       "path": "scripts/research_state/test_lean_bridge.py",
-      "bytes": 12879,
-      "sha256": "0c504c9b2e5801828f6393eb2275f73a7ecf63ec7b227a532d6c39731d3964cf"
+      "bytes": 12920,
+      "sha256": "b9c5dae8e00861acff655126b908fcd303fc27b328b2993f0daf2b73221a5c4f"
     },
     {
       "path": "scripts/research_state/test_model.py",

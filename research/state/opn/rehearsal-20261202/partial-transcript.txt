@@ -1,0 +1,81 @@
+{
+  "verdict": "pass",
+  "first_failing_step": null,
+  "diagnostic": null,
+  "steps": [
+    {
+      "step": 1,
+      "name": "toolchain",
+      "result": "pass",
+      "diagnostic": null
+    },
+    {
+      "step": 2,
+      "name": "paths",
+      "result": "pass",
+      "diagnostic": {
+        "code": "partial-submission",
+        "message": "a partial proof: attempts/20261202T000000Z-local-rehearsal-partial.lean (D-12 #5)",
+        "details": {
+          "path": "attempts/20261202T000000Z-local-rehearsal-partial.lean"
+        }
+      }
+    },
+    {
+      "step": 4,
+      "name": "kernel-replay",
+      "result": "pass",
+      "diagnostic": {
+        "code": "artifact-partial",
+        "message": "partial: OpnProp.and_swap declares ∀ (p q : Prop), p ∧ q → q ∧ p; 2 hole(s)",
+        "details": {
+          "kind": "partial",
+          "holes": [
+            "right",
+            "left"
+          ]
+        }
+      }
+    },
+    {
+      "step": 5,
+      "name": "axioms",
+      "result": "pass",
+      "diagnostic": null
+    },
+    {
+      "step": 6,
+      "name": "hazards",
+      "result": "pass",
+      "diagnostic": null
+    },
+    {
+      "step": 7,
+      "name": "witness",
+      "result": "pass",
+      "diagnostic": null
+    },
+    {
+      "step": 8,
+      "name": "deps",
+      "result": "pass",
+      "diagnostic": null
+    }
+  ],
+  "attestation": "/workspace/scratch/83c04132986f/framework-evidence/opn-offline-partial-result/attestation.json",
+  "verdict_file": "/workspace/scratch/83c04132986f/framework-evidence/opn-offline-partial-result/verdict.json",
+  "olean_cache": {
+    "status": "none",
+    "commit": null,
+    "reason": "no graph commit to key the cache on",
+    "hits": [],
+    "misses": []
+  }
+}
+INFO opn_gate.pipeline: step 1 (toolchain) passed in 0.2 s
+INFO opn_gate.pipeline: step 2 (paths) passed in 0.0 s
+INFO opn_gate.pipeline: step 4 (kernel-replay) passed in 74.6 s
+INFO opn_gate.pipeline: step 5 (axioms) passed in 0.2 s
+INFO opn_gate.pipeline: step 6 (hazards) passed in 0.4 s
+INFO opn_gate.pipeline: step 7 (witness) passed in 0.6 s
+INFO opn_gate.pipeline: step 8 (deps) passed in 0.2 s

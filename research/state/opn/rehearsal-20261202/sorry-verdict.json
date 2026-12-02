@@ -1,0 +1,75 @@
+{
+  "diagnostic": {
+    "code": "axiom-not-allowed",
+    "details": {
+      "allowlist": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "axioms": [
+        "sorryAx"
+      ]
+    },
+    "message": "the proof depends on axioms outside the allowlist: sorryAx"
+  },
+  "first_failing_step": 5,
+  "steps": [
+    {
+      "diagnostic": null,
+      "name": "toolchain",
+      "result": "pass",
+      "step": 1
+    },
+    {
+      "diagnostic": null,
+      "name": "paths",
+      "result": "pass",
+      "step": 2
+    },
+    {
+      "diagnostic": null,
+      "name": "kernel-replay",
+      "result": "pass",
+      "step": 4
+    },
+    {
+      "diagnostic": {
+        "code": "axiom-not-allowed",
+        "details": {
+          "allowlist": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "axioms": [
+            "sorryAx"
+          ]
+        },
+        "message": "the proof depends on axioms outside the allowlist: sorryAx"
+      },
+      "name": "axioms",
+      "result": "fail",
+      "step": 5
+    },
+    {
+      "diagnostic": null,
+      "name": "hazards",
+      "result": "skipped",
+      "step": 6
+    },
+    {
+      "diagnostic": null,
+      "name": "witness",
+      "result": "skipped",
+      "step": 7
+    },
+    {
+      "diagnostic": null,
+      "name": "deps",
+      "result": "skipped",
+      "step": 8
+    }
+  ],
+  "verdict": "fail"
+}

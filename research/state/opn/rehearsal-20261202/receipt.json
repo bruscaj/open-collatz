@@ -1,0 +1,409 @@
+{
+  "date": "2026-12-02",
+  "scope": "Native local offline pregate on the upstream tutorial; not hosted acceptance, full Git diff enforcement, an admitted Open Collatz target, or a matched benchmark arm",
+  "graph_export_commit": "b360f3b604378fd7362ce96bd1838a5383c40fb5",
+  "network_commit": "029533477f5ee7027443934bd2b0cf9609a3f947",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib_sha": null,
+  "runner": "local",
+  "signature_kind": "none",
+  "no_diff": true,
+  "git_diff_enforcement_tested": false,
+  "immutable_statement_header_check_tested": true,
+  "kernel_replay_tested": true,
+  "hosted_sandbox_tested": false,
+  "cache_network_request": false,
+  "external_submission": false,
+  "identity_or_token_created": false,
+  "partial_creates_live_nodes": false,
+  "common_futures_framework_comparison": false,
+  "prerequisites": {
+    "ELAN_HOME": "isolated exact installed toolchain directory",
+    "OPN_ELAN_HOME": "same directory",
+    "UV_OFFLINE": "1",
+    "UV_NO_DEV": "1",
+    "OPN_NETWORK_COMMIT": "029533477f5ee7027443934bd2b0cf9609a3f947"
+  },
+  "command": "$NETWORK/gate/pregate.sh --graph $EXPORTED_GRAPH --target tutorial --node tutorial-and-swap --no-diff --out $OUT --model \"GPT-6 Astra Pro\" --harness codex-cli",
+  "automatic_approval_review": "Initial Git-checkout pregate attempt stopped over possible HTTPS cache disclosure; not retried. Native exported-tree/no-diff path selected; no graph commit makes cache.prepare return none before a request. No approval restriction was weakened.",
+  "local_setup_correction": "Set both ELAN_HOME and OPN_ELAN_HOME; first offline attempt failed step 1 because only OPN_ELAN_HOME was set.",
+  "results": [
+    {
+      "case": "proof",
+      "verdict": "pass",
+      "exit": 0,
+      "first_failing_step": null,
+      "diagnostic": null,
+      "input_sha256": "994692ab1ad9a492ac28a8eb2d88053c5fdf08354dedf3e87f50aafe98725f53",
+      "statement_hash": "749fdf4930d9a6c812065b01c54741fc473083a1dd036656dce09ee34426f14e",
+      "gate_spec_hash": "73b92b53a66b9b167949732f78445ed922bc6e522c37820f530e711682a9aaf0",
+      "artifact_hash": "994692ab1ad9a492ac28a8eb2d88053c5fdf08354dedf3e87f50aafe98725f53",
+      "toolchain_hash": "f54d0bc916bf76a7fae460ce9d078ccd1f74aeb4fd12c4b6546bca28b6aa1c63",
+      "steps": [
+        {
+          "diagnostic": null,
+          "name": "toolchain",
+          "result": "pass",
+          "step": 1
+        },
+        {
+          "diagnostic": null,
+          "name": "paths",
+          "result": "pass",
+          "step": 2
+        },
+        {
+          "diagnostic": null,
+          "name": "kernel-replay",
+          "result": "pass",
+          "step": 4
+        },
+        {
+          "diagnostic": null,
+          "name": "axioms",
+          "result": "pass",
+          "step": 5
+        },
+        {
+          "diagnostic": null,
+          "name": "hazards",
+          "result": "pass",
+          "step": 6
+        },
+        {
+          "diagnostic": null,
+          "name": "witness",
+          "result": "pass",
+          "step": 7
+        },
+        {
+          "diagnostic": null,
+          "name": "deps",
+          "result": "pass",
+          "step": 8
+        }
+      ]
+    },
+    {
+      "case": "weakened",
+      "verdict": "fail",
+      "exit": 1,
+      "first_failing_step": 2,
+      "diagnostic": {
+        "code": "proof-not-statement",
+        "details": {
+          "expected": "theorem OpnProp.and_swap : ∀ p q : Prop, p ∧ q → q ∧ p :=",
+          "got": "theorem OpnProp.and_swap : True := by",
+          "line": 3
+        },
+        "message": "Proof.lean diverges from Statement.lean at line 3 (header or signature)"
+      },
+      "input_sha256": "ce51198d45183372d30c7dd66cec8f51bdb0b3117e9bf4172bfb74eaed01cd15",
+      "statement_hash": "749fdf4930d9a6c812065b01c54741fc473083a1dd036656dce09ee34426f14e",
+      "gate_spec_hash": "73b92b53a66b9b167949732f78445ed922bc6e522c37820f530e711682a9aaf0",
+      "artifact_hash": "ce51198d45183372d30c7dd66cec8f51bdb0b3117e9bf4172bfb74eaed01cd15",
+      "toolchain_hash": "f54d0bc916bf76a7fae460ce9d078ccd1f74aeb4fd12c4b6546bca28b6aa1c63",
+      "steps": [
+        {
+          "diagnostic": null,
+          "name": "toolchain",
+          "result": "pass",
+          "step": 1
+        },
+        {
+          "diagnostic": {
+            "code": "proof-not-statement",
+            "details": {
+              "expected": "theorem OpnProp.and_swap : ∀ p q : Prop, p ∧ q → q ∧ p :=",
+              "got": "theorem OpnProp.and_swap : True := by",
+              "line": 3
+            },
+            "message": "Proof.lean diverges from Statement.lean at line 3 (header or signature)"
+          },
+          "name": "paths",
+          "result": "fail",
+          "step": 2
+        },
+        {
+          "diagnostic": null,
+          "name": "kernel-replay",
+          "result": "skipped",
+          "step": 4
+        },
+        {
+          "diagnostic": null,
+          "name": "axioms",
+          "result": "skipped",
+          "step": 5
+        },
+        {
+          "diagnostic": null,
+          "name": "hazards",
+          "result": "skipped",
+          "step": 6
+        },
+        {
+          "diagnostic": null,
+          "name": "witness",
+          "result": "skipped",
+          "step": 7
+        },
+        {
+          "diagnostic": null,
+          "name": "deps",
+          "result": "skipped",
+          "step": 8
+        }
+      ]
+    },
+    {
+      "case": "sorry",
+      "verdict": "fail",
+      "exit": 1,
+      "first_failing_step": 5,
+      "diagnostic": {
+        "code": "axiom-not-allowed",
+        "details": {
+          "allowlist": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "axioms": [
+            "sorryAx"
+          ]
+        },
+        "message": "the proof depends on axioms outside the allowlist: sorryAx"
+      },
+      "input_sha256": "749fdf4930d9a6c812065b01c54741fc473083a1dd036656dce09ee34426f14e",
+      "statement_hash": "749fdf4930d9a6c812065b01c54741fc473083a1dd036656dce09ee34426f14e",
+      "gate_spec_hash": "73b92b53a66b9b167949732f78445ed922bc6e522c37820f530e711682a9aaf0",
+      "artifact_hash": "749fdf4930d9a6c812065b01c54741fc473083a1dd036656dce09ee34426f14e",
+      "toolchain_hash": "f54d0bc916bf76a7fae460ce9d078ccd1f74aeb4fd12c4b6546bca28b6aa1c63",
+      "steps": [
+        {
+          "diagnostic": null,
+          "name": "toolchain",
+          "result": "pass",
+          "step": 1
+        },
+        {
+          "diagnostic": null,
+          "name": "paths",
+          "result": "pass",
+          "step": 2
+        },
+        {
+          "diagnostic": null,
+          "name": "kernel-replay",
+          "result": "pass",
+          "step": 4
+        },
+        {
+          "diagnostic": {
+            "code": "axiom-not-allowed",
+            "details": {
+              "allowlist": [
+                "Classical.choice",
+                "Quot.sound",
+                "propext"
+              ],
+              "axioms": [
+                "sorryAx"
+              ]
+            },
+            "message": "the proof depends on axioms outside the allowlist: sorryAx"
+          },
+          "name": "axioms",
+          "result": "fail",
+          "step": 5
+        },
+        {
+          "diagnostic": null,
+          "name": "hazards",
+          "result": "skipped",
+          "step": 6
+        },
+        {
+          "diagnostic": null,
+          "name": "witness",
+          "result": "skipped",
+          "step": 7
+        },
+        {
+          "diagnostic": null,
+          "name": "deps",
+          "result": "skipped",
+          "step": 8
+        }
+      ]
+    },
+    {
+      "case": "partial",
+      "verdict": "pass",
+      "exit": 0,
+      "first_failing_step": null,
+      "diagnostic": null,
+      "input_sha256": "994b4f0139d2ae3d6ea5541a7a5846aaac2e7d5c90ada51cfcae1e056034283c",
+      "statement_hash": "749fdf4930d9a6c812065b01c54741fc473083a1dd036656dce09ee34426f14e",
+      "gate_spec_hash": "73b92b53a66b9b167949732f78445ed922bc6e522c37820f530e711682a9aaf0",
+      "artifact_hash": null,
+      "toolchain_hash": "f54d0bc916bf76a7fae460ce9d078ccd1f74aeb4fd12c4b6546bca28b6aa1c63",
+      "steps": [
+        {
+          "diagnostic": null,
+          "name": "toolchain",
+          "result": "pass",
+          "step": 1
+        },
+        {
+          "diagnostic": {
+            "code": "partial-submission",
+            "details": {
+              "path": "attempts/20261202T000000Z-local-rehearsal-partial.lean"
+            },
+            "message": "a partial proof: attempts/20261202T000000Z-local-rehearsal-partial.lean (D-12 #5)"
+          },
+          "name": "paths",
+          "result": "pass",
+          "step": 2
+        },
+        {
+          "diagnostic": {
+            "code": "artifact-partial",
+            "details": {
+              "holes": [
+                "right",
+                "left"
+              ],
+              "kind": "partial"
+            },
+            "message": "partial: OpnProp.and_swap declares ∀ (p q : Prop), p ∧ q → q ∧ p; 2 hole(s)"
+          },
+          "name": "kernel-replay",
+          "result": "pass",
+          "step": 4
+        },
+        {
+          "diagnostic": null,
+          "name": "axioms",
+          "result": "pass",
+          "step": 5
+        },
+        {
+          "diagnostic": null,
+          "name": "hazards",
+          "result": "pass",
+          "step": 6
+        },
+        {
+          "diagnostic": null,
+          "name": "witness",
+          "result": "pass",
+          "step": 7
+        },
+        {
+          "diagnostic": null,
+          "name": "deps",
+          "result": "pass",
+          "step": 8
+        }
+      ]
+    }
+  ],
+  "control_commands_and_timing": [
+    {
+      "case": "weakened",
+      "command": [
+        "/workspace/scratch/83c04132986f/opn-network/gate/pregate.sh",
+        "--graph",
+        "/workspace/scratch/83c04132986f/opn-offline-weakened",
+        "--target",
+        "tutorial",
+        "--node",
+        "tutorial-and-swap",
+        "--no-diff",
+        "--out",
+        "/workspace/scratch/83c04132986f/framework-evidence/opn-offline-weakened-result",
+        "--model",
+        "GPT-6 Astra Pro",
+        "--harness",
+        "codex-cli"
+      ],
+      "seconds": 0.708,
+      "exit": 1,
+      "verdict": "fail",
+      "first_failing_step": 2,
+      "diagnostic": {
+        "code": "proof-not-statement",
+        "details": {
+          "expected": "theorem OpnProp.and_swap : ∀ p q : Prop, p ∧ q → q ∧ p :=",
+          "got": "theorem OpnProp.and_swap : True := by",
+          "line": 3
+        },
+        "message": "Proof.lean diverges from Statement.lean at line 3 (header or signature)"
+      }
+    },
+    {
+      "case": "sorry",
+      "command": [
+        "/workspace/scratch/83c04132986f/opn-network/gate/pregate.sh",
+        "--graph",
+        "/workspace/scratch/83c04132986f/opn-offline-sorry",
+        "--target",
+        "tutorial",
+        "--node",
+        "tutorial-and-swap",
+        "--no-diff",
+        "--out",
+        "/workspace/scratch/83c04132986f/framework-evidence/opn-offline-sorry-result",
+        "--model",
+        "GPT-6 Astra Pro",
+        "--harness",
+        "codex-cli"
+      ],
+      "seconds": 69.116,
+      "exit": 1,
+      "verdict": "fail",
+      "first_failing_step": 5,
+      "diagnostic": {
+        "code": "axiom-not-allowed",
+        "details": {
+          "allowlist": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "axioms": [
+            "sorryAx"
+          ]
+        },
+        "message": "the proof depends on axioms outside the allowlist: sorryAx"
+      }
+    },
+    {
+      "case": "partial",
+      "command": [
+        "/workspace/scratch/83c04132986f/opn-network/gate/pregate.sh",
+        "--graph",
+        "/workspace/scratch/83c04132986f/opn-offline-partial",
+        "--target",
+        "tutorial",
+        "--node",
+        "tutorial-and-swap",
+        "--no-diff",
+        "--out",
+        "/workspace/scratch/83c04132986f/framework-evidence/opn-offline-partial-result",
+        "--model",
+        "GPT-6 Astra Pro",
+        "--harness",
+        "codex-cli"
+      ],
+      "seconds": 76.561,
+      "exit": 0,
+      "verdict": "pass",
+      "first_failing_step": null,
+      "diagnostic": null
+    }
+  ]
+}

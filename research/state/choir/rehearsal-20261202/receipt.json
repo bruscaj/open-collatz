@@ -1,0 +1,622 @@
+{
+  "scope": "Local known-answer reproduction, not an independent solve or native contribution acceptance",
+  "historical_reference_access": "All five historical proof bodies inspected and reused with explicit introductions for the frozen printed types",
+  "base_source_sha256": "70f161ac49a547752a8caa2e440164f4290b9a8e147b1e285302b29c75648569",
+  "proved_source_sha256": "0b151c2cf60625174963327f6d7d9c11d8a68334d850aa736e95de9a366075a4",
+  "base": "ca85472274945123a0c4472fdb1d215652e85ac4",
+  "initial_axioms": {
+    "Collatz.Physical.run_add": [
+      "sorryAx"
+    ],
+    "Collatz.Physical.target_invariant": [
+      "sorryAx"
+    ],
+    "Collatz.Physical.reaches_prepend": [
+      "sorryAx"
+    ],
+    "Collatz.Physical.reaches_tail": [
+      "sorryAx"
+    ],
+    "Collatz.Physical.coalescence": [
+      "sorryAx"
+    ]
+  },
+  "steps": [
+    {
+      "task": "run-add",
+      "head": "65e005fffbd3aee2ffcb50fea65b5e5bb3d2686a",
+      "statement_helper": "unchanged",
+      "axioms": [
+        "propext"
+      ],
+      "remaining_placeholders": 4,
+      "comparator": "not-run; native workspace generation only"
+    },
+    {
+      "task": "target-invariant",
+      "head": "7bbc78257b1b810638cdc81a1ba43d31985d3e05",
+      "statement_helper": "unchanged",
+      "axioms": [],
+      "remaining_placeholders": 3,
+      "comparator": "not-run; native workspace generation only"
+    },
+    {
+      "task": "reaches-prepend",
+      "head": "4ada41df0a4231b8c75c06469d345b83795bb934",
+      "statement_helper": "unchanged",
+      "axioms": [
+        "propext"
+      ],
+      "remaining_placeholders": 2,
+      "comparator": "not-run; native workspace generation only"
+    },
+    {
+      "task": "reaches-tail",
+      "head": "47195c389e747befb9a95ebcc540224f390c2379",
+      "statement_helper": "unchanged",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "remaining_placeholders": 1,
+      "comparator": "not-run; native workspace generation only"
+    },
+    {
+      "task": "coalescence",
+      "head": "6ace8e03bf5eabdd8e29195bc587447d16053302",
+      "statement_helper": "unchanged",
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "remaining_placeholders": 0,
+      "comparator": "not-run; native workspace generation only"
+    }
+  ],
+  "frozen_types_elaborated": true,
+  "weakened_statement_helper": "changed",
+  "full_native_pr_gate_run": false,
+  "kernel_comparator_run": false,
+  "blocker": "Landlock ABI v0; comparator v4.27.0 hardcodes --best-effort; fallback not run",
+  "live_task_created": false,
+  "commands": [
+    {
+      "label": "generate",
+      "command": [
+        "python3",
+        "scripts/research_state/lean_bridge.py",
+        "--checkout",
+        ".",
+        "benchmark",
+        "--experimental-lean-427",
+        "--out",
+        "/workspace/scratch/83c04132986f/common-futures-native-toml"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/pilot-framework",
+      "exit": 0,
+      "seconds": 0.095
+    },
+    {
+      "label": "git-init",
+      "command": [
+        "git",
+        "init",
+        "-q"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.005
+    },
+    {
+      "label": "git-add-base",
+      "command": [
+        "git",
+        "add",
+        "Pilot.lean",
+        "lakefile.toml",
+        "lean-toolchain",
+        "pilot.json",
+        "README.md",
+        "UPSTREAM-LICENSE"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.003
+    },
+    {
+      "label": "git-commit-base",
+      "command": [
+        "git",
+        "commit",
+        "-qm",
+        "Local frozen common-futures TOML baseline"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.005
+    },
+    {
+      "label": "base-sha",
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.002
+    },
+    {
+      "label": "lean-version",
+      "command": [
+        "lean",
+        "--version"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.139
+    },
+    {
+      "label": "baseline-build",
+      "command": [
+        "lake",
+        "build"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 1.071
+    },
+    {
+      "label": "baseline-axioms",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        ".choir-trust-probe.lean"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.391
+    },
+    {
+      "label": "1-build",
+      "command": [
+        "lake",
+        "build"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.56
+    },
+    {
+      "label": "1-axioms",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        ".choir-trust-probe.lean"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.526
+    },
+    {
+      "label": "1-git-add",
+      "command": [
+        "git",
+        "add",
+        "Pilot.lean"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.004
+    },
+    {
+      "label": "1-git-commit",
+      "command": [
+        "git",
+        "commit",
+        "-qm",
+        "Local known-answer replay: run-add"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.006
+    },
+    {
+      "label": "1-sha",
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.002
+    },
+    {
+      "label": "1-native-workspace",
+      "command": [
+        "python3",
+        "-m",
+        "gate.verify.comparator_cli",
+        "--base-sha",
+        "ca85472274945123a0c4472fdb1d215652e85ac4",
+        "--head-sha",
+        "65e005fffbd3aee2ffcb50fea65b5e5bb3d2686a",
+        "--target-file",
+        "Pilot.lean",
+        "--target-decl",
+        "Collatz.Physical.run_add",
+        "--workspace-dir",
+        "/workspace/scratch/83c04132986f/framework-evidence/common-futures/comparator-workspace-run-add"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.26
+    },
+    {
+      "label": "2-build",
+      "command": [
+        "lake",
+        "build"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.552
+    },
+    {
+      "label": "2-axioms",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        ".choir-trust-probe.lean"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.363
+    },
+    {
+      "label": "2-git-add",
+      "command": [
+        "git",
+        "add",
+        "Pilot.lean"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.003
+    },
+    {
+      "label": "2-git-commit",
+      "command": [
+        "git",
+        "commit",
+        "-qm",
+        "Local known-answer replay: target-invariant"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.007
+    },
+    {
+      "label": "2-sha",
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.002
+    },
+    {
+      "label": "2-native-workspace",
+      "command": [
+        "python3",
+        "-m",
+        "gate.verify.comparator_cli",
+        "--base-sha",
+        "ca85472274945123a0c4472fdb1d215652e85ac4",
+        "--head-sha",
+        "7bbc78257b1b810638cdc81a1ba43d31985d3e05",
+        "--target-file",
+        "Pilot.lean",
+        "--target-decl",
+        "Collatz.Physical.target_invariant",
+        "--workspace-dir",
+        "/workspace/scratch/83c04132986f/framework-evidence/common-futures/comparator-workspace-target-invariant"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.222
+    },
+    {
+      "label": "3-build",
+      "command": [
+        "lake",
+        "build"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.584
+    },
+    {
+      "label": "3-axioms",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        ".choir-trust-probe.lean"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.375
+    },
+    {
+      "label": "3-git-add",
+      "command": [
+        "git",
+        "add",
+        "Pilot.lean"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.003
+    },
+    {
+      "label": "3-git-commit",
+      "command": [
+        "git",
+        "commit",
+        "-qm",
+        "Local known-answer replay: reaches-prepend"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.009
+    },
+    {
+      "label": "3-sha",
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.002
+    },
+    {
+      "label": "3-native-workspace",
+      "command": [
+        "python3",
+        "-m",
+        "gate.verify.comparator_cli",
+        "--base-sha",
+        "ca85472274945123a0c4472fdb1d215652e85ac4",
+        "--head-sha",
+        "4ada41df0a4231b8c75c06469d345b83795bb934",
+        "--target-file",
+        "Pilot.lean",
+        "--target-decl",
+        "Collatz.Physical.reaches_prepend",
+        "--workspace-dir",
+        "/workspace/scratch/83c04132986f/framework-evidence/common-futures/comparator-workspace-reaches-prepend"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.222
+    },
+    {
+      "label": "4-build",
+      "command": [
+        "lake",
+        "build"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.451
+    },
+    {
+      "label": "4-axioms",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        ".choir-trust-probe.lean"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.377
+    },
+    {
+      "label": "4-git-add",
+      "command": [
+        "git",
+        "add",
+        "Pilot.lean"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.003
+    },
+    {
+      "label": "4-git-commit",
+      "command": [
+        "git",
+        "commit",
+        "-qm",
+        "Local known-answer replay: reaches-tail"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.005
+    },
+    {
+      "label": "4-sha",
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.002
+    },
+    {
+      "label": "4-native-workspace",
+      "command": [
+        "python3",
+        "-m",
+        "gate.verify.comparator_cli",
+        "--base-sha",
+        "ca85472274945123a0c4472fdb1d215652e85ac4",
+        "--head-sha",
+        "47195c389e747befb9a95ebcc540224f390c2379",
+        "--target-file",
+        "Pilot.lean",
+        "--target-decl",
+        "Collatz.Physical.reaches_tail",
+        "--workspace-dir",
+        "/workspace/scratch/83c04132986f/framework-evidence/common-futures/comparator-workspace-reaches-tail"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.285
+    },
+    {
+      "label": "5-build",
+      "command": [
+        "lake",
+        "build"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.453
+    },
+    {
+      "label": "5-axioms",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        ".choir-trust-probe.lean"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.379
+    },
+    {
+      "label": "5-git-add",
+      "command": [
+        "git",
+        "add",
+        "Pilot.lean"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.003
+    },
+    {
+      "label": "5-git-commit",
+      "command": [
+        "git",
+        "commit",
+        "-qm",
+        "Local known-answer replay: coalescence"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.005
+    },
+    {
+      "label": "5-sha",
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.002
+    },
+    {
+      "label": "5-native-workspace",
+      "command": [
+        "python3",
+        "-m",
+        "gate.verify.comparator_cli",
+        "--base-sha",
+        "ca85472274945123a0c4472fdb1d215652e85ac4",
+        "--head-sha",
+        "6ace8e03bf5eabdd8e29195bc587447d16053302",
+        "--target-file",
+        "Pilot.lean",
+        "--target-decl",
+        "Collatz.Physical.coalescence",
+        "--workspace-dir",
+        "/workspace/scratch/83c04132986f/framework-evidence/common-futures/comparator-workspace-coalescence"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.221
+    },
+    {
+      "label": "frozen-types",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "FrozenTypes.lean"
+      ],
+      "cwd": "/workspace/scratch/83c04132986f/common-futures-native-toml",
+      "exit": 0,
+      "seconds": 0.336
+    }
+  ],
+  "date": "2026-12-02",
+  "historical_source_commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+  "choir_commit": "75bc39e40c55542d445653356778c21ada4a66ff",
+  "comparator_commit": "6c40ab4fd9cf81328877464bd49392e3f03be06c",
+  "lean4export_commit": "590dec59d93ab6becdf16fdd8aee5abbb99cb856",
+  "native_workspace_only": true,
+  "historical_4_24_build": "pass",
+  "historical_4_24_frozen_types": "pass",
+  "historical_4_24_axioms_equal_reference": true,
+  "config_name": "lakefile.toml",
+  "config_sha256": "eb1c405511132346877e9deb7ba313fe764a9cf4ea8c66f0a07e43542f10dd95",
+  "known_answer_patch_sha256": "2864284dc30b88eb765967fbd34df0693258e6ea537de1daf024daeda7bb0011",
+  "frozen_types_sha256": "457b4018ffe55c9cf6b0401170adeeb07c9e9e9424d05a88dd7b64c6d03e2bd8",
+  "strict_landlock_probe": {
+    "command": [
+      "/workspace/scratch/83c04132986f/lean-tools/landrun",
+      "--rox",
+      "/",
+      "--",
+      "/usr/bin/true"
+    ],
+    "exit": 1,
+    "output": "[landrun:error] 2026/12/02 16:40:10 Failed to apply sandbox: kernel supports Landlock ABI v0, but filesystem restrictions needs ABI v1; upgrade the kernel, drop these options, or pass --best-effort to run with weaker restrictions\n",
+    "best_effort_executed": false
+  },
+  "tests": {
+    "command": "OC_CHOIR_CHECKOUT=<75bc39e checkout> python3 -m unittest discover -s scripts/research_state -v",
+    "run": 68,
+    "passed": 68,
+    "skipped": 0
+  },
+  "quick_verification": {
+    "command": "make check",
+    "exit": 0,
+    "scope": "scripts/verify.py --mode quick",
+    "manifest_files": 944
+  },
+  "reproduction_environment": {
+    "PATH": "<TOOLS>/lean-4.27.0-linux/bin:<existing PATH>",
+    "PYTHONPATH": "<exact Choir checkout at 75bc39e40c55542d445653356778c21ada4a66ff>",
+    "python_dependencies": "Pydantic >=2.6, PyYAML >=6.0",
+    "patch_command": "Check base_source_sha256, then git apply --unidiff-zero known-answer.patch in the isolated benchmark"
+  }
+}
