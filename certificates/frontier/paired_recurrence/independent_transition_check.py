@@ -6,17 +6,20 @@ fixed parity cylinder. The repository recurrence is used only as a comparator.
 """
 from verify import SEVEN, tr
 
+IMPULSES = (0, 0, 1, -1, 0, 1, -1)
+
+def need(condition, message):
+    if not condition:
+        raise ValueError(message)
+
 def signed_step(n, p):
     """One signed physical tick, including the phase impulse."""
-    q = (p + 1) % len(SEVEN)
-    z = n + 1 - SEVEN[p]
-    if z <= 0:
+    if n < SEVEN[p]:
         raise ValueError("physical input is outside the positive normalized domain")
-    if z % 2 == SEVEN[p]:
-        z_next = (3 * z + SEVEN[p]) // 2
-    else:
-        z_next = (z + 1 - SEVEN[p]) // 2
-    return z_next - 1 + SEVEN[q]
+    # Apply the signed shortcut map directly, then the fixed physical impulse.
+    # Do not reuse tr()'s normalized parity/growth rule.
+    shortcut = (3 * n + 1) // 2 if n % 2 else n // 2
+    return shortcut + IMPULSES[p]
 
 def direct_transition(state, base_parity):
     """Infer the next canonical affine type using two literal physical ticks."""
@@ -73,7 +76,7 @@ def main():
             state = (p, 0, 0)
             got, swapped = direct_transition(state, parity)
             expected = tr(SEVEN, state, parity)[0]
-            assert got == expected, (state, parity, got, expected)
+            need(got == expected, f"transition mismatch: {(state, parity, got, expected)}")
             checked += 1
 
     # A negative offset at positive exponent, tested in every phase/parity.
@@ -82,7 +85,7 @@ def main():
             state = (p, 2, -1)
             got, swapped = direct_transition(state, parity)
             expected = tr(SEVEN, state, parity)[0]
-            assert got == expected, (state, parity, got, expected)
+            need(got == expected, f"transition mismatch: {(state, parity, got, expected)}")
             checked += 1
 
     # Search a small exact domain for a concrete canonical arm swap, then
@@ -97,7 +100,7 @@ def main():
                     state = (p, e, b)
                     got, swapped = direct_transition(state, parity)
                     expected = tr(SEVEN, state, parity)[0]
-                    assert got == expected, (state, parity, got, expected)
+                    need(got == expected, f"transition mismatch: {(state, parity, got, expected)}")
                     checked += 1
                     if swapped:
                         swap_case = (state, parity, got)
@@ -116,4 +119,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

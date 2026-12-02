@@ -58,7 +58,7 @@ jobs:
       - name: Clean build and compare with checked-in PDF
         run: |
           python3 scripts/build_paper.py --output "$RUNNER_TEMP/release-paper.pdf"
-          cmp paper.pdf "$RUNNER_TEMP/release-paper.pdf"
+          cmp papers/periodic_forcing/paper.pdf "$RUNNER_TEMP/release-paper.pdf"
       - name: Preserve clean build
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
@@ -198,7 +198,9 @@ jobs:
     needs: plan
     if: needs.plan.outputs.scope == 'full'
     runs-on: ubuntu-22.04
-    timeout-minutes: 60
+    # Cold Mathlib caches can require compiling thousands of pinned imports.
+    # Keep all assurance gates and allow headroom for a cold runner.
+    timeout-minutes: 120
     env:
       MATHLIB_NO_CACHE_ON_UPDATE: '1'
       MATHLIB_CACHE_DIR: /tmp/external-rate-mathlib-cache
@@ -224,17 +226,71 @@ jobs:
           import subprocess
           subprocess.run(['lake', 'exe', 'cache', 'get', *Path('cache-imports.txt').read_text().split()], check=True)
           PYTHON
+      - name: Prepare reusable locked Mathlib dependency builds
+        working-directory: lean/external_rate
+        run: |
+          # The public cache can return success with zero downloaded files.
+          # Populate only pinned dependency artifacts on this runner, once.
+          # Each verifier/fixture still freshly compiles its own source tree.
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          import subprocess
+          import time
+          modules = Path('cache-imports.txt').read_text().split()
+          if not modules or len(modules) != len(set(modules)) or any(
+              not re.fullmatch(r'Mathlib(?:\.[A-Za-z0-9_]+)+', name) for name in modules
+          ):
+              raise SystemExit('Unexpected Mathlib import list')
+          started = time.monotonic()
+          targets = ['@mathlib/+' + name for name in modules]
+          print(f'Preparing {len(targets)} pinned Mathlib module targets', flush=True)
+          subprocess.run(['lake', 'build', *targets], check=True)
+          if any(Path('.lake/build/lib/lean').rglob('*.olean')):
+              raise SystemExit('Dependency preparation produced root-project proof artifacts')
+          print(f'Prepared dependency builds in {time.monotonic() - started:.1f}s', flush=True)
+          PY
       - name: Inverse-depth rate clean build, complete closure replay and frozen comparison
         run: |
           git rev-parse HEAD HEAD^{tree} > /tmp/external-rate-source-tree.txt
           python3 lean/external_rate/verify.py --mode full --report /tmp/external-rate.json
       - name: Inverse-depth rate hostile fixtures
-        run: python3 lean/external_rate/test_mutations.py --mode full --report /tmp/external-rate-mutations.json
+        run: |
+          # Retain the unmodified mutation harness and its actual exit status.
+          # It writes detailed command logs to disk rather than stdout.
+          python3 -u - <<'PY'
+          from pathlib import Path
+          import subprocess
+          import sys
+          import time
+          command = [sys.executable, '-u', 'lean/external_rate/test_mutations.py',
+                     '--mode', 'full', '--report', '/tmp/external-rate-mutations.json']
+          logs_dir = Path('/tmp/external-rate-mutations-logs')
+          started = time.monotonic()
+          with subprocess.Popen(command) as process:
+              while True:
+                  try:
+                      status = process.wait(timeout=60)
+                      break
+                  except subprocess.TimeoutExpired:
+                      logs = sorted(logs_dir.glob('*.log'))
+                      latest = logs[-1] if logs else None
+                      detail = 'preparing first fixture'
+                      if latest is not None:
+                          try:
+                              detail = f'{latest.name} ({latest.stat().st_size} bytes)'
+                          except FileNotFoundError:
+                              detail = 'fixture log changed'
+                      print(f'Rate controls still running ({time.monotonic() - started:.0f}s); '
+                            f'latest log: {detail}', flush=True)
+          raise SystemExit(status if status >= 0 else 128 - status)
+          PY
       - name: Preserve rate receipts
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
-          name: external-rate-${{ github.sha }}
+          # Keep partial receipts from cancelled attempts instead of overwriting them.
+          name: external-rate-${{ github.sha }}-attempt-${{ github.run_attempt }}
           path: |
             /tmp/external-rate-source-tree.txt
             /tmp/external-rate.json
