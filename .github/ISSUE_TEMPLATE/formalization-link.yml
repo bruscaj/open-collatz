@@ -52,7 +52,7 @@ body:
     id: credit
     attributes:
       label: Your mapping contribution and reuse terms
-      description: Public preferred credit for finding or assessing the link, sources, known terms or unknown terms, material AI assistance and actual human checks. Do not claim authorship of another person's mathematics or proof.
+      description: Public preferred credit for finding or assessing the link, sources, known terms or unknown terms, material AI assistance and actual human checks. Do not claim authorship of another person's mathematics or proof. This is a reference proposal only unless further review or integration is separately agreed.
     validations:
       required: true
   - type: markdown

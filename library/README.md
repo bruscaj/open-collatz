@@ -32,6 +32,10 @@ Use the [claim catalogue](../claims.json) for result-specific evidence and limit
 
 For an open question or ongoing investigation, use [Research](../research/README.md). To correct, formalize, review or consolidate a result, use [Community](../community/README.md).
 
+## Independent references
+
+Relevant published mathematics and independently maintained proofs may be recorded as short source-linked references in the appropriate existing topic or result page. Preserve the original byline and exact citation, state the mathematical scope and actual evidence, and distinguish a reference from a new verification or adoption into the project. Use the [submission routes](../community/submissions.md) and [triage workflow](../community/review.md#triage-an-independent-submission). The original source remains canonical; do not create duplicate claims merely to list it.
+
 ## How the library grows
 
 Start with a coherent topic page, not a record for every sentence. Give exact conventions, worked examples, claim IDs and sources, known obstructions and open questions. Prefer a stable claim ID and references over copying a theorem or proof into several pages. When improving a topic, follow the [synthesis protocol](../community/synthesis.md). Retain source history and attribution. No claim changes status merely because it appears here.

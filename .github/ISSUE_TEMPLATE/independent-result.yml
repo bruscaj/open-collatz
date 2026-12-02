@@ -24,15 +24,15 @@ body:
   - type: textarea
     id: source
     attributes:
-      label: Original citation and source version
-      description: Authors, title, date if available, version DOI or pinned repository source, exact section or artifact.
+      label: Original source or first public statement
+      description: Give the original citation and version if one exists. For new work first shared in this issue, say so and include the complete argument or a reviewable attachment below. No preprint, DOI or repository is required for initial discussion.
     validations:
       required: true
   - type: textarea
     id: evidence
     attributes:
       label: Argument or reproducible evidence and limits
-      description: Give the derivation or computation, actual commands and bounds where relevant, gaps, related work and Lean coverage if any.
+      description: Give the reviewable derivation or computation here or at the cited source, actual commands and bounds where relevant, gaps, related work and Lean coverage if any. Do not claim novelty or a proof beyond the evidence.
     validations:
       required: true
   - type: textarea
@@ -46,7 +46,7 @@ body:
     id: reuse
     attributes:
       label: Reuse terms and integration scope
-      description: Identify applicable licences and third-party terms, and what is authorized for inclusion if requesting integration.
+      description: State known reuse terms or say unknown or discussion only. Identify any permission to incorporate your material if requesting integration. Citation alone does not relicense an external work.
     validations:
       required: true
   - type: textarea

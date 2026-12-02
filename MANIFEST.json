@@ -14,18 +14,18 @@
     },
     {
       "path": ".github/ISSUE_TEMPLATE/formal-result.yml",
-      "bytes": 4181,
-      "sha256": "2a6a3c9a7936d3d556b713e8b9ca3c9c787fa59e4297b304989b502c94cbaca6"
+      "bytes": 4334,
+      "sha256": "5e0969574995d056c6601795405bdccc3d4bf8212b753cc5697bad0e5443bb4b"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/formalization-link.yml",
-      "bytes": 3024,
-      "sha256": "d2daa409d76eb396acbea7c24b3e7c40500ea2a3f3610953b1ecf69dacf1a3fe"
+      "bytes": 3117,
+      "sha256": "2605385b95f72c149113ae0376ac3c5f6577b0d83166158928f2db5618e39fd3"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/independent-result.yml",
-      "bytes": 3398,
-      "sha256": "5e11fcf6ffaba9171a01f8ba7f14c089d56df4e9001098a52aaec82590fd63cc"
+      "bytes": 3704,
+      "sha256": "4ba5c7765f8aa711ac5097ac98a8e7adaed0c6f603c0c3e074a092f696470725"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/research-program.yml",
@@ -804,8 +804,8 @@
     },
     {
       "path": "community/pilot.md",
-      "bytes": 6468,
-      "sha256": "7a6e3eaa3ea034b4773a17a0e22b7a5e5248ca3ccc887271e2523a00946763d9"
+      "bytes": 10466,
+      "sha256": "82fa5e5b0c84a51d008f17d28ad6a8aee10835466ee0458536719e0f93867d18"
     },
     {
       "path": "community/propose-program.md",
@@ -814,18 +814,18 @@
     },
     {
       "path": "community/reuse-and-credit.md",
-      "bytes": 7190,
-      "sha256": "b3fec2e967361f85695049d84b6b3cfe3ff554214aa63b9b993d145e9952b401"
+      "bytes": 7482,
+      "sha256": "6de500b2523fef1955bc04e04e7df0b06f6affcf3d90635f16843910fc321935"
     },
     {
       "path": "community/review.md",
-      "bytes": 6002,
-      "sha256": "2865f1d6265f0264d11272870c181be83133dd297893676d96919a5a9fd12bf8"
+      "bytes": 9058,
+      "sha256": "b6b6d71fc34bdc669f83b5906f45c874b4097d062db6510ee5d76a559a71b662"
     },
     {
       "path": "community/submissions.md",
-      "bytes": 7101,
-      "sha256": "25af99ef56c6fc787c108eef38533904e4e29ca6a58f96d0aa16b3371ce2eeb3"
+      "bytes": 8012,
+      "sha256": "ab79dd5979243319b3af518d765de745c69aa457e8bbbc5540d99448776cd9a5"
     },
     {
       "path": "community/synthesis.md",
@@ -3594,8 +3594,8 @@
     },
     {
       "path": "library/README.md",
-      "bytes": 3516,
-      "sha256": "1603e2836e29975ebe4fde0dc0abb56aeb86011871bfb9fe0e14fd12ea03d75a"
+      "bytes": 4118,
+      "sha256": "d1a02aeee90bd44ede71a573b40dc210aa9718b0ac0bc0a8ba08b9da1fc21f78"
     },
     {
       "path": "library/formal-mathematics.md",

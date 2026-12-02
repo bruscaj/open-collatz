@@ -26,6 +26,26 @@ Attach the report to the corresponding issue or PR. Link it from the relevant pu
 
 When a claim changes, attach a review record to its catalogue entry once the reviewer consents. Use a `human_reviews` array with one object per review containing `reviewer`, `revision` (the source commit examined), `scope`, `outcome`, and `url` (the public report). A later revision can link an earlier report with its original scope. An entry without a report displays “Awaiting a recorded independent review.” CI and Lean receipts belong in their own evidence fields.
 
+## Triage an independent submission
+
+Use the same issue for the initial response and subsequent decisions. The following is a manual maintainer checklist, not labels, a scheduler or a promise of review. Keep requested actions separate from actions actually completed.
+
+1. Identify the exact statement, model, domain, evidence type, original authors and source revision (or a first public statement). Check existing claims, topic pages, issues and PRs for overlap. If unclear, ask for one precise clarification. Link an existing record rather than create a duplicate.
+2. Note the requested route: inquiry, source-linked listing, correspondence/reproduction review, integration or collaboration. If capacity is unavailable, record a deferred outcome with the reason. No selection means inquiry; it does not reserve work. A link-intake form is a proposal to record a reference, not consent to execute code or merge a proof.
+3. Decide whether the evidence supports the proposed wording. Label an unassessed link as unassessed; a historical inventory or a source inspection as historical or source-inspected; a fresh build only with an actual pinned receipt. An unresolved proof hole cannot be upgraded to a checked theorem. Separate statement coverage and independent human review from these decisions. Do not infer a mathematical result from a green build.
+4. If a source-linked listing is appropriate, update an existing result page for an already indexed claim, or add a short credited reference to the relevant maintained [library topic](../library/README.md). For a first public statement, preserve the reviewed text under an agreed byline and reuse scope at a stable revision before representing it as a curated result. If that is not possible, leave it in discussion. Do not copy third-party material or run its code without the separate required checks and permissions.
+5. Record the outcome in the issue, link any actual review or accepted PR, and leave remaining requested actions explicitly unresolved. Integration of a new proof uses the existing [branch policy](../docs/branch-policy.md#final-integrated-verification), not a second verification gate.
+
+A concise first-response record can be pasted into an issue comment or PR:
+
+- Scope and source: exact target, revision or first public statement, related work/duplicate.
+- Credit and rights: original byline, separate roles, reuse terms and permission boundaries; unresolved items.
+- Requested actions: list only the contributor's choices.
+- Evidence: current evidence type, precise limits, what was actually checked, AI use and human review status.
+- Disposition: needs clarification / duplicate / inquiry / reference proposed / deferred / scoped review proposed / integration proposed; give reason and next action. A listing or integration is completed only when the reviewed public record actually exists.
+
+A reference proposal is not proof acceptance. Do not move an unresolved local claim to a stronger status or mark another person's work as independently reviewed on the basis of intake.
+
 ## Make a small review contribution
 
 Start from the exact result page: [REL-21](../library/results/REL-21.md) for a conditional reduction or [REL-03](../library/results/REL-03.md) for partial formal coverage. Choose a single claim, dependency or proof step. Check the issue and open PRs, then attach a report to the existing thread or PR (rather than open a duplicate issue).

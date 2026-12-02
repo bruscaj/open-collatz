@@ -26,7 +26,7 @@ body:
     id: verification
     attributes:
       label: Reproduction and evidence
-      description: Commands actually run, build results, transitive axioms, unresolved placeholders or assumptions, and evidence links. Explicitly distinguish checks not run.
+      description: Give commands actually run, build results, transitive axioms, unresolved placeholders or assumptions, and evidence links. If you only have a historical receipt, cite its exact source revision and say no fresh replay. Unknown evidence is not a verified proof.
     validations:
       required: true
   - type: textarea
@@ -54,7 +54,7 @@ body:
     id: reuse
     attributes:
       label: Reuse terms and integration scope
-      description: Identify the applicable licence and third-party terms, and what is authorized for inclusion if requesting integration. Listing and citation do not transfer authorship.
+      description: State known reuse terms or say unknown or discussion only. Identify any permission to incorporate your material if requesting integration. Listing and citation do not transfer authorship or relicense an external work.
     validations:
       required: true
   - type: textarea
