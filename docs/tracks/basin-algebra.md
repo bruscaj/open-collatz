@@ -1,0 +1,7 @@
+# Basin algebra
+
+**Goal.** Develop composition rules for affine branches, shared futures at different clocks, and the inverse families these rules generate. A first contribution can derive a two-stage guard by pulling the second guard back through the first map, then check legality, the common phase, and the original rank.
+
+- [Worked two-clock examples](../../certificates/frontier/basin_frontier/PROOF.md)
+- [Formal cover algebra](../../lean/frontier/CoverAlgebra.lean)
+- [One-ray review #4](https://github.com/bruscaj/open-collatz/issues/4) and [guarded composition #19](https://github.com/bruscaj/open-collatz/issues/19)

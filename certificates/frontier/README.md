@@ -2,7 +2,7 @@
 
 Jake S. Brusca · 26 November 2026
 
-A B1 launch starts at physical height `6t−1` in phase one, with integer `t ≥ 1`. Safe zero continues evolving. Capture means reaching the distinguished cycle at its correct phase. The manuscript gives the five guards and the induction on the original B1 parameter. [Manuscript section](../../tex/frontier.tex)
+A B1 launch starts at physical height `6t−1` in phase one, with integer `t ≥ 1`. Safe zero continues evolving. Capture means reaching the distinguished cycle at its correct phase. The manuscript gives the five guards and the induction on the original B1 parameter. [Manuscript section](../../papers/periodic_forcing/tex/frontier.tex)
 
 | Question | Evidence to inspect | Scope |
 | --- | --- | --- |

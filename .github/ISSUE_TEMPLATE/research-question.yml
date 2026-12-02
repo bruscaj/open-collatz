@@ -1,0 +1,29 @@
+name: Propose a research question
+description: Share a Collatz-related question, idea, or direction for discussion.
+title: "[Question] "
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: What is the question or idea?
+      description: Describe the problem and, if relevant, the map, domain, and assumptions. A preliminary idea is welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context and related work
+      description: Link any papers, existing issues, code, or previous attempts you know about. It is fine if you have not found any yet.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and limits
+      description: If you have results, distinguish a proof, computation, or conjecture, and say whether it has been formalized in Lean. Include any known gaps.
+  - type: textarea
+    id: next-step
+    attributes:
+      label: Possible next step
+      description: What would be useful to investigate, check, or discuss next?
+  - type: markdown
+    attributes:
+      value: "Please share only material you have permission to make public. For a ready-to-start, checkable task, use the bounded contribution task form instead."

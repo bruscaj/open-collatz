@@ -1,0 +1,35 @@
+name: Bounded contribution task
+description: A small task for a person or their agent, with public inputs and a checkable result.
+title: "[Task] "
+body:
+  - type: textarea
+    id: target
+    attributes:
+      label: Target and parent issue
+      description: One deliverable. Include exact mathematical assumptions where relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: inputs
+    attributes:
+      label: Public inputs and baseline
+      description: Source commit, files, environment, command, expected output, approximate runtime. State missing inputs.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance and limits
+      description: How to check completion, required evidence tier and Lean audits, and what this task does not prove.
+    validations:
+      required: true
+  - type: textarea
+    id: coordination
+    attributes:
+      label: Related attempts and review
+      description: Dependencies, overlapping PRs, and the specific human review needed. Link a standing issue if applicable.
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: "Read docs/agent-coordination.md before starting. An open issue is not automatically ready or unclaimed. Partial results and precise blockers are useful."
