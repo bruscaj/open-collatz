@@ -1,0 +1,392 @@
+{
+  "schema": 1,
+  "results": [
+    {
+      "id": "REL-03",
+      "source": {
+        "kind": "git",
+        "repository": "bruscaj/open-collatz",
+        "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+        "path": "papers/periodic_forcing/tex/foundations.tex",
+        "locator": "prop:affine-parity"
+      },
+      "authors": {
+        "status": "documented",
+        "names": [
+          "Open-Collatz contributors"
+        ],
+        "basis": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+          "path": "papers/periodic_forcing/paper.tex",
+          "locator": "author byline"
+        }
+      },
+      "citation": "Open-Collatz contributors. Periodic forcing of the shortcut Collatz map (2026), proposition Finite parity words. Pinned manuscript revision 06e8d93207411941a134d4dbc3608b48d49e7f8a. Classical parity coding credited to the cited literature."
+    },
+    {
+      "id": "REL-21",
+      "source": {
+        "kind": "git",
+        "repository": "bruscaj/open-collatz",
+        "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+        "path": "papers/periodic_forcing/tex/frontier.tex",
+        "locator": "thm:b1-complement"
+      },
+      "authors": {
+        "status": "documented",
+        "names": [
+          "Open-Collatz contributors"
+        ],
+        "basis": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+          "path": "papers/periodic_forcing/paper.tex",
+          "locator": "author byline"
+        }
+      },
+      "citation": "Open-Collatz contributors. Periodic forcing of the shortcut Collatz map (2026), B1-complement theorem. Pinned manuscript revision 06e8d93207411941a134d4dbc3608b48d49e7f8a."
+    },
+    {
+      "id": "REL-EXT-O3PRIME",
+      "source": {
+        "kind": "git",
+        "repository": "bruscaj/open-collatz",
+        "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+        "path": "papers/external_problems/O3_SOURCE_MAP.md",
+        "locator": "Explicit source request: determine the depth-h infimum"
+      },
+      "authors": {
+        "status": "documented",
+        "names": [
+          "Open-Collatz contributors"
+        ],
+        "basis": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "papers/external_problems/README.md",
+          "locator": "Published package byline, 28 November 2026"
+        }
+      },
+      "citation": "Open-Collatz contributors. O3′: exact source requests and proved answers (2026), algorithmic determination. Original problem: Nicholas G. Polson and Vadim Sokolov, On the Collatz Conjecture: Martingales, Momentum and Continued Fractions, edition 1 v1.4.0, prob:ch11:o3p (source 5840497a23fc0d64127b850aea68862d7c93f2b7)."
+    },
+    {
+      "id": "REL-O3-OPTIMIZATION",
+      "source": {
+        "kind": "git",
+        "repository": "bruscaj/open-collatz",
+        "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+        "path": "lean/external_optimization/OPTIMIZATION_PROOF.md",
+        "locator": "§11 and target ComputableDyadicApproximation"
+      },
+      "authors": {
+        "status": "documented",
+        "names": [
+          "Open-Collatz contributors"
+        ],
+        "basis": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "papers/external_problems/README.md",
+          "locator": "Published package byline, 28 November 2026"
+        }
+      },
+      "citation": "Open-Collatz contributors. Certified finite optimization for the literal O3′ density infimum (2026), section 11 and ComputableDyadicApproximation. Source problem and inherited finite cycle criterion credited to Polson–Sokolov; see the companion's source and attribution section."
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "signed-parity-lift",
+      "source": {
+        "kind": "git",
+        "repository": "bruscaj/open-collatz",
+        "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+        "path": "lean/inverse/Collatz/Admissibility.lean",
+        "locator": "Collatz.Physical.signed_parity_lift"
+      },
+      "toolchain": "leanprover/lean4:v4.24.0",
+      "credit": {
+        "status": "unrecorded",
+        "names": []
+      },
+      "proof": {
+        "status": "historical-inventory",
+        "receipt": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+          "path": "lean/inventory.json",
+          "locator": "Collatz.Physical.signed_parity_lift"
+        },
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "reuse": "MIT; preserve original notices. Individual formalization byline not established by the inspected sources."
+    },
+    {
+      "id": "normalized-capture-equivalence",
+      "source": {
+        "kind": "git",
+        "repository": "bruscaj/open-collatz",
+        "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+        "path": "lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean",
+        "locator": "Collatz.SevenStepCertificate.global_capture_iff_final_obligation"
+      },
+      "toolchain": "leanprover/lean4:v4.24.0",
+      "credit": {
+        "status": "unrecorded",
+        "names": []
+      },
+      "proof": {
+        "status": "historical-inventory",
+        "receipt": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+          "path": "lean/inventory.json",
+          "locator": "Collatz.SevenStepCertificate.global_capture_iff_final_obligation"
+        },
+        "axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ]
+      },
+      "reuse": "MIT; preserve original notices. Individual formalization byline not established by the inspected sources."
+    },
+    {
+      "id": "conditional-physical-capture",
+      "source": {
+        "kind": "git",
+        "repository": "bruscaj/open-collatz",
+        "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+        "path": "lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean",
+        "locator": "Collatz.SevenStepCertificate.global_safe_physical_capture_of_final_obligation"
+      },
+      "toolchain": "leanprover/lean4:v4.24.0",
+      "credit": {
+        "status": "unrecorded",
+        "names": []
+      },
+      "proof": {
+        "status": "historical-inventory",
+        "receipt": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+          "path": "lean/inventory.json",
+          "locator": "Collatz.SevenStepCertificate.global_safe_physical_capture_of_final_obligation"
+        },
+        "axioms": [
+          "propext",
+          "Quot.sound",
+          "Classical.choice"
+        ]
+      },
+      "reuse": "MIT; preserve original notices. Individual formalization byline not established by the inspected sources."
+    },
+    {
+      "id": "o3-computable-dyadic-approximation",
+      "source": {
+        "kind": "git",
+        "repository": "bruscaj/open-collatz",
+        "commit": "b5dcda3404b14b43e1985c2e31219ce811e46881",
+        "path": "lean/external_optimization/OptimizationSolution.lean",
+        "locator": "ExternalO3OptimizationChallenge.computableDyadicApproximation"
+      },
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "credit": {
+        "status": "project-level-only",
+        "names": [
+          "Open-Collatz contributors"
+        ],
+        "basis": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "papers/external_problems/README.md",
+          "locator": "Published package byline, 28 November 2026"
+        }
+      },
+      "proof": {
+        "status": "reference-only",
+        "receipt": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "verification/external_optimization/CI_ARTIFACTS.json",
+          "locator": "Historical run 46111672437: all fifteen optimization targets; exact source pins"
+        }
+      },
+      "reuse": "MIT; historical package receipt inspected, including exact OptimizationSolution.lean digest. Individual theorem axiom list not independently extracted for this link; no fresh build or replay."
+    }
+  ],
+  "links": [
+    {
+      "id": "rel03-parity-lift",
+      "result": "REL-03",
+      "artifact": "signed-parity-lift",
+      "coverage": "supporting",
+      "scope": "Dyadic input lifts preserve final phase and have a positive odd affine multiplier in the signed continued model.",
+      "limits": "The full finite parity-word/residue bijection and exact power-of-three multiplier are not established by this declaration.",
+      "assessment": {
+        "status": "source-inspected",
+        "source": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "library/results/REL-03.md",
+          "locator": "What Lean currently supports"
+        }
+      },
+      "mapping_credit": {
+        "status": "project-level-only",
+        "names": [
+          "Open-Collatz contributors"
+        ],
+        "basis": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "README.md",
+          "locator": "project attribution and AI disclosure"
+        }
+      },
+      "ai_assistance": "ChatGPT-assisted source inspection and metadata mapping; no fresh Lean execution or independent human review."
+    },
+    {
+      "id": "rel21-normalized-component",
+      "result": "REL-21",
+      "artifact": "normalized-capture-equivalence",
+      "coverage": "partial",
+      "scope": "Exact normalized equivalence between global capture and B1FinalObligation; a component of the physical-language theorem.",
+      "limits": "Normalized equivalence alone is not the full physical-language statement. The universal complement proposition is open.",
+      "assessment": {
+        "status": "source-inspected",
+        "source": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "library/results/REL-21.md",
+          "locator": "Exact formal statement"
+        }
+      },
+      "mapping_credit": {
+        "status": "project-level-only",
+        "names": [
+          "Open-Collatz contributors"
+        ],
+        "basis": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "README.md",
+          "locator": "project attribution and AI disclosure"
+        }
+      },
+      "ai_assistance": "ChatGPT-assisted source inspection and metadata mapping; no fresh Lean execution or independent human review."
+    },
+    {
+      "id": "rel21-physical-direction",
+      "result": "REL-21",
+      "artifact": "conditional-physical-capture",
+      "coverage": "partial",
+      "scope": "Forward physical transfer assuming B1FinalObligation and PhysicalSafe.",
+      "limits": "Does not remove the remaining hypothesis or establish the reverse implication by this declaration alone. No ordinary Collatz result.",
+      "assessment": {
+        "status": "source-inspected",
+        "source": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "library/results/REL-21.md",
+          "locator": "Exact formal statement"
+        }
+      },
+      "mapping_credit": {
+        "status": "project-level-only",
+        "names": [
+          "Open-Collatz contributors"
+        ],
+        "basis": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "README.md",
+          "locator": "project attribution and AI disclosure"
+        }
+      },
+      "ai_assistance": "ChatGPT-assisted source inspection and metadata mapping; no fresh Lean execution or independent human review."
+    },
+    {
+      "id": "o3-headline-computable",
+      "result": "REL-EXT-O3PRIME",
+      "artifact": "o3-computable-dyadic-approximation",
+      "coverage": "partial",
+      "scope": "Uniform computable certified rational brackets for the literal run-length-only infimum, the first of the three source requests.",
+      "limits": "Does not by itself prove vanishing or inverse-depth decay order, or provide closed forms, efficient runtime or global capture.",
+      "assessment": {
+        "status": "source-inspected",
+        "source": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "papers/external_problems/O3_SOURCE_MAP.md",
+          "locator": "Explicit source request: determine the depth-h infimum"
+        }
+      },
+      "mapping_credit": {
+        "status": "project-level-only",
+        "names": [
+          "Open-Collatz contributors"
+        ],
+        "basis": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "papers/external_problems/README.md",
+          "locator": "Published package byline, 28 November 2026"
+        }
+      },
+      "ai_assistance": "ChatGPT-assisted source and receipt mapping; no new mathematical proof or independent human review."
+    },
+    {
+      "id": "o3-optimization-computable",
+      "result": "REL-O3-OPTIMIZATION",
+      "artifact": "o3-computable-dyadic-approximation",
+      "coverage": "partial",
+      "scope": "One of fifteen required frozen targets: total computable exact finite numerator and a certified literal-infimum bracket at requested accuracy.",
+      "limits": "Does not individually establish all fifteen package targets, optional monotonicity, sharp constants, efficient runtime or human expert acceptance.",
+      "assessment": {
+        "status": "source-inspected",
+        "source": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "lean/external_optimization/OPTIMIZATION_PROOF.md",
+          "locator": "§11 and target ComputableDyadicApproximation"
+        }
+      },
+      "mapping_credit": {
+        "status": "project-level-only",
+        "names": [
+          "Open-Collatz contributors"
+        ],
+        "basis": {
+          "kind": "git",
+          "repository": "bruscaj/open-collatz",
+          "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+          "path": "papers/external_problems/README.md",
+          "locator": "Published package byline, 28 November 2026"
+        }
+      },
+      "ai_assistance": "ChatGPT-assisted source and receipt mapping; no new mathematical proof or independent human review."
+    }
+  ]
+}

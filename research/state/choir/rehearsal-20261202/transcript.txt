@@ -1,0 +1,168 @@
+## original Lake mismatch
+
+error: git show HEAD:lakefile.toml failed: fatal: path 'lakefile.toml' does not exist in 'HEAD'
+
+## template build mismatch
+
+info: Lean4Checker: cloning https://github.com/leanprover/lean4checker
+info: Lean4Checker: checking out revision 'b7398199245524275543dec6113229c9bb4902e5'
+error: unknown target `lean4export`
+
+## comparator separate build
+
+✔ [2/18] Built Comparator.ExportedEnv (374ms)
+✔ [3/18] Built Comparator.ExportedEnv:c.o (193ms)
+✔ [4/18] Built Comparator.Axioms (480ms)
+✔ [5/18] Built Comparator.Compare (600ms)
+✔ [6/18] Built Comparator.Axioms:c.o (349ms)
+✔ [7/18] Built Comparator.Compare:c.o (368ms)
+✔ [8/18] Built Comparator.Parser (2.1s)
+✔ [9/18] Built Comparator (337ms)
+✔ [10/18] Built Comparator:c.o (97ms)
+✔ [13/18] Built Lean4Checker.Replay (862ms)
+✔ [14/18] Built Lean4Checker.Replay:c.o (742ms)
+✔ [15/18] Built Main (1.3s)
+✔ [16/18] Built Main:c.o (723ms)
+✔ [17/18] Built Comparator.Parser:c.o (24s)
+✔ [18/18] Built comparator:exe (706ms)
+Build completed successfully (18 jobs).
+
+## exporter separate build
+
+✔ [2/6] Built Export (5.0s)
+✔ [3/6] Built Main (959ms)
+✔ [4/6] Built Main:c.o (229ms)
+✔ [5/6] Built Export:c.o (13s)
+✔ [6/6] Built lean4export:exe (488ms)
+Build completed successfully (6 jobs).
+
+## strict sandbox prerequisite
+
+[landrun:error] 2026/12/02 16:40:10 Failed to apply sandbox: kernel supports Landlock ABI v0, but filesystem restrictions needs ABI v1; upgrade the kernel, drop these options, or pass --best-effort to run with weaker restrictions
+
+## Lean 4.27.0 identity
+
+Lean (version 4.27.0, x86_64-unknown-linux-gnu, commit db93fe1608548721853390a10cd40580fe7d22ae, Release)
+
+## initial axiom probe
+
+'Collatz.Physical.run_add' depends on axioms: [sorryAx]
+'Collatz.Physical.target_invariant' depends on axioms: [sorryAx]
+'Collatz.Physical.reaches_prepend' depends on axioms: [sorryAx]
+'Collatz.Physical.reaches_tail' depends on axioms: [sorryAx]
+'Collatz.Physical.coalescence' depends on axioms: [sorryAx]
+
+## closed 4.27.0 axiom probe
+
+'Collatz.Physical.run_add' depends on axioms: [propext]
+'Collatz.Physical.target_invariant' does not depend on any axioms
+'Collatz.Physical.reaches_prepend' depends on axioms: [propext]
+'Collatz.Physical.reaches_tail' depends on axioms: [propext, Quot.sound]
+'Collatz.Physical.coalescence' depends on axioms: [propext, Quot.sound]
+
+## closed 4.24.0 build
+
+info: OpenCollatzPilot: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+✔ [2/3] Built Pilot (2.7s)
+Build completed successfully (3 jobs).
+
+## closed 4.24.0 axiom probe
+
+'Collatz.Physical.run_add' depends on axioms: [propext]
+'Collatz.Physical.target_invariant' does not depend on any axioms
+'Collatz.Physical.reaches_prepend' depends on axioms: [propext]
+'Collatz.Physical.reaches_tail' depends on axioms: [propext, Quot.sound]
+'Collatz.Physical.coalescence' depends on axioms: [propext, Quot.sound]
+
+## native workspace: run-add
+
+=== comparator audit (blocking) ===
+prover:       lean4
+target_decl:  Collatz.Physical.run_add
+target_file:  Pilot.lean
+workspace:    /workspace/scratch/83c04132986f/framework-evidence/common-futures/comparator-workspace-run-add
+permitted:    propext, Quot.sound, Classical.choice
+outcome:      not-run (generation only — no --comparator-bin)
+
+## native workspace: target-invariant
+
+=== comparator audit (blocking) ===
+prover:       lean4
+target_decl:  Collatz.Physical.target_invariant
+target_file:  Pilot.lean
+workspace:    /workspace/scratch/83c04132986f/framework-evidence/common-futures/comparator-workspace-target-invariant
+permitted:    propext, Quot.sound, Classical.choice
+outcome:      not-run (generation only — no --comparator-bin)
+
+## native workspace: reaches-prepend
+
+=== comparator audit (blocking) ===
+prover:       lean4
+target_decl:  Collatz.Physical.reaches_prepend
+target_file:  Pilot.lean
+workspace:    /workspace/scratch/83c04132986f/framework-evidence/common-futures/comparator-workspace-reaches-prepend
+permitted:    propext, Quot.sound, Classical.choice
+outcome:      not-run (generation only — no --comparator-bin)
+
+## native workspace: reaches-tail
+
+=== comparator audit (blocking) ===
+prover:       lean4
+target_decl:  Collatz.Physical.reaches_tail
+target_file:  Pilot.lean
+workspace:    /workspace/scratch/83c04132986f/framework-evidence/common-futures/comparator-workspace-reaches-tail
+permitted:    propext, Quot.sound, Classical.choice
+outcome:      not-run (generation only — no --comparator-bin)
+
+## native workspace: coalescence
+
+=== comparator audit (blocking) ===
+prover:       lean4
+target_decl:  Collatz.Physical.coalescence
+target_file:  Pilot.lean
+workspace:    /workspace/scratch/83c04132986f/framework-evidence/common-futures/comparator-workspace-coalescence
+permitted:    propext, Quot.sound, Classical.choice
+outcome:      not-run (generation only — no --comparator-bin)
+
+## Existing tests with actual Choir checkout
+
+
+----------------------------------------------------------------------
+Ran 68 tests in 3.104s
+
+OK
+
+## Quick repository verification
+
+python3 scripts/verify.py --mode quick
+PASS manifest (944 files)
+PASS research-state pilot regression tests (0.45s)
+PASS research-state canonical claim references: rel03 (0.05s)
+PASS research-state canonical claim references: rel21 (0.04s)
+PASS external candidate register and exact finite foundations (13.81s)
+PASS external assurance metadata hostile controls (33.18s)
+PASS external assurance metadata hostile controls under optimized Python (33.88s)
+PASS formalization link metadata regression tests (0.06s)
+PASS formalization links and canonical claim references (0.04s)
+PASS formalization frontier regression tests (0.06s)
+PASS catalogue discovery regression tests (0.07s)
+PASS dependency discovery regression tests (0.07s)
+PASS research allocation regression tests (0.06s)
+PASS combined research-state distribution integration (0.07s)
+PASS formalization frontier projection (0.04s)
+PASS one/two-pair exhaustive census (0.24s)
+PASS eight signed layers and endpoint populations (3.10s)
+PASS six-impulse complement and literal witnesses (0.05s)
+PASS eight-impulse stored shards and every local witness (2.08s)
+PASS eight-impulse hostile mutations (2.15s)
+PASS inverse finite steering kernel (0.03s)
+PASS inverse translation word examples (3.98s)
+PASS exact worked exposition examples (0.05s)
+PASS exact inverse worked examples (0.04s)
+PASS geometry rational certificates and hostile checks (1.65s)
+PASS seven-step independent exact reconstruction (0.14s)
+PASS seven-step hostile mutations (2.37s)
+PASS three-family complete affine reconstruction (0.05s)
+PASS three-family hostile mutations (0.23s)
+quick verification passed. Consult README for the scope of this mode.

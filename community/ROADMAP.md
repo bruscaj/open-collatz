@@ -81,3 +81,29 @@ Custom accounts, social network, browser proof editor, hosted AI gateway, graph 
 ## Evaluate
 
 Track time to find a useful contribution, successful first contributions, unresolved review backlog, duplicate attempts, independent review coverage, time for a returning reader to understand the frontier, and maintainer intervention. Do not turn these into a single mathematical progress score. User research is still needed; the journeys and gates are planning hypotheses, not measured results.
+
+## Distribution and open reuse follow-up
+
+See the proposed [distribution layer](distribution.md): open investigations, bounded work-unit leases and deliberate independent replication; one authoritative reservation owner per pool, GitHub as canonical record, optional local/external execution, and review/synthesis backpressure. Reuse the existing disabled volunteer coordinator and issue #37 for the initial consenting trial rather than introduce another scheduler. The research-state and interoperability drafts remain isolated. Measure useful reviewed outcomes before expanding. No pilot or external service is activated by this design note.
+
+See [reuse and precise citations](reuse-and-credit.md#open-reuse-and-precise-citations) for project-, result- and contribution-level citations. Evaluate prospective CC0 factual metadata and DOI-backed release archiving separately; existing MIT and CC BY 4.0 terms are unchanged.
+
+### Formalization discovery checkpoint
+
+The [formalization-link records and read-only projection](../library/formalization-links.md#read-only-discovery-projection) support source lookup, correspondence assessment and documented-scope exploration. The optional campaign adapter is deliberately dependency-aware: #87 provides the projection; #85 supplies its own validator and obligations after integration. Test the combined checkout and preserve both release-verifier hooks. Website draft #84 may show the pinned pilot view after source release. Confirm current overlap and readiness before activating any tasks. This is a discovery pilot, not production scheduling or new proof evidence.
+
+### Catalogue-wide discovery checkpoint
+
+Generate navigation metadata for every canonical claim, not only the two initially mapped results. Preserve the canonical evidence wording and distinguish indexed relationships from declaration-name references and records requiring scope inspection. Integrate the projection into the existing source-pinned public snapshot publisher; do not introduce a separate database or new write authority. The site must display saved revision and limitations, distinguish unindexed from unproved, and degrade to the existing static examples if a compatible snapshot is unavailable. Publication and readiness remain gated.
+
+### Reference reuse and conditional allocation checkpoint
+
+The read-only discovery projection now distinguishes repeated declaration names from shared immutable artifacts; the first actual shared reference connects the O3′ headline to its optimization package. The optional research-state impact preview evaluates what would follow from hypothetical completion of one obligation using only explicit source-mapped AND/OR reductions. This is structural conditional reachability, not proof progress or a readiness score. Use the evidence, costs, independent-review needs and current overlap separately before recommending work. Preserve the existing queue as the only reservation authority. See [formalization links](../library/formalization-links.md#shared-references-and-conditional-research-impact).
+
+### Bounded allocation and cross-draft integration checkpoint
+
+The [allocation pilot](allocation.md) provides a tested exact small-portfolio baseline with explicit cost vectors and root weights. It shares the conditional-closure implementation with impact discovery and preserves all nonactivation boundaries. The snapshot test workflow checks the two actual #85 pilot fixtures with the current #87 catalogue: when #85 is absent, a read-only sparse checkout pins its model and fixtures. The full release verifier also exercises the optional combined interface. Retain both verification hooks and regenerate the combined manifest on integration. Do not merge solely because the scenario tests pass; full release evidence, source review, website dependencies and live contributor readiness are separate.
+
+### Consolidated source candidate and contributor trial
+
+PR #87 now combines the source drafts #83, #85 and #86 while retaining their pinned histories; #84 remains the website companion. The installed research-state tests and distribution metadata tests share one checkout. Retire the transitional sparse checkout, preserve both verification hooks and review the union manifest. The [release-candidate walkthrough](pilot.md#release-candidate-walkthrough-and-first-live-trial) defines overlap-first source discovery, scoped review/proof development and consented independent intake; the original starter tasks were reported claimed. Stop adding allocation mechanisms until actual pilot evidence identifies a need. Source release, snapshot refresh, website verification and a consenting user trial remain distinct gates. No production service or task assignment is enabled.

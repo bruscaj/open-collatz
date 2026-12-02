@@ -2,6 +2,8 @@
 
 Open Collatz aims to formalize its established public mathematics in Lean. The [Lean declaration inventory](../../lean/inventory.json) names checked declarations, and the [claim catalogue](../../claims.json) links the relevant written statements, assumptions, evidence, and limits. Use the [Lean project guide](../../lean/README.md) for pinned toolchains and build commands.
 
+Use the [formal mathematics map](../../library/formal-mathematics.md) to browse all existing project inventories and source-pinned receipts, including the separate external-problem packages. Formal-first research, reusable foundations and independent formal results are legitimate contributions alongside translation of a written proof. The map explains the boundaries between these projects and how to propose an integration without changing historical proof pins.
+
 | Area | What to check next |
 | --- | --- |
 | Seven-step capture | Start with the [proof blueprint](../blueprints/seven-step-capture.md). Check whether a proposed statement is already covered by a guard or reduction. The universal complement remains open. |
@@ -11,6 +13,10 @@ Open Collatz aims to formalize its established public mathematics in Lean. The [
 | External problem packages | Use their [public source register](../../papers/external_problems/README.md) to distinguish supporting Lean results, the source-pinned O3′ package, and the remaining M4/R8/R9 gaps. |
 
 For each change, report the claim ID, exact declaration, toolchain, scope, build result, and axiom dependencies where relevant. For a module split, document the import changes and verify declaration and checker coverage.
+
+## Three ways to contribute formal mathematics
+
+You can create an original formal result, formalize an established theorem, or find and link an existing formal proof. All three are useful. For a new proof, use the [formal-result intake](https://github.com/bruscaj/open-collatz/issues/new?template=formal-result.yml). For an existing proof reference, use the [formalization-link intake](https://github.com/bruscaj/open-collatz/issues/new?template=formalization-link.yml); a link-only contribution does not require a new Lean run. Record the exact original result and citation, the formal artifact and its credit, the relationship and the limits. See the [relationship model](../../library/formalization-links.md). Do not convert a reference into a verified theorem or a full coverage claim without the appropriate evidence.
 
 ## Choose a formalization task
 

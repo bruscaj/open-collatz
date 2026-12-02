@@ -1,0 +1,13 @@
+/-! The tutorial node (D-27): permanently open, off-ledger. Lean core only. -/
+
+theorem OpnProp.and_swap : ∀ p q : Prop, p ∧ q → q ∧ p := by
+  -- approach: take each conjunct from the hypothesis and assemble them in reverse order
+  -- licence: Apache-2.0
+  intro p q hpq
+  -- label: The right conjunct
+  -- claim: $q$
+  have right : q := sorry
+  -- label: The left conjunct
+  -- claim: $p$
+  have left : p := sorry
+  exact ⟨right, left⟩

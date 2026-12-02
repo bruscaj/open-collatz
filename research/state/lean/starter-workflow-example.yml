@@ -1,0 +1,96 @@
+name: Isolated common-futures native starter (pilot only)
+on:
+  pull_request:
+    types: [synchronize]
+    branches: [main]
+    paths:
+      - '.github/workflows/framework-starter-smoke.yml'
+permissions:
+  contents: read
+concurrency:
+  group: framework-starter-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  scratch:
+    if: github.event.pull_request.number == 87 && github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.head.ref == 'design/open-citation-and-distribution'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - name: Generate actual source-pinned scratch benchmark
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --depth=1 https://github.com/bruscaj/open-collatz.git 06e8d93207411941a134d4dbc3608b48d49e7f8a
+          python3 scripts/research_state/lean_bridge.py --checkout . benchmark --experimental-lean-427 --out "$RUNNER_TEMP/common-futures"
+      - name: Install exact Lean release and pinned Choir source
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 2 --max-time 120 https://api.github.com/repos/leanprover/lean4/releases/tags/v4.27.0 -o "$RUNNER_TEMP/lean-release.json"
+          python3 - "$RUNNER_TEMP/lean-release.json" > "$RUNNER_TEMP/lean.sha256" <<'PY'
+          import json, re, sys
+          release = json.load(open(sys.argv[1]))
+          asset = next(a for a in release['assets'] if a['name'] == 'lean-4.27.0-linux.tar.zst')
+          digest = asset.get('digest', '')
+          if not re.fullmatch(r'sha256:[0-9a-f]{64}', digest):
+              raise RuntimeError('official asset digest missing')
+          print(digest.split(':')[1] + '  lean.tar.zst')
+          PY
+          (cd "$RUNNER_TEMP" && curl -fsSL --retry 2 --max-time 240 https://github.com/leanprover/lean4/releases/download/v4.27.0/lean-4.27.0-linux.tar.zst -o lean.tar.zst && sha256sum -c lean.sha256)
+          mkdir "$RUNNER_TEMP/lean"
+          tar --zstd -xf "$RUNNER_TEMP/lean.tar.zst" -C "$RUNNER_TEMP/lean" --strip-components=1
+          echo "$RUNNER_TEMP/lean/bin" >> "$GITHUB_PATH"
+          git init "$RUNNER_TEMP/choir-pinned"
+          git -C "$RUNNER_TEMP/choir-pinned" fetch --depth=1 https://github.com/Weber-GeoML/Choir.git 75bc39e40c55542d445653356778c21ada4a66ff
+          git -C "$RUNNER_TEMP/choir-pinned" checkout --detach FETCH_HEAD
+          test "$(git -C "$RUNNER_TEMP/choir-pinned" rev-parse HEAD)" = 75bc39e40c55542d445653356778c21ada4a66ff
+      - name: Build initial scratch and replay first known proof
+        shell: bash
+        run: |
+          set -euo pipefail
+          lean --version | grep 'version 4.27.0,'
+          cd "$RUNNER_TEMP/common-futures"
+          lake build
+          python3 - "$RUNNER_TEMP/choir-pinned" <<'PY'
+          import json, pathlib, subprocess, sys
+          choir = pathlib.Path(sys.argv[1]).resolve()
+          sys.path.insert(0, str(choir))
+          from gate.provers import lean4
+          from gate.verify import statement_immutability
+          root = pathlib.Path.cwd()
+          path = root / 'Pilot.lean'
+          before = path.read_text()
+          start = before.index('theorem run_add :')
+          pos = before.index('  sorry', start)
+          if before.count('  sorry') != 5:
+              raise RuntimeError('expected five frozen placeholders')
+          target = 'Collatz.Physical.run_add'
+          def report():
+              out = subprocess.run(lean4.lean_trust_report_command(root, [target], ['Pilot']), cwd=root, check=True, text=True, capture_output=True, timeout=90)
+              rows = lean4.parse_lean_trust_report(out.stdout)
+              if len(rows) != 1 or rows[0].decl != target:
+                  raise RuntimeError('missing exact native trust row')
+              return sorted(rows[0].assumptions)
+          initial = report()
+          if 'sorryAx' not in initial:
+              raise RuntimeError('initial placeholder not detected')
+          proof = '  intro α f a b x\n  induction a generalizing x with\n  | zero => simp [run]\n  | succ a ih => simpa [Nat.succ_add, run] using ih (f x)'
+          after = before[:pos] + proof + before[pos + len('  sorry'):]
+          verdict, _ = statement_immutability.compare_declarations(before, after, profile=lean4.LEAN4)
+          if verdict.value != 'unchanged':
+              raise RuntimeError('native statement check failed: ' + verdict.value)
+          bad = before[:start] + 'theorem run_add : True := by\n  trivial' + before[pos + len('  sorry'):]
+          rejected, _ = statement_immutability.compare_declarations(before, bad, profile=lean4.LEAN4)
+          if rejected.value != 'changed':
+              raise RuntimeError('native statement check did not detect weakened theorem')
+          path.write_text(after)
+          subprocess.run(['lake', 'build'], cwd=root, check=True, timeout=180)
+          final = report()
+          if not set(final) <= {'propext', 'Quot.sound', 'Classical.choice'} or after.count('  sorry') != 4:
+              raise RuntimeError('first proof not closed at permitted axiom scope')
+          print('CHOIR_STARTER_RECEIPT ' + json.dumps({'target': target, 'initial_axioms': initial, 'final_axioms': final, 'native_statement_check': verdict.value, 'weakened_control': rejected.value, 'remaining_placeholders': 4, 'full_native_pr_gate_run': False, 'live_task_created': False}))
+          PY

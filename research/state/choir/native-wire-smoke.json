@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "purpose": "offline native wire smoke test; not a gate or proof audit",
+  "choir_repository": "Weber-GeoML/Choir",
+  "choir_commit": "75bc39e40c55542d445653356778c21ada4a66ff",
+  "source_blobs": {
+    "gate/state/task_record.py": "28c89f462dda61e4147a20511b5a0a723204f86b",
+    "gate/state/intake.py": "3a610448b135731a73fd7cda1ea18da0ac7f7be0",
+    "orchestrator/tasks/serialize.py": "48b15459db99939017ae0c97f9f573b8d709cf0c"
+  },
+  "setup": "three hash-verified upstream modules in scratch with empty package initializers; full checkout wrapper not exercised",
+  "python": "3.13.5",
+  "pydantic": "2.13.5",
+  "pyyaml": "6.0.3",
+  "synthetic_only": true,
+  "published": false,
+  "roundtrips": [
+    {
+      "task": "run-add",
+      "deps": [],
+      "body": "---\nchoir-task-version: 1\ntype: prove\ntarget_file: Pilot.lean\ntarget_decl: Collatz.Physical.run_add\nproject_ref:\n  repo: example/oc-common-futures-scratch\n  commit: '1111111111111111111111111111111111111111'\n  toolchain: leanprover/lean4:v4.24.0\ndeps: []\n---\n\nOFFLINE DRAFT — reproduction benchmark, not an open mathematical conjecture.\n\nPilot task: `run-add`. Target: `Collatz.Physical.run_add`.\n\nFrozen historical printed type (not a fresh elaboration):\n\n```lean\n∀ {α : Type} (f : α → α) (a b : Nat) (x : α),\n  Collatz.Physical.run f (a + b) x = Collatz.Physical.run f b (Collatz.Physical.run f a x)\n```\n\nStatement SHA-256: `fb7a85dff48460f7cbd5f7eae5ae692a4e503154188c662797b7af976497d137`.\n\nHistorical reference: https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/lean/inverse/Collatz/Physical.lean#L23.\n\nReplace only the target proof placeholder. Keep all statements, shared definitions, imports and the toolchain unchanged. Do not import the historical solutions or introduce axioms or sorry. Use the agreed reference-access rule; this is a reproduction experiment. A native gate, target-specific transitive axiom audit and maintainer review are required.\n\nThis draft is not a reservation, authorization to publish, or mathematical acceptance.\n"
+    },
+    {
+      "task": "target-invariant",
+      "deps": [],
+      "body": "---\nchoir-task-version: 1\ntype: prove\ntarget_file: Pilot.lean\ntarget_decl: Collatz.Physical.target_invariant\nproject_ref:\n  repo: example/oc-common-futures-scratch\n  commit: '1111111111111111111111111111111111111111'\n  toolchain: leanprover/lean4:v4.24.0\ndeps: []\n---\n\nOFFLINE DRAFT — reproduction benchmark, not an open mathematical conjecture.\n\nPilot task: `target-invariant`. Target: `Collatz.Physical.target_invariant`.\n\nFrozen historical printed type (not a fresh elaboration):\n\n```lean\n∀ {α : Type} {f : α → α} {target : α → Prop},\n  (∀ (x : α), target x → target (f x)) → ∀ (k : Nat) (x : α), target x → target (Collatz.Physical.run f k x)\n```\n\nStatement SHA-256: `1dd595f13346afd3af2bcd6c6d74fae995ae2ec9890d926414ca2e40c6c7acd2`.\n\nHistorical reference: https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/lean/inverse/Collatz/Physical.lean#L55.\n\nReplace only the target proof placeholder. Keep all statements, shared definitions, imports and the toolchain unchanged. Do not import the historical solutions or introduce axioms or sorry. Use the agreed reference-access rule; this is a reproduction experiment. A native gate, target-specific transitive axiom audit and maintainer review are required.\n\nThis draft is not a reservation, authorization to publish, or mathematical acceptance.\n"
+    },
+    {
+      "task": "reaches-prepend",
+      "deps": [
+        101
+      ],
+      "body": "---\nchoir-task-version: 1\ntype: prove\ntarget_file: Pilot.lean\ntarget_decl: Collatz.Physical.reaches_prepend\nproject_ref:\n  repo: example/oc-common-futures-scratch\n  commit: '1111111111111111111111111111111111111111'\n  toolchain: leanprover/lean4:v4.24.0\ndeps:\n- 101\n---\n\nOFFLINE DRAFT — reproduction benchmark, not an open mathematical conjecture.\n\nPilot task: `reaches-prepend`. Target: `Collatz.Physical.reaches_prepend`.\n\nFrozen historical printed type (not a fresh elaboration):\n\n```lean\n∀ {α : Type} {f : α → α} {target : α → Prop} {x : α} (a : Nat),\n  Collatz.Physical.Reaches f target (Collatz.Physical.run f a x) → Collatz.Physical.Reaches f target x\n```\n\nStatement SHA-256: `5eadc0e8619391ccd34218090150aa737b50a5fd5ce1e1fd7ee6c4dc17f1d9b8`.\n\nHistorical reference: https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/lean/inverse/Collatz/Physical.lean#L50.\n\nReplace only the target proof placeholder. Keep all statements, shared definitions, imports and the toolchain unchanged. Do not import the historical solutions or introduce axioms or sorry. Use the agreed reference-access rule; this is a reproduction experiment. A native gate, target-specific transitive axiom audit and maintainer review are required.\n\nThis draft is not a reservation, authorization to publish, or mathematical acceptance.\n"
+    },
+    {
+      "task": "reaches-tail",
+      "deps": [
+        101,
+        102
+      ],
+      "body": "---\nchoir-task-version: 1\ntype: prove\ntarget_file: Pilot.lean\ntarget_decl: Collatz.Physical.reaches_tail\nproject_ref:\n  repo: example/oc-common-futures-scratch\n  commit: '1111111111111111111111111111111111111111'\n  toolchain: leanprover/lean4:v4.24.0\ndeps:\n- 101\n- 102\n---\n\nOFFLINE DRAFT — reproduction benchmark, not an open mathematical conjecture.\n\nPilot task: `reaches-tail`. Target: `Collatz.Physical.reaches_tail`.\n\nFrozen historical printed type (not a fresh elaboration):\n\n```lean\n∀ {α : Type} {f : α → α} {target : α → Prop},\n  (∀ (x : α), target x → target (f x)) →\n    ∀ {x : α},\n      Collatz.Physical.Reaches f target x → ∀ (a : Nat), Collatz.Physical.Reaches f target (Collatz.Physical.run f a x)\n```\n\nStatement SHA-256: `22eaf487998e3c33e43273a76fdf25b96bcfab46cf1569fdc616ad4f422d5051`.\n\nHistorical reference: https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/lean/inverse/Collatz/Physical.lean#L63.\n\nReplace only the target proof placeholder. Keep all statements, shared definitions, imports and the toolchain unchanged. Do not import the historical solutions or introduce axioms or sorry. Use the agreed reference-access rule; this is a reproduction experiment. A native gate, target-specific transitive axiom audit and maintainer review are required.\n\nThis draft is not a reservation, authorization to publish, or mathematical acceptance.\n"
+    },
+    {
+      "task": "coalescence",
+      "deps": [
+        103,
+        104
+      ],
+      "body": "---\nchoir-task-version: 1\ntype: prove\ntarget_file: Pilot.lean\ntarget_decl: Collatz.Physical.coalescence\nproject_ref:\n  repo: example/oc-common-futures-scratch\n  commit: '1111111111111111111111111111111111111111'\n  toolchain: leanprover/lean4:v4.24.0\ndeps:\n- 103\n- 104\n---\n\nOFFLINE DRAFT — reproduction benchmark, not an open mathematical conjecture.\n\nPilot task: `coalescence`. Target: `Collatz.Physical.coalescence`.\n\nFrozen historical printed type (not a fresh elaboration):\n\n```lean\n∀ {α : Type} {f : α → α} {target : α → Prop},\n  (∀ (x : α), target x → target (f x)) →\n    ∀ {x y : α} (a b : Nat),\n      Collatz.Physical.run f a x = Collatz.Physical.run f b y →\n        Collatz.Physical.Reaches f target y → Collatz.Physical.Reaches f target x\n```\n\nStatement SHA-256: `821fa33d72afc7dd20e5999d8c9927107b8061b4f69029c157f73bc54fcc875c`.\n\nHistorical reference: https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/lean/inverse/Collatz/Physical.lean#L77.\n\nReplace only the target proof placeholder. Keep all statements, shared definitions, imports and the toolchain unchanged. Do not import the historical solutions or introduce axioms or sorry. Use the agreed reference-access rule; this is a reproduction experiment. A native gate, target-specific transitive axiom audit and maintainer review are required.\n\nThis draft is not a reservation, authorization to publish, or mathematical acceptance.\n"
+    }
+  ],
+  "rejected_invalid_fields": [
+    "target_decl",
+    "target_file",
+    "deps",
+    "unexpected"
+  ],
+  "lean_build": false,
+  "native_workflow_execution": false
+}

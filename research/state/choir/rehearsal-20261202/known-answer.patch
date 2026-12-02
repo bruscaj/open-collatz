@@ -1,0 +1,38 @@
+--- a/Pilot.lean
++++ b/Pilot.lean
+@@ -17 +17,4 @@
+-  sorry
++  intro α f a b x
++  induction a generalizing x with
++  | zero => simp [run]
++  | succ a ih => simpa [Nat.succ_add, run] using ih (f x)
+@@ -23 +26,4 @@
+-  sorry
++  intro α f target closed k x hx
++  induction k generalizing x with
++  | zero => exact hx
++  | succ k ih => exact ih (f x) (closed x hx)
+@@ -29 +35,3 @@
+-  sorry
++  intro α f target x a h
++  obtain ⟨b,h⟩ := h
++  exact ⟨a+b, (run_add f a b x).symm ▸ h⟩
+@@ -37 +45,11 @@
+-  sorry
++  intro α f target closed x hx a
++  obtain ⟨k,hk⟩ := hx
++  by_cases h : a ≤ k
++  · refine ⟨k-a,?_⟩
++    rw [← run_add, Nat.add_sub_cancel' h]
++    exact hk
++  · refine ⟨0,?_⟩
++    change target (run f a x)
++    have ha : a = k+(a-k) := by omega
++    rw [ha,run_add]
++    exact target_invariant closed _ _ hk
+@@ -46 +64,4 @@
+-  sorry
++  intro α f target closed x y a b merge hy
++  apply reaches_prepend a
++  rw [merge]
++  exact reaches_tail closed hy b

@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "common-futures-reproduction",
+  "scope": "Reproduce five already-proved generic discrete-dynamical-system theorems in an isolated workspace; not an open research claim or volunteer reservation.",
+  "project": "inverse",
+  "source": "Collatz/Physical.lean",
+  "source_blob_sha1": "8693accec74e0a534994a6e3cf50b6a848e07e52",
+  "namespace": "Collatz.Physical",
+  "definitions": ["run", "Reaches"],
+  "edge_kind": "source-inspected-proof-reference",
+  "tasks": [
+    {"id": "run-add", "declaration": "Collatz.Physical.run_add", "requires": []},
+    {"id": "target-invariant", "declaration": "Collatz.Physical.target_invariant", "requires": []},
+    {"id": "reaches-prepend", "declaration": "Collatz.Physical.reaches_prepend", "requires": ["run-add"]},
+    {"id": "reaches-tail", "declaration": "Collatz.Physical.reaches_tail", "requires": ["run-add", "target-invariant"]},
+    {"id": "coalescence", "declaration": "Collatz.Physical.coalescence", "requires": ["reaches-prepend", "reaches-tail"]}
+  ],
+  "root": "coalescence",
+  "lean_architect": {
+    "repository": "hanwenzhu/LeanArchitect",
+    "commit": "b33b65f8623a5315d47e95970015cb69c45548e8",
+    "lean_toolchain": "leanprover/lean4:v4.24.0",
+    "license": "Apache-2.0",
+    "status": "source-compatible-candidate-not-built"
+  }
+}

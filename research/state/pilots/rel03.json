@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "campaign": {
+    "id": "rel03-parity",
+    "title": "Finite parity prefix formalization (candidate pilot)",
+    "question": "Formalize prefix parity preservation using the existing signed dyadic lift.",
+    "roots": [
+      "prefix-preservation"
+    ]
+  },
+  "statements": [
+    {
+      "id": "prefix-preservation",
+      "statement": "In the pinned signed physical map, fix w, phase i, integer n and q, and naturals j < L. At time j the heights from n and n+2^L*q have equal parity. Proposed mathematical specification, not an elaborated Lean statement.",
+      "evidence": [
+        "written-spec",
+        "lift-theorem"
+      ]
+    }
+  ],
+  "reductions": [],
+  "obligations": [
+    {
+      "id": "formalize-prefix",
+      "statement": "prefix-preservation",
+      "kind": "formalization",
+      "state": "candidate",
+      "acceptance": "First search for an equivalent existing declaration. If absent, freeze an exact compiled signature using existing Word, Clock, run and step; prove it, run the pinned inverse build and transitive axiom/inventory checks. Do not claim the full bijection or global capture.",
+      "evidence": [
+        "written-spec",
+        "lift-theorem"
+      ],
+      "issue": 23
+    }
+  ],
+  "evidence": [
+    {
+      "id": "written-spec",
+      "kind": "written",
+      "source": {
+        "repository": "bruscaj/open-collatz",
+        "commit": "f8c41af77471fd6af2b8ab4fe9b2f42a9f83f502",
+        "path": "library/results/REL-03.md"
+      },
+      "scope": "Existing written reduction and bounded formalization specification; no fresh Lean proof.",
+      "attribution": "Open Collatz contributors; original attribution in pinned repository history. Imported metadata, not a new proof or review.",
+      "claim_id": "REL-03"
+    },
+    {
+      "id": "lift-theorem",
+      "kind": "historical-lean",
+      "source": {
+        "repository": "bruscaj/open-collatz",
+        "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+        "path": "lean/inverse/Collatz/Admissibility.lean",
+        "declaration": "Collatz.Physical.signed_parity_lift"
+      },
+      "scope": "Signed dyadic lift gives a positive odd multiplier; historical evidence only, not proof of the proposed exact prefix statement.",
+      "attribution": "Open Collatz contributors; original attribution in pinned repository history. Imported metadata, not a new proof or review.",
+      "claim_id": "REL-03",
+      "assurance": {
+        "repository": "bruscaj/open-collatz",
+        "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+        "path": "lean/inventory.json"
+      }
+    }
+  ],
+  "attempts": []
+}

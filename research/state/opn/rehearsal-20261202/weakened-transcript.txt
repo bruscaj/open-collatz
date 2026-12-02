@@ -1,0 +1,77 @@
+{
+  "verdict": "fail",
+  "first_failing_step": 2,
+  "diagnostic": {
+    "code": "proof-not-statement",
+    "message": "Proof.lean diverges from Statement.lean at line 3 (header or signature)",
+    "details": {
+      "line": 3,
+      "expected": "theorem OpnProp.and_swap : ∀ p q : Prop, p ∧ q → q ∧ p :=",
+      "got": "theorem OpnProp.and_swap : True := by"
+    }
+  },
+  "steps": [
+    {
+      "step": 1,
+      "name": "toolchain",
+      "result": "pass",
+      "diagnostic": null
+    },
+    {
+      "step": 2,
+      "name": "paths",
+      "result": "fail",
+      "diagnostic": {
+        "code": "proof-not-statement",
+        "message": "Proof.lean diverges from Statement.lean at line 3 (header or signature)",
+        "details": {
+          "line": 3,
+          "expected": "theorem OpnProp.and_swap : ∀ p q : Prop, p ∧ q → q ∧ p :=",
+          "got": "theorem OpnProp.and_swap : True := by"
+        }
+      }
+    },
+    {
+      "step": 4,
+      "name": "kernel-replay",
+      "result": "skipped",
+      "diagnostic": null
+    },
+    {
+      "step": 5,
+      "name": "axioms",
+      "result": "skipped",
+      "diagnostic": null
+    },
+    {
+      "step": 6,
+      "name": "hazards",
+      "result": "skipped",
+      "diagnostic": null
+    },
+    {
+      "step": 7,
+      "name": "witness",
+      "result": "skipped",
+      "diagnostic": null
+    },
+    {
+      "step": 8,
+      "name": "deps",
+      "result": "skipped",
+      "diagnostic": null
+    }
+  ],
+  "attestation": "/workspace/scratch/83c04132986f/framework-evidence/opn-offline-weakened-result/attestation.json",
+  "verdict_file": "/workspace/scratch/83c04132986f/framework-evidence/opn-offline-weakened-result/verdict.json",
+  "olean_cache": {
+    "status": "none",
+    "commit": null,
+    "reason": "no graph commit to key the cache on",
+    "hits": [],
+    "misses": []
+  }
+}
+INFO opn_gate.pipeline: step 1 (toolchain) passed in 0.2 s
+INFO opn_gate.pipeline: step 2 (paths) failed in 0.0 s
+INFO opn_gate.pipeline: step 2 (paths) failed: proof-not-statement

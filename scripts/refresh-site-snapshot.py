@@ -11,6 +11,9 @@ import json
 import re
 import subprocess
 
+from formalization_frontier import project
+from catalogue_discovery import validate_public_projection
+
 REPO = 'repos/bruscaj/open-collatz'
 BRANCH = 'site-data'
 PATH = 'site-data.json'
@@ -27,7 +30,13 @@ def api(endpoint, method='GET', payload=None):
 
 def build_snapshot():
     revision = api(REPO + '/commits/main')['sha']
-    claims = api(REPO + '/contents/claims.json?ref=' + revision)
+    if not re.fullmatch(r'[0-9a-f]{40}', revision):
+        raise ValueError('Invalid source revision; nothing published')
+    claims = json.loads(base64.b64decode(
+        api(REPO + '/contents/claims.json?ref=' + revision)['content']))
+    catalogue = json.loads(base64.b64decode(
+        api(REPO + '/contents/library/formalization-links.json?ref=' + revision)['content']))
+    frontier = validate_public_projection(project(catalogue, claims), claims)
     return {
         'capturedAt': datetime.datetime.now(datetime.timezone.utc).isoformat(),
         'revision': revision,
@@ -35,7 +44,8 @@ def build_snapshot():
             'issues': api(REPO + '/issues?state=open&sort=updated&per_page=100'),
             'pulls': api(REPO + '/pulls?state=all&sort=updated&per_page=100'),
             'releases': api(REPO + '/releases?per_page=100'),
-            'claims': json.loads(base64.b64decode(claims['content'])),
+            'claims': claims,
+            'formalization_frontier': frontier,
         },
         'comments': api(REPO + '/issues/comments?sort=created&direction=desc&per_page=100'),
         'contributors': api(REPO + '/contributors?per_page=100'),
@@ -53,6 +63,7 @@ def refresh(execute=False):
         or not isinstance(snapshot['comments'], list)
         or not isinstance(snapshot['contributors'], list)):
         raise ValueError('Unexpected snapshot data; nothing published')
+    validate_public_projection(snapshot['views'].get('formalization_frontier'), snapshot['views']['claims'])
     if execute:
         content = (json.dumps(snapshot, ensure_ascii=False) + '\n').encode()
         api(f'{REPO}/contents/{PATH}', 'PUT', {

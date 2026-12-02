@@ -8,6 +8,19 @@ on:
       - '.github/workflows/site-snapshot.yml'
       - 'scripts/refresh-site-snapshot.py'
       - 'scripts/test_refresh_site_snapshot.py'
+      - 'scripts/catalogue_discovery.py'
+      - 'scripts/test_catalogue_discovery.py'
+      - 'scripts/dependency_discovery.py'
+      - 'scripts/test_dependency_discovery.py'
+      - 'scripts/research_allocation.py'
+      - 'scripts/test_research_allocation.py'
+      - 'scripts/test_distribution_integration.py'
+      - 'scripts/research_state/**'
+      - 'research/state/**'
+      - 'scripts/formalization_frontier.py'
+      - 'scripts/formalization_links.py'
+      - 'library/formalization-links.json'
+      - 'claims.json'
 permissions:
   contents: read
 jobs:
@@ -19,6 +32,14 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m unittest discover -s scripts -p test_refresh_site_snapshot.py
+      - run: python3 -m unittest discover -s scripts -p test_catalogue_discovery.py
+      - run: python3 -m unittest discover -s scripts -p test_dependency_discovery.py
+      - run: python3 -m unittest discover -s scripts -p test_research_allocation.py
+      - run: python3 scripts/scoped_ci.py docs
+      - run: python3 -m unittest discover -s scripts -p 'test_formalization_*.py'
+      - run: python3 -m unittest discover -s scripts/research_state -p 'test_*.py'
+      - name: Check combined distribution interfaces
+        run: python3 -m unittest discover -s scripts -p test_distribution_integration.py
   refresh:
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     needs: test

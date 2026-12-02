@@ -1,0 +1,12 @@
+{
+  "source": "https://arxiv.org/src/2610.11862v1",
+  "source_archive_member": "code/Lemma1.lean",
+  "html": "https://arxiv.org/html/2610.11862v1#LST6",
+  "html_download_equals_archive_member": true,
+  "archive_bytes": 111807,
+  "archive_sha256": "8b5d825217ddce70decbb30bf1cc910929938b925b5fa83840fb2326072a7c09",
+  "code_bytes": 8991,
+  "code_sha256": "5f8beaa575288f206ead422d9528f24570c6d8354882c85dda8e41349b931a18",
+  "code_lines": 220,
+  "modifications": []
+}

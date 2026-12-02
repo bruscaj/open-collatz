@@ -1,0 +1,21 @@
+import Pilot
+
+example : ∀ {α : Type} (f : α → α) (a b : Nat) (x : α),
+  Collatz.Physical.run f (a + b) x = Collatz.Physical.run f b (Collatz.Physical.run f a x) := @Collatz.Physical.run_add
+
+example : ∀ {α : Type} {f : α → α} {target : α → Prop},
+  (∀ (x : α), target x → target (f x)) → ∀ (k : Nat) (x : α), target x → target (Collatz.Physical.run f k x) := @Collatz.Physical.target_invariant
+
+example : ∀ {α : Type} {f : α → α} {target : α → Prop} {x : α} (a : Nat),
+  Collatz.Physical.Reaches f target (Collatz.Physical.run f a x) → Collatz.Physical.Reaches f target x := @Collatz.Physical.reaches_prepend
+
+example : ∀ {α : Type} {f : α → α} {target : α → Prop},
+  (∀ (x : α), target x → target (f x)) →
+    ∀ {x : α},
+      Collatz.Physical.Reaches f target x → ∀ (a : Nat), Collatz.Physical.Reaches f target (Collatz.Physical.run f a x) := @Collatz.Physical.reaches_tail
+
+example : ∀ {α : Type} {f : α → α} {target : α → Prop},
+  (∀ (x : α), target x → target (f x)) →
+    ∀ {x y : α} (a b : Nat),
+      Collatz.Physical.run f a x = Collatz.Physical.run f b y →
+        Collatz.Physical.Reaches f target y → Collatz.Physical.Reaches f target x := @Collatz.Physical.coalescence

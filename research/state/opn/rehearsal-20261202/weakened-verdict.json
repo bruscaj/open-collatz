@@ -1,0 +1,65 @@
+{
+  "diagnostic": {
+    "code": "proof-not-statement",
+    "details": {
+      "expected": "theorem OpnProp.and_swap : ∀ p q : Prop, p ∧ q → q ∧ p :=",
+      "got": "theorem OpnProp.and_swap : True := by",
+      "line": 3
+    },
+    "message": "Proof.lean diverges from Statement.lean at line 3 (header or signature)"
+  },
+  "first_failing_step": 2,
+  "steps": [
+    {
+      "diagnostic": null,
+      "name": "toolchain",
+      "result": "pass",
+      "step": 1
+    },
+    {
+      "diagnostic": {
+        "code": "proof-not-statement",
+        "details": {
+          "expected": "theorem OpnProp.and_swap : ∀ p q : Prop, p ∧ q → q ∧ p :=",
+          "got": "theorem OpnProp.and_swap : True := by",
+          "line": 3
+        },
+        "message": "Proof.lean diverges from Statement.lean at line 3 (header or signature)"
+      },
+      "name": "paths",
+      "result": "fail",
+      "step": 2
+    },
+    {
+      "diagnostic": null,
+      "name": "kernel-replay",
+      "result": "skipped",
+      "step": 4
+    },
+    {
+      "diagnostic": null,
+      "name": "axioms",
+      "result": "skipped",
+      "step": 5
+    },
+    {
+      "diagnostic": null,
+      "name": "hazards",
+      "result": "skipped",
+      "step": 6
+    },
+    {
+      "diagnostic": null,
+      "name": "witness",
+      "result": "skipped",
+      "step": 7
+    },
+    {
+      "diagnostic": null,
+      "name": "deps",
+      "result": "skipped",
+      "step": 8
+    }
+  ],
+  "verdict": "fail"
+}

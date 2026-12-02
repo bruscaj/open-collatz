@@ -1,5 +1,7 @@
 # REL-21 — Seven-step capture and the B1 reduction
 
+**By Open-Collatz contributors** (original manuscript byline). [Pinned citation: Periodic forcing of the shortcut Collatz map (2026), B1-complement theorem](https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/papers/periodic_forcing/paper.tex); section locator thm:b1-complement. This is credit for the documented written result, not an inferred byline for individual Lean declarations. See the [structured formalization links](../formalization-links.md) for separately scoped artifacts, attribution and correspondence.
+
 **Plain-language result.** For the fixed forcing word `(0,0,1,-1,0,1,-1)`, the global capture question has been reduced to a single explicit complementary family of starting states. That complementary capture proposition remains open.
 
 **Canonical record:** [REL-21 in claims.json](../../claims.json). This is a reading and contribution view of that record, not an additional theorem or independent evidence record.
