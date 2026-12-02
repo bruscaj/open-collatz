@@ -20,7 +20,7 @@ test('all pages load without script or policy errors', async ({page}) => {
     window.policyErrors = [];
     document.addEventListener('securitypolicyviolation', event => window.policyErrors.push(event.effectiveDirective));
   });
-  for (const file of ['index', 'library', 'basins', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases']) {
+  for (const file of ['index', 'explore', 'library', 'formal', 'basins', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases']) {
     await page.goto(file + '.html', {waitUntil:'networkidle'});
     await expect(page.locator('h1')).toBeVisible();
     expect(await page.evaluate(() => window.policyErrors)).toEqual([]);
@@ -278,6 +278,25 @@ test('contributors retain a GitHub link without JavaScript', async ({browser, ba
   await context.close();
 });
 
+test('no-JavaScript catalogue pages expose source links without inactive controls', async ({browser, baseURL, page}) => {
+  const context = await browser.newContext({javaScriptEnabled:false, viewport:{width:320,height:800}});
+  try {
+    const staticPage = await context.newPage();
+    for (const file of ['index', 'issues', 'claims', 'pulls', 'releases']) {
+      await staticPage.goto(new URL(file + '.html', baseURL).href);
+      await expect(staticPage.locator('#board-controls')).toBeHidden();
+      await expect(staticPage.locator('#board-status')).toBeHidden();
+      await expect(staticPage.locator('.saved-filter')).toBeHidden();
+      const fallback = staticPage.locator('noscript .board-empty');
+      await expect(fallback).toBeVisible();
+      await expect(fallback.locator('a[href="https://github.com/bruscaj/open-collatz/blob/main/claims.json"]')).toBeVisible();
+    }
+    await page.goto('claims.html');
+    await expect(page.locator('#board-controls')).toBeVisible();
+    await expect(page.locator('#board-query')).toBeEditable();
+  } finally { await context.close(); }
+});
+
 
 test('newest valid public snapshot wins and the bundled copy remains a fallback', async ({page}) => {
   const makeSnapshot = (capturedAt, login) => ({capturedAt, revision:'a'.repeat(40),
@@ -300,7 +319,7 @@ test('newest valid public snapshot wins and the bundled copy remains a fallback'
 
 test('long record details can be scrolled using the keyboard', async ({page}) => {
   await page.goto('issues.html');
-  await page.locator('.board-row').first().click();
+  await page.locator('.board-row').first().getByRole('button').click();
   const details = page.locator('#record-body');
   await expect(details).toBeVisible();
   await details.evaluate(element => {
@@ -330,7 +349,8 @@ test('a stalled remote snapshot does not block the bundled fallback', async ({pa
 
 test('rendered code blocks can be scrolled by keyboard', async ({page}) => {
   await page.goto('issues.html');
-  await page.locator('.board-row').first().click();
+  await page.locator('.board-row').first().getByRole('button').click();
+  await expect(page.locator('#record-body')).toBeVisible();
   const code = page.locator('#record-body').locator('pre');
   await page.evaluate(() => {
     const rendered = renderRecordText('```\n' + 'x'.repeat(1000) + '\n```');
@@ -346,7 +366,7 @@ test('rendered code blocks can be scrolled by keyboard', async ({page}) => {
 test('local page and paper links resolve to existing files and anchors', async ({page, baseURL}) => {
   await page.route('https://api.github.com/**', route => route.abort());
   await page.route('https://raw.githubusercontent.com/**', route => route.abort());
-  const files = ['index', 'library', 'basins', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases'];
+  const files = ['index', 'library', 'formal', 'basins', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases'];
   const anchors = new Map(), links = [];
   for (const file of files) {
     await page.goto(file + '.html', {waitUntil:'networkidle'});
@@ -500,6 +520,7 @@ test('orbit explorer arithmetic is exact and bounded', () => {
 test('orbit explorer works at small viewport with exact traces and invalid input', async ({page}) => {
   await page.setViewportSize({width:320,height:800});
   await page.goto('library.html#orbit-explorer');
+  await page.locator('#clock-comparison > summary').click();
   await expect(page.locator('#explore-ordinary-steps')).toHaveText('111');
   await expect(page.locator('#explore-shortcut-steps')).toHaveText('70');
   await page.locator('[data-explore-seed="3"]').click();
@@ -515,7 +536,7 @@ test('orbit explorer works at small viewport with exact traces and invalid input
   await page.locator('#explore-compute').click();
   await expect(page.locator('#explore-ordinary-end')).toHaveText('Reached 1');
   await expect(page.locator('#explore-ordinary-steps')).toHaveText('0');
-  await expect(page.locator('#explore-figure')).toBeHidden();
+  await expect(page.locator('#explore-figure')).toHaveCount(0);
   await expect(page.locator('#explore-shortcut-descent')).toHaveText('Not applicable');
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 });
@@ -531,6 +552,7 @@ test('claim context rejects invalid source revision and keeps review template us
 
 test('orbit explorer rejects excess digits instead of silently shortening the seed', async ({page}) => {
   await page.goto('library.html#orbit-explorer');
+  await page.locator('#clock-comparison > summary').click();
   const seed = page.locator('#explore-seed');
   await seed.fill('9999999999999999999');
   await expect(seed).toHaveValue('9999999999999999999');
@@ -633,4 +655,110 @@ test('independent formalized-result route is distinct and readable without JavaS
     await expect(page.locator('#formalize')).toContainText('Formalize existing mathematics');
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   } finally { await context.close(); }
+});
+
+
+test('formal mathematics routes expose reusable projects and original research without JavaScript', async ({browser, baseURL}) => {
+  const context = await browser.newContext({javaScriptEnabled:false,viewport:{width:320,height:800}});
+  try {
+    const page = await context.newPage();
+    await page.goto(new URL('index.html',baseURL).href);
+    await page.getByRole('link',{name:'Formal mathematics',exact:true}).click();
+    await expect(page.getByRole('heading',{name:'Formal mathematics',exact:true})).toBeVisible();
+    await expect(page.locator('[data-formal-project]')).toHaveCount(13);
+    await expect(page.locator('#formal-signed [data-formal-project]')).toHaveCount(4);
+    await expect(page.locator('#formal-potentials [data-formal-project]')).toHaveCount(4);
+    await expect(page.locator('#formal-pressure [data-formal-project]')).toHaveCount(5);
+    await expect(page.locator('#formal-potentials').getByRole('link',{name:'Receipts',exact:true})).toHaveCount(4);
+    await expect(page.locator('#formal-pressure').getByRole('link',{name:'Declarations',exact:true})).toHaveCount(5);
+    await expect(page.locator('#formal-signed').getByRole('link',{name:'Legacy declaration inventory ↗'})).toHaveAttribute('href','https://github.com/bruscaj/open-collatz/blob/main/lean/inventory.json');
+    await expect(page.locator('#formal-projects + p')).toContainText('not one importable Lean package');
+    await expect(page.locator('#formal-evidence + p')).toContainText('A formal conjecture is not a proof');
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    await page.getByRole('link',{name:'Start a formal research contribution ↗'}).click();
+    await expect(page.locator('#formal-research')).toContainText('Record unresolved obligations as open statements, not proofs');
+    await expect(page.locator('#formalize')).toContainText('Formalize existing mathematics');
+    await expect(page.locator('#formal-foundations')).toContainText('downstream mathematical use');
+    await expect(page.locator('#formal-submission')).toContainText('do not need to move your project');
+    await expect(page.locator('#formal-submission a').first()).toHaveAttribute('href','https://github.com/bruscaj/open-collatz/issues/new?template=formal-result.yml');
+    await expect(page.locator('#submissions a').first()).toHaveAttribute('href',/issues\/new\?template=research-question\.yml$/);
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    await page.goto(new URL('research.html',baseURL).href);
+    await page.getByRole('link',{name:'Density, rate and optimization Lean projects ↗'}).click();
+    await expect(page.locator('#formal-potentials')).toBeVisible();
+    expect(page.url()).toContain('formal.html#formal-potentials');
+  } finally { await context.close(); }
+});
+
+
+test('formalization discovery preserves original credit and distinguishes references without JavaScript', async ({browser, baseURL}) => {
+  const context = await browser.newContext({javaScriptEnabled:false,viewport:{width:320,height:800}});
+  try {
+    const page = await context.newPage();
+    await page.goto(new URL('formal.html#formal-coverage',baseURL).href);
+    const preview = page.locator('#formalization-preview');
+    await expect(preview).toHaveAttribute('data-source-sha256','7f4540c12a890fb4b269eadc69dc622540b5eb41eb7a577c0f0839404fb9bf29');
+    await expect(preview.locator('[data-formal-result]')).toHaveCount(2);
+    await expect(preview.locator('[data-formal-link]')).toHaveCount(3);
+    const parity = preview.locator('[data-formal-result="REL-03"]');
+    await expect(parity).toContainText('By Open-Collatz contributors');
+    await expect(parity).toContainText('Individual attribution unrecorded');
+    await expect(parity).toContainText('Supporting correspondence');
+    await expect(parity).toContainText('not established by this declaration');
+    await expect(parity.getByRole('link',{name:'Pinned Lean source ↗'})).toHaveAttribute('href', /\/blob\/06e8d93207411941a134d4dbc3608b48d49e7f8a\/lean\/inverse\/Collatz\/Admissibility\.lean$/);
+    const capture = preview.locator('[data-formal-result="REL-21"]');
+    await expect(capture.locator('[data-formal-link]')).toHaveCount(2);
+    await expect(capture).toContainText('The universal complement proposition is open');
+    await expect(capture).toContainText('not a confirmed-ready formalization task');
+    await expect(page.locator('#formalization-preview + p')).toContainText('not reserved or confirmed-ready tasks');
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+    await page.getByRole('link',{name:'Link an existing formalization',exact:true}).click();
+    const intake = page.locator('#formalization-link');
+    await expect(intake.getByRole('heading',{name:'Link an existing formalization'})).toBeVisible();
+    await expect(intake).toContainText('No new proof or fresh Lean run is required');
+    await expect(intake.getByRole('link',{name:'Open the formalization-link form on GitHub ↗'})).toHaveAttribute('href','https://github.com/bruscaj/open-collatz/issues/new?template=formalization-link.yml');
+    await expect(page.locator('#submissions').getByRole('link',{name:'Submit an independent written or computational result ↗'})).toHaveAttribute('href','https://github.com/bruscaj/open-collatz/issues/new?template=independent-result.yml');
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  } finally { await context.close(); }
+});
+
+
+test('formalization discovery uses published static guides and the existing claim catalogue', async ({page}) => {
+  const requests = [];
+  page.on('request', request => requests.push(request.url()));
+  await page.goto('formal.html#formal-frontier');
+  await expect(page.locator('#formal-frontier')).toHaveText('Search the research catalogue');
+  await expect(page.getByRole('link',{name:'Search claims and declarations',exact:true})).toHaveAttribute('href','claims.html');
+  await expect(page.getByRole('link',{name:'source-linked examples ↗'})).toHaveAttribute('href','https://github.com/bruscaj/open-collatz/blob/main/library/formalization-links.md');
+  await expect(page.locator('a[href*="formalization-links.json"]')).toHaveCount(0);
+  await expect(page.locator('#formalization-preview [data-formal-result]')).toHaveCount(2);
+  await expect(page.locator('#formalization-preview [data-formal-link]')).toHaveCount(3);
+  expect(requests.some(url => /formalization-discovery|site-data\.json/.test(url))).toBe(false);
+});
+
+test('library and community pathways: exploration is one peer entry and its links work without JavaScript', async ({browser,baseURL}) => {
+  for (const width of [320,1280]) {
+    const context=await browser.newContext({javaScriptEnabled:false,viewport:{width,height:800}});
+    try {
+      const page=await context.newPage();
+      await page.goto(new URL('index.html',baseURL).href);
+      const paths=page.locator('.home-pathways');
+      await expect(paths.locator('h3')).toHaveText(['Library','Research','Community','Exploration']);
+      await expect(page.locator('.masthead a[href*="orbit-explorer"]')).toHaveCount(0);
+      await expect(paths.locator('a[href*="#orbit-explorer"],a[href*="#parity-lab"],a[href*="#trajectory-comparison"]')).toHaveCount(0);
+      await paths.getByRole('link',{name:'Exploration',exact:true}).click();
+      await expect(page.getByRole('heading',{name:'Exploration',exact:true})).toBeVisible();
+      for(const [name,path,fragment] of [
+        ['Investigate classical trajectories ↗','library.html','#orbit-explorer'],
+        ['Investigate forced trajectories ↗','research.html','#trajectory-comparison'],
+        ['Investigate parity families ↗','library.html','#parity-lab']
+      ]) {
+        await expect(page.getByRole('link',{name,exact:true})).toHaveAttribute('href',path+fragment);
+        await page.getByRole('link',{name,exact:true}).click();
+        await expect(page.locator(fragment)).toBeAttached();
+        await page.goBack();
+      }
+      expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+    } finally { await context.close(); }
+  }
 });

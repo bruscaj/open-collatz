@@ -130,6 +130,9 @@ figcaption { justify-content: space-between; font-size: .75rem; color: #465846; 
 .claim-artifacts { padding-left: 1rem; overflow-wrap: anywhere; }
 .board-empty { padding: 1rem; color: var(--muted); }
 .board-more { margin: .5rem 1rem 1rem; color: var(--accent); }
+@media (scripting: none) {
+  #workspace .board-controls, #workspace .board-meta, #workspace .saved-filter { display: none; }
+}
 @media (max-width: 550px) {
   .board-controls { grid-template-columns: 1fr; }
   .board-row { grid-template-columns: 1fr auto; gap: .25rem .5rem; }
@@ -515,3 +518,72 @@ button.row-title { font-size:1rem; line-height:1.5; }
   .orbit-controls input { width:100%; }
   .pathway { padding:.9rem; }
 }
+
+/* Two-clock trajectory workbench; preserve the existing home modulo wheel. */
+.forced-workbench [hidden] { display:none; }
+.forced-inputs,.forced-chart-controls { display:flex; flex-wrap:wrap; align-items:end; gap:.7rem; margin-block:1rem; }
+.forced-inputs label,.forced-chart-controls label { font-size:.875rem; }
+.forced-inputs label { display:grid; gap:.25rem; min-width:0; }
+.forced-inputs input,.forced-inputs select,.forced-chart-controls select { font:inherit; color:var(--ink); background:var(--paper); padding:.45rem; min-height:44px; border:1px solid var(--line); max-width:100%; }
+.forced-inputs input { width: min(13rem,100%); }
+.forced-inputs button { min-height:44px; }
+.forced-meeting { border-inline-start:3px solid var(--accent); padding:.65rem .8rem; overflow-wrap:anywhere; }
+.forced-workbench #orbit { height:clamp(220px,40vw,360px); }
+.forced-workbench #orbit-note { margin-block:.5rem; overflow-wrap:anywhere; }
+@media(max-width:500px) {
+  .forced-inputs > label { flex:1 1 45%; }
+  .forced-inputs input { width:100%; }
+}
+
+/* Shared-tail diagrams describe clocks rather than approximate heights. */
+#intersect-seeds { width:min(23rem,100%); }
+#intersect-pairs button { min-height:40px; font-size:.78rem; padding:.3rem .4rem; }
+#intersect-pairs button[aria-pressed="true"] { border:2px solid var(--accent); font-weight:600; }
+.intersection-detail { border-block-start:1px solid var(--line); margin-top:1.15rem; padding-top:.8rem; }
+.intersection-detail h3 { font:500 1.1rem/1.4 var(--mono); }
+#intersect-state { display:block; overflow-wrap:anywhere; font:.85rem/1.5 var(--mono); margin:.6rem 0; }
+@media(max-width:500px) { #intersect-seeds { width:100%; } #intersect-pairs button { font-size:.7rem; padding:.2rem; min-width:0; max-width:100%; } }
+
+/* Symbolic parity cylinders: a single local split, not an exponential graph. */
+.parity-lab { margin-block:1.25rem; border-block:1px solid var(--line); padding-block:1rem; }
+.parity-lab [hidden] { display:none; }
+.parity-residue-input { display:flex; flex-wrap:wrap; gap:.65rem; }
+.parity-lab .forced-inputs select { max-width:min(100%,23rem); }
+#parity-depth,#parity-residue { width:min(9rem,100%); }
+.parity-summary { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem; margin:1rem 0; }
+.parity-summary > div { padding:.65rem; border:1px solid var(--line); min-width:0; }
+.parity-summary dt { font-size:.8rem; color:var(--muted); }
+.parity-summary dd { margin:.35rem 0 0; font: .95rem/1.45 var(--mono); overflow-wrap:anywhere; }
+.parity-split { margin:1rem 0; padding:.75rem; border-inline-start:2px solid var(--accent); }
+.parity-children { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.65rem; }
+.parity-children > div { min-width:0; border:1px solid var(--line); padding:.6rem; }
+.parity-children button { min-height:44px; max-width:100%; white-space:normal; }
+.parity-children p { overflow-wrap:anywhere; font:.85rem/1.5 var(--mono); }
+#parity-back { margin-top:.65rem; min-height:40px; }
+@media(max-width:500px) { .parity-lab .forced-inputs > *, .parity-residue-input > label { min-width:0; max-width:100%; } .parity-lab .forced-inputs select { width:100%; } .parity-summary { grid-template-columns:1fr; } .parity-children { grid-template-columns:1fr; } }
+
+/* Fixed local clock window keeps the actual merger legible even for long tails. */
+.intersection-graph-scroll { max-width:100%; overflow-x:auto; padding:.25rem 0; }
+#intersect-chart { min-width:660px; }
+.intersection-graph-scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+
+/* Home is a neutral orientation page; exploration is one peer pathway. */
+@media(min-width:761px) { .home-pathways { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+
+/* Atlas cells are equal-modulus infinite cylinders, not sampled integers. */
+.residue-atlas { margin:1.25rem 0; border-block:1px solid var(--line); padding-block:1rem; }
+.residue-atlas .forced-inputs { margin-block:.75rem; }
+.atlas-legend { display:flex; flex-wrap:wrap; gap:.5rem; font:.78rem/1.5 var(--mono); }
+.atlas-key { padding:.25rem .5rem; border:1px solid var(--line); }
+.atlas-grid { display:grid; grid-template-columns:repeat(16,minmax(0,1fr)); gap:4px; margin:.75rem 0; }
+.atlas-tile { min-width:0; min-height:35px; padding:.25rem .1rem; border:1px solid #9fa5ae; color:#202328; font:.78rem/1.4 var(--mono); }
+.atlas-all,.atlas-below { background:#dcebdd; }
+.atlas-some,.atlas-equal { background:#f5e9c7; }
+.atlas-none,.atlas-above { background:#e6e9f3; }
+.atlas-tile.atlas-related { box-shadow:inset 0 0 0 2px #202328; }
+.atlas-tile[aria-pressed="true"] { box-shadow:inset 0 0 0 3px var(--accent); font-weight:700; }
+.parity-descent-exact { padding:.65rem; border-inline-start:3px solid var(--accent); overflow-wrap:anywhere; }
+.parity-tree-parent { width:fit-content; max-width:100%; margin:.5rem auto 0; text-align:center; border:1px solid var(--line); padding:.6rem; font:.9rem/1.5 var(--mono); overflow-wrap:anywhere; }
+.parity-tree-edges { display:block; width:100%; max-height:40px; color:var(--muted); }
+@media(max-width:700px) { .atlas-grid { grid-template-columns:repeat(8,minmax(0,1fr)); } }
+@media(max-width:350px) { .atlas-grid { grid-template-columns:repeat(6,minmax(0,1fr)); } }

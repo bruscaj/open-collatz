@@ -1,6 +1,6 @@
 # Website QA and user-journey review
 
-Scope: the first two draft checkpoints of #81 and the linked architecture draft #80. The first two Website checks runs passed. This review uses separate simulated user perspectives, source inspection and an adversarial critic pass, not independent human usability research or an independently executed critic agent.
+This is a chronological QA record. Earlier release gates below describe their own checkpoints and are superseded by the current candidate section at the end. Initial scope was the first two draft checkpoints of #81 and the linked architecture draft #80. The first two Website checks runs passed. This review uses simulated user perspectives and source inspection; it does not establish independent human usability research.
 
 ## Round 1: Can users complete a meaningful first action?
 
@@ -56,3 +56,25 @@ The previous website checkpoint 568c742 passed Website checks. This checkpoint a
 The latest common-futures checkpoint 6323279 passed the Website checks workflow. The last changes distinguish submitting an independent Lean result from formalizing existing mathematics, and keep classical Collatz investigation an equally valid starting point. The website uses the GitHub form introduced by #80, including optional requests for listing, independent verification, integration and collaboration. The new browser test covers discovery and the URL, not a live form submission.
 
 Release order is now a hard dependency: merge #80 first, verify the form and all new maintained source links on main, refresh the site snapshot per the existing procedure, then merge #81 only with successful final-head CI and resolved review threads. No deployment is authorized by this draft. The project can begin a modest public pilot without a preexisting contributor cohort; actual external intake, user trials and demonstrated sustainable review capacity are later readiness gates. Further feature work is deferred until observations justify it.
+
+## Follow-up: formal mathematics as research infrastructure
+
+Source review after #80/#81/#82 found that the independent formalized-result intake was explicit, but original formal research and reusable formal foundations were not equally prominent. The new static `formal.html` groups the thirteen existing pinned projects and gives direct source, inventory and receipt links. Home, Library, Research, Community and Results & proofs expose the new route; existing claim-aware actions and form links remain unchanged. No new login, service, persistent data, theorem registry or proof execution is introduced.
+
+Walkthrough acceptance: a Lean researcher can arrive from Home, find a subject-appropriate existing project and declarations, distinguish a proved reduction from an open proposition, choose direct formal research or shared foundations, and reach the existing external-submission route without moving their repository. A non-Lean researcher still has an equally valid written contribution route. The new browser regression uses a 320px no-JavaScript viewport and is included in both browser projects; full CI and an actual human journey remain necessary. The repository guide is a merge dependency (PR #83). No new proof or human review is claimed.
+
+## Follow-up: credit-preserving formalization discovery (revised for the minimal pilot)
+
+The formal mathematics page displays a static, source-versioned view of two existing results and three scoped correspondences from `library/formalization-links.md` in the minimal source PR #83. It preserves the written byline, separate formalization credit, exact source, historical verification evidence and the limits of each relationship. REL-03 offers overlap-first prefix-parity investigation; REL-21 offers correspondence review and explicitly keeps universal capture open. Neither is an assigned or ready task. New public routes link an existing formalization without replaying it and submit independent written/computational mathematics with original credit.
+
+The mobile no-JavaScript regression is selected in Chromium and WebKit. It tests discovery, attribution and contribution URLs, not live form submission, new proofs or independent human review. Merge #83 first, check its live source and form targets and refresh the established site snapshot before final website release. The maintained source guide remains authoritative.
+
+## Deferred: catalogue-wide saved discovery
+
+An earlier draft depended on the generated `views.formalization_frontier` and JSON correspondence fixture from experimental #87. That projection and its browser code are excluded from this pilot. The existing `formal.html#formal-frontier` anchor now leads to the ordinary claim catalogue and the static source-linked examples. A regression checks that this page does not request the deferred projection. A record with no named declarations can still report historical proof evidence; absence of metadata must not be presented as a missing theorem.
+
+## Current candidate: #84 with #88, on the minimal #83 source
+
+The current website candidate preserves both #84 and #88 histories. Home gives Library, Research, Community and Exploration equal entry points; the detailed experiments live behind Exploration and the maintained subject pages. Formal mathematics remains directly reachable from Library and Community. The exploration tools retain exact arithmetic, bounded computation, editable-input invalidation and explicit limits on mathematical conclusions.
+
+The source dependency is #83 at d1586202a7f921ad60bb7c679d7974400561b916, which already incorporates #89. #87 is deferred. Public links use maintained main paths; they must be checked after #83 merges. Before website publication: refresh `site-data.json`, require Website checks on the exact final website head, inspect desktop and 320px rendering, verify keyboard and no-JavaScript routes, and resolve review threads. GitHub Pages deployment and the announcement remain separate explicit release actions. The first small consenting contributor trial should test whether people can find a meaningful action, understand the evidence limits and submit without maintainer translation; a preexisting cohort is not a prerequisite for inviting the pilot.
