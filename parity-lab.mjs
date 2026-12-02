@@ -1,15 +1,62 @@
 import {schedules,MAX_DEPTH,prefixFamily,residueFamily,affine} from "./parity-family.mjs";
 import {finiteDescent,describeDescent,buildAtlas} from "./parity-atlas.mjs";
+import {affineMerger} from "./affine-merger.mjs";
 const $=id=>document.getElementById(id);
 const mode=$("parity-mode"),map=$("parity-model"),phase=$("parity-phase"),bits=$("parity-prefix"),depth=$("parity-depth"),residue=$("parity-residue");
 const status=$("parity-lab-status"),results=$("parity-lab-results");
 let current=null;
+const mergerBits=$("merger-prefix"),mergerPhase=$("merger-phase"),mergerStatus=$("merger-status"),mergerResult=$("merger-result");
+function dirtyMerger(){
+  mergerResult.hidden=true;mergerStatus.textContent="Family B changed. Compare families to recompute.";
+  mergerBits.removeAttribute("aria-invalid");
+}
+function renderMerger(){
+  if(!current)return;
+  mergerResult.hidden=true;mergerBits.removeAttribute("aria-invalid");
+  let m;
+  try{
+    m=affineMerger(current.bits,current.phase,mergerBits.value.trim(),Number(mergerPhase.value),schedules[map.value]);
+  }catch(e){
+    mergerStatus.textContent=e instanceof RangeError?e.message:"Unable to compare the families.";
+    if(e instanceof RangeError)mergerBits.setAttribute("aria-invalid","true");
+    return;
+  }
+  if(m.kind==="phase-mismatch"){
+    mergerStatus.textContent="The specified endpoints have different phases ("+m.A.p+" and "+m.B.p+"). No common phased endpoint at these clocks.";return;
+  }
+  if(m.kind==="disjoint"){
+    mergerStatus.textContent="No shared endpoint height at these clocks: the endpoint constant difference is not divisible by "+m.g+".";return;
+  }
+  const formula=z=>affine(z.slope,z.offset).replace("q","t");
+  mergerStatus.textContent="Exact common phased endpoint for every integer t ≥ 0; both finite traces are strictly positive.";
+  $("merger-start-a").textContent=formula(m.startA)+" · phase "+m.startA.phase;
+  $("merger-start-b").textContent=formula(m.startB)+" · phase "+m.startB.phase;
+  $("merger-end").textContent=formula(m.end)+" · phase "+m.end.phase+" · clocks "+m.A.bits.length+" / "+m.B.bits.length;
+  const rank=m.rank;
+  $("merger-rank").textContent=!rank?"Never":rank.hi===null?(rank.lo===0n?"Every t ≥ 0":"Exactly t ≥ "+rank.lo):
+    "Exactly "+rank.lo+" ≤ t ≤ "+rank.hi;
+  const rows=$("merger-traces");rows.replaceChildren();
+  for(const [name,trace] of [["A",m.traceA],["B",m.traceB]])for(const state of trace){
+    const tr=document.createElement("tr");
+    for(const [i,value] of [name,state.tick,state.phase,formula(state)].entries()){
+      const td=document.createElement(i===0?"th":"td");if(i===0)td.scope="row";td.textContent=String(value);tr.append(td);
+    }
+    rows.append(tr);
+  }
+  mergerResult.hidden=false;
+}
+for(const control of [mergerBits,mergerPhase]){control.disabled=false;control.addEventListener("input",dirtyMerger);}
+mergerBits.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();renderMerger();}});
+$("merger-compute").disabled=false;$("merger-compute").addEventListener("click",renderMerger);
 function updateMode(){
   $("parity-word-input").hidden=mode.value!=="word";
   $("parity-residue-input").hidden=mode.value!=="residue";
 }
 function updatePhase(){
   phase.replaceChildren(...schedules[map.value].map((_,i)=>new Option(String(i),String(i))));
+  const oldB=mergerPhase.value;
+  mergerPhase.replaceChildren(...schedules[map.value].map((_,i)=>new Option(String(i),String(i))));
+  if(Number(oldB)<schedules[map.value].length)mergerPhase.value=oldB;
 }
 function dirty(){
   current=null;results.hidden=true;status.textContent="Inputs changed. Resolve family to recompute.";
@@ -61,6 +108,7 @@ function render(){
   $("parity-tree-parent").textContent=(c.bits||"∅")+" : "+affine(c.modulus,c.residue)+" → "+affine(c.a,c.b);
   results.hidden=false;
   renderAtlas();
+  renderMerger();
 }
 for(const element of [mode,map,phase,bits,depth,residue])element.disabled=false;
 mode.addEventListener("change",()=>{updateMode();dirty();});
