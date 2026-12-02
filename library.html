@@ -153,6 +153,21 @@
 <p id="parity-descent-exact" class="parity-descent-exact"></p><p class="quickstart-note">All formulas use integer q. A slope below one is not itself a proof of descent for every start, and a finite signed cylinder is not a positive global capture certificate.</p>
 <div class="parity-split"><p>Extend the prefix by one input parity:</p><div class="parity-tree-parent" id="parity-tree-parent"></div><svg class="parity-tree-edges" viewBox="0 0 320 40" aria-hidden="true"><path d="M160 0 V14 H80 V40 M160 14 H240 V40" fill="none" stroke="currentColor" stroke-width="1.2"/></svg><div class="parity-children"><div><button type="button" class="button" id="parity-append-0">Append even (0)</button><p id="parity-child-0"></p></div><div><button type="button" class="button" id="parity-append-1">Append odd (1)</button><p id="parity-child-1"></p></div></div><button type="button" class="button" id="parity-back">Back one bit</button></div>
 <div class="orbit-table-wrap"><table class="orbit-table"><caption>Exact affine trajectory of the selected family; q is fixed throughout.</caption><thead><tr><th scope="col">Tick</th><th scope="col">Height</th><th scope="col">Phase</th><th scope="col">Input parity</th></tr></thead><tbody id="parity-state-rows"></tbody></table></div>
+<details class="contribution-template" id="affine-merger-tool" open>
+<summary>Compare two infinite families: exact common-future certificate</summary>
+<p>Family A is the selected cylinder above. Choose the parity prefix and launch phase of family B under the same forcing model. Solve the endpoint equality exactly, requiring strictly positive states along both finite traces, including the endpoints.</p>
+<div class="forced-inputs">
+<label>Family B parity prefix (0–24 bits)<input id="merger-prefix" type="text" inputmode="numeric" autocomplete="off" maxlength="24" value="1110" disabled></label>
+<label>Family B launch phase <select id="merger-phase" disabled><option value="2">2</option></select></label>
+<button type="button" id="merger-compute" class="button" disabled>Compare families</button>
+</div>
+<p id="merger-status" class="quickstart-note" role="status"></p>
+<div id="merger-result" hidden>
+<dl class="parity-summary"><div><dt>Family A start</dt><dd id="merger-start-a"></dd></div><div><dt>Family B start</dt><dd id="merger-start-b"></dd></div><div><dt>Shared endpoint</dt><dd id="merger-end"></dd></div><div><dt>Parameter domain</dt><dd>All integers t ≥ 0</dd></div><div><dt>Smaller B launch</dt><dd id="merger-rank"></dd></div></dl>
+<div class="orbit-table-wrap"><table class="orbit-table"><caption>Complete affine traces for the matching pairs</caption><thead><tr><th scope="col">Family</th><th scope="col">Tick</th><th scope="col">Phase</th><th scope="col">Height</th></tr></thead><tbody id="merger-traces"></tbody></table></div>
+<p class="quickstart-note">This is exact for these two finite prefixes only. A shared phased endpoint guarantees the same subsequent signed dynamics, but neither proves global capture nor checks positivity forever. No matching endpoint here does not rule out a later merger.</p>
+</div>
+</details>
 <details class="contribution-template"><summary>How the residue is refined at each prefix</summary><p>At depth j, the image is a<sub>j</sub>q + b<sub>j</sub> with a<sub>j</sub> odd. Splitting q into even and odd selects the next input parity. In this table q is reparameterized at each prefix, unlike the trajectory table above.</p>
 <div class="orbit-table-wrap"><table class="orbit-table"><caption>Nested cylinders and their prefix endpoints</caption><thead><tr><th scope="col">Prefix</th><th scope="col">Modulus</th><th scope="col">Residue</th><th scope="col">Image</th></tr></thead><tbody id="parity-lift-rows"></tbody></table></div></details>
 </div>
