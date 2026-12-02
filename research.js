@@ -25,7 +25,7 @@ function setResult() {
   $("forced-meeting").textContent = meeting
     ? "Shared phased state: height " + meeting.height + ", phase " + meeting.phase +
       ". A reaches it after " + meeting.i + " ticks; B after " + meeting.j +
-      ". Their subsequent states agree at corresponding offsets."
+      " ticks. Their subsequent states agree at corresponding offsets."
     : "No shared phased state found within these two computed traces. This does not rule out a later meeting.";
   resetClock();
 }

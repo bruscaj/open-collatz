@@ -500,7 +500,7 @@ test('orbit explorer arithmetic is exact and bounded', () => {
 test('orbit explorer works at small viewport with exact traces and invalid input', async ({page}) => {
   await page.setViewportSize({width:320,height:800});
   await page.goto('library.html#orbit-explorer');
-  await page.locator('#clock-comparison summary').click();
+  await page.locator('#clock-comparison > summary').click();
   await expect(page.locator('#explore-ordinary-steps')).toHaveText('111');
   await expect(page.locator('#explore-shortcut-steps')).toHaveText('70');
   await page.locator('[data-explore-seed="3"]').click();
@@ -532,7 +532,7 @@ test('claim context rejects invalid source revision and keeps review template us
 
 test('orbit explorer rejects excess digits instead of silently shortening the seed', async ({page}) => {
   await page.goto('library.html#orbit-explorer');
-  await page.locator('#clock-comparison summary').click();
+  await page.locator('#clock-comparison > summary').click();
   const seed = page.locator('#explore-seed');
   await seed.fill('9999999999999999999');
   await expect(seed).toHaveValue('9999999999999999999');
