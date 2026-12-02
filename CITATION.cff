@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use Open Collatz, please cite the project and include the exact release tag or commit you used."
+title: "Open Collatz"
+authors:
+  - name: "Open-Collatz contributors"
+repository-code: "https://github.com/bruscaj/open-collatz"
+url: "https://github.com/bruscaj/open-collatz"
+type: software

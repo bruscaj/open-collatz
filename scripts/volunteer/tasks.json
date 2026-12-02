@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "tasks": [
+    {
+      "source": "bc757b01e18151e5c9705d54b478d9c2c0b62f3d",
+      "status": "ready",
+      "priority": 10,
+      "minutes": 30,
+      "memory_mb": 512,
+      "depends_on": [],
+      "id": "pair-transition-replay",
+      "kind": "compute",
+      "runner": "pair-transition",
+      "issue": 5,
+      "brief": "Replay the pinned paired-recurrence transition audit. Preserve the command, source SHA, output and environment. This is reproduction, not a new proof.",
+      "acceptance": "transition_audit() returns 12166 without exception. Report exact finite scope; do not claim all-seed capture or independent implementation."
+    },
+    {
+      "source": "bc757b01e18151e5c9705d54b478d9c2c0b62f3d",
+      "status": "ready",
+      "priority": 9,
+      "minutes": 30,
+      "memory_mb": 512,
+      "depends_on": [
+        "pair-transition-replay"
+      ],
+      "id": "pair-transition-independent-replay",
+      "kind": "compute",
+      "runner": "pair-transition",
+      "issue": 5,
+      "brief": "Replay the pinned paired-recurrence transition audit. Preserve the command, source SHA, output and environment. This is reproduction, not a new proof.",
+      "acceptance": "transition_audit() returns 12166 without exception. Report exact finite scope; do not claim all-seed capture or independent implementation.",
+      "independent_of": [
+        "pair-transition-replay"
+      ]
+    },
+    {
+      "source": "bc757b01e18151e5c9705d54b478d9c2c0b62f3d",
+      "status": "ready",
+      "priority": 10,
+      "minutes": 120,
+      "memory_mb": 4096,
+      "depends_on": [],
+      "id": "lean-release-replay",
+      "kind": "lean",
+      "runner": "lean-release",
+      "issue": 23,
+      "brief": "Reproduce all four pinned public Lean projects with the existing clean build and axiom/inventory audit runner. Keep the report and logs.",
+      "acceptance": "lean/verify.py exits zero with --check-inventory lean/inventory.json. Match the pinned inventory. This is a replay, not an independent kernel or human proof review."
+    },
+    {
+      "source": "bc757b01e18151e5c9705d54b478d9c2c0b62f3d",
+      "status": "ready",
+      "priority": 10,
+      "minutes": 30,
+      "memory_mb": 1024,
+      "depends_on": [],
+      "id": "recurrence-one-case",
+      "kind": "agent",
+      "runner": "brief-only",
+      "issue": 5,
+      "brief": "Independently derive one pair recurrence case directly from the physical updates. Read the issue and public source; state phase, parity, exponent, offset and any arm swap.",
+      "acceptance": "A reproducible derivation or exact obstruction for one case, with an independent check and explicit unformalized status."
+    },
+    {
+      "source": "bc757b01e18151e5c9705d54b478d9c2c0b62f3d",
+      "status": "ready",
+      "priority": 10,
+      "minutes": 30,
+      "memory_mb": 1024,
+      "depends_on": [],
+      "id": "lean-identity-discovery",
+      "kind": "agent",
+      "runner": "brief-only",
+      "issue": 3,
+      "brief": "Search the public Lean source for the phase-two all-shrink identity for 128q+19. If already present, map the exact statement to its declaration instead of duplicating it.",
+      "acceptance": "A source-pinned declaration mapping, or one precisely stated missing lemma. A new lemma requires the pinned Lean build and axiom audit; otherwise label it unverified."
+    }
+  ]
+}
