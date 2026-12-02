@@ -4,8 +4,8 @@
   "files": [
     {
       "path": ".github/CONTRIBUTING.md",
-      "bytes": 8084,
-      "sha256": "457288581c4e702abd54da6f51709c2fd2a59650a85b8e01fb6f27a501747e28"
+      "bytes": 10441,
+      "sha256": "2612be6fcf2b8f4311f1dc3bf62352be180a99ef45e3278c534a7a9d44f7d686"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/agent-task.yml",
@@ -14,8 +14,18 @@
     },
     {
       "path": ".github/ISSUE_TEMPLATE/formal-result.yml",
-      "bytes": 3115,
-      "sha256": "e9c3ea7ddee4610625e2d533c2ef3690c538da875d1dc54899ec294ab340712d"
+      "bytes": 4334,
+      "sha256": "5e0969574995d056c6601795405bdccc3d4bf8212b753cc5697bad0e5443bb4b"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/formalization-link.yml",
+      "bytes": 3117,
+      "sha256": "2605385b95f72c149113ae0376ac3c5f6577b0d83166158928f2db5618e39fd3"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/independent-result.yml",
+      "bytes": 3704,
+      "sha256": "4ba5c7765f8aa711ac5097ac98a8e7adaed0c6f603c0c3e074a092f696470725"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/research-program.yml",
@@ -44,8 +54,8 @@
     },
     {
       "path": ".github/pull_request_template.md",
-      "bytes": 990,
-      "sha256": "f4fc38e6de1fca6a817ed43b6ad7ee1fea34c4ffa1e01a10ca8a3af865efe13f"
+      "bytes": 1401,
+      "sha256": "0bf10efbebfc0fa62602cb3da35c8c1187e02e61f2a205696c346384c5c9a9d5"
     },
     {
       "path": ".github/workflows/forum.yml",
@@ -89,8 +99,8 @@
     },
     {
       "path": "AGENTS.md",
-      "bytes": 5808,
-      "sha256": "918481327420ed7e928e14bdb8de25a061af9b189978b11c90b0103fde6ff7fb"
+      "bytes": 7227,
+      "sha256": "810c52fee634f3ed69c40e5e4352463e9501726694007699066f04eb28c62f05"
     },
     {
       "path": "CHANGELOG.md",
@@ -99,8 +109,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 323,
-      "sha256": "7e8d1bb07a1d5ac129cc5698c1d306a85dc59f4a4626d3a2469eb58b3c9931d0"
+      "bytes": 410,
+      "sha256": "974361cba83e257052fe3cd31ee50b8a090d40d99da14dc1ed1609146be4854e"
     },
     {
       "path": "LICENSE",
@@ -114,8 +124,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7601,
-      "sha256": "94600ab300b8bc689234a9e921adeaefd193ae3757ce295be39aa250b72b3bc6"
+      "bytes": 7955,
+      "sha256": "cf1e123fb03a99b37bf4450c3fc6c8dfd98a16986b60f592ec6e6ab16d3ef406"
     },
     {
       "path": "certificates/exposition/examples.json",
@@ -769,18 +779,23 @@
     },
     {
       "path": "community/README.md",
-      "bytes": 4052,
-      "sha256": "b563794987f666c0f47c05f0586f29cbdf09c9f95f242895fe2d56c0839211ff"
+      "bytes": 4998,
+      "sha256": "a51a7b3d1f47e707d4780b9b193b26ae7ef5a4707d692f4b1391e250276a06a3"
     },
     {
       "path": "community/ROADMAP.md",
-      "bytes": 12482,
-      "sha256": "ed2f1d823ee3b8bd2b3ec7c686f9c19b7aef87acbd818f0e1eba2b6221df015f"
+      "bytes": 13146,
+      "sha256": "9d8623e25356115163833dcf6ff7206d5f0fd940c7bec3fafa3b6f1857094620"
     },
     {
       "path": "community/architecture.md",
-      "bytes": 4066,
-      "sha256": "0aeb2e6711af70c07137842b5bf34d49247ff4f24b92635fa761bb73f786bf23"
+      "bytes": 4831,
+      "sha256": "e80973f25b33b38f488590327d63ec9a4b06adf119f8dd8719ca6943a1f898a9"
+    },
+    {
+      "path": "community/attribution-record.md",
+      "bytes": 4409,
+      "sha256": "7498040d94c51253d4cbd4f4eda06d0f9b723aa72cc6be1ce055dbdda27eccd0"
     },
     {
       "path": "community/migration-inventory.md",
@@ -788,9 +803,19 @@
       "sha256": "eb8c75ff7bd66f9c127ba2043815fb4b52c12fd3040be71382c41955875b6725"
     },
     {
+      "path": "community/pilot-announcement.md",
+      "bytes": 2288,
+      "sha256": "e3ffc786611ee4395fb07a7e21ec38d6ef011e4474ddc60df98951683e68bda5"
+    },
+    {
+      "path": "community/pilot-release.md",
+      "bytes": 11301,
+      "sha256": "106c6d97c481a5d352e10a686ae22716463c018b6fef3d768726f179ef3b94f1"
+    },
+    {
       "path": "community/pilot.md",
-      "bytes": 6468,
-      "sha256": "7a6e3eaa3ea034b4773a17a0e22b7a5e5248ca3ccc887271e2523a00946763d9"
+      "bytes": 10787,
+      "sha256": "492c6c116b132709ffbf9df62447dd96625ad58d310fe35e40f7fc2cd8c763b5"
     },
     {
       "path": "community/propose-program.md",
@@ -799,18 +824,18 @@
     },
     {
       "path": "community/reuse-and-credit.md",
-      "bytes": 1413,
-      "sha256": "4fb58c8657b36b07e3cc99facec4f7df0d1c5fe1024f478fc8f448380d16dfda"
+      "bytes": 7482,
+      "sha256": "6de500b2523fef1955bc04e04e7df0b06f6affcf3d90635f16843910fc321935"
     },
     {
       "path": "community/review.md",
-      "bytes": 5407,
-      "sha256": "a46d063701fbc79c500c81c98718687aa60275645241f07929c6f2d79df63c24"
+      "bytes": 9058,
+      "sha256": "b6b6d71fc34bdc669f83b5906f45c874b4097d062db6510ee5d76a559a71b662"
     },
     {
       "path": "community/submissions.md",
-      "bytes": 4098,
-      "sha256": "d8fdda6481b2b805a32d4e85d1b7253b607a558ebd99b88937bae076ba26b1ba"
+      "bytes": 8012,
+      "sha256": "ab79dd5979243319b3af518d765de745c69aa457e8bbbc5540d99448776cd9a5"
     },
     {
       "path": "community/synthesis.md",
@@ -824,13 +849,13 @@
     },
     {
       "path": "docs/agent-coordination.md",
-      "bytes": 3497,
-      "sha256": "6a8457ee68060fb5e8f1280b858f0178a5c4b76ea9899ed2f26b2274a229ae96"
+      "bytes": 4175,
+      "sha256": "e7a671f1859cb953886bce79fcf0760315867fd65405f8b583a82f4fd1fe5507"
     },
     {
       "path": "docs/agent-handoff.md",
-      "bytes": 1451,
-      "sha256": "48f134e96750f46853c2acd46ebc8d2288fa161814cb0781d92deb2ae54abafe"
+      "bytes": 1699,
+      "sha256": "f27107ced32255c66804f6246aeb29138eb2eaa45f92ed748b0d20b443d69dda"
     },
     {
       "path": "docs/agent-task-checklist.md",
@@ -853,9 +878,14 @@
       "sha256": "b307531453806a861a05676a3e2a5c8fb66a6b65fb9a3652daea5ac5fa26ad03"
     },
     {
+      "path": "docs/branch-policy.md",
+      "bytes": 18033,
+      "sha256": "e811dc8e62e5bd525bb7bf55eab2b425197677535c52e4c5af04da7f8b28c5ad"
+    },
+    {
       "path": "docs/formalization/README.md",
-      "bytes": 4301,
-      "sha256": "757413e2ec1795ee0bcbb8ac6e6d89fa371edd47b8777ed43c8d3f09373e8b2f"
+      "bytes": 6108,
+      "sha256": "391f6f905b4c7454857ccefe3cdad7ded43347b9d10bcb50690d160fd9ffd444"
     },
     {
       "path": "docs/general/README.md",
@@ -3574,18 +3604,28 @@
     },
     {
       "path": "library/README.md",
-      "bytes": 2836,
-      "sha256": "635b5db7666b675e78bef5cd0b883b24ab0c4d7e8c6747efefb5d13f40c54f93"
+      "bytes": 4118,
+      "sha256": "d1a02aeee90bd44ede71a573b40dc210aa9718b0ac0bc0a8ba08b9da1fc21f78"
+    },
+    {
+      "path": "library/formal-mathematics.md",
+      "bytes": 11775,
+      "sha256": "247b63801aa1abf2d34dc9e7179469e8bc928c5dbb5536705682f2f8d85015f9"
+    },
+    {
+      "path": "library/formalization-links.md",
+      "bytes": 6372,
+      "sha256": "7f4540c12a890fb4b269eadc69dc622540b5eb41eb7a577c0f0839404fb9bf29"
     },
     {
       "path": "library/results/REL-03.md",
-      "bytes": 6528,
-      "sha256": "d042b67dc72a1b38756b841988efa129eec11aa705593db764b895684035200c"
+      "bytes": 7082,
+      "sha256": "c77f352c498812fbc667efbbfe28eb7277b259c7dcd1568f98dc686b72b302ed"
     },
     {
       "path": "library/results/REL-21.md",
-      "bytes": 3974,
-      "sha256": "f9996ac77eaea8af6b9de684c2af3fb93bc990d6608b58d6271c76e98314aa05"
+      "bytes": 4529,
+      "sha256": "412cad5abf6fd3ee065204bdd3e34ec016b38dfe317d0aea3851ea9cbed57fe1"
     },
     {
       "path": "library/topics/classical-dynamics.md",
@@ -3814,8 +3854,8 @@
     },
     {
       "path": "research/README.md",
-      "bytes": 1631,
-      "sha256": "510e59cc0a284b5969ac8e5fa6cfd837a6d5160a87cde79f4f01f4b810f6c4f4"
+      "bytes": 2321,
+      "sha256": "64e6ffee2fadbb835937faca636bd994e7e0d3b7b1ee419061a87ff8f195e4dc"
     },
     {
       "path": "research/investigations/README.md",

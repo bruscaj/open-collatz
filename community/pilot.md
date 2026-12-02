@@ -2,6 +2,8 @@
 
 A small pilot should establish that the new organization helps actual people. Do not start broad recruitment yet. These are test scenarios and candidate task specifications; no tasks have been reserved, no volunteers have consented, and no user testing is claimed.
 
+For the current source/website cutover, evidence gates and first-round records, use the [pilot release checklist](pilot-release.md). The [announcement draft](pilot-announcement.md) is for a limited invitation after that checklist passes. The scenarios below remain the candidate exercises, rather than a new task queue.
+
 ## User journeys
 
 | Persona | Try this | Observe |
@@ -42,3 +44,24 @@ To test what the intake requires, use our own existing REL-21 as a **mock extern
 - Limits: not unconditional capture, not ordinary Collatz convergence, not independent human acceptance. See the [result page](../library/results/REL-21.md).
 
 In this dry run the hypothetical author requests source-linked listing only, with no independent replay, integration or collaboration request. The issue would still need triage before registration. The fields can be populated from existing public artifacts. Next, test a genuinely independent submission with author consent, a reviewed source revision and a safe verification environment. This mock intake establishes neither independent authorship nor the success of the external verification workflow.
+
+## Three-route source-level walkthrough (2026-12-02)
+
+Inspection baseline: integrated draft [66a146b](https://github.com/bruscaj/open-collatz/commit/66a146bc30c3b7aff4d70d64a37a19b04131dac9). These are local mock inputs and editorial dispositions, not posted issues, external contributors, a UI rendering test, or independent human review. The mathematical examples are known or internal. Use the three proposed forms after the source release, and the manual [triage workflow](review.md#triage-an-independent-submission). No actual source publication, task reservation, or external execution was performed.
+
+| Route | Representative input | Correct disposition |
+| --- | --- | --- |
+| Written argument without prior publication | For the unforced shortcut map, for integer k >= 1, n=4k+1 maps to 6k+2 and then 3k+1, strictly below n. Supply derivation in the issue; identify it as an elementary known identity, not a novel result. Hypothetical author credit and discussion-only scope, not a real author record. | Initial inquiry; point to classical/parity material. No DOI or external repository required. Do not invent an author or claim novelty; no curated entry from this mock. |
+| Formal-result intake | Existing normalized REL-21 equivalence at 06e8d93207411941a134d4dbc3608b48d49e7f8a: `Collatz.SevenStepCertificate.global_capture_iff_final_obligation`, frontier Lean 4.24.0. Historical inventory records propext, Quot.sound, Classical.choice. Cite the original collective byline and exact scope; individual formalizer not established. Listing only, no fresh build. | Link existing REL-21; do not open a duplicate theorem task. Historical evidence only; conditional physical transfer and original Collatz convergence are not established by this equivalence. |
+| Existing formalization link | At the same pinned revision, `Collatz.Physical.signed_parity_lift` in `lean/inverse/Collatz/Admissibility.lean`, Lean 4.24.0, shows a positive odd multiplier for shifts by 2^k q. Compare to REL-03's finite parity-word correspondence; source inspection only, unknown individual formalizer. | Supporting, not equivalent; refer to existing [REL-03](../library/results/REL-03.md) and [relationship guide](../library/formalization-links.md). No fresh Lean replay or new proof. |
+
+Observed design gaps: the original independent-result form asked for a publication/version even for first public work; it now accepts an inline initial statement. The previous policy lacked a concrete disposition and destination for an external reference; use the existing topic/result page and a linked triage record, with no new catalogue. Discussion or listing alone does not authorize incorporation or execution. Formal-result intake now explicitly distinguishes historical receipts from fresh checks.
+
+Negative controls for the maintainer walkthrough:
+- A positive reply to a proposed reference is not proof verification, even if the artifact's name matches.
+- A build report with sorryAx, a weaker theorem type or no exact source pin cannot establish the advertised checked theorem. Record the narrower supported statement or the missing evidence.
+- Unknown credit or reuse terms can remain an inquiry or accurate citation to public material, not an invented byline or permission to copy; unresolved new bylines block curated inclusion.
+- A contributor selecting no action gets inquiry only. Listing does not request integration, review or collaboration; do not reserve resources.
+- A duplicate of the shrink-lap starter should be linked to the existing #30/#33 work, not turned into a third proof PR.
+
+For a real consenting trial: one ordinary contributor fills one route; a maintainer responds using the triage record; perform only the agreed checks; if accepted, review a small source patch, then record its exact revision and disposition. Capture actual setup/time, missing fields, corrections and reviewer effort. The mock walkthrough does not satisfy the roadmap's actual participant or human-review exit gates.

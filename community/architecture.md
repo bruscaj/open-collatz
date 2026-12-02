@@ -25,6 +25,10 @@ Keep `claims.json` as the existing claim-to-evidence registry. Keep historical f
 
 One Lean directory does not mean one Lean project. Reuse compatible definitions and libraries when justified, but do not merge incompatible pinned projects or rewrite historical assurance. External Lean projects may remain independently hosted and referenced by immutable revision.
 
+## Formal mathematics as shared infrastructure
+
+The [formal mathematics map](../library/formal-mathematics.md) is the maintained reading entry point to the existing Lean projects, their exact declaration inventories and assurance records. It supports direct formal research, formalization of written mathematics, independent proof registration and incremental library development. A shared library means compatible, reusable mathematical interfaces and source-linked results, not an obligation to merge different pinned projects. The claim registry continues to record written claim correspondence rather than duplicate every helper declaration. Keep research open to non-Lean contributions and distinguish precise statements of open problems from checked proofs.
+
 ## Alternatives considered
 
 | Alternative | Benefit | Reason not to choose now |
