@@ -1,101 +1,137 @@
-"use strict";
+import {compareForced, plotHeight} from "./forced-orbit.mjs";
 
-const impulses = [0, 0, 1, -1, 0, 1, -1];
+const $ = id => document.getElementById(id);
+const canvas = $("orbit"), ctx = canvas.getContext("2d");
+const controls = ["forced-a", "forced-b", "forced-phase-a", "forced-phase-b", "forced-steps"].map($);
+const slider = $("orbit-step"), align = $("forced-align"), scale = $("forced-scale");
+const results = $("forced-results"), status = $("forced-status");
+let comparison = null;
 
-function forcedOrbit(seed, steps = 28, phase = 1) {
-  const heights = [seed];
-  for (let tick = 0; tick < steps; tick++) {
-    const n = heights[tick];
-    const next = n % 2 === 0 ? n / 2 : (3 * n + 1) / 2;
-    heights.push(next + impulses[(phase + tick) % impulses.length]);
+function setResult() {
+  try {
+    comparison = compareForced(controls[0].value, controls[1].value,
+      Number(controls[2].value), Number(controls[3].value), Number(controls[4].value));
+  } catch (error) {
+    comparison = null;
+    results.hidden = true;
+    status.textContent = error instanceof RangeError ? error.message : "Unable to compute the traces.";
+    return;
   }
-  return heights;
+  const {meeting, steps} = comparison;
+  results.hidden = false;
+  align.disabled = !meeting;
+  align.checked = false;
+  status.textContent = "Computed " + steps + " ticks for both starts using exact integer arithmetic.";
+  $("forced-meeting").textContent = meeting
+    ? "Shared phased state: height " + meeting.height + ", phase " + meeting.phase +
+      ". A reaches it after " + meeting.i + " ticks; B after " + meeting.j +
+      " ticks. Their subsequent states agree at corresponding offsets."
+    : "No shared phased state found within these two computed traces. This does not rule out a later meeting.";
+  resetClock();
 }
 
-const canvas = document.querySelector("#orbit");
-const ctx = canvas.getContext("2d");
-const note = document.querySelector("#orbit-note");
-let seed = 113;
-const compareOrbit = document.querySelector("#compare-orbit");
-const orbitStep = document.querySelector("#orbit-step");
-compareOrbit.addEventListener("change", drawOrbit);
-orbitStep.addEventListener("input", drawOrbit);
+function offsets() {
+  return align.checked && comparison.meeting ? [comparison.meeting.i, comparison.meeting.j] : [0, 0];
+}
 
-function drawOrbit() {
+function resetClock() {
+  const [a, b] = offsets();
+  slider.min = String(-Math.max(a, b));
+  slider.max = String(comparison.steps - Math.min(a, b));
+  slider.value = "0";
+  draw();
+}
+
+function describe(label, states, tick) {
+  $(label + "-tick").textContent = tick >= 0 && tick < states.length ? String(tick) : "—";
+  const state = states[tick];
+  $(label + "-height").textContent = state ? String(state.height) : "—";
+  $(label + "-phase").textContent = state ? String(state.phase) : "—";
+}
+
+function draw() {
+  if (!comparison) return;
+  const {a, b, meeting, steps} = comparison;
+  const [oa, ob] = offsets();
+  const clock = Number(slider.value);
+  describe("forced-a", a, clock + oa);
+  describe("forced-b", b, clock + ob);
+  const sa = a[clock + oa], sb = b[clock + ob];
+  $("orbit-note").textContent = (align.checked ? "Relative tick " : "Tick ") + clock +
+    (sa && sb ? " · Height difference A − B: " + (sa.height - sb.height) +
+      " · " + (sa.phase === sb.phase ? "Same phase" : "Different phases") : " · One trace is outside the computed window");
   if (!ctx) return;
-  const heights = forcedOrbit(seed);
-  const neighbor = compareOrbit.checked ? forcedOrbit(seed + 1) : [];
-  const peak = Math.max(...heights, ...neighbor);
-  const stride = 10 ** Math.floor(Math.log10(peak));
-  const cap = Math.ceil(peak / stride) * stride;
-  const width = canvas.clientWidth;
-  const height = canvas.clientHeight;
+  const width = canvas.clientWidth, height = canvas.clientHeight;
   if (!width || !height) return;
   const ratio = Math.min(window.devicePixelRatio || 1, 3);
-  canvas.width = Math.round(width * ratio);
-  canvas.height = Math.round(height * ratio);
+  canvas.width = Math.round(width * ratio); canvas.height = Math.round(height * ratio);
   ctx.scale(ratio, ratio);
-  const left = 40, right = width - 10, top = 12, bottom = height - 29;
-  const x = i => left + i * (right - left) / (heights.length - 1);
-  const y = n => bottom - n * (bottom - top) / cap;
-  ctx.font = "12px ui-monospace, monospace";
-  ctx.fillStyle = "#56634e";
-  ctx.strokeStyle = "#c4ccbc";
-  ctx.lineWidth = 1;
+  const transform = n => plotHeight(n, scale.value);
+  const values = [...a, ...b].map(s => transform(s.height));
+  const ymin = Math.min(0, ...values), ymax = Math.max(0, ...values);
+  const span = ymax - ymin || 1;
+  const left = width < 360 ? 53 : 66, right = width - 12, top = 12, bottom = height - 30;
+  const start = Number(slider.min), end = Number(slider.max);
+  const x = t => left + (t - start) * (right - left) / Math.max(1, end - start);
+  const y = n => bottom - (transform(n) - ymin) * (bottom - top) / span;
+  const ink = getComputedStyle(canvas).color;
+  ctx.font = "11px ui-monospace, monospace"; ctx.textBaseline = "middle";
+  ctx.strokeStyle = "#d1d5da"; ctx.fillStyle = ink; ctx.lineWidth = 1;
   ctx.textAlign = "right";
-  ctx.textBaseline = "middle";
   for (let i = 0; i <= 4; i++) {
-    const value = Math.round(i * cap / 4);
-    const point = top + (bottom - top) * (4 - i) / 4;
-    ctx.beginPath();
-    ctx.moveTo(left, point);
-    ctx.lineTo(right, point);
-    ctx.stroke();
-    ctx.fillText(String(value), left - 8, point);
+    const v = ymin + span * i / 4, py = bottom - i * (bottom - top) / 4;
+    ctx.beginPath(); ctx.moveTo(left, py); ctx.lineTo(right, py); ctx.stroke();
+    const label = scale.value === "log" ? Number(v.toFixed(1)).toString() : Number(v.toPrecision(3)).toString();
+    ctx.fillText(label.length > 8 ? v.toExponential(1) : label, left - 6, py);
   }
-  const checkpoints = width < 350 ? [0, 14, 28] : [0, 7, 14, 21, 28];
-  for (const tick of checkpoints) {
-    ctx.beginPath();
-    ctx.moveTo(x(tick), top);
-    ctx.lineTo(x(tick), bottom);
-    ctx.stroke();
-    ctx.textAlign = tick === 28 ? "right" : "center";
-    ctx.fillText(tick === 28 ? "28 steps" : String(tick), x(tick), bottom + 16);
+  const ticks = [...new Set([start, 0, end, ...(width > 420 ? [Math.round((start + end) / 2)] : [])])].sort((a,b) => a-b);
+  ticks.filter((t, i) => i === 0 || t === end || x(t) - x(ticks[i-1]) > 32).forEach(t => {
+    ctx.beginPath(); ctx.moveTo(x(t), top); ctx.lineTo(x(t), bottom); ctx.stroke();
+    ctx.textAlign = t === start ? "left" : t === end ? "right" : "center";
+    ctx.fillText(String(t), x(t), bottom + 15);
+  });
+  function path(states, offset, color, dash, current) {
+    ctx.beginPath(); ctx.setLineDash(dash);
+    states.forEach((state, i) => i === 0 ? ctx.moveTo(x(i - offset), y(state.height)) : ctx.lineTo(x(i - offset), y(state.height)));
+    ctx.strokeStyle = color; ctx.lineWidth = 2; ctx.stroke(); ctx.setLineDash([]);
+    if (current) {
+      ctx.fillStyle = color; ctx.beginPath(); ctx.arc(x(clock), y(current.height), 4, 0, 2 * Math.PI); ctx.fill();
+    }
   }
-  const tick = Number(orbitStep.value);
-  function path(values, color, dash) {
-    ctx.beginPath();
-    ctx.setLineDash(dash);
-    values.forEach((n, i) => i === 0 ? ctx.moveTo(x(i), y(n)) : ctx.lineTo(x(i), y(n)));
-    ctx.strokeStyle = color;
-    ctx.lineWidth = 2;
-    ctx.stroke();
-    ctx.setLineDash([]);
-    ctx.fillStyle = color;
-    ctx.beginPath();
-    ctx.arc(x(tick), y(values[tick]), 3.6, 0, 2 * Math.PI);
-    ctx.fill();
+  ctx.beginPath(); ctx.moveTo(x(clock), top); ctx.lineTo(x(clock), bottom);
+  ctx.strokeStyle = ink; ctx.lineWidth = 1; ctx.stroke();
+  path(a, oa, "#315b36", [], sa); path(b, ob, "#334f91", [5, 4], sb);
+  if (meeting) {
+    for (const [tick, offset, color] of [[meeting.i, oa, "#315b36"], [meeting.j, ob, "#334f91"]]) {
+      ctx.strokeStyle = color; ctx.lineWidth = 2;
+      ctx.beginPath(); ctx.arc(x(tick-offset), y(meeting.height), 5.5, 0, 2*Math.PI); ctx.stroke();
+    }
   }
-  ctx.beginPath();
-  ctx.moveTo(x(tick), top);
-  ctx.lineTo(x(tick), bottom);
-  ctx.strokeStyle = "#777e83";
-  ctx.stroke();
-  path(heights, "#315b36", []);
-  if (neighbor.length) path(neighbor, "#485ba0", [4,3]);
-  const report = neighbor.length
-    ? `Step ${tick} · solid (seed ${seed}): ${heights[tick]} · dashed (seed ${seed + 1}): ${neighbor[tick]}`
-    : `Step ${tick} · height ${heights[tick]} · peak ${peak}`;
-  note.textContent = report;
-  canvas.setAttribute("aria-label", "28 steps from phase one. " + report);
+  canvas.setAttribute("aria-label", "Computed trajectories, A solid and B dashed. " +
+    (align.checked ? "Clocks aligned at the shared phased state. " : "Clocks measured from each launch. ") +
+    "Vertical scale: " + (scale.value === "log" ? "signed log base ten of one plus absolute height" : "linear physical height") +
+    ". Exact selected states follow the chart.");
 }
 
-document.querySelectorAll("[data-seed]").forEach(button => {
-  button.addEventListener("click", () => {
-    seed = Number(button.dataset.seed);
-    document.querySelectorAll("[data-seed]").forEach(other => other.setAttribute("aria-pressed", String(other === button)));
-    drawOrbit();
+for (const input of controls) {
+  input.disabled = false;
+  input.addEventListener("input", () => {
+    results.hidden = true; comparison = null;
+    status.textContent = "Inputs changed. Select Compare trajectories to recompute.";
   });
+  input.addEventListener("keydown", event => {
+    if (event.key === "Enter") { event.preventDefault(); setResult(); }
+  });
+}
+$("forced-compute").disabled = false;
+$("forced-compute").addEventListener("click", setResult);
+$("forced-example").disabled = false;
+$("forced-example").addEventListener("click", () => {
+  ["113", "95", "1", "1", "70"].forEach((value, i) => { controls[i].value = value; });
+  setResult();
 });
-new ResizeObserver(drawOrbit).observe(canvas);
-drawOrbit();
+align.addEventListener("change", resetClock);
+scale.addEventListener("change", draw);
+slider.addEventListener("input", draw);
+new ResizeObserver(draw).observe(canvas);
+setResult();
