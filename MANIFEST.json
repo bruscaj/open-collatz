@@ -333,6 +333,11 @@
       "sha256": "087d5bce1f3d95296516a4391e87f671f01a8164679aa8296e03a29bc822daa2"
     },
     {
+      "path": "certificates/frontier/paired_recurrence/independent_transition_check.py",
+      "bytes": 4709,
+      "sha256": "f0d40b0786816abe55df239da31c4144fb5f6cdcda94be1669ffa15733de2a4c"
+    },
+    {
       "path": "certificates/frontier/paired_recurrence/prefix_selector.py",
       "bytes": 3749,
       "sha256": "bb1c9d0076f70ae24e77a62867acc5659ee3e77b4b15f30a7788105918b74f5e"
@@ -341,6 +346,11 @@
       "path": "certificates/frontier/paired_recurrence/prefix_selector_verification.json",
       "bytes": 3099,
       "sha256": "ce376ea60ac61739df9577cff91a4d1a6f134c35c0be9a13c544c2d517bbb178"
+    },
+    {
+      "path": "certificates/frontier/paired_recurrence/test_independent_transition_check.py",
+      "bytes": 865,
+      "sha256": "cd7508a9d91cd536a2f4ba6889961c585e286d01334507b8c34b6716ce45e220"
     },
     {
       "path": "certificates/frontier/paired_recurrence/verification.json",
@@ -3889,8 +3899,8 @@
     },
     {
       "path": "scripts/verify.py",
-      "bytes": 14599,
-      "sha256": "fa392fdf94134d0a66bd26376043f6d74ffc8be7a308dead337d00c54711b142"
+      "bytes": 15101,
+      "sha256": "b0576f67957540b5c01eef1842ea4eca2a3daab90f0eef518a59d84749a1723e"
     },
     {
       "path": "scripts/volunteer/Dockerfile.lean",
