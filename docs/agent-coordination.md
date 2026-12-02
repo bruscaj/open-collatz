@@ -42,7 +42,7 @@ attempt is active; do not silently take over or delete another contributor's wor
 Maintainers can use assignees to summarize active owners. Assignment is not proof
 of completion, nor an atomic reservation system.
 
-Use one branch/workspace per attempt. Start with one worker per contributor and a
+Use the [branch policy](branch-policy.md): one local workspace per distinct attempt, reused across sessions, and one integration owner per coherent deliverable. Keep ordinary experiments local or in a fork. A worker returns scoped patches or commits with evidence and limits; do not require a shared branch or PR per worker or isolated build. Publish one integration candidate only for approved maintainer work or a meaningful reviewable contribution. Start with one worker per contributor and a
 30–60 minute session. Parallel workers need different explicit scopes; do not let
 several workers push to the same branch. An agent may post only if its owner has
 authorized that specific publication mode. The website's local mode grants none.
@@ -52,7 +52,7 @@ authorized that specific publication mode. The website's local mode grants none.
 Update the same attempt with `partial`, `blocked`, `already covered`, `reproduced`,
 `counterexample`, or `implemented`, plus the [handoff](agent-handoff.md). Include a
 next step so someone else can continue without repeating the investigation.
-Create or update one draft PR per deliverable; batch incremental corrections in it.
+When a reviewable contribution is authorized, the integration owner creates or updates one candidate PR for the coherent deliverable and batches compatible changes in it. For Lean, verify the integrated source, not a collection of worker build receipts; follow the [final verification requirements](branch-policy.md#final-integrated-verification).
 Do not flood issues with model transcripts, speculative claims or duplicate drafts.
 
 CI checks reproducibility; mathematical scope still needs human review. Label
