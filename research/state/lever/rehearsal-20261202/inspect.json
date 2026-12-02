@@ -1,0 +1,17 @@
+{
+  "timestamp_utc": "2026-12-02T22:51:42.208944+00:00",
+  "cwd": "/workspace/scratch/83c04132986f/framework-evidence/lever-appendix-20261202",
+  "argv": [
+    "/workspace/scratch/83c04132986f/lean-tools/lean-4.33.1-linux/bin/lean",
+    "Inspect.lean"
+  ],
+  "environment_override": {
+    "LEAN_PATH": "/workspace/scratch/83c04132986f/framework-evidence/lever-appendix-20261202"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 0.288129,
+  "stdout": "@Lever.lemma1_exact_values : \u2200 {N : Type} {G : Lever.Graph N} {V : N \u2192 Option.{0} Nat},\n  Lever.IsBackup G V \u2192\n    \u2200 (n : N),\n      (\u2200 (k : Nat), Eq.{1} (V n) (some.{0} k) \u2194 Lever.Sol G n k \u2227 \u2200 (k' : Nat), Lever.Sol G n k' \u2192 LE.le.{0} k k') \u2227\n        (Eq.{1} (V n) none.{0} \u2194 \u2200 (k : Nat), \u00acLever.Sol G n k)\n'Lever.lemma1_exact_values' depends on axioms: [propext, Quot.sound]\n'Lever.backup_sound' depends on axioms: [propext, Quot.sound]\n'Lever.backup_le' depends on axioms: [propext, Quot.sound]\nstructure Lever.Graph (N : Type) : Type\nnumber of parameters: 1\nfields:\n  Lever.Graph.kind : N \u2192 Lever.Kind\n  Lever.Graph.ch : N \u2192 List N\n  Lever.Graph.cost : N \u2192 N \u2192 Nat\n  Lever.Graph.rank : N \u2192 Nat\n  Lever.Graph.acyclic : \u2200 (n d : N), d \u2208 self.ch n \u2192 self.rank d < self.rank n\nconstructor:\n  Lever.Graph.mk {N : Type} (kind : N \u2192 Lever.Kind) (ch : N \u2192 List N) (cost : N \u2192 N \u2192 Nat) (rank : N \u2192 Nat)\n    (acyclic : \u2200 (n d : N), d \u2208 ch n \u2192 rank d < rank n) : Lever.Graph N\nstructure Lever.IsBackup {N : Type} (G : Lever.Graph N) (V : N \u2192 Option Nat) : Prop\nnumber of parameters: 3\nfields:\n  Lever.IsBackup.or_eq : \u2200 (n : N),\n      G.kind n = Lever.Kind.or \u2192 V n = Lever.minE (List.map (fun d => Lever.addE (G.cost n d) (V d)) (G.ch n))\n  Lever.IsBackup.and_eq : \u2200 (n : N),\n      G.kind n = Lever.Kind.and \u2192 V n = Lever.sumE (List.map (fun d => Lever.addE (G.cost n d) (V d)) (G.ch n))\nconstructor:\n  Lever.IsBackup.mk {N : Type} {G : Lever.Graph N} {V : N \u2192 Option Nat}\n    (or_eq :\n      \u2200 (n : N),\n        G.kind n = Lever.Kind.or \u2192 V n = Lever.minE (List.map (fun d => Lever.addE (G.cost n d) (V d)) (G.ch n)))\n    (and_eq :\n      \u2200 (n : N),\n        G.kind n = Lever.Kind.and \u2192 V n = Lever.sumE (List.map (fun d => Lever.addE (G.cost n d) (V d)) (G.ch n))) :\n    Lever.IsBackup G V\n",
+  "stderr": "",
+  "inspection_file_sha256": "105a004fdb1112c5e64e5f2161dcac952cacdf009907c8d1b7dd632d4894111c",
+  "source_sha256_after": "5f8beaa575288f206ead422d9528f24570c6d8354882c85dda8e41349b931a18"
+}

@@ -1,0 +1,86 @@
+{
+  "scope": "Official LEVER v1 Appendix D Listing 6 theoretical lemma replay only; not the proof-search algorithm or benchmark reproduction",
+  "source": {
+    "source": "https://arxiv.org/src/2610.11862v1",
+    "source_archive_member": "code/Lemma1.lean",
+    "html": "https://arxiv.org/html/2610.11862v1#LST6",
+    "html_download_equals_archive_member": true,
+    "archive_bytes": 111807,
+    "archive_sha256": "8b5d825217ddce70decbb30bf1cc910929938b925b5fa83840fb2326072a7c09",
+    "code_bytes": 8991,
+    "code_sha256": "5f8beaa575288f206ead422d9528f24570c6d8354882c85dda8e41349b931a18",
+    "code_lines": 220,
+    "modifications": []
+  },
+  "paper_title": "LEVER: Adaptive Cost-Aware Proof Search Over AND/OR Graphs",
+  "paper_authors": [
+    "Nihal Jain",
+    "Shuangjie Yao",
+    "Begum Cicekdag",
+    "Zhuo Zhang",
+    "Suman Jana"
+  ],
+  "paper_abstract_url": "https://arxiv.org/abs/2610.11862v1",
+  "paper_license": "CC BY 4.0",
+  "paper_license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "separate_software_license_confirmed": false,
+  "source_archive_contains_separate_license_file": false,
+  "official_runnable_search_release_confirmed": false,
+  "author_primary_sources": [
+    "https://nihaljn.github.io/research/",
+    "https://nihaljn.github.io/",
+    "https://github.com/nihaljn"
+  ],
+  "theorem": "Lever.lemma1_exact_values",
+  "axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "compile": {
+    "argv": [
+      "/workspace/scratch/83c04132986f/lean-tools/lean-4.33.1-linux/bin/lean",
+      "-o",
+      "Lemma1.olean",
+      "Lemma1.lean"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 1.933027,
+    "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+    "lean_binary_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550"
+  },
+  "inspection": {
+    "argv": [
+      "/workspace/scratch/83c04132986f/lean-tools/lean-4.33.1-linux/bin/lean",
+      "Inspect.lean"
+    ],
+    "environment_override": {
+      "LEAN_PATH": "/workspace/scratch/83c04132986f/framework-evidence/lever-appendix-20261202"
+    },
+    "exit_code": 0,
+    "elapsed_seconds": 0.288129,
+    "inspection_file_sha256": "105a004fdb1112c5e64e5f2161dcac952cacdf009907c8d1b7dd632d4894111c",
+    "source_sha256_after": "5f8beaa575288f206ead422d9528f24570c6d8354882c85dda8e41349b931a18"
+  },
+  "outputs": {
+    "compile_stdout": "compile.stdout.txt",
+    "compile_stderr": "compile.stderr.txt",
+    "inspection_stdout": "inspect.stdout.txt",
+    "inspection_stderr": "inspect.stderr.txt"
+  },
+  "modified_author_bytes": false,
+  "search_code_written": false,
+  "paid_api_calls": 0,
+  "benchmark_runs": 0,
+  "remote_writes": 0,
+  "archived_files": {
+    "author_source": "Lemma1.lean.txt",
+    "local_inspection": "Inspect.lean.txt",
+    "format": "Original bytes saved as text evidence; copy to a separate scratch directory using the original .lean filenames to replay."
+  },
+  "search_llm_calls": 0,
+  "credit": {
+    "original_mathematical_source": "Nihal Jain, Shuangjie Yao, Begum Cicekdag, Zhuo Zhang, Suman Jana; LEVER arXiv:2610.11862v1 Appendix D Listing 6",
+    "local_replay": "GPT-6 Astra Pro extracted, inspected, byte-compared and replayed the unchanged authors' file; added only a separate inspection file and evidence notes",
+    "independent_human_review_recorded": false
+  }
+}

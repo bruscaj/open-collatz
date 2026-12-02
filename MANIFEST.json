@@ -63,11 +63,6 @@
       "sha256": "50c943164031268d6072f8be779855b6050611cf2f16f48852d576a5fa422e05"
     },
     {
-      "path": ".github/workflows/framework-starter-smoke.yml",
-      "bytes": 5625,
-      "sha256": "7aa8c595cfdaaeb7e3a200da19730755cf1d3125af060356e4f4c8e86eb3df44"
-    },
-    {
       "path": ".github/workflows/overview.yml",
       "bytes": 1582,
       "sha256": "7d600c43b5ac48c87cf90edaf352d09641aba07871bba63ac07d96dba68cb802"
@@ -3879,8 +3874,8 @@
     },
     {
       "path": "research/state/NATIVE_REHEARSAL_20261202.md",
-      "bytes": 17018,
-      "sha256": "f42005c6ef61e3d1cf8056572faa756216ec21f2497d35ef04bcc7cc0dd98d7f"
+      "bytes": 20436,
+      "sha256": "35257bd78558135c652ecc68e19213b888d3ec10c4eff2c375c2825b2dc54798"
     },
     {
       "path": "research/state/README.md",
@@ -3889,8 +3884,8 @@
     },
     {
       "path": "research/state/START_HERE.md",
-      "bytes": 6932,
-      "sha256": "256cb2f1ebfde5bd3d0e642569bbd4e4b3e36e89a103c4cd3e486b742fdf1cfb"
+      "bytes": 7203,
+      "sha256": "ec993ad079ab6f33c643dbe6ffe76e0cf0339895342833fe04a768aa72046aba"
     },
     {
       "path": "research/state/choir/README.md",
@@ -3946,6 +3941,66 @@
       "path": "research/state/lean/starter-workflow-example.yml",
       "bytes": 5625,
       "sha256": "7aa8c595cfdaaeb7e3a200da19730755cf1d3125af060356e4f4c8e86eb3df44"
+    },
+    {
+      "path": "research/state/lever/rehearsal-20261202/Inspect.lean.txt",
+      "bytes": 225,
+      "sha256": "105a004fdb1112c5e64e5f2161dcac952cacdf009907c8d1b7dd632d4894111c"
+    },
+    {
+      "path": "research/state/lever/rehearsal-20261202/Lemma1.lean.txt",
+      "bytes": 8991,
+      "sha256": "5f8beaa575288f206ead422d9528f24570c6d8354882c85dda8e41349b931a18"
+    },
+    {
+      "path": "research/state/lever/rehearsal-20261202/README.md",
+      "bytes": 6405,
+      "sha256": "3e85be48eefb1a1948e4fc5fa71ecfeb9069c42ba883a52a29e14eb91dbc134c"
+    },
+    {
+      "path": "research/state/lever/rehearsal-20261202/SHA256SUMS",
+      "bytes": 896,
+      "sha256": "74cd8e723e224df9543bfd98ffc26164a5a79e96aaa07169e567f9558a3dc552"
+    },
+    {
+      "path": "research/state/lever/rehearsal-20261202/compile.json",
+      "bytes": 587,
+      "sha256": "18d1b9bad7031754da17616e53bd92968971c7cb9a5cafa7f9ea3654e57e0f3b"
+    },
+    {
+      "path": "research/state/lever/rehearsal-20261202/compile.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "research/state/lever/rehearsal-20261202/compile.stdout.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "research/state/lever/rehearsal-20261202/inspect.json",
+      "bytes": 2666,
+      "sha256": "87f9e3edbac9d3001d2eab084a24c522ff172cc7ed63bc62b597e119d9e6ea47"
+    },
+    {
+      "path": "research/state/lever/rehearsal-20261202/inspect.stderr.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "research/state/lever/rehearsal-20261202/inspect.stdout.txt",
+      "bytes": 1858,
+      "sha256": "42a900f414f5d4010c4e31ef65ce9a6599ba17d2bebacfa77db0737640517a61"
+    },
+    {
+      "path": "research/state/lever/rehearsal-20261202/receipt.json",
+      "bytes": 3383,
+      "sha256": "ca7d3356a5be3332b82209e8ed131d135c2e594b0212a9ea456b58d0ab128632"
+    },
+    {
+      "path": "research/state/lever/rehearsal-20261202/source.json",
+      "bytes": 467,
+      "sha256": "1084eab941a1e808f0d3c742529e770afcd9af1f1ba4020c59d001b18d190121"
     },
     {
       "path": "research/state/opn/README.md",

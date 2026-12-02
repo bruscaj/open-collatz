@@ -56,6 +56,12 @@ lake build
 
 The zero-context patch is guarded by the exact input hash; it changes only the five proof placeholders. Copy `frozen-types.lean.txt` into that scratch directory as `FrozenTypes.lean`, then run `lake env lean FrozenTypes.lean`. For a historical replay, generate the baseline without `--experimental-lean-427` and select the official 4.24.0 binary directory instead. Each native comparator workspace is generated from explicit base/head commits as recorded below; generating one does not run the comparator.
 
+## Hosted starter check and one-off workflow retirement
+
+The [hosted starter run 46988451312](https://github.com/bruscaj/open-collatz/actions/runs/46988451312/job/143848530256) succeeded on exact head `a122e57dfa285736c33f8b2d95de7da0778cd509`, exercising the TOML benchmark generator under Lean 4.27.0 and pinned Choir `75bc39e40c55542d445653356778c21ada4a66ff`. Its logged receipt reports `run_add` changing from `sorryAx` to `propext`, the original statement `unchanged`, the weakened control `changed`, and four placeholders remaining. It explicitly records `full_native_pr_gate_run: false` and `live_task_created: false`. The [earlier starter run 46725149539](https://github.com/bruscaj/open-collatz/actions/runs/46725149539) also succeeded on `becdcb0f09317fb8cafc796442085bebea5f34f0`; neither run establishes full native acceptance.
+
+The prior PR handoff called for retiring the active trigger after inspecting its verdict. With the new generator's hosted result now observed, the one-off `.github/workflows/framework-starter-smoke.yml` is removed. Its byte-identical [inert workflow example](lean/starter-workflow-example.yml) remains available for an explicitly authorized scratch replay. The required release-verification and site-snapshot workflows are unchanged. On this parent head, [site snapshot run 46988450859](https://github.com/bruscaj/open-collatz/actions/runs/46988450859) completed with its test job successful and its publication job skipped.
+
 ## Native Choir gaps found by execution
 
 1. **Lake configuration.** Before the fix, `python -m gate.verify.comparator_cli --base-sha HEAD --head-sha HEAD --target-file Pilot.lean --target-decl Collatz.Physical.run_add --workspace-dir <fresh-dir>` failed with `fatal: path 'lakefile.toml' does not exist in 'HEAD'`, exit 2. After the fix the same native CLI materialized five applicable workspaces, with base configuration and sources read from immutable local Git commits. Without `--comparator-bin`, its expected outcome is `not-run`, exit 0. This outcome is not acceptance.
@@ -92,6 +98,12 @@ The [OPN receipt](opn/rehearsal-20261202/receipt.json) and captured native verdi
 
 The first positive run's kernel/metaprogram stage took 123.7 seconds including initial helper preparation. The later controls took approximately 0.7 seconds (header rejection), 69.1 seconds (unfinished-proof rejection), and 76.6 seconds (partial assembly). These are local setup/check times, not comparable framework throughput or contributor effort measurements. No paid model/API service was used for these checks.
 
+## LEVER: exact official appendix replay
+
+The [official v1 source archive](https://arxiv.org/src/2610.11862v1) includes `code/Lemma1.lean`, the 8,991-byte original file behind [Appendix D, Listing 6](https://arxiv.org/html/2610.11862v1#LST6). Its bytes match the HTML code download. The unchanged file compiled with the existing Lean 4.33.1 runtime; a separate import inspection reports `Lever.lemma1_exact_values`, `Lever.backup_sound` and `Lever.backup_le` depend exactly on `propext` and `Quot.sound`, with no `sorryAx`. The theorem assumes a rank-acyclic graph with natural-number edge costs and a value function satisfying the AND/OR backup equations; it characterizes exact least solution costs and absence of solutions.
+
+The [preserved listing, attribution, commands and receipt](lever/rehearsal-20261202/README.md) identify authors Nihal Jain, Shuangjie Yao, Begum Cicekdag, Zhuo Zhang and Suman Jana, exact source hashes, printed type, captured outputs and the paper's CC BY 4.0 notice. No separate software licence is inferred. This is a replay of the authors' theoretical lemma, not the adaptive search algorithm or the paper's benchmark results. A bounded check of the exact paper and first-author links still did not confirm an official runnable search release. That release and its licence remain the next prerequisite for algorithm reproduction; no substitute search implementation was written.
+
 ## Next contribution experiment
 
 First finish the missing Choir host checks. Then use one operator to rehearse a complete five-task record through each candidate route before inviting a second participant. The trial should answer whether a participant's result becomes an exact, reviewable contribution with acceptable effort. It should not reward framework count or generated task count.
@@ -117,3 +129,5 @@ The present run establishes a known-answer baseline and finds concrete integrati
 `OC_CHOIR_CHECKOUT=<exact-pinned-checkout> python3 -m unittest discover -s scripts/research_state -v` passed all 68 tests, including the real five-task serializer/intake round trip. The benchmark built with the new TOML configuration at both 4.24.0 and 4.27.0. Every preserved receipt labels helper checks, native workspace generation, native local pregate and unrun gates separately.
 
 `make check` passed with the 944-file manifest and the repository quick-verification scope. The known-answer patch was reapplied to a clean frozen input and reproduced the recorded final source SHA-256. Saved OPN verdicts agree with their exact unsigned attestations and cache receipts. The final evidence-only recording was followed by a manifest refresh and byte/hash check.
+
+The later LEVER evidence and one-off workflow cleanup passed `python3 scripts/scoped_ci.py docs` with the refreshed 955-file manifest, relative documentation links, and `git diff --check`. The archived Lean source and inspection files were checked byte-for-byte against the replayed originals, and all archived SHA-256 entries matched. The inert starter example and required verification workflows retained their parent bytes. This follow-up did not change the executable mathematical implementation or rerun the full mathematical suite.

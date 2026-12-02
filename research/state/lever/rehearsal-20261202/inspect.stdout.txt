@@ -1,0 +1,35 @@
+@Lever.lemma1_exact_values : ∀ {N : Type} {G : Lever.Graph N} {V : N → Option.{0} Nat},
+  Lever.IsBackup G V →
+    ∀ (n : N),
+      (∀ (k : Nat), Eq.{1} (V n) (some.{0} k) ↔ Lever.Sol G n k ∧ ∀ (k' : Nat), Lever.Sol G n k' → LE.le.{0} k k') ∧
+        (Eq.{1} (V n) none.{0} ↔ ∀ (k : Nat), ¬Lever.Sol G n k)
+'Lever.lemma1_exact_values' depends on axioms: [propext, Quot.sound]
+'Lever.backup_sound' depends on axioms: [propext, Quot.sound]
+'Lever.backup_le' depends on axioms: [propext, Quot.sound]
+structure Lever.Graph (N : Type) : Type
+number of parameters: 1
+fields:
+  Lever.Graph.kind : N → Lever.Kind
+  Lever.Graph.ch : N → List N
+  Lever.Graph.cost : N → N → Nat
+  Lever.Graph.rank : N → Nat
+  Lever.Graph.acyclic : ∀ (n d : N), d ∈ self.ch n → self.rank d < self.rank n
+constructor:
+  Lever.Graph.mk {N : Type} (kind : N → Lever.Kind) (ch : N → List N) (cost : N → N → Nat) (rank : N → Nat)
+    (acyclic : ∀ (n d : N), d ∈ ch n → rank d < rank n) : Lever.Graph N
+structure Lever.IsBackup {N : Type} (G : Lever.Graph N) (V : N → Option Nat) : Prop
+number of parameters: 3
+fields:
+  Lever.IsBackup.or_eq : ∀ (n : N),
+      G.kind n = Lever.Kind.or → V n = Lever.minE (List.map (fun d => Lever.addE (G.cost n d) (V d)) (G.ch n))
+  Lever.IsBackup.and_eq : ∀ (n : N),
+      G.kind n = Lever.Kind.and → V n = Lever.sumE (List.map (fun d => Lever.addE (G.cost n d) (V d)) (G.ch n))
+constructor:
+  Lever.IsBackup.mk {N : Type} {G : Lever.Graph N} {V : N → Option Nat}
+    (or_eq :
+      ∀ (n : N),
+        G.kind n = Lever.Kind.or → V n = Lever.minE (List.map (fun d => Lever.addE (G.cost n d) (V d)) (G.ch n)))
+    (and_eq :
+      ∀ (n : N),
+        G.kind n = Lever.Kind.and → V n = Lever.sumE (List.map (fun d => Lever.addE (G.cost n d) (V d)) (G.ch n))) :
+    Lever.IsBackup G V

@@ -1,0 +1,220 @@
+/-!
+# LEVER, Lemma 1 (Exact values)
+
+"For any nonnegative cost that adds along edges, the backed-up value `V(r)` is
+exactly the cost of the cheapest solution subgraph of the graph built so far."
+
+Formalization (core Lean 4, no Mathlib):
+* Costs are natural numbers (nonnegative by construction); `∞` is `none : Option Nat`.
+* The graph is a finite-branching AND/OR DAG; acyclicity is witnessed by a `rank`
+  that strictly decreases along every edge.
+* A solution subgraph is defined inductively; its cost adds edge costs along every
+  occurrence (the tree unfolding), which is what the backup of §3.1 computes.
+* `V` is *any* function satisfying the backup equations of §3.1. We prove it equals
+  the optimal solution cost at every node (so the backup is also unique), and that a
+  backed-up `∞` means no solution subgraph exists.
+-/
+
+namespace Lever
+
+inductive Kind where
+  | or
+  | and
+  deriving DecidableEq
+
+structure Graph (N : Type) where
+  kind    : N → Kind
+  ch      : N → List N
+  cost    : N → N → Nat
+  rank    : N → Nat
+  acyclic : ∀ n d, d ∈ ch n → rank d < rank n
+
+/-! ### Extended naturals `Option Nat` (`none = ∞`) -/
+
+def addE (a : Nat) : Option Nat → Option Nat
+  | none   => none
+  | some b => some (a + b)
+
+/-- Binary sum on `Option Nat`; `∞` absorbs. -/
+def add2 : Option Nat → Option Nat → Option Nat
+  | some a, some b => some (a + b)
+  | _, _           => none
+
+/-- Binary min on `Option Nat`; `∞` is the identity. -/
+def min2 : Option Nat → Option Nat → Option Nat
+  | none,   r      => r
+  | some a, none   => some a
+  | some a, some b => some (min a b)
+
+/-- Sum; empty sum is `0`: a childless AND node is solved. -/
+def sumE : List (Option Nat) → Option Nat
+  | []      => some 0
+  | x :: xs => add2 x (sumE xs)
+
+/-- Minimum; empty min is `∞`: a childless OR node is unsolved. -/
+def minE : List (Option Nat) → Option Nat
+  | []      => none
+  | x :: xs => min2 x (minE xs)
+
+def sumN : List Nat → Nat
+  | []      => 0
+  | x :: xs => x + sumN xs
+
+/-! ### Solution subgraphs and backed-up values -/
+
+/-- `Sol G n k`: a solution subgraph rooted at `n` exists with total cost `k`. -/
+inductive Sol {N : Type} (G : Graph N) : N → Nat → Prop where
+  | or  {n d : N} {k : Nat} :
+      G.kind n = .or → d ∈ G.ch n → Sol G d k → Sol G n (G.cost n d + k)
+  | and {n : N} (k : N → Nat) :
+      G.kind n = .and → (∀ d ∈ G.ch n, Sol G d (k d)) →
+      Sol G n (sumN ((G.ch n).map fun d => G.cost n d + k d))
+
+/-- The backup equations of §3.1. -/
+structure IsBackup {N : Type} (G : Graph N) (V : N → Option Nat) : Prop where
+  or_eq  : ∀ n, G.kind n = .or →
+    V n = minE ((G.ch n).map fun d => addE (G.cost n d) (V d))
+  and_eq : ∀ n, G.kind n = .and →
+    V n = sumE ((G.ch n).map fun d => addE (G.cost n d) (V d))
+
+/-! ### Auxiliary lemmas -/
+
+theorem minE_mem : ∀ (l : List (Option Nat)) (k : Nat), minE l = some k → some k ∈ l
+  | [], k, h => by simp [minE] at h
+  | x :: xs, k, h => by
+    cases x with
+    | none => simp only [minE, min2] at h; exact List.mem_cons_of_mem _ (minE_mem xs k h)
+    | some a =>
+      cases hr : minE xs with
+      | none => simp [minE, min2, hr] at h; simp [h]
+      | some b =>
+        simp only [minE, min2, hr, Option.some.injEq] at h
+        by_cases hab : a ≤ b
+        · simp only [Nat.min_def, if_pos hab] at h; simp [h]
+        · simp only [Nat.min_def, if_neg hab] at h; subst h
+          exact List.mem_cons_of_mem _ (minE_mem xs b hr)
+
+theorem minE_le : ∀ (l : List (Option Nat)) (a : Nat), some a ∈ l →
+    ∃ k, minE l = some k ∧ k ≤ a
+  | [], a, h => by simp at h
+  | x :: xs, a, h => by
+    rcases List.mem_cons.mp h with h | h
+    · subst h
+      cases hr : minE xs with
+      | none => exact ⟨a, by simp [minE, min2, hr], Nat.le_refl _⟩
+      | some b => exact ⟨min a b, by simp [minE, min2, hr], Nat.min_le_left _ _⟩
+    · obtain ⟨k, hk, hka⟩ := minE_le xs a h
+      cases x with
+      | none => exact ⟨k, by simp [minE, min2, hk], hka⟩
+      | some c =>
+        exact ⟨min c k, by simp [minE, min2, hk],
+          Nat.le_trans (Nat.min_le_right _ _) hka⟩
+
+theorem sumE_some_all : ∀ (l : List (Option Nat)) (k : Nat), sumE l = some k →
+    ∀ x ∈ l, ∃ j, x = some j
+  | [], _, _, x, hx => by simp at hx
+  | y :: ys, k, h, x, hx => by
+    cases y with
+    | none => simp [sumE, add2] at h
+    | some a =>
+      cases hr : sumE ys with
+      | none => simp [sumE, add2, hr] at h
+      | some b =>
+        rcases List.mem_cons.mp hx with hx | hx
+        · exact ⟨a, hx⟩
+        · exact sumE_some_all ys b hr x hx
+
+theorem sumE_map_of_all {N : Type} (c : N → Nat) (V : N → Option Nat) :
+    ∀ l : List N, (∀ d ∈ l, ∃ j, V d = some j) →
+    sumE (l.map fun d => addE (c d) (V d)) = some (sumN (l.map fun d => c d + (V d).getD 0))
+  | [], _ => rfl
+  | d :: ds, h => by
+    obtain ⟨j, hj⟩ := h d (List.mem_cons_self ..)
+    have ih := sumE_map_of_all c V ds (fun e he => h e (List.mem_cons_of_mem _ he))
+    rw [List.map_cons, List.map_cons, sumE, sumN, ih, hj]; rfl
+
+theorem sumN_mono {N : Type} (f g : N → Nat) :
+    ∀ l : List N, (∀ d ∈ l, f d ≤ g d) → sumN (l.map f) ≤ sumN (l.map g)
+  | [], _ => Nat.le_refl _
+  | d :: ds, h => by
+    simp only [List.map, sumN]
+    exact Nat.add_le_add (h d (List.mem_cons_self ..))
+      (sumN_mono f g ds (fun e he => h e (List.mem_cons_of_mem _ he)))
+
+/-! ### Main results -/
+
+section
+variable {N : Type} {G : Graph N} {V : N → Option Nat}
+
+/-- Soundness: a finite backed-up value is realized by some solution subgraph. -/
+theorem backup_sound (hV : IsBackup G V) :
+    ∀ (r : Nat) (n : N), G.rank n < r → ∀ k, V n = some k → Sol G n k
+  | 0, _, hr, _, _ => absurd hr (Nat.not_lt_zero _)
+  | r + 1, n, hr, k, hk => by
+    have ih : ∀ d ∈ G.ch n, ∀ j, V d = some j → Sol G d j := fun d hd =>
+      backup_sound hV r d (Nat.lt_of_lt_of_le (G.acyclic n d hd) (Nat.le_of_lt_succ hr))
+    cases hkind : G.kind n with
+    | or =>
+      rw [hV.or_eq n hkind] at hk
+      obtain ⟨d, hd, hdk⟩ := List.mem_map.mp (minE_mem _ _ hk)
+      cases hVd : V d with
+      | none => simp [hVd, addE] at hdk
+      | some j =>
+        simp only [hVd, addE, Option.some.injEq] at hdk
+        subst hdk
+        exact Sol.or hkind hd (ih d hd j hVd)
+    | and =>
+      rw [hV.and_eq n hkind] at hk
+      have hall : ∀ d ∈ G.ch n, ∃ j, V d = some j := by
+        intro d hd
+        obtain ⟨x, hx⟩ := sumE_some_all _ k hk _ (List.mem_map_of_mem hd)
+        cases hVd : V d with
+        | none => simp [hVd, addE] at hx
+        | some j => exact ⟨j, rfl⟩
+      rw [sumE_map_of_all (G.cost n) V _ hall, Option.some.injEq] at hk
+      subst hk
+      refine Sol.and (fun d => (V d).getD 0) hkind (fun d hd => ?_)
+      obtain ⟨j, hj⟩ := hall d hd
+      exact ih d hd _ (by simp [hj])
+
+/-- Optimality: every solution subgraph costs at least the backed-up value
+(in particular the backed-up value is finite whenever a solution exists). -/
+theorem backup_le (hV : IsBackup G V) {n : N} {k : Nat} (h : Sol G n k) :
+    ∃ v, V n = some v ∧ v ≤ k := by
+  induction h with
+  | @or n d k hkind hd _ ih =>
+    obtain ⟨v, hv, hvk⟩ := ih
+    obtain ⟨m, hm, hmk⟩ := minE_le ((G.ch n).map fun d => addE (G.cost n d) (V d))
+      (G.cost n d + v) (List.mem_map.mpr ⟨d, hd, by simp [hv, addE]⟩)
+    exact ⟨m, (hV.or_eq n hkind).trans hm, Nat.le_trans hmk (Nat.add_le_add_left hvk _)⟩
+  | @and n k hkind _ ih =>
+    have hall : ∀ d ∈ G.ch n, ∃ j, V d = some j := fun d hd =>
+      let ⟨v, hv, _⟩ := ih d hd; ⟨v, hv⟩
+    refine ⟨_, (hV.and_eq n hkind).trans (sumE_map_of_all (G.cost n) V _ hall), ?_⟩
+    apply sumN_mono
+    intro d hd
+    obtain ⟨v, hv, hvk⟩ := ih d hd
+    simpa [hv] using Nat.add_le_add_left hvk (G.cost n d)
+
+/-- **Lemma 1 (Exact values).** If `V` satisfies the backup equations on an acyclic
+AND/OR graph with nonnegative additive costs, then at every node `n` (in particular the
+root `r`): `V n = some k` iff `k` is the minimum cost of a solution subgraph rooted at `n`,
+and `V n = ∞` iff no solution subgraph rooted at `n` exists. -/
+theorem lemma1_exact_values (hV : IsBackup G V) (n : N) :
+    (∀ k, V n = some k ↔ (Sol G n k ∧ ∀ k', Sol G n k' → k ≤ k')) ∧
+    (V n = none ↔ ∀ k, ¬ Sol G n k) := by
+  have sound := fun k => backup_sound hV (G.rank n + 1) n (Nat.lt_succ_self _) k
+  refine ⟨fun k => ⟨fun hk => ⟨sound k hk, fun k' h' => ?_⟩, fun ⟨hs, hmin⟩ => ?_⟩,
+          ⟨fun hn k hs => ?_, fun hno => ?_⟩⟩
+  · obtain ⟨v, hv, hvk⟩ := backup_le hV h'
+    rw [hk, Option.some.injEq] at hv; exact hv ▸ hvk
+  · obtain ⟨v, hv, hvk⟩ := backup_le hV hs
+    have := hmin v (sound v hv)
+    rw [hv, Nat.le_antisymm hvk this]
+  · obtain ⟨v, hv, _⟩ := backup_le hV hs; rw [hn] at hv; cases hv
+  · cases hVn : V n with
+    | none => rfl
+    | some v => exact absurd (sound v hVn) (hno v)
+
+end
+end Lever

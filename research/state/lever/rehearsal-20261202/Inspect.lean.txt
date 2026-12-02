@@ -1,0 +1,9 @@
+import Lemma1
+
+set_option pp.universes true in
+#check @Lever.lemma1_exact_values
+#print axioms Lever.lemma1_exact_values
+#print axioms Lever.backup_sound
+#print axioms Lever.backup_le
+#print Lever.Graph
+#print Lever.IsBackup

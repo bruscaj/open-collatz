@@ -1,0 +1,16 @@
+{
+  "timestamp_utc": "2026-12-02T22:51:31.445166+00:00",
+  "cwd": "/workspace/scratch/83c04132986f/framework-evidence/lever-appendix-20261202",
+  "argv": [
+    "/workspace/scratch/83c04132986f/lean-tools/lean-4.33.1-linux/bin/lean",
+    "-o",
+    "Lemma1.olean",
+    "Lemma1.lean"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 1.933027,
+  "stdout": "",
+  "stderr": "",
+  "lean_version": "Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "lean_binary_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550"
+}
