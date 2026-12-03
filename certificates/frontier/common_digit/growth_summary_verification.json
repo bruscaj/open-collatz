@@ -1,0 +1,769 @@
+{
+  "schema": 1,
+  "source_commit": "30a925319f00395d84beb71c27bbcc62d0c3fb81",
+  "source_module_sha256": "64899d694ab96ef80f1385f64a68dca520f811a9c7f057b7415941affdc423ca",
+  "scope": "Exact finite observables for the fixed H7 triple; reused dynamics, not an independent dynamics audit",
+  "schedule": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+  ],
+  "initial_phase": 0,
+  "initial_arms": [
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "max_depth": 14,
+  "arithmetic": "Integer cylinder masses and exact rational moments; no floating logarithms",
+  "binomial_marginals_checked": 45,
+  "covariance_entries_checked": 135,
+  "occupation_entries_checked": 135,
+  "total_variation_laws_checked": 15,
+  "child_transitions": {
+    "marked_complete": 31680,
+    "quotient": 15450
+  },
+  "rejected_controls": [
+    "non-power-three slope",
+    "equal-count pruning",
+    "missing covariance factor 1/2",
+    "missing total-variation factor 1/2"
+  ],
+  "equal_count_nonpersistence": "All counts equal at depth zero; neither one-tick child has equal counts",
+  "comparison": [
+    {
+      "depth": 0,
+      "denominator": 1,
+      "complete_states": 1,
+      "quotient_states": 1,
+      "growth_count_vectors": 1,
+      "joint_growth_law_sha256": "4a66720a1cce6f11f7b75d6677201c1f6d191061ccdf3b181e32d70e358789d7",
+      "covariance": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "pairwise_growth_second_moments": [
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "total_variation_to_diagonal_binomial": "0",
+      "fusion_probability": "0",
+      "nonfusion_probability": "1",
+      "equal_counts_but_unfused_probability": "1",
+      "expected_truncated_fusion_time": "0",
+      "normalized_covariance_entry_error_bound": null
+    },
+    {
+      "depth": 1,
+      "denominator": 2,
+      "complete_states": 2,
+      "quotient_states": 2,
+      "growth_count_vectors": 2,
+      "joint_growth_law_sha256": "6c0f4bf55980b4abe1f66642c308b71d8692a3865c002009a256e573781bd39e",
+      "covariance": [
+        [
+          "1/4",
+          "-1/4",
+          "1/4"
+        ],
+        [
+          "-1/4",
+          "1/4",
+          "-1/4"
+        ],
+        [
+          "1/4",
+          "-1/4",
+          "1/4"
+        ]
+      ],
+      "pairwise_growth_second_moments": [
+        [
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "1",
+          "0"
+        ]
+      ],
+      "total_variation_to_diagonal_binomial": "1",
+      "fusion_probability": "0",
+      "nonfusion_probability": "1",
+      "equal_counts_but_unfused_probability": "0",
+      "expected_truncated_fusion_time": "1",
+      "normalized_covariance_entry_error_bound": "1/2"
+    },
+    {
+      "depth": 2,
+      "denominator": 4,
+      "complete_states": 4,
+      "quotient_states": 4,
+      "growth_count_vectors": 4,
+      "joint_growth_law_sha256": "eede39929b2f8ec6e31fcafad5b7474cc8074bc45c04d445a822e2a5b3b712c1",
+      "covariance": [
+        [
+          "1/2",
+          "-1/4",
+          "0"
+        ],
+        [
+          "-1/4",
+          "1/2",
+          "-1/4"
+        ],
+        [
+          "0",
+          "-1/4",
+          "1/2"
+        ]
+      ],
+      "pairwise_growth_second_moments": [
+        [
+          "0",
+          "3/2",
+          "1"
+        ],
+        [
+          "3/2",
+          "0",
+          "3/2"
+        ],
+        [
+          "1",
+          "3/2",
+          "0"
+        ]
+      ],
+      "total_variation_to_diagonal_binomial": "1",
+      "fusion_probability": "0",
+      "nonfusion_probability": "1",
+      "equal_counts_but_unfused_probability": "0",
+      "expected_truncated_fusion_time": "2",
+      "normalized_covariance_entry_error_bound": "1/2"
+    },
+    {
+      "depth": 3,
+      "denominator": 8,
+      "complete_states": 8,
+      "quotient_states": 8,
+      "growth_count_vectors": 8,
+      "joint_growth_law_sha256": "de05d5ab4c7c84248d1aa25c6f5adaa6c1f803abdaa19ed483eb732bbaf6ec73",
+      "covariance": [
+        [
+          "3/4",
+          "-3/8",
+          "0"
+        ],
+        [
+          "-3/8",
+          "3/4",
+          "-3/8"
+        ],
+        [
+          "0",
+          "-3/8",
+          "3/4"
+        ]
+      ],
+      "pairwise_growth_second_moments": [
+        [
+          "0",
+          "9/4",
+          "3/2"
+        ],
+        [
+          "9/4",
+          "0",
+          "9/4"
+        ],
+        [
+          "3/2",
+          "9/4",
+          "0"
+        ]
+      ],
+      "total_variation_to_diagonal_binomial": "1",
+      "fusion_probability": "0",
+      "nonfusion_probability": "1",
+      "equal_counts_but_unfused_probability": "0",
+      "expected_truncated_fusion_time": "3",
+      "normalized_covariance_entry_error_bound": "1/2"
+    },
+    {
+      "depth": 4,
+      "denominator": 16,
+      "complete_states": 16,
+      "quotient_states": 16,
+      "growth_count_vectors": 15,
+      "joint_growth_law_sha256": "c60d131ee821404101a4aa419a372fdcf93f07a327462578f674bab8b2cf6080",
+      "covariance": [
+        [
+          "1",
+          "-5/16",
+          "0"
+        ],
+        [
+          "-5/16",
+          "1",
+          "-5/16"
+        ],
+        [
+          "0",
+          "-5/16",
+          "1"
+        ]
+      ],
+      "pairwise_growth_second_moments": [
+        [
+          "0",
+          "21/8",
+          "2"
+        ],
+        [
+          "21/8",
+          "0",
+          "21/8"
+        ],
+        [
+          "2",
+          "21/8",
+          "0"
+        ]
+      ],
+      "total_variation_to_diagonal_binomial": "15/16",
+      "fusion_probability": "0",
+      "nonfusion_probability": "1",
+      "equal_counts_but_unfused_probability": "1/16",
+      "expected_truncated_fusion_time": "4",
+      "normalized_covariance_entry_error_bound": "1/2"
+    },
+    {
+      "depth": 5,
+      "denominator": 32,
+      "complete_states": 32,
+      "quotient_states": 31,
+      "growth_count_vectors": 26,
+      "joint_growth_law_sha256": "d1c79b25ba952b2d88e5fac3e514db6208d4ef4a7725e5d9cb61eeb3f864ef5a",
+      "covariance": [
+        [
+          "5/4",
+          "-9/32",
+          "-1/16"
+        ],
+        [
+          "-9/32",
+          "5/4",
+          "-9/32"
+        ],
+        [
+          "-1/16",
+          "-9/32",
+          "5/4"
+        ]
+      ],
+      "pairwise_growth_second_moments": [
+        [
+          "0",
+          "49/16",
+          "21/8"
+        ],
+        [
+          "49/16",
+          "0",
+          "49/16"
+        ],
+        [
+          "21/8",
+          "49/16",
+          "0"
+        ]
+      ],
+      "total_variation_to_diagonal_binomial": "15/16",
+      "fusion_probability": "1/32",
+      "nonfusion_probability": "31/32",
+      "equal_counts_but_unfused_probability": "1/32",
+      "expected_truncated_fusion_time": "5",
+      "normalized_covariance_entry_error_bound": "1/2"
+    },
+    {
+      "depth": 6,
+      "denominator": 64,
+      "complete_states": 64,
+      "quotient_states": 58,
+      "growth_count_vectors": 52,
+      "joint_growth_law_sha256": "c05defba2bb27a53d8899be3b2c3acec6583b81fe0c0dfae01cc3cc288ebb552",
+      "covariance": [
+        [
+          "3/2",
+          "-15/64",
+          "0"
+        ],
+        [
+          "-15/64",
+          "3/2",
+          "-15/64"
+        ],
+        [
+          "0",
+          "-15/64",
+          "3/2"
+        ]
+      ],
+      "pairwise_growth_second_moments": [
+        [
+          "0",
+          "111/32",
+          "3"
+        ],
+        [
+          "111/32",
+          "0",
+          "111/32"
+        ],
+        [
+          "3",
+          "111/32",
+          "0"
+        ]
+      ],
+      "total_variation_to_diagonal_binomial": "59/64",
+      "fusion_probability": "3/64",
+      "nonfusion_probability": "61/64",
+      "equal_counts_but_unfused_probability": "1/32",
+      "expected_truncated_fusion_time": "191/32",
+      "normalized_covariance_entry_error_bound": "191/384"
+    },
+    {
+      "depth": 7,
+      "denominator": 128,
+      "complete_states": 128,
+      "quotient_states": 114,
+      "growth_count_vectors": 82,
+      "joint_growth_law_sha256": "230f1c969b69c802a22d0846ba95db72acfe913857f37764e5535b9b03078830",
+      "covariance": [
+        [
+          "7/4",
+          "-25/128",
+          "1/64"
+        ],
+        [
+          "-25/128",
+          "7/4",
+          "-25/128"
+        ],
+        [
+          "1/64",
+          "-25/128",
+          "7/4"
+        ]
+      ],
+      "pairwise_growth_second_moments": [
+        [
+          "0",
+          "249/64",
+          "111/32"
+        ],
+        [
+          "249/64",
+          "0",
+          "249/64"
+        ],
+        [
+          "111/32",
+          "249/64",
+          "0"
+        ]
+      ],
+      "total_variation_to_diagonal_binomial": "29/32",
+      "fusion_probability": "3/64",
+      "nonfusion_probability": "61/64",
+      "equal_counts_but_unfused_probability": "3/64",
+      "expected_truncated_fusion_time": "443/64",
+      "normalized_covariance_entry_error_bound": "443/896"
+    },
+    {
+      "depth": 8,
+      "denominator": 256,
+      "complete_states": 255,
+      "quotient_states": 196,
+      "growth_count_vectors": 126,
+      "joint_growth_law_sha256": "94fe3a291b1eb09e2b45fab1da205ba4d403ad8206e82868fc5ae0397c05a936",
+      "covariance": [
+        [
+          "2",
+          "-47/256",
+          "1/128"
+        ],
+        [
+          "-47/256",
+          "2",
+          "-47/256"
+        ],
+        [
+          "1/128",
+          "-47/256",
+          "2"
+        ]
+      ],
+      "pairwise_growth_second_moments": [
+        [
+          "0",
+          "559/128",
+          "255/64"
+        ],
+        [
+          "559/128",
+          "0",
+          "559/128"
+        ],
+        [
+          "255/64",
+          "559/128",
+          "0"
+        ]
+      ],
+      "total_variation_to_diagonal_binomial": "229/256",
+      "fusion_probability": "17/256",
+      "nonfusion_probability": "239/256",
+      "equal_counts_but_unfused_probability": "5/128",
+      "expected_truncated_fusion_time": "63/8",
+      "normalized_covariance_entry_error_bound": "63/128"
+    },
+    {
+      "depth": 9,
+      "denominator": 512,
+      "complete_states": 507,
+      "quotient_states": 356,
+      "growth_count_vectors": 188,
+      "joint_growth_law_sha256": "80c87f2f177cc1abb23eef831ba36ad913042acac56b45a7167f06d57d12a1dd",
+      "covariance": [
+        [
+          "9/4",
+          "-49/512",
+          "17/256"
+        ],
+        [
+          "-49/512",
+          "9/4",
+          "-49/512"
+        ],
+        [
+          "17/256",
+          "-49/512",
+          "9/4"
+        ]
+      ],
+      "pairwise_growth_second_moments": [
+        [
+          "0",
+          "1201/256",
+          "559/128"
+        ],
+        [
+          "1201/256",
+          "0",
+          "1201/256"
+        ],
+        [
+          "559/128",
+          "1201/256",
+          "0"
+        ]
+      ],
+      "total_variation_to_diagonal_binomial": "111/128",
+      "fusion_probability": "39/512",
+      "nonfusion_probability": "473/512",
+      "equal_counts_but_unfused_probability": "29/512",
+      "expected_truncated_fusion_time": "2255/256",
+      "normalized_covariance_entry_error_bound": "2255/4608"
+    },
+    {
+      "depth": 10,
+      "denominator": 1024,
+      "complete_states": 1003,
+      "quotient_states": 623,
+      "growth_count_vectors": 282,
+      "joint_growth_law_sha256": "115abf0122b097615d2bffd0da5c1e1f244c080ce7736bc14c94854d68921b77",
+      "covariance": [
+        [
+          "5/2",
+          "-37/1024",
+          "41/512"
+        ],
+        [
+          "-37/1024",
+          "5/2",
+          "-37/1024"
+        ],
+        [
+          "41/512",
+          "-37/1024",
+          "5/2"
+        ]
+      ],
+      "pairwise_growth_second_moments": [
+        [
+          "0",
+          "2597/512",
+          "1239/256"
+        ],
+        [
+          "2597/512",
+          "0",
+          "2597/512"
+        ],
+        [
+          "1239/256",
+          "2597/512",
+          "0"
+        ]
+      ],
+      "total_variation_to_diagonal_binomial": "891/1024",
+      "fusion_probability": "11/128",
+      "nonfusion_probability": "117/128",
+      "equal_counts_but_unfused_probability": "45/1024",
+      "expected_truncated_fusion_time": "4983/512",
+      "normalized_covariance_entry_error_bound": "4983/10240"
+    },
+    {
+      "depth": 11,
+      "denominator": 2048,
+      "complete_states": 2005,
+      "quotient_states": 1204,
+      "growth_count_vectors": 375,
+      "joint_growth_law_sha256": "c4d7d7f9a081151759c316947625f75f7912a3c781cdf3f36b339c4e25dcdc69",
+      "covariance": [
+        [
+          "11/4",
+          "47/2048",
+          "51/512"
+        ],
+        [
+          "47/2048",
+          "11/4",
+          "47/2048"
+        ],
+        [
+          "51/512",
+          "47/2048",
+          "11/4"
+        ]
+      ],
+      "pairwise_growth_second_moments": [
+        [
+          "0",
+          "5585/1024",
+          "1357/256"
+        ],
+        [
+          "5585/1024",
+          "0",
+          "5585/1024"
+        ],
+        [
+          "1357/256",
+          "5585/1024",
+          "0"
+        ]
+      ],
+      "total_variation_to_diagonal_binomial": "1723/2048",
+      "fusion_probability": "11/128",
+      "nonfusion_probability": "117/128",
+      "equal_counts_but_unfused_probability": "149/2048",
+      "expected_truncated_fusion_time": "5451/512",
+      "normalized_covariance_entry_error_bound": "5451/11264"
+    },
+    {
+      "depth": 12,
+      "denominator": 4096,
+      "complete_states": 3959,
+      "quotient_states": 1888,
+      "growth_count_vectors": 497,
+      "joint_growth_law_sha256": "bb3d88cfd08b4ee68a98e7eea65ab1dee2d1ca8872abb3b44e633bed71fe1066",
+      "covariance": [
+        [
+          "3",
+          "429/4096",
+          "305/2048"
+        ],
+        [
+          "429/4096",
+          "3",
+          "429/4096"
+        ],
+        [
+          "305/2048",
+          "429/4096",
+          "3"
+        ]
+      ],
+      "pairwise_growth_second_moments": [
+        [
+          "0",
+          "11859/2048",
+          "5839/1024"
+        ],
+        [
+          "11859/2048",
+          "0",
+          "11859/2048"
+        ],
+        [
+          "5839/1024",
+          "11859/2048",
+          "0"
+        ]
+      ],
+      "total_variation_to_diagonal_binomial": "867/1024",
+      "fusion_probability": "195/2048",
+      "nonfusion_probability": "1853/2048",
+      "equal_counts_but_unfused_probability": "119/2048",
+      "expected_truncated_fusion_time": "5919/512",
+      "normalized_covariance_entry_error_bound": "1973/4096"
+    },
+    {
+      "depth": 13,
+      "denominator": 8192,
+      "complete_states": 7856,
+      "quotient_states": 3224,
+      "growth_count_vectors": 676,
+      "joint_growth_law_sha256": "e058d73979a248299555cc8737a8a5576244dd8dc1108c28bf512884e1224477",
+      "covariance": [
+        [
+          "13/4",
+          "1527/8192",
+          "199/1024"
+        ],
+        [
+          "1527/8192",
+          "13/4",
+          "1527/8192"
+        ],
+        [
+          "199/1024",
+          "1527/8192",
+          "13/4"
+        ]
+      ],
+      "pairwise_growth_second_moments": [
+        [
+          "0",
+          "25097/4096",
+          "3129/512"
+        ],
+        [
+          "25097/4096",
+          "0",
+          "25097/4096"
+        ],
+        [
+          "3129/512",
+          "25097/4096",
+          "0"
+        ]
+      ],
+      "total_variation_to_diagonal_binomial": "7103/8192",
+      "fusion_probability": "205/2048",
+      "nonfusion_probability": "1843/2048",
+      "equal_counts_but_unfused_probability": "269/8192",
+      "expected_truncated_fusion_time": "25529/2048",
+      "normalized_covariance_entry_error_bound": "25529/53248"
+    },
+    {
+      "depth": 14,
+      "denominator": 16384,
+      "complete_states": 15700,
+      "quotient_states": 6114,
+      "growth_count_vectors": 864,
+      "joint_growth_law_sha256": "237dd7c3e425722ed4b8f7829d9a327acb1a864d1c64113d779e78c9c23777d9",
+      "covariance": [
+        [
+          "7/2",
+          "4163/16384",
+          "929/4096"
+        ],
+        [
+          "4163/16384",
+          "7/2",
+          "4163/16384"
+        ],
+        [
+          "929/4096",
+          "4163/16384",
+          "7/2"
+        ]
+      ],
+      "pairwise_growth_second_moments": [
+        [
+          "0",
+          "53181/8192",
+          "13407/2048"
+        ],
+        [
+          "53181/8192",
+          "0",
+          "53181/8192"
+        ],
+        [
+          "13407/2048",
+          "53181/8192",
+          "0"
+        ]
+      ],
+      "total_variation_to_diagonal_binomial": "6915/8192",
+      "fusion_probability": "205/2048",
+      "nonfusion_probability": "1843/2048",
+      "equal_counts_but_unfused_probability": "457/8192",
+      "expected_truncated_fusion_time": "6843/512",
+      "normalized_covariance_entry_error_bound": "6843/14336"
+    }
+  ]
+}

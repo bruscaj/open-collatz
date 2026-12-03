@@ -45,6 +45,11 @@ with determinant `1/16`, although each conditional one-step matrix has rank one.
   controls and a streamed fusion-only comparator.
 - [quotient_timing_observations.json](quotient_timing_observations.json):
   separate local timing/allocation observations; not a deterministic gate.
+- [GROWTH_SUMMARIES.md](GROWTH_SUMMARIES.md),
+  [growth_summary_check.py](growth_summary_check.py) and
+  [growth_summary_verification.json](growth_summary_verification.json):
+  recoverable covariance and exact distance to a diagonal binomial law;
+  finite observable checks reuse the existing dynamics.
 - This handoff, the perturbation-distance source index, the existing full/all
   verifier's normal and optimized replay hooks, and the generated public manifest.
 
@@ -56,12 +61,14 @@ python3 certificates/frontier/common_digit/verify.py --check certificates/fronti
 python3 -O certificates/frontier/common_digit/verify.py --check certificates/frontier/common_digit/verification.json
 python3 certificates/frontier/common_digit/quotient_benchmark.py --check certificates/frontier/common_digit/quotient_verification.json
 python3 -O certificates/frontier/common_digit/quotient_benchmark.py --check certificates/frontier/common_digit/quotient_verification.json
+python3 certificates/frontier/common_digit/growth_summary_check.py --check certificates/frontier/common_digit/growth_summary_verification.json
+python3 -O certificates/frontier/common_digit/growth_summary_check.py --check certificates/frontier/common_digit/growth_summary_verification.json
 python3 scripts/refresh_manifest.py
 python3 scripts/scoped_ci.py docs
 git diff --check
 ```
 
-All four certificate commands passed locally against their complete saved receipts. The
+All six certificate commands passed locally against their complete saved receipts. The
 mathematical check covers 74,250 vector children, 222,750 whole affine arm
 replays, 334,125 one-step covariance entries, and three hostile controls. The
 multi-step check covers 4,158 vector cylinders through depth six, 12,474 whole
@@ -76,6 +83,16 @@ slower in the local observations. A streaming integer-affine DFS computes the
 same fusion event with fifteen stack entries and much less traced allocation.
 Thus only exact retained-layer compression is demonstrated, not a task-level
 speed or memory advantage. See the benchmark for counts, costs and controls.
+
+The growth-summary follow-up corrects an overbroad limitation in the first
+quotient report: absolute counts are discarded, but relative differences and
+the known binomial marginals suffice for covariance. The quotient also gives
+the exact total-variation distance to the fully synchronized binomial law:
+`6915/8192` at fourteen ticks, so that approximation is still poor here. Equal
+counts alone are not persistent and cannot replace the full-fusion stopping
+condition. The new checks compare 45 binomial marginals, 135 covariance entries,
+135 occupation identities and fifteen exact TV values through the same depth.
+No timing advantage or independent dynamics implementation is claimed for them.
 
 No Lean source, theorem inventory, claim catalogue, manuscript, website,
 volunteer service or participant data is changed. No new Lean or full manuscript

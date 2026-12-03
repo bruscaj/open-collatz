@@ -145,10 +145,19 @@ simulation or a replacement for the safety proof.
 ### Information deliberately absent
 
 Absolute arm slopes and offsets are discarded. In particular, an unmarked
-quotient state does not contain the first arm's absolute growth count. This
-benchmark reports no absolute growth-count covariance, first-arm height,
-capture label, or fixed-integer trajectory inferred from that state. Such an
-observable would require additional marked information and its own proof.
+quotient state does not contain the first arm's absolute growth count. It does
+not by itself reconstruct absolute growth trajectories, first-arm height,
+capture labels or fixed-integer trajectories; those require further information
+and a separate justification.
+
+Some distributional summaries can still be recovered using an additional
+proved marginal law, without adding a state coordinate. For the named triple,
+each arm's growth count is binomial, and relative slopes determine growth-count
+differences. The [growth-summary follow-up](GROWTH_SUMMARIES.md) uses these facts
+to recover the covariance matrix and the exact total-variation distance to the
+diagonal binomial law. The fusion timings and output contracts in this benchmark
+do not include that separate observable calculation. Equal growth counts alone
+do not imply symbolic fusion and do not justify the streaming stopping rule.
 
 ## 2. Three distribution baselines and a streaming event baseline
 

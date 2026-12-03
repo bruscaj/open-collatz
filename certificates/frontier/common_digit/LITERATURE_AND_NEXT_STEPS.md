@@ -18,6 +18,14 @@ against two integer-affine baselines, and compares a streaming event-only
 baseline. The quotient compresses retained state layers but is slower; the
 streaming baseline also uses much less memory for fusion probability alone.
 
+The [growth-summary follow-up](GROWTH_SUMMARIES.md) identifies further
+recoverable observables: relative growth differences plus known binomial
+marginals determine covariance and the exact total-variation distance to the
+diagonal binomial law. Its depth-fourteen distance is `6915/8192`, a quantitative
+rejection of using that synchronized law as an accurate approximation at this
+horizon. These are elementary deductions and exact checks, not a new asymptotic
+or performance claim.
+
 The fresh randomness is one source digit. It is not a separate coin for each
 trajectory. Independence between fresh digits under the specified cylinder
 measure also does not make different arms independent at a fixed time.
@@ -141,6 +149,13 @@ bounded calculation, not a new asymptotic theorem. A diffusion approximation
 would additionally need a scaling, control of
 the internal state, tightness and identification of the limiting covariance.
 No Hamilton–Jacobi, Monge–Ampère or transport equation is derived here.
+
+For the compatible fixed triple, the separate growth-summary note derives a
+diagonal joint CLT conditionally on the earlier written pair theorem. It also
+bounds normalized covariance error by parity-occupation and truncated fusion
+time. This special consequence does not require a diffusion approximation and
+does not supply practical convergence constants. Do not label this particular
+qualitative joint limit as an unresolved general multi-arm problem.
 
 This mathematical process also does not model an LLM workforce. Its value for
 CCA is a concrete warning and a possible test fixture for population objectives:

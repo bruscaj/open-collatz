@@ -278,14 +278,19 @@
       "sha256": "bbaac16deb4f1aba105284978d99212f77a277aa3bd16ea253e0e002628624a1"
     },
     {
+      "path": "certificates/frontier/common_digit/GROWTH_SUMMARIES.md",
+      "bytes": 12348,
+      "sha256": "f0512f41a235c80574def7fbfd111cc3ea31ac992992a0644c2b3aed8abf5a3d"
+    },
+    {
       "path": "certificates/frontier/common_digit/HANDOFF.md",
-      "bytes": 6400,
-      "sha256": "48a61298743f443af8a963260715882ae662855f9cefee734a719e9124270852"
+      "bytes": 7690,
+      "sha256": "824a1f9a6ca79ee6f045cbf306b7fc1edfd741ec935eddc67d2932ce36987351"
     },
     {
       "path": "certificates/frontier/common_digit/LITERATURE_AND_NEXT_STEPS.md",
-      "bytes": 10018,
-      "sha256": "30f684970a8a2ca6f615b0aa4fc7ae53c2b6191f178a8bbb34114ad9aff0f0a3"
+      "bytes": 10958,
+      "sha256": "90fe340221de242ff159899d4e56a7b51a5ed4874fff21083130a0cd96f5f0b7"
     },
     {
       "path": "certificates/frontier/common_digit/PROOF.md",
@@ -294,8 +299,18 @@
     },
     {
       "path": "certificates/frontier/common_digit/QUOTIENT_BENCHMARK.md",
-      "bytes": 17205,
-      "sha256": "9b3343a4966888945e73772ff1fdcbd0ebcbd6641a2b0ad8b6215e9fa6808643"
+      "bytes": 17798,
+      "sha256": "14e10ccb80e0ccb1a803f377a52dc350f63a50d65fb62b4a686c4a2b6ab6ec3d"
+    },
+    {
+      "path": "certificates/frontier/common_digit/growth_summary_check.py",
+      "bytes": 10428,
+      "sha256": "69c1ae42fa01b6b5ae0cd98ad67f6c6f77ba05fb0687da4134eb882eaaa79d0e"
+    },
+    {
+      "path": "certificates/frontier/common_digit/growth_summary_verification.json",
+      "bytes": 17256,
+      "sha256": "a25e8e80a7a3f38d04b2295e5f3473d18bb7678543731d5ffd88607caacad32d"
     },
     {
       "path": "certificates/frontier/common_digit/quotient_benchmark.py",
@@ -3974,8 +3989,8 @@
     },
     {
       "path": "scripts/verify.py",
-      "bytes": 15517,
-      "sha256": "c8169fe7ffb4392e6a5ebd8ffd316175154cf0f023915f88b6b65c87543fda0c"
+      "bytes": 15974,
+      "sha256": "3aa9f71ee51af226890835210888a8a925bba5af4f023ba612e7ab9c97c32da3"
     },
     {
       "path": "scripts/volunteer/Dockerfile.lean",
