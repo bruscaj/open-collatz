@@ -279,18 +279,38 @@
     },
     {
       "path": "certificates/frontier/common_digit/HANDOFF.md",
-      "bytes": 4995,
-      "sha256": "2ece44b9d36028f4e630feadc048552c546626533b4e73d105dfbfd561c20992"
+      "bytes": 6400,
+      "sha256": "48a61298743f443af8a963260715882ae662855f9cefee734a719e9124270852"
     },
     {
       "path": "certificates/frontier/common_digit/LITERATURE_AND_NEXT_STEPS.md",
-      "bytes": 7869,
-      "sha256": "e00a8dac5736912b8e320da3bf018b6aca81eb2b9c0944c7b2fb656eedfc3b53"
+      "bytes": 10018,
+      "sha256": "30f684970a8a2ca6f615b0aa4fc7ae53c2b6191f178a8bbb34114ad9aff0f0a3"
     },
     {
       "path": "certificates/frontier/common_digit/PROOF.md",
       "bytes": 10286,
       "sha256": "f38cda83851a4e2a3e4c08bcbdd20e6199dfe09a81a484dfc550db038a527ee1"
+    },
+    {
+      "path": "certificates/frontier/common_digit/QUOTIENT_BENCHMARK.md",
+      "bytes": 17205,
+      "sha256": "9b3343a4966888945e73772ff1fdcbd0ebcbd6641a2b0ad8b6215e9fa6808643"
+    },
+    {
+      "path": "certificates/frontier/common_digit/quotient_benchmark.py",
+      "bytes": 24624,
+      "sha256": "64899d694ab96ef80f1385f64a68dca520f811a9c7f057b7415941affdc423ca"
+    },
+    {
+      "path": "certificates/frontier/common_digit/quotient_timing_observations.json",
+      "bytes": 15708,
+      "sha256": "370c02da123221fb6d7ca48b7a78ff59a574f3c0bfa9d44fa89d702adf2c70a8"
+    },
+    {
+      "path": "certificates/frontier/common_digit/quotient_verification.json",
+      "bytes": 34152,
+      "sha256": "342a988202d1f6479f307d9792543be034da6fca18778c6a2fe7d27c9bedfa4d"
     },
     {
       "path": "certificates/frontier/common_digit/verification.json",
@@ -3954,8 +3974,8 @@
     },
     {
       "path": "scripts/verify.py",
-      "bytes": 15060,
-      "sha256": "721c3ef2ef1c52634d5e475737d2af6795bfa9a07a123d24d62b27c2572728ad"
+      "bytes": 15517,
+      "sha256": "c8169fe7ffb4392e6a5ebd8ffd316175154cf0f023915f88b6b65c87543fda0c"
     },
     {
       "path": "scripts/volunteer/Dockerfile.lean",

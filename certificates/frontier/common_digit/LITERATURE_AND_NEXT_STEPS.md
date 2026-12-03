@@ -11,6 +11,13 @@ definitions and supplies its own finite checks. It does not claim priority for
 parity coding, a new coalescence theorem, or a joint limit law. Its immediate use
 is to make a multi-arm experiment preserve the actual shared source.
 
+The subsequent [first-arm quotient benchmark](QUOTIENT_BENCHMARK.md) now supplies
+an exact finite-horizon joint law through fourteen ticks for `(u,u+1,u+2)`.
+It proves the quotient's transition sufficiency, checks the full projected law
+against two integer-affine baselines, and compares a streaming event-only
+baseline. The quotient compresses retained state layers but is slower; the
+streaming baseline also uses much less memory for fusion probability alone.
+
 The fresh randomness is one source digit. It is not a separate coin for each
 trajectory. Independence between fresh digits under the specified cylinder
 measure also does not make different arms independent at a fixed time.
@@ -57,7 +64,7 @@ the two exact vector transitions a countable-state Markov process. Symbolic
 fusion means equality of every arm's affine slope and intercept at the same
 phase and clock. Equality at one isolated source value is a different event.
 
-There are two honest baselines:
+There are three direct baselines:
 
 - Enumerate all source cylinders to a stated depth using exact arithmetic, and
   compare with direct physical trajectories. This gives an exact finite-horizon
@@ -65,6 +72,21 @@ There are two honest baselines:
 - Aggregate genuinely identical complete states before propagation. A proposed
   smaller state description must first be proved sufficient for its transition
   law and the observable; deleting intercept or phase information is not free.
+- Stream the cylinder tree depth first when only an event probability is needed.
+  Stop a fused subtree and add its exact remaining cylinder mass. This saves
+  storage without supplying a full state distribution or distinct-state count.
+
+For this named triple, qualitative almost-sure fusion is already supplied by
+the existing written [pair argument](../paired_recurrence/PROOF.md): the two
+first-arm pair events each have probability one, and equality persists after
+fusion. Their finite intersection gives triple fusion. The written pair tail
+and a union bound also give a bound of order
+`C*log(n+2)^(3/2)/(n+1)^(1/4)`, with potentially very large, uncalibrated constants.
+This is not a fresh audit of that argument or a new Lean theorem. The useful
+remaining quantitative targets are finite-time joint probabilities and
+effective tail/truncation constants, not establishing eventual probability one
+again. The general odd-slope quotient does not extend the pair theorem to
+arbitrary slope ratios by itself.
 
 Only if these baselines become expensive is a truncated-state numerical solve
 worth considering. Let `D` be a declared finite set of nonfused states, stop at
@@ -94,7 +116,11 @@ error componentwise. This is a standard residual/maximum-principle certificate,
 not a claimed new algorithm. The error from leaving `D` remains separate: with
 exit probability `e(s)`, arbitrary behavior after exit gives only
 `h(s) <= P_s(eventual fusion) <= h(s)+e(s)`. For a finite horizon, the exit event
-and bounds should be stopped at that same horizon.
+and bounds should be stopped at that same horizon, using time-indexed backward
+recursion or a state augmented by remaining time. For the named triple the
+eventual probability is already one, so approximating that scalar alone is not
+the proposed numerical contribution; the displayed stationary equation states
+the truncation contract for other relevant hitting observables.
 
 The substantive research obligation is a useful **outside-domain bound**, or a
 state reduction that preserves the joint observable. Solving a finite linear
@@ -124,15 +150,22 @@ a justified model of their dependence.
 
 ## Next bounded handoff
 
-The present contribution independently replays every common cylinder through
-depth six for three explicit initial triples and checks their finite-horizon
-growth covariance and spread identities. This completes a small exact baseline;
-it does not estimate a long-time fusion tail. The next bounded experiment should
-select one named triple and a larger horizon, record exact fusion and unresolved
-mass together with state count, time and memory, and compare aggregation or
-certified truncation with full cylinder propagation. Count construction and
-certificate checking costs, and discard truncation if it provides no useful
-accuracy or resource advantage. The open asymptotic questions remain separate.
+The original depth-six physical replay and covariance checks remain unchanged.
+The new depth-fourteen comparison gives exact fusion probability `205/2048`
+and unresolved mass `1843/2048`. Complete-state aggregation retains 15,700
+states; the first-arm quotient retains 6,114. Three local timing repetitions
+nevertheless find the quotient slower than all integer baselines, including
+streaming traversal. The [report](QUOTIENT_BENCHMARK.md) records the separate
+output contracts and memory measurements; no generic speed or memory advantage
+is claimed.
+
+The next mathematical obstruction is an effective bound for omitted joint
+states, or further exact aggregation that demonstrably changes the feasible
+horizon. Count construction, arithmetic and checking costs against the exact
+baselines, including streaming with fused-subtree stopping. Do not extend the
+present horizon or add a linear solver merely to produce more digits. Neither
+the finite experiment nor the existing qualitative theorem supplies practical
+long-horizon constants automatically.
 
 AI assistance: ChatGPT performed this source sweep and formulated the scoped
 numerical follow-up under Jake S. Brusca's direction. This is a research note,
