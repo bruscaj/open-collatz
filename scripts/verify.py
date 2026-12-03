@@ -153,6 +153,11 @@ def main():
                     "certificates/frontier/paired_switching/verification.json")
                 run("affine-pair recurrence", [py, "certificates/frontier/paired_recurrence/verify.py"],
                     "certificates/frontier/paired_recurrence/verification.json")
+                common_digit = Path("certificates/frontier/common_digit")
+                run("common-digit multi-arm recurrence and hostile controls",
+                    [py, common_digit / "verify.py", "--check", common_digit / "verification.json"])
+                run("common-digit multi-arm recurrence and hostile controls under optimized Python",
+                    [py, "-O", common_digit / "verify.py", "--check", common_digit / "verification.json"])
                 run("maximum-prefix selector", [py, "certificates/frontier/paired_recurrence/prefix_selector.py"],
                     "certificates/frontier/paired_recurrence/prefix_selector_verification.json")
                 run("equal-count obstructions", [py, "certificates/frontier/basin_frontier/obstructions.py"],

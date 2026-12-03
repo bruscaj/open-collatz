@@ -278,6 +278,31 @@
       "sha256": "bbaac16deb4f1aba105284978d99212f77a277aa3bd16ea253e0e002628624a1"
     },
     {
+      "path": "certificates/frontier/common_digit/HANDOFF.md",
+      "bytes": 4995,
+      "sha256": "2ece44b9d36028f4e630feadc048552c546626533b4e73d105dfbfd561c20992"
+    },
+    {
+      "path": "certificates/frontier/common_digit/LITERATURE_AND_NEXT_STEPS.md",
+      "bytes": 7869,
+      "sha256": "e00a8dac5736912b8e320da3bf018b6aca81eb2b9c0944c7b2fb656eedfc3b53"
+    },
+    {
+      "path": "certificates/frontier/common_digit/PROOF.md",
+      "bytes": 10286,
+      "sha256": "f38cda83851a4e2a3e4c08bcbdd20e6199dfe09a81a484dfc550db038a527ee1"
+    },
+    {
+      "path": "certificates/frontier/common_digit/verification.json",
+      "bytes": 3000,
+      "sha256": "2313a6a05cb90852e4fede04fd4776ec918614ceb90f5b6b540122d49232feb3"
+    },
+    {
+      "path": "certificates/frontier/common_digit/verify.py",
+      "bytes": 12151,
+      "sha256": "a1bc4d8c97cb006171ad8fdcb4f8bf0c8da4fcd61f5240cf8be30fbe6d469989"
+    },
+    {
       "path": "certificates/frontier/common_rank/common_Q_cover.json",
       "bytes": 44324,
       "sha256": "d9989da142526f0fda7e79e4bb345f89daa4e2d06a023d397195f5b59da5ec7e"
@@ -1054,8 +1079,8 @@
     },
     {
       "path": "docs/tracks/perturbation-distance.md",
-      "bytes": 686,
-      "sha256": "66ae381434e3075f4bcd92aa526ab19f6e4f55a6decbc942026f8a88a720ce12"
+      "bytes": 908,
+      "sha256": "d92b1fb87527a41dbe18303ea7b8c0cc8c7e10cf812279e8cc105757ccdb3c49"
     },
     {
       "path": "docs/tracks/related-problems.md",
@@ -3929,8 +3954,8 @@
     },
     {
       "path": "scripts/verify.py",
-      "bytes": 14599,
-      "sha256": "fa392fdf94134d0a66bd26376043f6d74ffc8be7a308dead337d00c54711b142"
+      "bytes": 15060,
+      "sha256": "721c3ef2ef1c52634d5e475737d2af6795bfa9a07a123d24d62b27c2572728ad"
     },
     {
       "path": "scripts/volunteer/Dockerfile.lean",
