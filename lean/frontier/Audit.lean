@@ -1,4 +1,5 @@
 import Lean
+import Collatz.SevenStepCertificate.FamilyCoverBridge
 import Collatz.SevenStepCertificate.PhaseTwoShrink
 import Collatz.SevenStepCertificate
 import Collatz.SevenStepCertificate.B1Primitives
@@ -8,6 +9,12 @@ import Collatz.SevenStepCertificate.RefinedFrontier
 import Collatz.SevenStepCertificate.B1FinalObligation
 import Collatz.SevenStepCertificate.B1ComplementWitness
 
+#print axioms Collatz.SevenStepCertificate.FamilyCoverBridge.toSigned_safe_iff
+#print axioms Collatz.SevenStepCertificate.FamilyCoverBridge.toSigned_run
+#print axioms Collatz.SevenStepCertificate.FamilyCoverBridge.toNormalized_run
+#print axioms Collatz.SevenStepCertificate.FamilyCoverBridge.coalescence_iff
+#print axioms Collatz.SevenStepCertificate.FamilyCoverBridge.captured_iff
+#print axioms Collatz.SevenStepCertificate.FamilyCoverBridge.signed_captured_iff
 #print axioms Collatz.SevenStepCertificate.phase_two_shrink_lap
 #print axioms Collatz.SevenStepCertificate.update_faithful
 #print axioms Collatz.SevenStepCertificate.run_faithful

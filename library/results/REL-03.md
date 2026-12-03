@@ -1,5 +1,7 @@
 # REL-03 — Finite parity words and affine branches
 
+**By Open-Collatz contributors** (original manuscript byline). [Pinned citation: Periodic forcing of the shortcut Collatz map (2026), Finite parity words](https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/papers/periodic_forcing/paper.tex); section locator prop:affine-parity. This is credit for the documented written result, not an inferred byline for individual Lean declarations. See the [structured formalization links](../formalization-links.md) for separately scoped artifacts, attribution and correspondence.
+
 **Why it matters.** A prescribed finite parity word selects an arithmetic progression on which a forced Collatz iterate is affine. This is a reusable mathematical building block, not a universal capture result.
 
 Canonical record: [REL-03 in claims.json](../../claims.json). Exact written source: [Finite parity words, proposition prop:affine-parity](../../papers/periodic_forcing/tex/foundations.tex).

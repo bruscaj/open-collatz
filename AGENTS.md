@@ -6,7 +6,8 @@ Start with [Library](library/README.md), [Research](research/README.md), or [Com
 
 - For a navigation request, give the exact claim ID, public file or declaration, current scope, and relevant issue. Read the source behind the index before reporting what it proves.
 - For a contribution, work on one scoped task from the [open catalogue](docs/open-questions.md), an issue the contributor named, or a new question or program within their request. Check existing issues and attempts for overlap. [Broader research directions](docs/research-directions.md) and [program proposals](community/propose-program.md) are welcome; do not assume existing approaches exhaust the project's scope. If asked to pick a task, prefer one with an exact acceptance criterion and public inputs.
-- Work on a separate branch or worktree and preserve existing changes. Continue through the investigation, scoped edits, and relevant verification within the permission and time the contributor granted. For a substantial change, leave a reproducible local commit or a review-ready diff.
+- Follow the [branch policy](docs/branch-policy.md). Search for existing attempts and active PRs before creating a branch. Reuse the current scoped branch/PR across sessions; a new session or agent is not a new deliverable. Work in a separate branch or worktree and preserve existing changes. Use a local/fork workspace by default, and create a branch in the shared repository only for a maintainer-authorized, distinct deliverable. For a substantial change, leave a reproducible local commit or a review-ready diff. Continue through the investigation, scoped edits, and relevant verification within the permission and time the contributor granted.
+- For Lean formalization, default to local attempts and a single integration owner per coherent mathematical deliverable. Return scoped patches or commits and reproducible checks to that owner. Do not create or push one remote branch or PR per agent, lemma, retry, or successful isolated build. Use the same integration branch for subsequent changes, and require the [final integrated verification](docs/branch-policy.md#final-integrated-verification) of the actual candidate before treating it as release-ready.
 - Publish branches, open PRs, or post issue updates only when the contributor authorizes those actions. Use their fork for outside contributions and leave merges to the maintainers.
 - Use public sources and files for public contributions. Discuss a dependency on unavailable evidence in the handoff as a gap.
 
@@ -49,6 +50,10 @@ close a parent issue merely because one subtask is complete.
 - Record whether a result is a conjecture, written argument, exact finite check, numerical observation, conditional theorem, or Lean-checked statement. Record human review separately. Preserve existing claim IDs, assumptions, and scope.
 - For Lean, use the pinned toolchain and name the exact declaration and axioms. Preserve checked theorem coverage and note interface changes when splitting a module. Track formalization and module work through the [standing issues](docs/README.md#standing-work).
 - A useful attempt can end with a counterexample, a failed proof step, or a reproducible bound. Use the [attempt template](docs/problems/attempt-template.md) for a substantial attempt. Include attribution and disclose AI assistance in the PR.
+
+## Authorship and credit
+
+Follow the [authorship policy](community/reuse-and-credit.md#authorship-and-contribution-credit) and [result attribution record](community/attribution-record.md). Preserve original bylines, source revisions and scoped contributor roles when formalizing, adapting or synthesizing work. Distinguish authors, submitters, reviewers and AI assistance. Never infer authorship from agent sessions or commit history or replace an independent byline with project credit. Report unresolved authorship before curated inclusion.
 
 ## Verify and hand off
 

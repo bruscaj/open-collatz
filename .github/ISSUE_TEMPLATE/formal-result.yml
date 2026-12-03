@@ -26,7 +26,7 @@ body:
     id: verification
     attributes:
       label: Reproduction and evidence
-      description: Commands actually run, build results, transitive axioms, unresolved placeholders or assumptions, and evidence links. Explicitly distinguish checks not run.
+      description: Give commands actually run, build results, transitive axioms, unresolved placeholders or assumptions, and evidence links. If you only have a historical receipt, cite its exact source revision and say no fresh replay. Unknown evidence is not a verified proof.
     validations:
       required: true
   - type: textarea
@@ -37,10 +37,31 @@ body:
     validations:
       required: true
   - type: textarea
+    id: authors
+    attributes:
+      label: Original result authors (byline)
+      description: Published or agreed authors in their original order, using preferred public names, handles or pseudonyms. Preserve an actual group byline. ORCID is optional. If unresolved, say so; curated inclusion waits.
+    validations:
+      required: true
+  - type: textarea
     id: credit
     attributes:
-      label: Attribution, reuse terms and AI assistance
-      description: Authors or preferred credit, licence, AI assistance and what was checked independently.
+      label: Source citation and contribution credits
+      description: Give the original citation and version. Separately credit proof development, formalization, computation, review and synthesis with source links. A submitter need not be an author.
+    validations:
+      required: true
+  - type: textarea
+    id: reuse
+    attributes:
+      label: Reuse terms and integration scope
+      description: State known reuse terms or say unknown or discussion only. Identify any permission to incorporate your material if requesting integration. Listing and citation do not transfer authorship or relicense an external work.
+    validations:
+      required: true
+  - type: textarea
+    id: ai_assistance
+    attributes:
+      label: AI assistance and human checks
+      description: Disclose material AI assistance and what people actually checked, or state none. AI is not a human author or independent human reviewer.
     validations:
       required: true
   - type: checkboxes

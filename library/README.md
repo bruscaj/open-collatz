@@ -2,6 +2,12 @@
 
 The collective library is the maintained reading layer of Open Collatz: definitions, examples, known results, open gaps and links to evidence. It is not a separate copy of the research papers or formal proofs. This first index points to existing public sources; topic pages will be consolidated incrementally.
 
+## Formal mathematics
+
+[Browse formal mathematics](formal-mathematics.md) by mathematical subject, Lean project, declaration inventory and source-pinned assurance. The formal library is both a resource for verifying existing arguments and a foundation for new research. It includes independently maintained projects rather than one importable package. Learn how to develop a new lemma, extend a formal result or contribute an existing proof from your own repository.
+
+Explore [formalization relationships and references](formalization-links.md) to find existing proof references and inspect their exact coverage, credit and limits. A missing index link is not a missing theorem.
+
 ## Start reading
 
 | Topic | Source |
@@ -25,6 +31,10 @@ Two result pages illustrate different contribution routes:
 Use the [claim catalogue](../claims.json) for result-specific evidence and limits, the [formalization guide](../docs/formalization/README.md) for Lean coverage, and the [reproduction guide](../docs/reproduce.md) for checks and receipts. A finite check, a written argument, a conditional theorem and a Lean-checked statement have different scopes. Human review is recorded separately.
 
 For an open question or ongoing investigation, use [Research](../research/README.md). To correct, formalize, review or consolidate a result, use [Community](../community/README.md).
+
+## Independent references
+
+Relevant published mathematics and independently maintained proofs may be recorded as short source-linked references in the appropriate existing topic or result page. Preserve the original byline and exact citation, state the mathematical scope and actual evidence, and distinguish a reference from a new verification or adoption into the project. Use the [submission routes](../community/submissions.md) and [triage workflow](../community/review.md#triage-an-independent-submission). The original source remains canonical; do not create duplicate claims merely to list it.
 
 ## How the library grows
 

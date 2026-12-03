@@ -1,0 +1,72 @@
+name: Submit an independent result
+description: Share a written argument, counterexample or computational result with its authors and evidence.
+title: "[Independent result] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share one checkable mathematical result. You can keep your own repository or publication; listing, review and integration do not transfer authorship.
+        Issues are public. Do not include private identities, unpublished material you cannot share, or credentials. Use the formalized-result form for Lean theorems or the research-question form for preliminary questions.
+  - type: textarea
+    id: statement
+    attributes:
+      label: Exact mathematical result
+      description: State the map, domain, hypotheses, conclusion and relevance. Distinguish proof, observation and conjecture.
+    validations:
+      required: true
+  - type: textarea
+    id: authors
+    attributes:
+      label: Original result authors (byline)
+      description: Published or agreed authors in original order, using public names, handles or pseudonyms. Preserve a genuine group byline. ORCID is optional. If unresolved, say so; curated inclusion waits.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Original source or first public statement
+      description: Give the original citation and version if one exists. For new work first shared in this issue, say so and include the complete argument or a reviewable attachment below. No preprint, DOI or repository is required for initial discussion.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Argument or reproducible evidence and limits
+      description: Give the reviewable derivation or computation here or at the cited source, actual commands and bounds where relevant, gaps, related work and Lean coverage if any. Do not claim novelty or a proof beyond the evidence.
+    validations:
+      required: true
+  - type: textarea
+    id: credit
+    attributes:
+      label: Additional contribution credits
+      description: Separately credit proof development, formalization, computation, review, literature and synthesis with scopes and source links. The submitter need not be an author.
+    validations:
+      required: false
+  - type: textarea
+    id: reuse
+    attributes:
+      label: Reuse terms and integration scope
+      description: State known reuse terms or say unknown or discussion only. Identify any permission to incorporate your material if requesting integration. Citation alone does not relicense an external work.
+    validations:
+      required: true
+  - type: textarea
+    id: ai_assistance
+    attributes:
+      label: AI assistance and human checks
+      description: Describe material AI assistance and actual human checks, or state none. AI is not a human author or independent human reviewer.
+    validations:
+      required: true
+  - type: checkboxes
+    id: participation
+    attributes:
+      label: What would you like to happen?
+      description: Select any optional routes. None guarantees acceptance or authorizes external execution. With none selected, this is an initial inquiry.
+      options:
+        - label: Consider a source-linked listing in the library.
+        - label: Request independent mathematical or reproducibility review.
+        - label: Discuss integration with the shared library.
+        - label: Find collaborators to extend the result.
+  - type: markdown
+    attributes:
+      value: |
+        Registration, review and integration are distinct. No review or execution is guaranteed. Do not ask volunteers to execute arbitrary code with privileged credentials.
