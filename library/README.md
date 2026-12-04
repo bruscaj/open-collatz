@@ -2,6 +2,10 @@
 
 The collective library is the maintained reading layer of Open Collatz: definitions, examples, known results, open gaps and links to evidence. It is not a separate copy of the research papers or formal proofs. This first index points to existing public sources; topic pages will be consolidated incrementally.
 
+## Independent literature and established mathematics
+
+[Start with the literature overview](literature/README.md) · [Result landscape](literature/results.md) · [Annotated bibliography](literature/bibliography.md) · [Current external work](literature/current-work.md). The literature includes work by independent authors, separate from Open Collatz's own contributions. The [coverage plan](literature/coverage.md) tracks remaining areas and source review.
+
 ## Formal mathematics
 
 [Browse formal mathematics](formal-mathematics.md) by mathematical subject, Lean project, declaration inventory and source-pinned assurance. The formal library is both a resource for verifying existing arguments and a foundation for new research. It includes independently maintained projects rather than one importable package. Learn how to develop a new lemma, extend a formal result or contribute an existing proof from your own repository.

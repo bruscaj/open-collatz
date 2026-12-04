@@ -2,6 +2,8 @@
 
 Open Collatz welcomes work on the classical conjecture, related maps, and tools for studying them. The questions below are starting points, not a claim that each is new or that this project has a proof. Check the linked literature and current work before asserting novelty. Suggest another question or a whole [research program](propose-program.md).
 
+Read the [independent literature overview](../library/literature/README.md), [result landscape](../library/literature/results.md) and [current-work review queue](../library/literature/current-work.md) before deciding whether a question is new. These are not limited to the project's existing active research.
+
 ## Classical 3n + 1 dynamics
 
 For a positive integer n, let C(n) = n/2 if n is even and C(n) = 3n + 1 if n is odd. The **Collatz conjecture** asks whether every positive integer eventually reaches 1 under iteration. [Lagarias's overview](https://arxiv.org/abs/2111.02635) surveys this question and its generalizations.

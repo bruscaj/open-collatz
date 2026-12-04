@@ -6,6 +6,7 @@ The [roadmap](roadmap.md) describes the current priorities. The [open research c
 
 | What you want to do | Where to begin |
 | --- | --- |
+| Learn established mathematics and find original papers | [Independent literature](../library/literature/README.md) · [Result landscape](../library/literature/results.md) |
 | Read a project-wide overview | [Research overview PDF](../paper.pdf) · [Source and build](../papers/overview/README.md) |
 | Make a first contribution | [Starter tasks and the pilot](start.md) |
 | Explore broader questions or suggest a program | [Collatz questions and directions](research-directions.md) · [Propose a program](../community/propose-program.md) |
