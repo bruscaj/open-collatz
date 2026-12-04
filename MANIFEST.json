@@ -814,8 +814,8 @@
     },
     {
       "path": "community/pilot.md",
-      "bytes": 12063,
-      "sha256": "1eb97ef4c8b11de80619e8449f782ed3bae6fd051404f4cea174182ebfb0498c"
+      "bytes": 12666,
+      "sha256": "30d81d2829e3747421e306665b0dac861247095dafcb4526187787d9a0483d54"
     },
     {
       "path": "community/propose-program.md",
@@ -1004,8 +1004,8 @@
     },
     {
       "path": "docs/research-priorities.md",
-      "bytes": 11918,
-      "sha256": "4df3f5bc6d62bb980be4b14be31b323baee369e64f1759ff13bed726e56960a6"
+      "bytes": 12138,
+      "sha256": "8bad88cf904da17e16f78292b9aeca81c73e0ecfc08595ce85e5a4911b03d232"
     },
     {
       "path": "docs/research-programs-progress.md",
@@ -3619,13 +3619,13 @@
     },
     {
       "path": "library/formalization-links.md",
-      "bytes": 6372,
-      "sha256": "7f4540c12a890fb4b269eadc69dc622540b5eb41eb7a577c0f0839404fb9bf29"
+      "bytes": 6824,
+      "sha256": "aa3f3b000a8dfe83f3520af86130b7908d2b914a411f758c7dc5429281954ab7"
     },
     {
       "path": "library/literature/README.md",
-      "bytes": 5228,
-      "sha256": "530aaa32ea15fc9f3e80ee5f865b0931f71ce884e4ba153f514dfef3ad5e38f5"
+      "bytes": 5566,
+      "sha256": "b96625a51c77c7b2e291df800654f00fb0a54c67b07108457002f29617d3f43a"
     },
     {
       "path": "library/literature/bibliography.md",
@@ -3644,13 +3644,18 @@
     },
     {
       "path": "library/literature/current-work.md",
-      "bytes": 5130,
-      "sha256": "5dd548adc760ec79390461457ca2b20d3baf7d54c80047959d34c8ca3950314c"
+      "bytes": 5465,
+      "sha256": "ca54491012b5d53d96d4037819debae88b5ab5645597e56b8bbc1e2eb8bc3e80"
+    },
+    {
+      "path": "library/literature/cycle-formalization-review.md",
+      "bytes": 12294,
+      "sha256": "fbfe2e316bde157572ead2b1d1edb96cc5c5039189bd2e91316d4e74417fd449"
     },
     {
       "path": "library/literature/cycles-and-computation.md",
-      "bytes": 4418,
-      "sha256": "4d13486ec2801485737be9cb508303d5ca755fc8d80d2493b34e5d51b61561c3"
+      "bytes": 4805,
+      "sha256": "cd46b1e8b182188d7bb126c9c09db057a46cc07e65194a6a3de82619576a37c1"
     },
     {
       "path": "library/literature/inverse-certificate-lab.md",
@@ -3669,8 +3674,8 @@
     },
     {
       "path": "library/literature/other-systems.md",
-      "bytes": 5670,
-      "sha256": "4c6748a7dacbbb97e1f48e0b35e9b0489f8a28c3e86e318fcec62f27f762d825"
+      "bytes": 5912,
+      "sha256": "58db94ee5a49cf968b686467401584bbadc37c06320fe2550eaa534caafbc36f"
     },
     {
       "path": "library/literature/polynomial-and-generalized.md",
@@ -3681,6 +3686,11 @@
       "path": "library/literature/results.md",
       "bytes": 11663,
       "sha256": "fcd931ad4c08a6e7fecf986574284914c78e52e2e2ad2d5a39c125465a7f28b2"
+    },
+    {
+      "path": "library/literature/rewriting-certificate-lab.md",
+      "bytes": 16494,
+      "sha256": "3d60a42373d75724f819b1844cb26e4fe7d5d55f28753e5006a22556147514b8"
     },
     {
       "path": "library/results/REL-03.md",
@@ -3936,6 +3946,11 @@
       "path": "research/investigations/classical-kl-critical-repair.md",
       "bytes": 19832,
       "sha256": "1c26a7586211f2cd0a4ca4779380a995413719bdac4347fbb9202757cb055fcf"
+    },
+    {
+      "path": "research/investigations/classical-kl-review-checkpoint.md",
+      "bytes": 6045,
+      "sha256": "018432c609242003bfc9a3be44a6a9ae136d4f3ea69422d51177ef1900c604e2"
     },
     {
       "path": "research/investigations/classical-kl-spectrum.md",

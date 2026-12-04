@@ -26,6 +26,9 @@ These are source-specific editorial references, not independently checked proofs
 
 - [Marginal Syracuse atom-floor dependency reconstruction](../../research/investigations/classical-kl-atom-floor.md): review of the known selected-block argument using the published Tao mixing input, with exact finite controls.
 
+- [Mixed-base rewriting certificate laboratory](rewriting-certificate-lab.md): independent exact replay of published matrix certificates and current modular research.
+- [KL review checkpoint](../../research/investigations/classical-kl-review-checkpoint.md): source normalization, proof dependencies and bounded independent review tasks.
+
 ## Reading routes
 
 | Mathematical topic | Recommended entry |

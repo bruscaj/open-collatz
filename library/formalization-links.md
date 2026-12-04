@@ -41,6 +41,10 @@ These are directional relationships, not levels of trust. A formal statement wit
 
 The pinned manuscript identifies the collective original byline. Individual formalization authors were not established from the inspected source and inventory, so they are left unrecorded rather than inferred. Historical receipts at the exact source revision record the named declarations and axioms. No new mathematical result or fresh proof check is claimed.
 
+## Independent classical cycle references
+
+The [cycle formalization review guide](literature/cycle-formalization-review.md) identifies five existing source-linked packages, exact artifact revisions, their reported scopes and correction history. They are reference leads, not accepted statement mappings or new local formal coverage. Review the source's named hypotheses and any errata before linking individual declarations. No code import is needed.
+
 ## Record a proposed link
 
 Use the existing result page or linked issue. Record the original mathematical byline and exact source; the formal artifact's repository, full revision, path, declaration and documented credit; proposed relationship and precise limits; any existing evidence with its source revision; who assessed the relationship and what they checked, including AI use. Distinguish a citation-only reference from a fresh build, statement correspondence review and independent human review. See the [attribution record](../community/attribution-record.md) and [review guide](../community/review.md). No automatic coverage, task allocation, external execution or proof-acceptance system is required for this intake.

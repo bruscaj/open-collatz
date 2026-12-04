@@ -28,6 +28,8 @@ The authors show Pi^0_2-completeness for their specified generalized decision pr
 
 They construct a mixed binary/ternary string-rewriting system whose termination is equivalent to Collatz convergence. They also prove that a particular earlier unary rewriting system cannot have a natural matrix-interpretation termination proof, including dependency pairs. Automated proofs of several weakened problems are established, but the original conjecture is not. The barrier is restricted to the specified proof method and representation; it is not a universal impossibility of ranking functions.
 
+For an exact source-pinned proof replay, see the [mixed-base rewriting certificate lab](rewriting-certificate-lab.md). It checks ten published natural/arctic matrix witnesses and distinguishes relative-top termination from full termination.
+
 ## Polynomial analogues — Gil Alon, Angelot Behajaina and Elad Paran
 
 [On the stopping time of the Collatz map in F_2[x]](https://doi.org/10.1016/j.ffa.2024.102473), Finite Fields and Their Applications 99 (2024), Article 102473; preprint [arXiv:2401.03210](https://arxiv.org/abs/2401.03210). Published bibliographic metadata and preprint v1 Theorem 1.1 inspected.
