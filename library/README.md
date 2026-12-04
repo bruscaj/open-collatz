@@ -26,6 +26,8 @@ Explore [formalization relationships and references](formalization-links.md) to 
 | Exact positive inverse fibers and forcing-word recovery | [Draft proof and replay](../certificates/research_migration/inverse_fiber_theory/README.md) |
 | Finite affine-menu rank criterion | [Draft proof and replay](../certificates/research_migration/affine_rank_criterion/README.md) |
 | One-step robust inverse-potential ceiling | [Draft proof and replay](../certificates/research_migration/robust_inverse_potential_ceiling/README.md) |
+| Whole-ray uniform mergers, finite compiler and precision limits | [Draft proof and replay](../certificates/research_migration/whole_ray_partner_compiler/README.md) |
+| Limits on predicting the two known forced basins from low bits | [Draft proof and replay](../certificates/research_migration/low_bit_basin_prediction/README.md) |
 
 ## Follow a result
 

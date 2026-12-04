@@ -1545,6 +1545,74 @@
       "lean_coverage": "No new Lean proof or build claimed.",
       "human_reviews": [],
       "limitations": "Restricted proof format; does not rule out multistep, nonlocal or height-dependent potentials or linear inverse growth."
+    },
+    {
+      "id": "GT-14",
+      "title": "Finite compiler for uniform whole-ray mergers",
+      "manuscript": "certificates/research_migration/whole_ray_partner_compiler/README.md",
+      "record_type": "Draft research note",
+      "statement": "For a fixed positive normalized T/U schedule, marked residues modulo an odd marking modulus, and a fixed source arithmetic ray, the existence and lexicographically minimal eventual affine partner at each marked phase are decidable by a finite inverse residue-state search covering all uniform partner clocks.",
+      "evidence_status": "Written argument and exact scoped computational replay; draft pending mathematical and attribution review.",
+      "artifacts": [
+        "certificates/research_migration/whole_ray_partner_compiler/README.md",
+        "certificates/research_migration/whole_ray_partner_compiler/verify.mjs",
+        "certificates/research_migration/whole_ray_partner_compiler/receipt.json"
+      ],
+      "lean_declarations": [],
+      "lean_coverage": "No new Lean proof or build claimed.",
+      "human_reviews": [],
+      "limitations": "Uniform histories and fixed marked types only; finite exceptions, rank decrease and actual global coverage remain separate."
+    },
+    {
+      "id": "GT-15",
+      "title": "Optimal unrefined uniform merger bank for UUUTUUT",
+      "manuscript": "certificates/research_migration/whole_ray_partner_compiler/README.md",
+      "record_type": "Draft research note",
+      "statement": "On the 43 declared first-return source rays of the four-phase section, allowing all uniform two-clock mergers and one positive phase-affine rank, the minimum residual count is three and minimum equal-phase residual launch share is 3/16, achieved simultaneously.",
+      "evidence_status": "Written argument and exact scoped computational replay; draft pending mathematical and attribution review.",
+      "artifacts": [
+        "certificates/research_migration/whole_ray_partner_compiler/README.md",
+        "certificates/research_migration/whole_ray_partner_compiler/verify.mjs",
+        "certificates/research_migration/whole_ray_partner_compiler/receipt.json"
+      ],
+      "lean_declarations": [],
+      "lean_coverage": "No new Lean proof or build claimed.",
+      "human_reviews": [],
+      "limitations": "Tail-share of this unrefined bank, not a nonconvergent-basin density or unrestricted certificate optimum; refined grid is fixed-rank only."
+    },
+    {
+      "id": "GT-16",
+      "title": "Precision rate and all-grow obstruction for uniform certificates",
+      "manuscript": "certificates/research_migration/whole_ray_partner_compiler/README.md",
+      "record_type": "Draft research note",
+      "statement": "With bounded mark gaps and fixed rank, the direct-descent residual share at binary precision d has log2 share = -(1-H2(log2/log3))d + O(log d). At a minimum-weight launch phase a full all-grow dyadic ray remains residual even allowing every uniform partner clock; at most one of its three extra ternary lifts can help.",
+      "evidence_status": "Written argument and exact scoped computational replay; draft pending mathematical and attribution review.",
+      "artifacts": [
+        "certificates/research_migration/whole_ray_partner_compiler/README.md",
+        "certificates/research_migration/whole_ray_partner_compiler/verify.mjs",
+        "certificates/research_migration/whole_ray_partner_compiler/receipt.json"
+      ],
+      "lean_declarations": [],
+      "lean_coverage": "No new Lean proof or build claimed.",
+      "human_reviews": [],
+      "limitations": "Sharp rate for direct marked descent only; no matching merger rate or general adaptive-history impossibility."
+    },
+    {
+      "id": "GT-17",
+      "title": "Low-bit prediction limits for the two known forced basins",
+      "manuscript": "certificates/research_migration/low_bit_basin_prediction/README.md",
+      "record_type": "Draft research note",
+      "statement": "Using the existing fixed-progression inverse-growth theorem REL-07, a predictor restricted to low k bits has a quantitative lower bound on errors plus half abstentions among the two known basin members; perfect nonabstaining tables on known labels up to X need between floor(log2 X) and ceil(log2 X) bits.",
+      "evidence_status": "Written argument and exact scoped computational replay; draft pending mathematical and attribution review.",
+      "artifacts": [
+        "certificates/research_migration/low_bit_basin_prediction/README.md",
+        "certificates/research_migration/low_bit_basin_prediction/verify.mjs",
+        "certificates/research_migration/low_bit_basin_prediction/receipt.json"
+      ],
+      "lean_declarations": [],
+      "lean_coverage": "No new Lean proof or build claimed.",
+      "human_reviews": [],
+      "limitations": "Two established basins only; no exhaustive basin classification, limiting density or stronger uniform shell-law theorem."
     }
   ],
   "literature_scope": "Citation keys resolve in papers/periodic_forcing/tex/references.tex. Relationships identify attribution and limits, not a literature-wide priority certification."

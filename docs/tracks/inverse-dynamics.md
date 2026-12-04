@@ -7,3 +7,5 @@
 
 - [Exact inverse fibers, word recovery and weighted residue laws](../../certificates/research_migration/inverse_fiber_theory/README.md).
 - [One-step robust inverse-potential obstruction](../../certificates/research_migration/robust_inverse_potential_ceiling/README.md) — limited to the stated operator.
+
+- [Low-bit prediction limits for known forced basins](../../certificates/research_migration/low_bit_basin_prediction/README.md) — finite and analytic bounds with the REL-07 dependency.
