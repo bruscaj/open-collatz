@@ -3939,13 +3939,58 @@
     },
     {
       "path": "research/investigations/README.md",
-      "bytes": 1501,
-      "sha256": "33ff7effe9c3114e82aaee4253ddff773e4a2829c82f3d205181457288b843e6"
+      "bytes": 1651,
+      "sha256": "916728753d63accdeb7dff3757862d91ec8e1aedc5d6fc46d73321a9b8c3ff7a"
     },
     {
       "path": "research/investigations/seven-step-capture.md",
       "bytes": 4340,
       "sha256": "53ab47ca7dd9695bd06cd00698900b73aefd4913b06e1cabaf9ca57fa087ea2d"
+    },
+    {
+      "path": "research/investigations/shifted-component-repair/README.md",
+      "bytes": 6030,
+      "sha256": "e9d83d69b96f05990e3d61bf1ccd66556348b02c3ec1e054998a8b82f513d49c"
+    },
+    {
+      "path": "research/investigations/shifted-component-repair/audit.py",
+      "bytes": 5176,
+      "sha256": "e40f124a7dd7b3553cc1bcfdd73c203c2d90cbec04ab0a9d04a31d7ef5c065cd"
+    },
+    {
+      "path": "research/investigations/shifted-component-repair/debt_rank.csv",
+      "bytes": 902,
+      "sha256": "2a992f49355bf58219e84878bffe379996f02352cb55ca234d5a3c37ca91e9ad"
+    },
+    {
+      "path": "research/investigations/shifted-component-repair/debt_rank.py",
+      "bytes": 2053,
+      "sha256": "95b164f917ff59cd3b54f0eeabacd2e875a1ad59e6d0d74b41071593414fb938"
+    },
+    {
+      "path": "research/investigations/shifted-component-repair/inherited_relaxation.csv",
+      "bytes": 12899,
+      "sha256": "457a8565563c80641c77905e408532b88e1494f2aabe2d2a8b91ef04822bc5e7"
+    },
+    {
+      "path": "research/investigations/shifted-component-repair/inherited_relaxation_audit.py",
+      "bytes": 3245,
+      "sha256": "5e7229956925181824797e53a1c6dbe30834e4987dd341f4b5cbc19f286ab5e2"
+    },
+    {
+      "path": "research/investigations/shifted-component-repair/multidebt_audit.py",
+      "bytes": 2613,
+      "sha256": "70c9879d50f1158d80936ea8bf22a2e572917544306a46814d8a1f7ce80ebc5f"
+    },
+    {
+      "path": "research/investigations/shifted-component-repair/multidebt_transfers.csv",
+      "bytes": 409,
+      "sha256": "591bf8eccae0d6ccbeef1645ecd228447efca6d3e3095ac29435d3bb8c06201d"
+    },
+    {
+      "path": "research/investigations/shifted-component-repair/stage_transfers.csv",
+      "bytes": 466,
+      "sha256": "156cb7ec28a913f5240f51e8f72a2fd47f7dba3c7b06a43b9e2c593818900aa1"
     },
     {
       "path": "research/programs/README.md",
