@@ -1,0 +1,9 @@
+N 10000 counts {'wrong_phase': 535, 'divisible3': 1666, 'one': 1074, 'other_cycle': 1185, 'aligned': 537}
+germ counts by D {2: 1, 3: 1, 5: 5, 6: 7, 7: 14, 8: 25, 9: 40, 10: 79, 11: 155, 12: 129, 13: 49, 14: 20, 15: 8, 16: 4}
+finite_alternative_sum exact 277753851/1073741824 approx 0.258678431622684
+unclassified_budget 0.0
+large_v_tail 0.0075
+pure_inverse_coverage_upper 0.4225161117772008
+mixed_coverage_upper 0.6886945433998848
+mixed_avoidance_lower 0.3113054566001152
+Certified avoidance > 0.311 of ternary class 1.

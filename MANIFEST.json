@@ -3939,8 +3939,73 @@
     },
     {
       "path": "research/investigations/README.md",
-      "bytes": 1501,
-      "sha256": "33ff7effe9c3114e82aaee4253ddff773e4a2829c82f3d205181457288b843e6"
+      "bytes": 1680,
+      "sha256": "099b6801c6c87b5964423604e83878dc82998ec0af943c3c6e04f0e13aca0fde"
+    },
+    {
+      "path": "research/investigations/finite-repair-bank-obstruction/PROOF.md",
+      "bytes": 8042,
+      "sha256": "fd7d6c746a007234e41d34a676e2dfff94e248a567172f1c993b2b9f5bbee011"
+    },
+    {
+      "path": "research/investigations/finite-repair-bank-obstruction/README.md",
+      "bytes": 4468,
+      "sha256": "7f664b831b04c2f8e44fcc45d09c81d4e786b701aa04cc5436d9bdbf2706a31a"
+    },
+    {
+      "path": "research/investigations/finite-repair-bank-obstruction/SHA256SUMS",
+      "bytes": 916,
+      "sha256": "4425f057840e4eed3e69b9e00448ad4460f72768cfe3fda6438c93cb648042ac"
+    },
+    {
+      "path": "research/investigations/finite-repair-bank-obstruction/admission.csv",
+      "bytes": 726,
+      "sha256": "2eaa301dcced2aec7a52980210ed05e23582fdd236bae411171e791fdefa9505"
+    },
+    {
+      "path": "research/investigations/finite-repair-bank-obstruction/admission.py",
+      "bytes": 3027,
+      "sha256": "1973f79ba355065c174d43a584db5901c48496ccf20c49986949bd6560164932"
+    },
+    {
+      "path": "research/investigations/finite-repair-bank-obstruction/admission_witnesses.json",
+      "bytes": 172370,
+      "sha256": "bf66ab4fac6e0af9293c6c288db6b1dd0fa46d00db4e5ecb7bf82ff202017e11"
+    },
+    {
+      "path": "research/investigations/finite-repair-bank-obstruction/audit.py",
+      "bytes": 6637,
+      "sha256": "67ebc607633794d510943e6a2742171d5d3c513806682c5d9914467220809cda"
+    },
+    {
+      "path": "research/investigations/finite-repair-bank-obstruction/audit.txt",
+      "bytes": 248,
+      "sha256": "ffe33f10bffb8ea72d5a8a99ebb683aa08ea75c08cdd9b5d125a7dd9d29734cc"
+    },
+    {
+      "path": "research/investigations/finite-repair-bank-obstruction/inverse_coverage.py",
+      "bytes": 2604,
+      "sha256": "d2fdbbee681c033e74e931eb4e08441d379e4c69f8efdbfa39a611eff38509db"
+    },
+    {
+      "path": "research/investigations/finite-repair-bank-obstruction/inverse_coverage.txt",
+      "bytes": 801,
+      "sha256": "152d639cda06e6ff6e6d7090db007853371a68fe261b82f5420e37a9533d0fb7"
+    },
+    {
+      "path": "research/investigations/finite-repair-bank-obstruction/negative_anchor_witnesses.csv",
+      "bytes": 91562,
+      "sha256": "bf63e41b11159fa18e47fb798373cf90178dafe57651076608566994a81e49fb"
+    },
+    {
+      "path": "research/investigations/finite-repair-bank-obstruction/periodic_anchor.py",
+      "bytes": 2592,
+      "sha256": "68e78376dd909988a1e0d449d086f43dd9e286ef6feaaf116650a89296687c6a"
+    },
+    {
+      "path": "research/investigations/finite-repair-bank-obstruction/periodic_anchor.txt",
+      "bytes": 520,
+      "sha256": "b52cf06f605e18907b30df80f68e05ea2fa2e46416f9bbbca4fe450793bf6a37"
     },
     {
       "path": "research/investigations/seven-step-capture.md",
