@@ -20,7 +20,7 @@ test('all pages load without script or policy errors', async ({page}) => {
     window.policyErrors = [];
     document.addEventListener('securitypolicyviolation', event => window.policyErrors.push(event.effectiveDirective));
   });
-  for (const file of ['index', 'explore', 'library', 'formal', 'basins', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases']) {
+  for (const file of ['index', 'explore', 'library', 'literature', 'formal', 'basins', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases']) {
     await page.goto(file + '.html', {waitUntil:'networkidle'});
     await expect(page.locator('h1')).toBeVisible();
     expect(await page.evaluate(() => window.policyErrors)).toEqual([]);
@@ -366,7 +366,7 @@ test('rendered code blocks can be scrolled by keyboard', async ({page}) => {
 test('local page and paper links resolve to existing files and anchors', async ({page, baseURL}) => {
   await page.route('https://api.github.com/**', route => route.abort());
   await page.route('https://raw.githubusercontent.com/**', route => route.abort());
-  const files = ['index', 'library', 'formal', 'basins', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases'];
+  const files = ['index', 'explore', 'library', 'literature', 'formal', 'basins', 'research', 'papers', 'forum', 'contribute', 'issues', 'claims', 'pulls', 'releases'];
   const anchors = new Map(), links = [];
   for (const file of files) {
     await page.goto(file + '.html', {waitUntil:'networkidle'});
