@@ -1,0 +1,1125 @@
+{
+  "schema": 1,
+  "source_commit": "050e1f0f5955495035465395b6597954726ab73c",
+  "scope": "Finite-horizon joint symbolic fusion under Haar source-cylinder measure",
+  "named_family": "three consecutive normalized arms at phase zero",
+  "schedule": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1
+  ],
+  "initial_state": [
+    0,
+    [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ]
+  ],
+  "max_depth": 14,
+  "caps": {
+    "live_entries": 131072,
+    "child_transitions": 1000000
+  },
+  "arithmetic": "Python standard-library integer counts and exact Fraction states",
+  "methods": [
+    "cylinders",
+    "complete_states",
+    "quotient_states"
+  ],
+  "commutation_audit": {
+    "vector_edges": 16038,
+    "slopes": [
+      1,
+      3,
+      5
+    ],
+    "intercepts": [
+      -1,
+      0,
+      1
+    ],
+    "schedules": [
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "note": "Free-input digit and first-arm parity are explicitly related."
+  },
+  "physical_prefix_audit": {
+    "vector_cylinders": 4158,
+    "whole_affine_arm_replays": 12474,
+    "max_depth": 6,
+    "initial_arm_families": [
+      [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          1,
+          -3
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          5,
+          -4
+        ]
+      ],
+      [
+        [
+          3,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          5,
+          -1
+        ]
+      ]
+    ]
+  },
+  "controls": {
+    "rational_fixture": {
+      "full_state": [
+        0,
+        [
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            -1
+          ]
+        ]
+      ],
+      "quotient": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1/3",
+          "1/3"
+        ],
+        [
+          "5/3",
+          "-13/3"
+        ]
+      ],
+      "first_parity": 0,
+      "child": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "1/9",
+          "2/3"
+        ],
+        [
+          "5/9",
+          "-5/3"
+        ]
+      ]
+    },
+    "already_fused": [
+      {
+        "depth": 0,
+        "live_entries": 1,
+        "distinct_states": 1,
+        "child_transitions_so_far": 0,
+        "denominator": 1,
+        "fused_cylinders": 1,
+        "unresolved_cylinders": 0,
+        "fusion_probability": "1",
+        "unresolved_probability": "0"
+      },
+      {
+        "depth": 1,
+        "live_entries": 1,
+        "distinct_states": 1,
+        "child_transitions_so_far": 2,
+        "denominator": 2,
+        "fused_cylinders": 2,
+        "unresolved_cylinders": 0,
+        "fusion_probability": "1",
+        "unresolved_probability": "0"
+      },
+      {
+        "depth": 2,
+        "live_entries": 1,
+        "distinct_states": 1,
+        "child_transitions_so_far": 4,
+        "denominator": 4,
+        "fused_cylinders": 4,
+        "unresolved_cylinders": 0,
+        "fusion_probability": "1",
+        "unresolved_probability": "0"
+      },
+      {
+        "depth": 3,
+        "live_entries": 1,
+        "distinct_states": 1,
+        "child_transitions_so_far": 6,
+        "denominator": 8,
+        "fused_cylinders": 8,
+        "unresolved_cylinders": 0,
+        "fusion_probability": "1",
+        "unresolved_probability": "0"
+      },
+      {
+        "depth": 4,
+        "live_entries": 1,
+        "distinct_states": 1,
+        "child_transitions_so_far": 8,
+        "denominator": 16,
+        "fused_cylinders": 16,
+        "unresolved_cylinders": 0,
+        "fusion_probability": "1",
+        "unresolved_probability": "0"
+      },
+      {
+        "depth": 5,
+        "live_entries": 1,
+        "distinct_states": 1,
+        "child_transitions_so_far": 10,
+        "denominator": 32,
+        "fused_cylinders": 32,
+        "unresolved_cylinders": 0,
+        "fusion_probability": "1",
+        "unresolved_probability": "0"
+      },
+      {
+        "depth": 6,
+        "live_entries": 1,
+        "distinct_states": 1,
+        "child_transitions_so_far": 12,
+        "denominator": 64,
+        "fused_cylinders": 64,
+        "unresolved_cylinders": 0,
+        "fusion_probability": "1",
+        "unresolved_probability": "0"
+      },
+      {
+        "depth": 7,
+        "live_entries": 1,
+        "distinct_states": 1,
+        "child_transitions_so_far": 14,
+        "denominator": 128,
+        "fused_cylinders": 128,
+        "unresolved_cylinders": 0,
+        "fusion_probability": "1",
+        "unresolved_probability": "0"
+      },
+      {
+        "depth": 8,
+        "live_entries": 1,
+        "distinct_states": 1,
+        "child_transitions_so_far": 16,
+        "denominator": 256,
+        "fused_cylinders": 256,
+        "unresolved_cylinders": 0,
+        "fusion_probability": "1",
+        "unresolved_probability": "0"
+      }
+    ],
+    "streaming_already_fused": {
+      "depth": 8,
+      "denominator": 256,
+      "fused_cylinders": 256,
+      "unresolved_cylinders": 0,
+      "fusion_probability": "1",
+      "unresolved_probability": "0",
+      "visited_nodes": 1,
+      "expanded_nodes": 0,
+      "child_transitions": 0,
+      "fused_subtrees": 1,
+      "max_live_stack_entries": 1,
+      "output_contract": "Fusion probability and work counts only; no distinct states or full distribution"
+    },
+    "rejected_controls": [
+      "bad quotient offset rejected by complete-state reference",
+      "overwritten parallel edges rejected by mass conservation",
+      "floor-based rational parity rejected",
+      "even denominator rejected"
+    ]
+  },
+  "comparison": [
+    {
+      "cylinders": {
+        "depth": 0,
+        "live_entries": 1,
+        "distinct_states": 1,
+        "child_transitions_so_far": 0,
+        "denominator": 1,
+        "fused_cylinders": 0,
+        "unresolved_cylinders": 1,
+        "fusion_probability": "0",
+        "unresolved_probability": "1",
+        "quotient_states": 1,
+        "quotient_distribution_sha256": "685bf80d91d35c0e14032a054d87643db79a962eec2817ed1f33efe062c47796"
+      },
+      "complete_states": {
+        "depth": 0,
+        "live_entries": 1,
+        "distinct_states": 1,
+        "child_transitions_so_far": 0,
+        "denominator": 1,
+        "fused_cylinders": 0,
+        "unresolved_cylinders": 1,
+        "fusion_probability": "0",
+        "unresolved_probability": "1",
+        "quotient_states": 1,
+        "quotient_distribution_sha256": "685bf80d91d35c0e14032a054d87643db79a962eec2817ed1f33efe062c47796"
+      },
+      "quotient_states": {
+        "depth": 0,
+        "live_entries": 1,
+        "distinct_states": 1,
+        "child_transitions_so_far": 0,
+        "denominator": 1,
+        "fused_cylinders": 0,
+        "unresolved_cylinders": 1,
+        "fusion_probability": "0",
+        "unresolved_probability": "1",
+        "quotient_states": 1,
+        "quotient_distribution_sha256": "685bf80d91d35c0e14032a054d87643db79a962eec2817ed1f33efe062c47796"
+      }
+    },
+    {
+      "cylinders": {
+        "depth": 1,
+        "live_entries": 2,
+        "distinct_states": 2,
+        "child_transitions_so_far": 2,
+        "denominator": 2,
+        "fused_cylinders": 0,
+        "unresolved_cylinders": 2,
+        "fusion_probability": "0",
+        "unresolved_probability": "1",
+        "quotient_states": 2,
+        "quotient_distribution_sha256": "52875de6153127e37ff79e5f694ec3a710c79a7e484f31aa8e2f0a636991f3dd"
+      },
+      "complete_states": {
+        "depth": 1,
+        "live_entries": 2,
+        "distinct_states": 2,
+        "child_transitions_so_far": 2,
+        "denominator": 2,
+        "fused_cylinders": 0,
+        "unresolved_cylinders": 2,
+        "fusion_probability": "0",
+        "unresolved_probability": "1",
+        "quotient_states": 2,
+        "quotient_distribution_sha256": "52875de6153127e37ff79e5f694ec3a710c79a7e484f31aa8e2f0a636991f3dd"
+      },
+      "quotient_states": {
+        "depth": 1,
+        "live_entries": 2,
+        "distinct_states": 2,
+        "child_transitions_so_far": 2,
+        "denominator": 2,
+        "fused_cylinders": 0,
+        "unresolved_cylinders": 2,
+        "fusion_probability": "0",
+        "unresolved_probability": "1",
+        "quotient_states": 2,
+        "quotient_distribution_sha256": "52875de6153127e37ff79e5f694ec3a710c79a7e484f31aa8e2f0a636991f3dd"
+      }
+    },
+    {
+      "cylinders": {
+        "depth": 2,
+        "live_entries": 4,
+        "distinct_states": 4,
+        "child_transitions_so_far": 6,
+        "denominator": 4,
+        "fused_cylinders": 0,
+        "unresolved_cylinders": 4,
+        "fusion_probability": "0",
+        "unresolved_probability": "1",
+        "quotient_states": 4,
+        "quotient_distribution_sha256": "12ddeec239df13149b8e7a7f7fcf11b51ebd025f7c230a9c308519fdd0ff42a1"
+      },
+      "complete_states": {
+        "depth": 2,
+        "live_entries": 4,
+        "distinct_states": 4,
+        "child_transitions_so_far": 6,
+        "denominator": 4,
+        "fused_cylinders": 0,
+        "unresolved_cylinders": 4,
+        "fusion_probability": "0",
+        "unresolved_probability": "1",
+        "quotient_states": 4,
+        "quotient_distribution_sha256": "12ddeec239df13149b8e7a7f7fcf11b51ebd025f7c230a9c308519fdd0ff42a1"
+      },
+      "quotient_states": {
+        "depth": 2,
+        "live_entries": 4,
+        "distinct_states": 4,
+        "child_transitions_so_far": 6,
+        "denominator": 4,
+        "fused_cylinders": 0,
+        "unresolved_cylinders": 4,
+        "fusion_probability": "0",
+        "unresolved_probability": "1",
+        "quotient_states": 4,
+        "quotient_distribution_sha256": "12ddeec239df13149b8e7a7f7fcf11b51ebd025f7c230a9c308519fdd0ff42a1"
+      }
+    },
+    {
+      "cylinders": {
+        "depth": 3,
+        "live_entries": 8,
+        "distinct_states": 8,
+        "child_transitions_so_far": 14,
+        "denominator": 8,
+        "fused_cylinders": 0,
+        "unresolved_cylinders": 8,
+        "fusion_probability": "0",
+        "unresolved_probability": "1",
+        "quotient_states": 8,
+        "quotient_distribution_sha256": "caf370772495ddf68c2392fc444946d360e0da7dc3da1408fc5a4a8b4a603f34"
+      },
+      "complete_states": {
+        "depth": 3,
+        "live_entries": 8,
+        "distinct_states": 8,
+        "child_transitions_so_far": 14,
+        "denominator": 8,
+        "fused_cylinders": 0,
+        "unresolved_cylinders": 8,
+        "fusion_probability": "0",
+        "unresolved_probability": "1",
+        "quotient_states": 8,
+        "quotient_distribution_sha256": "caf370772495ddf68c2392fc444946d360e0da7dc3da1408fc5a4a8b4a603f34"
+      },
+      "quotient_states": {
+        "depth": 3,
+        "live_entries": 8,
+        "distinct_states": 8,
+        "child_transitions_so_far": 14,
+        "denominator": 8,
+        "fused_cylinders": 0,
+        "unresolved_cylinders": 8,
+        "fusion_probability": "0",
+        "unresolved_probability": "1",
+        "quotient_states": 8,
+        "quotient_distribution_sha256": "caf370772495ddf68c2392fc444946d360e0da7dc3da1408fc5a4a8b4a603f34"
+      }
+    },
+    {
+      "cylinders": {
+        "depth": 4,
+        "live_entries": 16,
+        "distinct_states": 16,
+        "child_transitions_so_far": 30,
+        "denominator": 16,
+        "fused_cylinders": 0,
+        "unresolved_cylinders": 16,
+        "fusion_probability": "0",
+        "unresolved_probability": "1",
+        "quotient_states": 16,
+        "quotient_distribution_sha256": "0fc93b671d0c6c76e4554b154310a29e21ebb54a6dc768872a5e9685c7b005d7"
+      },
+      "complete_states": {
+        "depth": 4,
+        "live_entries": 16,
+        "distinct_states": 16,
+        "child_transitions_so_far": 30,
+        "denominator": 16,
+        "fused_cylinders": 0,
+        "unresolved_cylinders": 16,
+        "fusion_probability": "0",
+        "unresolved_probability": "1",
+        "quotient_states": 16,
+        "quotient_distribution_sha256": "0fc93b671d0c6c76e4554b154310a29e21ebb54a6dc768872a5e9685c7b005d7"
+      },
+      "quotient_states": {
+        "depth": 4,
+        "live_entries": 16,
+        "distinct_states": 16,
+        "child_transitions_so_far": 30,
+        "denominator": 16,
+        "fused_cylinders": 0,
+        "unresolved_cylinders": 16,
+        "fusion_probability": "0",
+        "unresolved_probability": "1",
+        "quotient_states": 16,
+        "quotient_distribution_sha256": "0fc93b671d0c6c76e4554b154310a29e21ebb54a6dc768872a5e9685c7b005d7"
+      }
+    },
+    {
+      "cylinders": {
+        "depth": 5,
+        "live_entries": 32,
+        "distinct_states": 32,
+        "child_transitions_so_far": 62,
+        "denominator": 32,
+        "fused_cylinders": 1,
+        "unresolved_cylinders": 31,
+        "fusion_probability": "1/32",
+        "unresolved_probability": "31/32",
+        "quotient_states": 31,
+        "quotient_distribution_sha256": "27ddce60101a46827d7dc86a1d0994e7bf9809c630b3f8d70c649f66f91f0921"
+      },
+      "complete_states": {
+        "depth": 5,
+        "live_entries": 32,
+        "distinct_states": 32,
+        "child_transitions_so_far": 62,
+        "denominator": 32,
+        "fused_cylinders": 1,
+        "unresolved_cylinders": 31,
+        "fusion_probability": "1/32",
+        "unresolved_probability": "31/32",
+        "quotient_states": 31,
+        "quotient_distribution_sha256": "27ddce60101a46827d7dc86a1d0994e7bf9809c630b3f8d70c649f66f91f0921"
+      },
+      "quotient_states": {
+        "depth": 5,
+        "live_entries": 31,
+        "distinct_states": 31,
+        "child_transitions_so_far": 62,
+        "denominator": 32,
+        "fused_cylinders": 1,
+        "unresolved_cylinders": 31,
+        "fusion_probability": "1/32",
+        "unresolved_probability": "31/32",
+        "quotient_states": 31,
+        "quotient_distribution_sha256": "27ddce60101a46827d7dc86a1d0994e7bf9809c630b3f8d70c649f66f91f0921"
+      }
+    },
+    {
+      "cylinders": {
+        "depth": 6,
+        "live_entries": 64,
+        "distinct_states": 64,
+        "child_transitions_so_far": 126,
+        "denominator": 64,
+        "fused_cylinders": 3,
+        "unresolved_cylinders": 61,
+        "fusion_probability": "3/64",
+        "unresolved_probability": "61/64",
+        "quotient_states": 58,
+        "quotient_distribution_sha256": "b6a645693a2bc08b75eee5ab0ff844adae87b75c9de8d463c0825aeb80068258"
+      },
+      "complete_states": {
+        "depth": 6,
+        "live_entries": 64,
+        "distinct_states": 64,
+        "child_transitions_so_far": 126,
+        "denominator": 64,
+        "fused_cylinders": 3,
+        "unresolved_cylinders": 61,
+        "fusion_probability": "3/64",
+        "unresolved_probability": "61/64",
+        "quotient_states": 58,
+        "quotient_distribution_sha256": "b6a645693a2bc08b75eee5ab0ff844adae87b75c9de8d463c0825aeb80068258"
+      },
+      "quotient_states": {
+        "depth": 6,
+        "live_entries": 58,
+        "distinct_states": 58,
+        "child_transitions_so_far": 124,
+        "denominator": 64,
+        "fused_cylinders": 3,
+        "unresolved_cylinders": 61,
+        "fusion_probability": "3/64",
+        "unresolved_probability": "61/64",
+        "quotient_states": 58,
+        "quotient_distribution_sha256": "b6a645693a2bc08b75eee5ab0ff844adae87b75c9de8d463c0825aeb80068258"
+      }
+    },
+    {
+      "cylinders": {
+        "depth": 7,
+        "live_entries": 128,
+        "distinct_states": 128,
+        "child_transitions_so_far": 254,
+        "denominator": 128,
+        "fused_cylinders": 6,
+        "unresolved_cylinders": 122,
+        "fusion_probability": "3/64",
+        "unresolved_probability": "61/64",
+        "quotient_states": 114,
+        "quotient_distribution_sha256": "dfc51f17e28ce30b731d0293a0a11a7ce7380c31d0b9735cf731956cd1966dc9"
+      },
+      "complete_states": {
+        "depth": 7,
+        "live_entries": 128,
+        "distinct_states": 128,
+        "child_transitions_so_far": 254,
+        "denominator": 128,
+        "fused_cylinders": 6,
+        "unresolved_cylinders": 122,
+        "fusion_probability": "3/64",
+        "unresolved_probability": "61/64",
+        "quotient_states": 114,
+        "quotient_distribution_sha256": "dfc51f17e28ce30b731d0293a0a11a7ce7380c31d0b9735cf731956cd1966dc9"
+      },
+      "quotient_states": {
+        "depth": 7,
+        "live_entries": 114,
+        "distinct_states": 114,
+        "child_transitions_so_far": 240,
+        "denominator": 128,
+        "fused_cylinders": 6,
+        "unresolved_cylinders": 122,
+        "fusion_probability": "3/64",
+        "unresolved_probability": "61/64",
+        "quotient_states": 114,
+        "quotient_distribution_sha256": "dfc51f17e28ce30b731d0293a0a11a7ce7380c31d0b9735cf731956cd1966dc9"
+      }
+    },
+    {
+      "cylinders": {
+        "depth": 8,
+        "live_entries": 256,
+        "distinct_states": 255,
+        "child_transitions_so_far": 510,
+        "denominator": 256,
+        "fused_cylinders": 17,
+        "unresolved_cylinders": 239,
+        "fusion_probability": "17/256",
+        "unresolved_probability": "239/256",
+        "quotient_states": 196,
+        "quotient_distribution_sha256": "e5e0e31c9279fe0e8c52b805e50becbd71e605c1208107f0775aab1464d057e0"
+      },
+      "complete_states": {
+        "depth": 8,
+        "live_entries": 255,
+        "distinct_states": 255,
+        "child_transitions_so_far": 510,
+        "denominator": 256,
+        "fused_cylinders": 17,
+        "unresolved_cylinders": 239,
+        "fusion_probability": "17/256",
+        "unresolved_probability": "239/256",
+        "quotient_states": 196,
+        "quotient_distribution_sha256": "e5e0e31c9279fe0e8c52b805e50becbd71e605c1208107f0775aab1464d057e0"
+      },
+      "quotient_states": {
+        "depth": 8,
+        "live_entries": 196,
+        "distinct_states": 196,
+        "child_transitions_so_far": 468,
+        "denominator": 256,
+        "fused_cylinders": 17,
+        "unresolved_cylinders": 239,
+        "fusion_probability": "17/256",
+        "unresolved_probability": "239/256",
+        "quotient_states": 196,
+        "quotient_distribution_sha256": "e5e0e31c9279fe0e8c52b805e50becbd71e605c1208107f0775aab1464d057e0"
+      }
+    },
+    {
+      "cylinders": {
+        "depth": 9,
+        "live_entries": 512,
+        "distinct_states": 507,
+        "child_transitions_so_far": 1022,
+        "denominator": 512,
+        "fused_cylinders": 39,
+        "unresolved_cylinders": 473,
+        "fusion_probability": "39/512",
+        "unresolved_probability": "473/512",
+        "quotient_states": 356,
+        "quotient_distribution_sha256": "343e07bbee39a84955f35db73fca59d629f2723da84956cd10a9a5a3d88eed15"
+      },
+      "complete_states": {
+        "depth": 9,
+        "live_entries": 507,
+        "distinct_states": 507,
+        "child_transitions_so_far": 1020,
+        "denominator": 512,
+        "fused_cylinders": 39,
+        "unresolved_cylinders": 473,
+        "fusion_probability": "39/512",
+        "unresolved_probability": "473/512",
+        "quotient_states": 356,
+        "quotient_distribution_sha256": "343e07bbee39a84955f35db73fca59d629f2723da84956cd10a9a5a3d88eed15"
+      },
+      "quotient_states": {
+        "depth": 9,
+        "live_entries": 356,
+        "distinct_states": 356,
+        "child_transitions_so_far": 860,
+        "denominator": 512,
+        "fused_cylinders": 39,
+        "unresolved_cylinders": 473,
+        "fusion_probability": "39/512",
+        "unresolved_probability": "473/512",
+        "quotient_states": 356,
+        "quotient_distribution_sha256": "343e07bbee39a84955f35db73fca59d629f2723da84956cd10a9a5a3d88eed15"
+      }
+    },
+    {
+      "cylinders": {
+        "depth": 10,
+        "live_entries": 1024,
+        "distinct_states": 1003,
+        "child_transitions_so_far": 2046,
+        "denominator": 1024,
+        "fused_cylinders": 88,
+        "unresolved_cylinders": 936,
+        "fusion_probability": "11/128",
+        "unresolved_probability": "117/128",
+        "quotient_states": 623,
+        "quotient_distribution_sha256": "20b3d0ed3c44ba05d666fd61a4d661e00dca0b4cc52f6ce602f12c5c52062efb"
+      },
+      "complete_states": {
+        "depth": 10,
+        "live_entries": 1003,
+        "distinct_states": 1003,
+        "child_transitions_so_far": 2034,
+        "denominator": 1024,
+        "fused_cylinders": 88,
+        "unresolved_cylinders": 936,
+        "fusion_probability": "11/128",
+        "unresolved_probability": "117/128",
+        "quotient_states": 623,
+        "quotient_distribution_sha256": "20b3d0ed3c44ba05d666fd61a4d661e00dca0b4cc52f6ce602f12c5c52062efb"
+      },
+      "quotient_states": {
+        "depth": 10,
+        "live_entries": 623,
+        "distinct_states": 623,
+        "child_transitions_so_far": 1572,
+        "denominator": 1024,
+        "fused_cylinders": 88,
+        "unresolved_cylinders": 936,
+        "fusion_probability": "11/128",
+        "unresolved_probability": "117/128",
+        "quotient_states": 623,
+        "quotient_distribution_sha256": "20b3d0ed3c44ba05d666fd61a4d661e00dca0b4cc52f6ce602f12c5c52062efb"
+      }
+    },
+    {
+      "cylinders": {
+        "depth": 11,
+        "live_entries": 2048,
+        "distinct_states": 2005,
+        "child_transitions_so_far": 4094,
+        "denominator": 2048,
+        "fused_cylinders": 176,
+        "unresolved_cylinders": 1872,
+        "fusion_probability": "11/128",
+        "unresolved_probability": "117/128",
+        "quotient_states": 1204,
+        "quotient_distribution_sha256": "5b71dc3fd86a872471bfb4eeb5076ecea0fb6749b50464ab6c6da487305bbdf9"
+      },
+      "complete_states": {
+        "depth": 11,
+        "live_entries": 2005,
+        "distinct_states": 2005,
+        "child_transitions_so_far": 4040,
+        "denominator": 2048,
+        "fused_cylinders": 176,
+        "unresolved_cylinders": 1872,
+        "fusion_probability": "11/128",
+        "unresolved_probability": "117/128",
+        "quotient_states": 1204,
+        "quotient_distribution_sha256": "5b71dc3fd86a872471bfb4eeb5076ecea0fb6749b50464ab6c6da487305bbdf9"
+      },
+      "quotient_states": {
+        "depth": 11,
+        "live_entries": 1204,
+        "distinct_states": 1204,
+        "child_transitions_so_far": 2818,
+        "denominator": 2048,
+        "fused_cylinders": 176,
+        "unresolved_cylinders": 1872,
+        "fusion_probability": "11/128",
+        "unresolved_probability": "117/128",
+        "quotient_states": 1204,
+        "quotient_distribution_sha256": "5b71dc3fd86a872471bfb4eeb5076ecea0fb6749b50464ab6c6da487305bbdf9"
+      }
+    },
+    {
+      "cylinders": {
+        "depth": 12,
+        "live_entries": 4096,
+        "distinct_states": 3959,
+        "child_transitions_so_far": 8190,
+        "denominator": 4096,
+        "fused_cylinders": 390,
+        "unresolved_cylinders": 3706,
+        "fusion_probability": "195/2048",
+        "unresolved_probability": "1853/2048",
+        "quotient_states": 1888,
+        "quotient_distribution_sha256": "b998aceb81c316094329d38472e06a77297910f628f9bed4de79c577deccc8ab"
+      },
+      "complete_states": {
+        "depth": 12,
+        "live_entries": 3959,
+        "distinct_states": 3959,
+        "child_transitions_so_far": 8050,
+        "denominator": 4096,
+        "fused_cylinders": 390,
+        "unresolved_cylinders": 3706,
+        "fusion_probability": "195/2048",
+        "unresolved_probability": "1853/2048",
+        "quotient_states": 1888,
+        "quotient_distribution_sha256": "b998aceb81c316094329d38472e06a77297910f628f9bed4de79c577deccc8ab"
+      },
+      "quotient_states": {
+        "depth": 12,
+        "live_entries": 1888,
+        "distinct_states": 1888,
+        "child_transitions_so_far": 5226,
+        "denominator": 4096,
+        "fused_cylinders": 390,
+        "unresolved_cylinders": 3706,
+        "fusion_probability": "195/2048",
+        "unresolved_probability": "1853/2048",
+        "quotient_states": 1888,
+        "quotient_distribution_sha256": "b998aceb81c316094329d38472e06a77297910f628f9bed4de79c577deccc8ab"
+      }
+    },
+    {
+      "cylinders": {
+        "depth": 13,
+        "live_entries": 8192,
+        "distinct_states": 7856,
+        "child_transitions_so_far": 16382,
+        "denominator": 8192,
+        "fused_cylinders": 820,
+        "unresolved_cylinders": 7372,
+        "fusion_probability": "205/2048",
+        "unresolved_probability": "1843/2048",
+        "quotient_states": 3224,
+        "quotient_distribution_sha256": "0b0bf1a32af09171de8d8821697778cb05dafbc641800eee435363b13c668144"
+      },
+      "complete_states": {
+        "depth": 13,
+        "live_entries": 7856,
+        "distinct_states": 7856,
+        "child_transitions_so_far": 15968,
+        "denominator": 8192,
+        "fused_cylinders": 820,
+        "unresolved_cylinders": 7372,
+        "fusion_probability": "205/2048",
+        "unresolved_probability": "1843/2048",
+        "quotient_states": 3224,
+        "quotient_distribution_sha256": "0b0bf1a32af09171de8d8821697778cb05dafbc641800eee435363b13c668144"
+      },
+      "quotient_states": {
+        "depth": 13,
+        "live_entries": 3224,
+        "distinct_states": 3224,
+        "child_transitions_so_far": 9002,
+        "denominator": 8192,
+        "fused_cylinders": 820,
+        "unresolved_cylinders": 7372,
+        "fusion_probability": "205/2048",
+        "unresolved_probability": "1843/2048",
+        "quotient_states": 3224,
+        "quotient_distribution_sha256": "0b0bf1a32af09171de8d8821697778cb05dafbc641800eee435363b13c668144"
+      }
+    },
+    {
+      "cylinders": {
+        "depth": 14,
+        "live_entries": 16384,
+        "distinct_states": 15700,
+        "child_transitions_so_far": 32766,
+        "denominator": 16384,
+        "fused_cylinders": 1640,
+        "unresolved_cylinders": 14744,
+        "fusion_probability": "205/2048",
+        "unresolved_probability": "1843/2048",
+        "quotient_states": 6114,
+        "quotient_distribution_sha256": "fd0250bd334c1e33fe22bb1e3297dfbaf5663ad3abbada0118e388d9e7b924b9"
+      },
+      "complete_states": {
+        "depth": 14,
+        "live_entries": 15700,
+        "distinct_states": 15700,
+        "child_transitions_so_far": 31680,
+        "denominator": 16384,
+        "fused_cylinders": 1640,
+        "unresolved_cylinders": 14744,
+        "fusion_probability": "205/2048",
+        "unresolved_probability": "1843/2048",
+        "quotient_states": 6114,
+        "quotient_distribution_sha256": "fd0250bd334c1e33fe22bb1e3297dfbaf5663ad3abbada0118e388d9e7b924b9"
+      },
+      "quotient_states": {
+        "depth": 14,
+        "live_entries": 6114,
+        "distinct_states": 6114,
+        "child_transitions_so_far": 15450,
+        "denominator": 16384,
+        "fused_cylinders": 1640,
+        "unresolved_cylinders": 14744,
+        "fusion_probability": "205/2048",
+        "unresolved_probability": "1843/2048",
+        "quotient_states": 6114,
+        "quotient_distribution_sha256": "fd0250bd334c1e33fe22bb1e3297dfbaf5663ad3abbada0118e388d9e7b924b9"
+      }
+    }
+  ],
+  "streaming_fusion_comparison": [
+    {
+      "depth": 0,
+      "denominator": 1,
+      "fused_cylinders": 0,
+      "unresolved_cylinders": 1,
+      "fusion_probability": "0",
+      "unresolved_probability": "1",
+      "visited_nodes": 1,
+      "expanded_nodes": 0,
+      "child_transitions": 0,
+      "fused_subtrees": 0,
+      "max_live_stack_entries": 1,
+      "output_contract": "Fusion probability and work counts only; no distinct states or full distribution"
+    },
+    {
+      "depth": 1,
+      "denominator": 2,
+      "fused_cylinders": 0,
+      "unresolved_cylinders": 2,
+      "fusion_probability": "0",
+      "unresolved_probability": "1",
+      "visited_nodes": 3,
+      "expanded_nodes": 1,
+      "child_transitions": 2,
+      "fused_subtrees": 0,
+      "max_live_stack_entries": 2,
+      "output_contract": "Fusion probability and work counts only; no distinct states or full distribution"
+    },
+    {
+      "depth": 2,
+      "denominator": 4,
+      "fused_cylinders": 0,
+      "unresolved_cylinders": 4,
+      "fusion_probability": "0",
+      "unresolved_probability": "1",
+      "visited_nodes": 7,
+      "expanded_nodes": 3,
+      "child_transitions": 6,
+      "fused_subtrees": 0,
+      "max_live_stack_entries": 3,
+      "output_contract": "Fusion probability and work counts only; no distinct states or full distribution"
+    },
+    {
+      "depth": 3,
+      "denominator": 8,
+      "fused_cylinders": 0,
+      "unresolved_cylinders": 8,
+      "fusion_probability": "0",
+      "unresolved_probability": "1",
+      "visited_nodes": 15,
+      "expanded_nodes": 7,
+      "child_transitions": 14,
+      "fused_subtrees": 0,
+      "max_live_stack_entries": 4,
+      "output_contract": "Fusion probability and work counts only; no distinct states or full distribution"
+    },
+    {
+      "depth": 4,
+      "denominator": 16,
+      "fused_cylinders": 0,
+      "unresolved_cylinders": 16,
+      "fusion_probability": "0",
+      "unresolved_probability": "1",
+      "visited_nodes": 31,
+      "expanded_nodes": 15,
+      "child_transitions": 30,
+      "fused_subtrees": 0,
+      "max_live_stack_entries": 5,
+      "output_contract": "Fusion probability and work counts only; no distinct states or full distribution"
+    },
+    {
+      "depth": 5,
+      "denominator": 32,
+      "fused_cylinders": 1,
+      "unresolved_cylinders": 31,
+      "fusion_probability": "1/32",
+      "unresolved_probability": "31/32",
+      "visited_nodes": 63,
+      "expanded_nodes": 31,
+      "child_transitions": 62,
+      "fused_subtrees": 1,
+      "max_live_stack_entries": 6,
+      "output_contract": "Fusion probability and work counts only; no distinct states or full distribution"
+    },
+    {
+      "depth": 6,
+      "denominator": 64,
+      "fused_cylinders": 3,
+      "unresolved_cylinders": 61,
+      "fusion_probability": "3/64",
+      "unresolved_probability": "61/64",
+      "visited_nodes": 125,
+      "expanded_nodes": 62,
+      "child_transitions": 124,
+      "fused_subtrees": 2,
+      "max_live_stack_entries": 7,
+      "output_contract": "Fusion probability and work counts only; no distinct states or full distribution"
+    },
+    {
+      "depth": 7,
+      "denominator": 128,
+      "fused_cylinders": 6,
+      "unresolved_cylinders": 122,
+      "fusion_probability": "3/64",
+      "unresolved_probability": "61/64",
+      "visited_nodes": 247,
+      "expanded_nodes": 123,
+      "child_transitions": 246,
+      "fused_subtrees": 2,
+      "max_live_stack_entries": 8,
+      "output_contract": "Fusion probability and work counts only; no distinct states or full distribution"
+    },
+    {
+      "depth": 8,
+      "denominator": 256,
+      "fused_cylinders": 17,
+      "unresolved_cylinders": 239,
+      "fusion_probability": "17/256",
+      "unresolved_probability": "239/256",
+      "visited_nodes": 491,
+      "expanded_nodes": 245,
+      "child_transitions": 490,
+      "fused_subtrees": 7,
+      "max_live_stack_entries": 9,
+      "output_contract": "Fusion probability and work counts only; no distinct states or full distribution"
+    },
+    {
+      "depth": 9,
+      "denominator": 512,
+      "fused_cylinders": 39,
+      "unresolved_cylinders": 473,
+      "fusion_probability": "39/512",
+      "unresolved_probability": "473/512",
+      "visited_nodes": 969,
+      "expanded_nodes": 484,
+      "child_transitions": 968,
+      "fused_subtrees": 12,
+      "max_live_stack_entries": 10,
+      "output_contract": "Fusion probability and work counts only; no distinct states or full distribution"
+    },
+    {
+      "depth": 10,
+      "denominator": 1024,
+      "fused_cylinders": 88,
+      "unresolved_cylinders": 936,
+      "fusion_probability": "11/128",
+      "unresolved_probability": "117/128",
+      "visited_nodes": 1915,
+      "expanded_nodes": 957,
+      "child_transitions": 1914,
+      "fused_subtrees": 22,
+      "max_live_stack_entries": 11,
+      "output_contract": "Fusion probability and work counts only; no distinct states or full distribution"
+    },
+    {
+      "depth": 11,
+      "denominator": 2048,
+      "fused_cylinders": 176,
+      "unresolved_cylinders": 1872,
+      "fusion_probability": "11/128",
+      "unresolved_probability": "117/128",
+      "visited_nodes": 3787,
+      "expanded_nodes": 1893,
+      "child_transitions": 3786,
+      "fused_subtrees": 22,
+      "max_live_stack_entries": 12,
+      "output_contract": "Fusion probability and work counts only; no distinct states or full distribution"
+    },
+    {
+      "depth": 12,
+      "denominator": 4096,
+      "fused_cylinders": 390,
+      "unresolved_cylinders": 3706,
+      "fusion_probability": "195/2048",
+      "unresolved_probability": "1853/2048",
+      "visited_nodes": 7531,
+      "expanded_nodes": 3765,
+      "child_transitions": 7530,
+      "fused_subtrees": 60,
+      "max_live_stack_entries": 13,
+      "output_contract": "Fusion probability and work counts only; no distinct states or full distribution"
+    },
+    {
+      "depth": 13,
+      "denominator": 8192,
+      "fused_cylinders": 820,
+      "unresolved_cylinders": 7372,
+      "fusion_probability": "205/2048",
+      "unresolved_probability": "1843/2048",
+      "visited_nodes": 14943,
+      "expanded_nodes": 7471,
+      "child_transitions": 14942,
+      "fused_subtrees": 100,
+      "max_live_stack_entries": 14,
+      "output_contract": "Fusion probability and work counts only; no distinct states or full distribution"
+    },
+    {
+      "depth": 14,
+      "denominator": 16384,
+      "fused_cylinders": 1640,
+      "unresolved_cylinders": 14744,
+      "fusion_probability": "205/2048",
+      "unresolved_probability": "1843/2048",
+      "visited_nodes": 29687,
+      "expanded_nodes": 14843,
+      "child_transitions": 29686,
+      "fused_subtrees": 100,
+      "max_live_stack_entries": 15,
+      "output_contract": "Fusion probability and work counts only; no distinct states or full distribution"
+    }
+  ]
+}

@@ -278,6 +278,66 @@
       "sha256": "bbaac16deb4f1aba105284978d99212f77a277aa3bd16ea253e0e002628624a1"
     },
     {
+      "path": "certificates/frontier/common_digit/GROWTH_SUMMARIES.md",
+      "bytes": 12348,
+      "sha256": "f0512f41a235c80574def7fbfd111cc3ea31ac992992a0644c2b3aed8abf5a3d"
+    },
+    {
+      "path": "certificates/frontier/common_digit/HANDOFF.md",
+      "bytes": 7690,
+      "sha256": "824a1f9a6ca79ee6f045cbf306b7fc1edfd741ec935eddc67d2932ce36987351"
+    },
+    {
+      "path": "certificates/frontier/common_digit/LITERATURE_AND_NEXT_STEPS.md",
+      "bytes": 10958,
+      "sha256": "90fe340221de242ff159899d4e56a7b51a5ed4874fff21083130a0cd96f5f0b7"
+    },
+    {
+      "path": "certificates/frontier/common_digit/PROOF.md",
+      "bytes": 10286,
+      "sha256": "f38cda83851a4e2a3e4c08bcbdd20e6199dfe09a81a484dfc550db038a527ee1"
+    },
+    {
+      "path": "certificates/frontier/common_digit/QUOTIENT_BENCHMARK.md",
+      "bytes": 17798,
+      "sha256": "14e10ccb80e0ccb1a803f377a52dc350f63a50d65fb62b4a686c4a2b6ab6ec3d"
+    },
+    {
+      "path": "certificates/frontier/common_digit/growth_summary_check.py",
+      "bytes": 10428,
+      "sha256": "69c1ae42fa01b6b5ae0cd98ad67f6c6f77ba05fb0687da4134eb882eaaa79d0e"
+    },
+    {
+      "path": "certificates/frontier/common_digit/growth_summary_verification.json",
+      "bytes": 17256,
+      "sha256": "a25e8e80a7a3f38d04b2295e5f3473d18bb7678543731d5ffd88607caacad32d"
+    },
+    {
+      "path": "certificates/frontier/common_digit/quotient_benchmark.py",
+      "bytes": 24624,
+      "sha256": "64899d694ab96ef80f1385f64a68dca520f811a9c7f057b7415941affdc423ca"
+    },
+    {
+      "path": "certificates/frontier/common_digit/quotient_timing_observations.json",
+      "bytes": 15708,
+      "sha256": "370c02da123221fb6d7ca48b7a78ff59a574f3c0bfa9d44fa89d702adf2c70a8"
+    },
+    {
+      "path": "certificates/frontier/common_digit/quotient_verification.json",
+      "bytes": 34152,
+      "sha256": "342a988202d1f6479f307d9792543be034da6fca18778c6a2fe7d27c9bedfa4d"
+    },
+    {
+      "path": "certificates/frontier/common_digit/verification.json",
+      "bytes": 3000,
+      "sha256": "2313a6a05cb90852e4fede04fd4776ec918614ceb90f5b6b540122d49232feb3"
+    },
+    {
+      "path": "certificates/frontier/common_digit/verify.py",
+      "bytes": 12151,
+      "sha256": "a1bc4d8c97cb006171ad8fdcb4f8bf0c8da4fcd61f5240cf8be30fbe6d469989"
+    },
+    {
       "path": "certificates/frontier/common_rank/common_Q_cover.json",
       "bytes": 44324,
       "sha256": "d9989da142526f0fda7e79e4bb345f89daa4e2d06a023d397195f5b59da5ec7e"
@@ -1059,8 +1119,8 @@
     },
     {
       "path": "docs/tracks/perturbation-distance.md",
-      "bytes": 686,
-      "sha256": "66ae381434e3075f4bcd92aa526ab19f6e4f55a6decbc942026f8a88a720ce12"
+      "bytes": 908,
+      "sha256": "d92b1fb87527a41dbe18303ea7b8c0cc8c7e10cf812279e8cc105757ccdb3c49"
     },
     {
       "path": "docs/tracks/related-problems.md",
@@ -4009,8 +4069,8 @@
     },
     {
       "path": "scripts/verify.py",
-      "bytes": 14599,
-      "sha256": "fa392fdf94134d0a66bd26376043f6d74ffc8be7a308dead337d00c54711b142"
+      "bytes": 15974,
+      "sha256": "3aa9f71ee51af226890835210888a8a925bba5af4f023ba612e7ab9c97c32da3"
     },
     {
       "path": "scripts/volunteer/Dockerfile.lean",
