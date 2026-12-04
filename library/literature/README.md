@@ -1,0 +1,27 @@
+# Independent mathematical literature
+
+This is the literature-first entrance to Open Collatz. The original conjecture has a large established literature independent of the project's own programs. Our goal is to make that mathematics accessible, accurately attributed, reusable and connected to proofs and open questions. Published work, preprints, computational evidence, formalizations and our local research are different objects.
+
+**Start with [the result landscape](results.md)**, then read the [annotated source index](bibliography.md) (59 selected references and current-work leads in this first pass). The index is a first curated layer, not an exhaustive survey or an assertion that we have verified the papers. See the [coverage plan and editorial requirements](coverage.md).
+
+## Reading routes
+
+| Mathematical topic | Recommended entry |
+| --- | --- |
+| Basic map, clocks, parity cylinders, first descent | [Classical dynamics](../topics/classical-dynamics.md), Terras, Everett, Bernstein–Lagarias |
+| Density and orbit minima | [Results: descent](results.md#descent-density-and-orbit-minima), Korec, Tao, recent manuscript queue |
+| Inverse trees and arithmetic sufficient sets | [Results: inverse structure](results.md#inverse-trees-and-arithmetic-structure), Wirsching, Krasikov–Lagarias, Monks |
+| Cycles, arithmetic bounds, finite verification | [Results: cycles and computation](results.md#cycles-and-computation), Simons–de Weger, Hercher with corrigendum, Barina |
+| Real, complex and p-adic dynamics | [Results: other dynamical spaces](results.md#other-dynamical-spaces) |
+| Stochastic models and stopping-time statistics | [Results: probability and statistics](results.md#probability-and-statistics) |
+| Generalized systems and termination methods | [Results: generalizations and computability](results.md#generalizations-and-computability) |
+| Current preprints, proof audits and independent formalizations | [Watch and links](current-work.md) |
+
+## Existing comprehensive resources
+
+- [Lagarias's author-maintained resource page](https://websites.umich.edu/lagarias/3x%2B1.html), including the two annotated bibliographies ([1963–1999](https://arxiv.org/abs/math/0309224v13), [2000–2009](https://arxiv.org/abs/math/0608208)), and a [survey deposited in 2021](https://arxiv.org/abs/2111.02635) covering work as of 2010.
+- [Collatz Conjecture Challenge](https://ccchallenge.org/) — a broad external literature and proof-assistant catalogue, with its own [audit method](https://ccchallenge.org/method). Prefer pointing to and cooperating with its canonical records rather than rebuilding the same formalizations.
+- [Barina's live computation project](https://pcbarina.fit.vut.cz/) — current verified range, code and work-unit records. Cite the date and published bound separately.
+- [Open Collatz's own local research](../../research/README.md) and [claim catalogue](../../claims.json) — project contributions, not a substitute for independent sources.
+
+Only links and original editorial summaries are maintained here. Do not redistribute full papers without permission. A citation is neither an endorsement nor a proof audit.

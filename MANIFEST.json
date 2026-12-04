@@ -124,8 +124,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7955,
-      "sha256": "cf1e123fb03a99b37bf4450c3fc6c8dfd98a16986b60f592ec6e6ab16d3ef406"
+      "bytes": 8204,
+      "sha256": "45195fc5a7297cc62e247a2e5bbeca33394f2e7eeda9e637146eacb2937ab5d7"
     },
     {
       "path": "certificates/exposition/examples.json",
@@ -844,8 +844,8 @@
     },
     {
       "path": "docs/README.md",
-      "bytes": 4209,
-      "sha256": "689735f305bfc1d3ab32a02b64b9ce4c19b06535823a85e22fa4f3049ad5a6f7"
+      "bytes": 4384,
+      "sha256": "5a4588fa99a0a59d8a21dee96aadc556ed785871c5d909ca2f6f8d5c17b00d62"
     },
     {
       "path": "docs/agent-coordination.md",
@@ -999,8 +999,8 @@
     },
     {
       "path": "docs/research-directions.md",
-      "bytes": 4985,
-      "sha256": "16854a25458ddc034dc0f43866681ddecb7ef424adb8fb5cd3c63b47c32db247"
+      "bytes": 5295,
+      "sha256": "5a19c882f0cce49c2090ddec7bf8e7b72299a1b9fa91ed28bdfcdfca21f353c2"
     },
     {
       "path": "docs/research-programs-progress.md",
@@ -3238,6 +3238,11 @@
       "sha256": "9748f615fcd4569024db32687d641c0f8feceacbc1e5eee6e07550f7755047e3"
     },
     {
+      "path": "lean/frontier/Collatz/SevenStepCertificate.lean",
+      "bytes": 6403,
+      "sha256": "cbbb245ae5fb4925ddaf94a072521d66ecc64163d504fedde6189ff13f5e4c38"
+    },
+    {
       "path": "lean/frontier/Collatz/SevenStepCertificate/A3Recursive.lean",
       "bytes": 5305,
       "sha256": "8f522f185244fd5c1589476e05ddd2e3b93903df729724a3f5f2f36dd8934904"
@@ -3343,11 +3348,6 @@
       "sha256": "55b3b72a71b3ad61bb7f5498b5561aac061559ecf2b66ff38ee4bad00876b157"
     },
     {
-      "path": "lean/frontier/Collatz/SevenStepCertificate.lean",
-      "bytes": 6403,
-      "sha256": "cbbb245ae5fb4925ddaf94a072521d66ecc64163d504fedde6189ff13f5e4c38"
-    },
-    {
       "path": "lean/frontier/CoverAlgebra.lean",
       "bytes": 12968,
       "sha256": "590a1ab178d2de703dbf9753db50da5f55fb4aa72774c785f60b2ab6d50fe3cd"
@@ -3413,6 +3413,11 @@
       "sha256": "7d268d3566ee27e86529f20aad3274bb9570bea82fc6a90dd8d3970cd6683846"
     },
     {
+      "path": "lean/inverse/Collatz.lean",
+      "bytes": 150,
+      "sha256": "2a0155d23de4e4c6f949e1fac3e9ae479b3e9095acfc43a58e5935eecf8cb7fb"
+    },
+    {
       "path": "lean/inverse/Collatz/Admissibility.lean",
       "bytes": 16313,
       "sha256": "3a57cdf6e16952443788413c15a86c9c7652baeb160f0cf8d32b1adee8583de5"
@@ -3466,11 +3471,6 @@
       "path": "lean/inverse/Collatz/Tree.lean",
       "bytes": 7448,
       "sha256": "bdf7416235e7ba3171189876caffc74f6736a8145bc6ed0340f6eaf84ec275e4"
-    },
-    {
-      "path": "lean/inverse/Collatz.lean",
-      "bytes": 150,
-      "sha256": "2a0155d23de4e4c6f949e1fac3e9ae479b3e9095acfc43a58e5935eecf8cb7fb"
     },
     {
       "path": "lean/inverse/Inventory.lean",
@@ -3604,8 +3604,8 @@
     },
     {
       "path": "library/README.md",
-      "bytes": 4118,
-      "sha256": "d1a02aeee90bd44ede71a573b40dc210aa9718b0ac0bc0a8ba08b9da1fc21f78"
+      "bytes": 4577,
+      "sha256": "0f58febccd4d007efe183bb07e4a04ed8f14d5aa1138d2e32c06d6256259a194"
     },
     {
       "path": "library/formal-mathematics.md",
@@ -3616,6 +3616,31 @@
       "path": "library/formalization-links.md",
       "bytes": 6372,
       "sha256": "7f4540c12a890fb4b269eadc69dc622540b5eb41eb7a577c0f0839404fb9bf29"
+    },
+    {
+      "path": "library/literature/README.md",
+      "bytes": 3162,
+      "sha256": "9b26553be5bdf18ea623fbea5b2d89c86ef883fb298e77a9874d9097f5f7025a"
+    },
+    {
+      "path": "library/literature/bibliography.md",
+      "bytes": 22714,
+      "sha256": "fe57365c9cd1a531af8b60c40d370a19b914da9a41b889c70e2f53ac8473cb48"
+    },
+    {
+      "path": "library/literature/coverage.md",
+      "bytes": 5063,
+      "sha256": "44ee7f67a354fa296901e327b199d199427b610c08ae6958ed79e19bdf278305"
+    },
+    {
+      "path": "library/literature/current-work.md",
+      "bytes": 3873,
+      "sha256": "225649135ba0ec5c844283cbfdf65edca6fe913690ab234f5f8d4a64c2e40703"
+    },
+    {
+      "path": "library/literature/results.md",
+      "bytes": 11203,
+      "sha256": "634db5a9556184e8bfce7847b71615ca41c11de2b2f2db71b61af66560aeee7e"
     },
     {
       "path": "library/results/REL-03.md",
@@ -3869,8 +3894,8 @@
     },
     {
       "path": "research/programs/README.md",
-      "bytes": 1784,
-      "sha256": "9d947bbdc883f7d409b1c607c52d0b4dfe10baf476096af1969124ee6c22921e"
+      "bytes": 2075,
+      "sha256": "5a9c3fa403eab3ca6b950c2c180f844e7e4c90c4eadba2a0495b00b5e9899f84"
     },
     {
       "path": "scripts/agent-pilot/README.md",

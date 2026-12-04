@@ -18,6 +18,9 @@ Our long-term goal is a public body of research that anyone can inspect, reprodu
 
 See the proposed [development roadmap](community/ROADMAP.md) and [architecture](community/architecture.md). These navigation indexes preserve the existing public sources and evidence paths.
 
+
+Start with the [independent mathematical literature](library/literature/README.md) for the classical results, surveys, other Collatz-type maps and open directions. The project’s own manuscripts are one part of this wider mathematical landscape.
+
 ## Research goals and contributions
 
 The [library](library/README.md) consolidates mathematical knowledge; [research](research/README.md) organizes questions, studies and coordinated programs; [community](community/README.md) connects these to contributions. Shared Lean projects, exact certificates and verification records supply the evidence.
