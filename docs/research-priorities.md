@@ -64,6 +64,26 @@ These are external references and possible collaboration routes, not announced p
 
 Search the external literature and relevant repositories before starting a substantive formalization or claiming novelty. Link external efforts with their original bylines and licences, and allow independent authors to maintain their own work. A new contribution should have a clear added value, not merely a new home. No outreach, coordination commitment, or external endorsement is implied by these links.
 
+## Frontier-first selection trial and measurable bias audit
+
+The 4 December 2026 open-issue inventory (excluding PRs) had 24 entries: 18 founding-program-specific mathematical tasks (#3–5, #7–21) and six general community, review, maintenance or overview tasks (#22–24, #26, #36–37). This is an editorial classification of a dated queue, not a measurement of research effort or a judgment against any author. A literature library alone does not correct the active queue.
+
+For the next three **new discretionary mathematical investigation cycles**, reserve at least two opportunities for independent-source classical or closely related frontier targets, after the feasibility gate above. Review this trial after the three cycles; it is not a permanent origin quota, an acceptance requirement, a constraint on volunteered interests, or a guarantee of reviewer capacity. Exclude migration, preservation, verification maintenance and launch work from the comparison, and report them separately. Do not reward a large collection of related PRs as independent progress. Consider both independently proposed and existing local questions on identical merit criteria; a local idea may win if its source-grounded gap and next result are stronger. Apply the rule to selection of maintainers' discretionary work, not to the origin or affiliation of submitters.
+
+At each cycle, write down the exact open statement, original source/version, best known baseline and newer-work checks, possible implication for the ordinary conjecture, bounded intermediate output, likely blocker, and available reviewing role. Explain why the chosen target beats the alternatives; record a negative result or stopping decision. Rotate at least one independent-source comparison into the candidate set; invite voluntary community feedback through [#26](https://github.com/bruscaj/open-collatz/issues/26). Never count tasks, citation volume, generated code, or Lean declaration totals as proof of frontier impact.
+
+Current shortlist (proposed, not ranked by author):
+
+| Candidate mathematical frontier | Concrete next checkpoint | Limits |
+| --- | --- | --- |
+| Classical mixing and invariant-set transfer | [Petojević–Tamura Problem 14.1](../research/investigations/classical-first-level-mixing.md); exact finite benchmark and a truncated second-moment estimate target; #102 | Mixing is not pointwise convergence. |
+| Density of the basin of 1 | [Recent external work](../library/literature/current-work.md#additional-independent-frontier-sources-4-december-2026): check positive predecessor density and the implication from upper-density-one convergence, then find a genuine missing estimate for the premise | Natural-density almost-boundedness alone does not prove convergence density one. |
+| Classical inverse growth | [Inverse-frontier review](../library/literature/inverse-frontier-review.md): compare the limiting KL rate with later positive-density predecessor reports before selecting an improvement | An improved old exponent may be mathematically superseded while the method-specific question remains open. |
+| Rewriting and proof-system barriers | [Independent rewriting lab](../library/literature/rewriting-certificate-lab.md): verify the exact scope of the modern matrix-interpretation barriers and select a genuinely uncovered proof format | Do not treat failed certificate classes as general impossibility. |
+| Cycle arithmetic and computation | [Cycle formalization review](../library/literature/cycle-formalization-review.md): a corrected inequality or an effective improvement beyond the named existing bound | Avoid redundant huge scans or claims of eliminating divergent orbits. |
+
+This cycle starts with #102 because the recent paper states a precise open question, supplies exact benchmarks, permits numerical and proof work in parallel, and has a clear stop condition. It does not make #102 an exclusive research program or displace existing review obligations. The next choice should be re-evaluated against the actual results, newer literature and reviewer availability.
+
 ## How to make priority decisions transparent
 
 At the next contributor trial, invite participants to choose from independent classical, computational, formalization, exposition and specialist options. Ask what they wanted to investigate, what they learned, whether the task was enjoyable, whether they would continue, and what prevented progress. Record useful outputs, dependencies resolved, reproducibility and review burden separately from enjoyment and interest. Ask for voluntary feedback, not private identities; do not rank contributors. Use the [pilot](../community/pilot.md) and existing discussion route.

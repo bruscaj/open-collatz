@@ -678,6 +678,21 @@
       "sha256": "8de9a8d788301bed1a47bb42412dca8d5e270961b60b9c9909c24f1332ffa5e6"
     },
     {
+      "path": "certificates/independent_frontier/first_level_mixing/quick.json",
+      "bytes": 3141,
+      "sha256": "1cc49065f7950e3066bbb5eccc6385d0ec7579a090737c0bf3112541ee699655"
+    },
+    {
+      "path": "certificates/independent_frontier/first_level_mixing/receipt.json",
+      "bytes": 36613,
+      "sha256": "9696b6b8eb1fe8809d114e922bfea8816a44b044cc924f24d94d44cd7e4354d1"
+    },
+    {
+      "path": "certificates/independent_frontier/first_level_mixing/verify.mjs",
+      "bytes": 3915,
+      "sha256": "61fecf3f3b284a74186bfa50b1b49ffed583b4f360fdc45e680866bce5c5381e"
+    },
+    {
       "path": "certificates/inverse/certificate.json",
       "bytes": 19377,
       "sha256": "1c3d4d6984d6cdd3e438572d9534107f59bb81508bdfe6cd5527c413ba022aa7"
@@ -909,8 +924,8 @@
     },
     {
       "path": "docs/open-questions.md",
-      "bytes": 13199,
-      "sha256": "ea9c38d397cb88705a1ddfd11aebca2306b03b4c1488bb965a5f47988d6e5fb0"
+      "bytes": 13809,
+      "sha256": "0317abb596b4db0ba114492c5fe460ea1932fcb1ac88b222e677f80165f1b2e0"
     },
     {
       "path": "docs/problems/README.md",
@@ -1004,8 +1019,8 @@
     },
     {
       "path": "docs/research-priorities.md",
-      "bytes": 12138,
-      "sha256": "8bad88cf904da17e16f78292b9aeca81c73e0ecfc08595ce85e5a4911b03d232"
+      "bytes": 16214,
+      "sha256": "0a3619e612f38f11174e49067143295bbb0bcd3d58edc9fed16bf99ed8e85dc6"
     },
     {
       "path": "docs/research-programs-progress.md",
@@ -3644,8 +3659,8 @@
     },
     {
       "path": "library/literature/current-work.md",
-      "bytes": 5465,
-      "sha256": "ca54491012b5d53d96d4037819debae88b5ab5645597e56b8bbc1e2eb8bc3e80"
+      "bytes": 9295,
+      "sha256": "cb423dd5a98cd027a1aaabd5c979650ab2326476579544d17c452a02abed5a6f"
     },
     {
       "path": "library/literature/cycle-formalization-review.md",
@@ -3939,8 +3954,13 @@
     },
     {
       "path": "research/investigations/README.md",
-      "bytes": 1501,
-      "sha256": "33ff7effe9c3114e82aaee4253ddff773e4a2829c82f3d205181457288b843e6"
+      "bytes": 1698,
+      "sha256": "55ae4d131063ea5fe4ee33c33499eff56d7c35f8e87f5eb4ce48b970bd2e56ad"
+    },
+    {
+      "path": "research/investigations/classical-first-level-mixing.md",
+      "bytes": 5748,
+      "sha256": "a2aafce7df6a3e04c71a37609bd46dc6d0103f2d1a99b1ea3b4a888b1bf80281"
     },
     {
       "path": "research/investigations/seven-step-capture.md",
@@ -4009,8 +4029,8 @@
     },
     {
       "path": "scripts/verify.py",
-      "bytes": 14599,
-      "sha256": "fa392fdf94134d0a66bd26376043f6d74ffc8be7a308dead337d00c54711b142"
+      "bytes": 15138,
+      "sha256": "51bce193f8011af5953cbad7cbdb12cbaf7400735802091d02777adb5803cc98"
     },
     {
       "path": "scripts/volunteer/Dockerfile.lean",
