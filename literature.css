@@ -1,0 +1,19 @@
+/* Reuse the site's typography, pathways and controls. */
+.lit-controls { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto; align-items:end; gap:.65rem; margin-block:1rem; }
+.lit-controls label { min-width:0; font:.82rem/1.4 var(--mono); }
+.lit-controls input,.lit-controls select { display:block; min-width:0; width:100%; max-width:100%; min-height:44px; margin-top:.25rem; padding:.55rem; border:1px solid #a7a9b1; border-radius:2px; color:var(--ink); background:#fff; font:inherit; text-overflow:ellipsis; }
+.lit-controls .button { min-height:44px; }
+.lit-topics { border-block:1px solid var(--line); margin-block:1rem; padding:.7rem 0; }
+.lit-topics summary { cursor:pointer; font:500 .9rem/1.5 var(--mono); min-height:36px; }
+.lit-topic { margin-block:1.6rem; scroll-margin-top:1rem; }
+.lit-topic h3 { font:500 1.05rem/1.4 var(--mono); overflow-wrap:anywhere; }
+.lit-count,.lit-id { color:var(--muted); font-size:.8rem; }
+.lit-references { list-style:none; padding:0; margin:.65rem 0; }
+.lit-ref { padding:.85rem .1rem; border-top:1px solid var(--line); overflow-wrap:anywhere; scroll-margin-top:1rem; }
+.lit-ref:target { outline:2px solid var(--accent); outline-offset:3px; }
+.lit-ref p { margin:.25rem 0; max-width:92ch; }
+.lit-citation { font-weight:600; }
+.lit-source,.lit-scope { font-size:.9rem; line-height:1.55; }
+.lit-label { font-weight:600; }
+.lit-id { display:inline-block; min-height:24px; }
+@media(max-width:650px) { .lit-controls { grid-template-columns:minmax(0,1fr); } .lit-controls .button { justify-self:start; } }
