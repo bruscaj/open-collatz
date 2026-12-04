@@ -10,7 +10,7 @@
 | Allikvere and Mazur (July 2026 leads in Shaik's bibliography) | Obtain primary version, exact statement, proof and review record. One DOI retrieval failed, and the other primary manuscript was not retrieved in this pass. No claim acceptance. |
 | Nashida 2026 (four records in bibliography) | Retrieve primary sources and separate the actual Lean theorem hypotheses, external Diophantine input, numerical constants, and paper-level review. |
 | [Petojević–Tamura, arXiv:2611.39424](https://arxiv.org/abs/2611.39424) (29 November 2026) | Read balanced coalescence and invariant-set density transfer; distinguish integer and prime averages, generalized and classical maps, and conditional RH-dependent conclusions. |
-| [Hercher, corrected cycle paper](https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.html) | Audit the 14 June 2026 corrigendum jointly with the original and any exact code; do not link a formalization of an earlier proof as though it covered the corrected version. |
+| [Hercher, corrected cycle paper](https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.html) | Both pages of the [14 June 2026 corrigendum](https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/corrigendum.pdf) were inspected. It repairs a derivation in Theorem 21; full corrected proof and code remain to be audited. Do not transfer an earlier formalization automatically. |
 
 ## Work with existing formalization efforts
 

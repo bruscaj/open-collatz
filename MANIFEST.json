@@ -3619,28 +3619,43 @@
     },
     {
       "path": "library/literature/README.md",
-      "bytes": 3162,
-      "sha256": "9b26553be5bdf18ea623fbea5b2d89c86ef883fb298e77a9874d9097f5f7025a"
+      "bytes": 3764,
+      "sha256": "76ae6cffef86769d96f541ac5614d615477e66a9cb4947c18b56b099ffcedfd4"
     },
     {
       "path": "library/literature/bibliography.md",
-      "bytes": 22714,
-      "sha256": "fe57365c9cd1a531af8b60c40d370a19b914da9a41b889c70e2f53ac8473cb48"
+      "bytes": 24313,
+      "sha256": "9c705130239e054ef5d5496421c15b00a54d0694171fe0c9fd7cb497e6a1ce2f"
+    },
+    {
+      "path": "library/literature/classical-theorems.md",
+      "bytes": 8406,
+      "sha256": "bc7206e40345be91a60948c78b543d8ae6a459ff99802af5e983918066c251f8"
     },
     {
       "path": "library/literature/coverage.md",
-      "bytes": 5063,
-      "sha256": "44ee7f67a354fa296901e327b199d199427b610c08ae6958ed79e19bdf278305"
+      "bytes": 5887,
+      "sha256": "0fcc55024b3e598908f65c1d1c73ed05d902597521d32215e4f60ed554be1296"
     },
     {
       "path": "library/literature/current-work.md",
-      "bytes": 3873,
-      "sha256": "225649135ba0ec5c844283cbfdf65edca6fe913690ab234f5f8d4a64c2e40703"
+      "bytes": 3976,
+      "sha256": "18441c03c4568ba46f3abce8f43d76e5128c73b842c68fa02abecbbecdcf2fd7"
+    },
+    {
+      "path": "library/literature/cycles-and-computation.md",
+      "bytes": 4418,
+      "sha256": "4d13486ec2801485737be9cb508303d5ca755fc8d80d2493b34e5d51b61561c3"
+    },
+    {
+      "path": "library/literature/other-systems.md",
+      "bytes": 5488,
+      "sha256": "fc9a0c79e79991994e1cfca03b09f3ef204af9b279c631b0ff25e3d3813b70a8"
     },
     {
       "path": "library/literature/results.md",
-      "bytes": 11203,
-      "sha256": "634db5a9556184e8bfce7847b71615ca41c11de2b2f2db71b61af66560aeee7e"
+      "bytes": 11495,
+      "sha256": "2ce2f9671f44f808ccc5a41e392e5891f9e8bbc8b171071c4b1ba2cda6a62e8a"
     },
     {
       "path": "library/results/REL-03.md",

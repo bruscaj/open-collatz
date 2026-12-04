@@ -2,7 +2,15 @@
 
 This is the literature-first entrance to Open Collatz. The original conjecture has a large established literature independent of the project's own programs. Our goal is to make that mathematics accessible, accurately attributed, reusable and connected to proofs and open questions. Published work, preprints, computational evidence, formalizations and our local research are different objects.
 
-**Start with [the result landscape](results.md)**, then read the [annotated source index](bibliography.md) (59 selected references and current-work leads in this first pass). The index is a first curated layer, not an exhaustive survey or an assertion that we have verified the papers. See the [coverage plan and editorial requirements](coverage.md).
+**Start with [the result landscape](results.md)**, then read the [annotated source index](bibliography.md) (63 selected references and current-work leads in this first pass). The index is a first curated layer, not an exhaustive survey or an assertion that we have verified the papers. See the [coverage plan and editorial requirements](coverage.md).
+
+## Detailed mathematical reading cards
+
+- [Classical theorems](classical-theorems.md) — first descent, density, stopping time, inverse counts and sufficient sets.
+- [Cycles and computation](cycles-and-computation.md) — clock conversions, exact cycle identities, corrected bounds and dated verification.
+- [Other dynamical systems](other-systems.md) — independent work on 2-adic graphs, rewriting, generalized computability and polynomial maps.
+
+These are source-specific editorial references, not independently checked proofs. The literature index now includes 63 selected references and leads.
 
 ## Reading routes
 

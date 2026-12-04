@@ -1,6 +1,6 @@
 # Literature coverage and editorial standards
 
-**Purpose:** avoid founder-topic bias. Build an independent-first, cumulative reading and theorem-reference layer, while keeping the existing local claim catalogue and source evidence. A new entrant should be able to learn or research classical Collatz without reading the project's periodic-forcing paper. The initial 59 entries span 8 topical groups, not 59 locally verified results.
+**Purpose:** avoid founder-topic bias. Build an independent-first, cumulative reading and theorem-reference layer, while keeping the existing local claim catalogue and source evidence. A new entrant should be able to learn or research classical Collatz without reading the project's periodic-forcing paper. The initial 63 entries and leads span eight topical groups plus additional references, not 59 locally verified results.
 
 ## Coverage audit and next batches
 
@@ -28,3 +28,7 @@
 ## Metrics and recurring priorities
 
 Measure coverage by distinct theorem families, precise statements, original source links, independent research routes, and reviewed correspondences, not the count of new files or the proportion of founder results. Each literature sprint should cover at least one independent topic not motivated by a current local conjecture. Maintain a visible gap list. The goal is substantial, balanced coverage across all areas, not equal numbers of papers regardless of significance. The independent bibliography and current-work queue are a growing selection; cite the larger external indexes while filling gaps. A future website/library navigation pass should expose this reading layer alongside local research with clearly distinguished status and source, not imply that all the literature is part of our verified Lean library.
+
+## Statement-reading checkpoint — 3 December 2026
+
+Three deeper reading pages are now linked from the literature hub. Primary statement pages were inspected for Korec, Monks and Krasikov–Lagarias; Tao's published theorem and both pages of Hercher's correction were inspected. Other items retain the explicit abstract/bibliographic status, including the failed Terras PDF retrieval. Four additional references were added, and the Behajaina–Paran entry was updated to its 2025 published version. These are not exhaustive bibliography or proof audits. Next: exact statement locators and model translations for the remaining historical and generalized sources, a systematic historical source inventory, and a separate primary-source review of current natural-density manuscripts.
