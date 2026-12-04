@@ -6,6 +6,10 @@ For the current source/website cutover, evidence gates and first-round records, 
 
 Use the [public-value portfolio](../docs/research-priorities.md) to balance the trial. Invite voluntary choice among independent classical reading/review, reproducible computation, symbolic/polynomial exploration, formalization, and existing specialist work. The legacy forced-map scenarios below remain useful tests but should not dominate the first round. Ask whether participants found the activity interesting or enjoyable and would choose to continue, separately from measured friction and reviewed mathematical outputs. No pilot commitments or partnerships are created here.
 
+## Optional shared research focus
+
+Invite interested participants to discuss [current focus candidates](../docs/research-priorities.md#current-focus-candidates--worked-planning-example), explain which next mathematical step they find promising, suggest alternatives, or volunteer for an optional role. Do not force a vote or use enthusiasm as proof evidence. If there is a consenting coordinator and review capacity, use the [focus decision record](../docs/research-priorities.md#small-focus-decision-record) in #26 or the corresponding existing issue. Otherwise continue with independent exploration. A successful pilot may include an enjoyable session with no public output, as well as a bounded frontier investigation. Ask whether the choice process helped people pursue questions they cared about.
+
 ## Independent starter choices
 
 Participants can try the [modulo-9 hitting exercise](../library/literature/modular-orbit-hitting.md), [classical inverse certificate laboratory](../library/literature/inverse-certificate-lab.md), [source-specific frontier reading targets](../library/literature/inverse-frontier-review.md), or a [polynomial example](../library/literature/polynomial-and-generalized.md). These are proposed activities, not claimed novel results, reserved tasks or participant assignments. Ask in [pilot #26](https://github.com/bruscaj/open-collatz/issues/26) if you want a reviewer or partner. Source-only independent contributions can use [the existing intake](submissions.md).

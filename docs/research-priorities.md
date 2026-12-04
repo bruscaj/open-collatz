@@ -4,7 +4,7 @@ Proposed maintainer priorities, December 2026. Open Collatz exists to make Colla
 
 ## Three equally important dimensions
 
-Consider these dimensions when planning the **shared project portfolio** and allocating limited maintainer or reviewer time. They are qualitative questions, not a leaderboard, a numerical ranking of ideas or contributors, or a condition for participation.
+Consider these dimensions when planning the **shared project portfolio** and allocating limited maintainer or reviewer time. They are qualitative questions, not a leaderboard or a condition for participation. Comparative mathematical judgments about which research direction is most promising for a particular goal are encouraged in the optional focused-research process below; they are not rankings of people or their worth to the community.
 
 | Dimension | Planning question |
 | --- | --- |
@@ -64,11 +64,63 @@ These are external references and possible collaboration routes, not announced p
 
 Search the external literature and relevant repositories before starting a substantive formalization or claiming novelty. Link external efforts with their original bylines and licences, and allow independent authors to maintain their own work. A new contribution should have a clear added value, not merely a new home. No outreach, coordination commitment, or external endorsement is implied by these links.
 
+## Focused research: identify promising directions and work together
+
+Anyone may investigate any question independently, share an unfinished idea, or join a discussion without approval. Separately, people who want a coordinated attempt at mathematical progress can opt into a focused research cycle. **Select directions, not winners.** It is useful and legitimate to conclude that one approach currently has a more credible path to a given mathematical objective than another, while keeping both available for exploration. This is a revisable allocation of shared attention and resources, not an exclusive endorsement, a competition, or a verdict on an author.
+
+### How a direction becomes a focus
+
+1. **Surface ideas.** Share a conjecture, pattern, approach, external paper or obstacle in its existing issue or a [discussion](https://github.com/bruscaj/open-collatz/discussions). A rough idea is welcome. Use the existing [program proposal](../community/propose-program.md) only when coordinated work would benefit from it; no duplicate issue for every thought.
+2. **Understand and compare.** Volunteers, including people who did not originate the idea, help state the exact question, find the relevant literature, explain the proof dependencies and test one plausible failure mode. Invite criticism, variants, combinations and minority perspectives. Separate evidence from conjecture.
+3. **Select a bounded trial.** At a planning checkpoint, compare a small number of options against the same stated objective. Explain which appears most promising now and why; include uncertainty, objections, and a competing or unconventional option. Ask who actually wants to investigate, experiment, review, explain, or coordinate. Interest signals (including reactions) are useful for forming groups but do not establish mathematical promise. Do not use a popularity vote, founder preference, seniority, or existing code volume as the decision rule.
+4. **Work together.** Keep the first pilot to one active coordinated focus until there is review capacity for more. Agree on one or two bounded work packages, a consenting coordinator, a checkpoint and a realistic review route. A participant may contribute a small computation, picture, explanation, literature comparison or proof step, or simply follow the discussion. No minimum output or commitment. Leave room for speculative parallel exploration and do not assign volunteers or compute resources without consent.
+5. **Reassess and synthesize.** At the agreed checkpoint, inspect actual evidence, unresolved dependencies and what participants want to do next. Choose to deepen the approach, combine it with another, change the target, or pause it with a useful handoff. Preserve negative results and alternative directions. A new paper, counterexample or participant insight can change the focus at any time.
+
+### Comparing mathematical opportunities
+
+For the chosen objective, write a short comparative assessment. The criteria below can support a qualitative ranking of candidate *directions* when evidence permits one; never present a numerical score as a probability of solving Collatz. Different objectives (a direct proof route, reusable mathematics, or learning together) may reasonably select different focuses.
+
+| Criterion | Questions to ask |
+| --- | --- |
+| Consequence | If the next lemma were proved, what would it actually imply? Does it remove a real proof dependency, strengthen a known result, or expose a reusable structure? Distinguish conditional, model-specific and pointwise conclusions. |
+| Evidence and novelty | What is the strongest relevant known result and its actual scope? Is the gap still open? What positive evidence, counterexamples, exact computations or unresolved assumptions support or challenge this route? |
+| Path to progress | Is there a specific intermediate proposition or falsifiable experiment? Are the dependencies known? Can a small trial meaningfully distinguish a promising route from an unproductive one? |
+| Complementarity | Could this connect existing approaches, reduce duplication, or reveal a neglected mechanism? What would we learn even if the main idea fails? |
+| Collaboration and feasibility | Are there useful roles for participants with different interests and sufficient review capacity? Are the tools, source data and compute budget available? |
+
+Distinguish promising but uncertain directions from established techniques. A high-upside speculative idea may merit a small trial even with little evidence. Conversely, a technically feasible computation may be low priority if it merely repeats an existing result. Do not require new ideas to use the founding project's methods. When a serious disagreement cannot be resolved, record the competing hypotheses and run a discriminating test rather than forcing consensus. Keep the temporary independent-source sampling trial below separate from voluntary participation.
+
+### Current focus candidates — worked planning example
+
+This is a dated comparative snapshot for the 4 December 2026 pilot, not a live staffing registry or a declaration that any team has formed. The proposed first coordinated focus is classical first-level mixing, conditional on participant and reviewer consent. It has a concrete starting point; the density bridge deserves a parallel source review because of its potentially larger mathematical consequence. A focus choice is not a claim that one is intrinsically the best possible proof strategy.
+
+| Direction | Promise and main uncertainty | Suggested next action |
+| --- | --- | --- |
+| [Classical mixing, #102](https://github.com/bruscaj/open-collatz/issues/102) | Precisely stated external open problem; exact benchmark and cancellation obstruction; no asymptotic rate proved | Proposed first bounded trial: compare reachable-histogram cancellation with truncated energy; choose one source comparison and one collision estimate or counterexample. |
+| [Density-to-pointwise bridge, #22](https://github.com/bruscaj/open-collatz/issues/22#issuecomment-7403747842) | Potentially direct consequence for the conjecture if the reported predecessor theorem holds; premise and exact proof scope need audit | Parallel reading/review option: map the three reported declarations and identify a missing density-one estimate. Do not assume the claimed external theorem is verified. |
+| [Classical inverse growth, #97](https://github.com/bruscaj/open-collatz/pull/97) | A concrete operator proof route and exact finite evidence; possible overlap with newer results | Compare source theorem surfaces and assess whether the missing estimate remains independently useful before extending the computation. |
+| [Symbolic termination](../library/literature/rewriting-certificate-lab.md) | Direct links to certificate-based approaches; known barriers may restrict the proposed proof format | Read one source-specific obstruction, then test a genuinely different certificate class. |
+| [Existing forcing/capture program](../research/programs/README.md) | Concrete conditional reductions in a different map; transfer to classical Collatz is not established | Remains available for focused or independent work; specify the actual implication and next missing lemma if proposing a trial. |
+
+No program is activated by this table. Use [pilot issue #26](https://github.com/bruscaj/open-collatz/issues/26) for voluntary interest and planning, and the corresponding mathematical issue or discussion for evidence. Update this comparison only at a meaningful checkpoint, not after every commit. Do not create a separate task-management or voting system.
+
+### Small focus decision record
+
+Keep the record in the existing issue or program page, and link it from the portfolio when a decision has actually been made.
+
+- Objective and candidate directions, including one credible alternative.
+- Sources, mathematical dependencies, reasons for the provisional choice, doubts and what would change it.
+- Bounded first investigation, optional roles, consenting coordinator and available review capacity.
+- Checkpoint or stop condition, evidence links, and next decision: deepen / combine / redirect / pause.
+- Optional participant feedback: was it interesting, useful and enjoyable?
+
+If no one is ready to coordinate, leave the direction as a candidate; individual exploration can continue. The focus decision never changes the proof/evidence status of a claim.
+
 ## Frontier-first selection trial and measurable bias audit
 
 The 4 December 2026 open-issue inventory (excluding PRs) had 24 entries: 18 founding-program-specific mathematical tasks (#3–5, #7–21) and six general community, review, maintenance or overview tasks (#22–24, #26, #36–37). This is an editorial classification of a dated queue, not a measurement of research effort or a judgment against any author. A literature library alone does not correct the active queue.
 
-For the next three **new discretionary mathematical investigation cycles**, reserve at least two opportunities for independent-source classical or closely related frontier targets, after the feasibility gate above. Review this trial after the three cycles; it is not a permanent origin quota, an acceptance requirement, a constraint on volunteered interests, or a guarantee of reviewer capacity. Exclude migration, preservation, verification maintenance and launch work from the comparison, and report them separately. Do not mistake a large collection of related PRs for independent progress. Give independent and local ideas room to develop, combine, or inspire one another. The trial concerns only maintainers' discretionary frontier-investigation time; it does not restrict self-directed exploration, learning, puzzles, experiments, discussion, or volunteer proposals, and does not rank ideas or people. A local research question can be selected when it is a useful next investigation, or explored simply because participants are interested.
+For the next three **new discretionary mathematical investigation cycles**, reserve at least two opportunities for independent-source classical or closely related frontier targets, after checking the source, tractability and review requirements above. Review this trial after the three cycles; it is not a permanent origin quota, an acceptance requirement, a constraint on volunteered interests, or a guarantee of reviewer capacity. Exclude migration, preservation, verification maintenance and launch work from the comparison, and report them separately. Do not mistake a large collection of related PRs for independent progress. Give independent and local ideas room to develop, combine, or inspire one another. The trial concerns only maintainers' discretionary frontier-investigation time; it does not restrict self-directed exploration, learning, puzzles, experiments, discussion, or volunteer proposals, and does not rank ideas or people. A local research question can be selected when it is a useful next investigation, or explored simply because participants are interested.
 
 At each cycle, write down the exact open statement, original source/version, best known baseline and newer-work checks, possible implication for the ordinary conjecture, bounded intermediate output, likely blocker, and available reviewing role. Explain why the selected target is a useful next opportunity, what other possibilities remain available, and what participants found interesting. Record a negative result, useful connection, change of direction or stopping decision without treating it as a failure. Rotate at least one independent-source comparison into the candidate set; invite voluntary community feedback through [#26](https://github.com/bruscaj/open-collatz/issues/26). Never count tasks, citation volume, generated code, or Lean declaration totals as proof of frontier impact.
 

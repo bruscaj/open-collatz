@@ -14,6 +14,7 @@ Open Collatz welcomes mathematicians, students, hobbyists, programmers and peopl
 | Review a mathematical argument | [Review guide](review.md), [standing issue #22](https://github.com/bruscaj/open-collatz/issues/22) |
 | Improve explanations, references or mathematical organization | [Synthesis workflow](synthesis.md) |
 | Investigate a problem | [Research](../research/README.md), [starter tasks](../docs/start.md) |
+| Help select or join a focused research direction | [Focused research process and candidate comparison](../docs/research-priorities.md#focused-research-identify-promising-directions-and-work-together), [pilot discussion #26](https://github.com/bruscaj/open-collatz/issues/26) |
 | Discuss ideas or propose a program | [Discussions](https://github.com/bruscaj/open-collatz/discussions), [program proposals](propose-program.md) |
 | Use my own AI agent | [AI contributor guide](../docs/ai-contributors.md), [agent instructions](../AGENTS.md) |
 | Donate machine resources | [Disabled volunteer pilot and prerequisites](../docs/volunteer-compute.md) |

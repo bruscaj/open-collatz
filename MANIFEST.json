@@ -794,8 +794,8 @@
     },
     {
       "path": "community/README.md",
-      "bytes": 5588,
-      "sha256": "d15400b1f8ab4b47d8a2ee016d0036a1c5dbf20601ae43c348f22b4ec6ddd410"
+      "bytes": 5867,
+      "sha256": "5594a9d44ab797bf646cb6ac791b85c5294f3018c2f2dca73e6be9104477a215"
     },
     {
       "path": "community/ROADMAP.md",
@@ -829,13 +829,13 @@
     },
     {
       "path": "community/pilot.md",
-      "bytes": 12922,
-      "sha256": "578acb57ad971e4371d99e8da01a45b8dd59ca868a48b11e818289bb3428ac0a"
+      "bytes": 13725,
+      "sha256": "0ce9d7e5ac5034cb4da8dfbf1e541906e649dc2dd9aa57a6f15cee3892345233"
     },
     {
       "path": "community/propose-program.md",
-      "bytes": 2804,
-      "sha256": "ab694d49c7c90a298f2e0e1535062013cee8bad59f6d813c73869ed97fce313e"
+      "bytes": 3146,
+      "sha256": "c8e37fd858f261a5f57ab9a1705364f344ac76d38bb77a53421c0da9dd7c77d6"
     },
     {
       "path": "community/reuse-and-credit.md",
@@ -914,8 +914,8 @@
     },
     {
       "path": "docs/general/program-template.md",
-      "bytes": 1509,
-      "sha256": "c883ea2de1c370c0106c1e8749120498c73954841d709e0b28ed996fca859d2a"
+      "bytes": 2035,
+      "sha256": "3bc04209cda5653d103a223517c64fb2653e29d06100e49863685ed2feb4ccda"
     },
     {
       "path": "docs/general/related-problems.md",
@@ -1019,8 +1019,8 @@
     },
     {
       "path": "docs/research-priorities.md",
-      "bytes": 17230,
-      "sha256": "55ca67467dd8174ec12c265448a6c89537630c6c212c2785a0a606de37413e40"
+      "bytes": 25866,
+      "sha256": "6909a67c9e15e49f605fa2a7b161ba88f2474a7b9d85fc8ee6a2dccc491ec9a8"
     },
     {
       "path": "docs/research-programs-progress.md",
@@ -3949,8 +3949,8 @@
     },
     {
       "path": "research/README.md",
-      "bytes": 2810,
-      "sha256": "225ae04f01399a5173708bb581358ca7dbbe28ee76d6adacf2a3148d1ede0a29"
+      "bytes": 3358,
+      "sha256": "cbf178477c951bdfd7681fd41df1b757586aa27807264612fb56b1117caff034"
     },
     {
       "path": "research/investigations/README.md",
@@ -3969,8 +3969,8 @@
     },
     {
       "path": "research/programs/README.md",
-      "bytes": 2075,
-      "sha256": "5a9c3fa403eab3ca6b950c2c180f844e7e4c90c4eadba2a0495b00b5e9899f84"
+      "bytes": 2280,
+      "sha256": "8575df0200353dd1e06d5e8095b72dc590f2949a602314d935d465d4760f19ee"
     },
     {
       "path": "scripts/agent-pilot/README.md",
