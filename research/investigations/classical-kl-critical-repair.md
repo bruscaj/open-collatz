@@ -38,6 +38,45 @@ Define c_k(m)=sum_(j=1)^k V_j(m reduced mod 3^j). The exact relation for the fin
 
 Indeed the first k-1 terms of c_k agree across the three lifts. Substituting the stationary recurrence for j=2,...,k telescopes the remaining terms. In particular the defect c_k-F_(k,1)c_k is bounded above by 3/4, and equals 3/4 at every one-term row.
 
+### Critical Syracuse identification (rederived, not a new result)
+
+For completeness, verify the identification in fourier_wren v3 Proposition 7.2' directly. Let S be the 3-adic series sum_(i>=1) 3^(i-1) 2^(-A_1-...-A_i), with iid gaps P(A_i=a)=2^(-a) for a>=1. It satisfies S in distribution = (1+3S')/2^A. Here S' is independent with the same law. Reduction modulo 3 shows P(S=2 mod 3)=2/3. Conditional on odd or even A, write A=2m+1 or 2m+2: m has the same geometric law with P(m=t)=(3/4)4^(-t) in either case. Hence the conditional law on residue 1 is the conditional law on residue 2 divided by two.
+
+Write mu for the law conditional on 2 mod 3 and use pushforwards under f_0(x)=x/4, f_1(x)=(3x+2)/4 and f_2(x)=(3x+1)/2. Conditioning first on odd A and then on the residue of S' gives
+`mu = sum_(t>=0) 4^(-t) (f_0^t)_* [(1/4)(f_1)_*mu+(1/2)(f_2)_*mu]`.
+Peeling off the first term yields precisely the critical stationary equation. The coupling in the parent note gives uniqueness at each finite precision. Thus V_j(m)=(3^j/2)P(S=m mod 3^j) on residue 2. If the reported atom theorem states 3^j P(S=r mod 3^j)>=ell>0 for all units, it gives eta=ell/2 in section 5. The identification is elementary; only the uniform floor remains an external analytic premise for the conditional rate.
+
+A separate exact finite calculation evaluates S modulo 3^j using the distributional equation, summing over the gap residues modulo 2*3^(j-1) (the order of 2 modulo 3^j). For that period L, the probability of the representative a in 1,...,L is 2^(L-a)/(2^L-1). This finite geometric summation handles the entire infinite gap law, not a truncated gap sample. The recursion from precision j-1 is exact because of the factor 3. The separate cyclic resolvent for V_j then matches all 364 conditional rows for j=1,...,6, as well as the odd/even conditioning identities. The check made 88,574 weighted pushforward additions. No uniform bound is inferred from this finite range.
+
+```js
+function crosscheck(){
+ const mod=(x,m)=>((x%m)+m)%m;
+ let prev=[1n],den=1n,v=[1n],d=1n,rows=0,pairs=0,terms=0,levels=[];
+ for(let j=1;j<=6;j++){
+   const P=3**j,H=P/3,L=2*H,inv2=(P+1)/2;
+   let arr=Array(P).fill(0n),p=1;
+   for(let a=1;a<=L;a++){p=mod(p*inv2,P);let weight=2n**BigInt(L-a);for(let x=0;x<H;x++){if(prev[x]===0n)continue;let y=mod(p*(3*x+1),P);arr[y]+=weight*prev[x];terms++;}}
+   den*=2n**BigInt(L)-1n;prev=arr;
+   if(arr.reduce((a,b)=>a+b,0n)!==den)throw Error("mass");
+   let M=0n;for(let i=2;i<P;i+=3)M+=arr[i];if(M*3n!==2n*den)throw Error("conditioning mass");
+   if(j>=2){
+     let N=H,R=N/3,idx=m=>(mod(m,P)-2)/3,oldIdx=m=>(mod(m,N)-2)/3;
+     let b=Array.from({length:N},(_,i)=>{let m=3*i+2,r=m%9;return r===5?0n:BigInt(r===2?3:6)*v[oldIdx(r===2?(4*m-2)/3:(2*m-1)/3)]});
+     let cycle=[],i=0;do{cycle.push(i);i=idx(4*(3*i+2));}while(i!==0);
+     if(cycle.length!==N)throw Error("cycle");
+     let h=4n**BigInt(N)-1n,s=0n;for(let i of cycle)s=4n*s+b[i];
+     let next=Array(N);for(let i of cycle){next[i]=s;s=4n*s-b[i]*h;}
+     if(s!==next[0])throw Error("close");v=next;d*=h;
+   }
+   for(let i=0;i<H;i++){let m=3*i+2;if(2n*den*v[i]!==BigInt(P)*d*arr[m])throw Error("law mismatch");rows++;}
+   for(let i=1;i<P;i+=3){if(2n*arr[i]!==arr[(2*i)%P])throw Error("even conditional relation");pairs++;}
+   levels.push({j,classes:H,gap_period:L,syra_denominator_bits:den.toString(2).length});
+ }
+ return {status:"PASS",levels,conditioning_mass_checks:6,exact_conditioned_stationary_rows:rows,odd_even_mass_relations:pairs,weighted_gap_pushforwards:terms,scope:"Exact finite law correspondence; no uniform atom floor or asymptotic counting result verified."};
+}
+console.log(JSON.stringify(crosscheck(), null, 2));
+```
+
 ## 4. Repair before the fractional power
 
 Let d_k(m)=c_k(m)-3/4 on residue 5 mod 9 and c_k(m) elsewhere. It is positive since c_k>=1. Write M_k=min_m d_k(m)>0. In a one-term row m=5 mod 9, 4m=2 mod 9, so
@@ -77,7 +116,7 @@ If min c_k tends to infinity, then M_k does too. The preceding lower bound impli
     1-gamma_k <= [33/(8 ln 2)] / (eta k-3/4),
     2-lambda_k <= (33/4) / (eta k-3/4).
 
-Here use ln(1+t)<=t and 1-exp(-t)<=t. The premise is exactly the type of critical atom-floor assertion identified in El Jaouhari's work and used in fourier_wren v3 Corollary 7.6. One does not need to construct the tilted law for this implication. The result is conditional on the premise and the stationary-law identification if using the cited Syracuse theorem. We have not established either an unconditional uniform atom floor from first principles or novelty of this simplification.
+Here use ln(1+t)<=t and 1-exp(-t)<=t. The premise is exactly the type of critical atom-floor assertion identified in El Jaouhari's work and used in fourier_wren v3 Corollary 7.6. One does not need to construct the tilted law for this implication. The critical stationary-law identification was rederived above; the uniform atom floor itself is the external premise for this implication. We have not established either an unconditional uniform atom floor from first principles or novelty of this simplification.
 
 The general divergent-profile premise is weaker than a uniform floor: if sum_j V_j(m)=infinity at every point of the compact residue space, continuity and monotonicity of the partial sums give uniform divergence by a finite subcover. This is enough for the limit, though not necessarily the O(1/k) rate. Compare with the critical-potential discussion in the independent paper. No claim that divergence holds unconditionally.
 
