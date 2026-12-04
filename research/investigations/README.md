@@ -12,3 +12,5 @@ An investigation is a durable entry point into a mathematical question, study or
 | Broader or unstaffed questions | [Research directions](../../docs/research-directions.md) |
 
 Use the [open-question catalogue](../../docs/open-questions.md) for tasks and the [attempt template](../../docs/problems/attempt-template.md) for a durable proof attempt or obstruction. Link the exact issue and source revision, state what was tried and what remains unknown. Avoid generating a new directory for every tentative idea; discussions can remain discussions until a durable record is useful.
+
+- Review inquiry: [shifted component-label repair](shifted-component-repair/README.md) — exact conditional three-level reduction; base debts open.
