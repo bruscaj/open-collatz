@@ -814,8 +814,8 @@
     },
     {
       "path": "community/pilot.md",
-      "bytes": 11369,
-      "sha256": "0debd63382c6dcb677cd4067bde1cc826837c6df5128d7dfe203054049a6ae19"
+      "bytes": 12063,
+      "sha256": "1eb97ef4c8b11de80619e8449f782ed3bae6fd051404f4cea174182ebfb0498c"
     },
     {
       "path": "community/propose-program.md",
@@ -1004,8 +1004,8 @@
     },
     {
       "path": "docs/research-priorities.md",
-      "bytes": 11482,
-      "sha256": "1af7e99189dcb16b8327406d934307891d98f7eb19444a4cfb267557726e64e5"
+      "bytes": 11918,
+      "sha256": "4df3f5bc6d62bb980be4b14be31b323baee369e64f1759ff13bed726e56960a6"
     },
     {
       "path": "docs/research-programs-progress.md",
@@ -3624,18 +3624,18 @@
     },
     {
       "path": "library/literature/README.md",
-      "bytes": 4227,
-      "sha256": "7a44638bbfe694b65861e7067756ab38836820b4e61788463d12c7867edc1740"
+      "bytes": 4577,
+      "sha256": "7081dd88f34864c9da414c3749112469ddb10eae29ea6d0a718612f683365241"
     },
     {
       "path": "library/literature/bibliography.md",
-      "bytes": 26544,
-      "sha256": "ac2974a922eeef626a11fd113e7d7eae84d295b1fc3597abc498becb415d2a57"
+      "bytes": 27196,
+      "sha256": "aa604d666321cf7454be9998de3a44673832d9a1b9f85b27e197cab09f3cecc4"
     },
     {
       "path": "library/literature/classical-theorems.md",
-      "bytes": 8757,
-      "sha256": "24c7c4a70e3bbfc38d57483804bec309b5da87fe37d77115183f4f5ac617acb1"
+      "bytes": 9010,
+      "sha256": "c713f12c699afff72ce429f1fcfefdc60ebcdccff6f142871fc9647495db03b0"
     },
     {
       "path": "library/literature/coverage.md",
@@ -3644,13 +3644,23 @@
     },
     {
       "path": "library/literature/current-work.md",
-      "bytes": 4651,
-      "sha256": "5c5f718473fb9a51e03b40a2443c21e8b9365a43791ca0bc46b1c0491d12e63a"
+      "bytes": 5130,
+      "sha256": "5dd548adc760ec79390461457ca2b20d3baf7d54c80047959d34c8ca3950314c"
     },
     {
       "path": "library/literature/cycles-and-computation.md",
       "bytes": 4418,
       "sha256": "4d13486ec2801485737be9cb508303d5ca755fc8d80d2493b34e5d51b61561c3"
+    },
+    {
+      "path": "library/literature/inverse-certificate-lab.md",
+      "bytes": 8578,
+      "sha256": "d6285079d6b573e811549b92ca9535bb5b8b71d57866da3b39f05f7c973da9d5"
+    },
+    {
+      "path": "library/literature/inverse-frontier-review.md",
+      "bytes": 7605,
+      "sha256": "734419e09e1cb2e912b5e329b898e32b4c03aaec421b2e43916a77f9a441e881"
     },
     {
       "path": "library/literature/modular-orbit-hitting.md",

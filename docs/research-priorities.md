@@ -35,6 +35,8 @@ Priority at launch: make independent classical results easy to understand and re
 
 [Every orbit hits 2 modulo 9](../library/literature/modular-orbit-hitting.md) is a short, source-linked classical exercise with finite graph exploration, an arithmetic proof, exact reproduction and optional advanced extensions. It is a suggested activity, not an allocated task or a novelty claim. Use it to test whether the reader, experimenter, proof and review roles actually support enjoyable collaboration.
 
+A second independent entry point is the [inverse certificate laboratory](../library/literature/inverse-certificate-lab.md), which combines mathematical reading, numerical search, exact verification and possible formalization. Its companion [frontier review notes](../library/literature/inverse-frontier-review.md) specify source-pinned contemporary questions and limits. Keep the finite learning exercise distinct from a record claim.
+
 ## Make contributing enjoyable without sacrificing mathematical standards
 
 Offer routes with deliberately different prerequisites:

@@ -122,3 +122,9 @@ See [overview](README.md), [result landscape](results.md), and [coverage and cur
 | **matthews-watts1984** — Keith R. Matthews and Anthony M. Watts (1984), A generalization of Hasse's generalization of the Syracuse algorithm, Acta Arithmetica 43, 167–175. | [Source](https://doi.org/10.4064/aa-43-2-167-175) · published; publisher record | Foundational residue-class affine generalization; exact theorem audit pending. |
 | **matthews1992** — Keith R. Matthews (1992), Some Borel measures associated with the generalized Collatz mapping, Colloquium Mathematicum 63, 191–202. | [Source](https://doi.org/10.4064/cm-63-2-191-202) · published; publisher abstract inspected | Ergodic measures on the profinite completion; heuristic connection to integer congruence frequencies. |
 | **kohl2008** — Stefan Kohl (2008), Algorithms for a class of infinite permutation groups, Journal of Symbolic Computation 43, 545–581. | [Source](https://doi.org/10.1016/j.jsc.2007.12.001) · published; publisher abstract inspected | Residue-class-wise affine group and monoid computations; separate from universal Collatz termination. |
+
+## Recent inverse-growth research lead
+
+| Reference ID and citation | Source and status | Scope / review target |
+| --- | --- | --- |
+| **sharpe2026-inverse-growth** — M. Sharpe (2026), An Improved Lower Bound for the 3x+1 Problem, manuscript revised August 29. | [Pinned manuscript](https://github.com/msharpe248/collatz/blob/ec8174b567d5cab4960024782210b5f5db02bd3a/paper/klbound.tex) · author manuscript; selected source inspected, not independently reproduced | Reports k=17 computational exponent 0.895 and separate end-to-end formalized exponent about 0.8676; audit exact certificate, multiplicative constant, and statement correspondence. |

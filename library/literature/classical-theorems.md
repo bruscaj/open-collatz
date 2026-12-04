@@ -58,6 +58,8 @@ through integer k<=2 log(n)/log(4/3). In particular each fixed positive power th
 
 **Review:** Theorem and computational input identified, not reproduced. The exponent is a lower count, not density one, a first-hit estimate, or uniform in a. A multiple-of-three target has only repeated-doubling ancestors, so the unit-residue hypothesis matters.
 
+For recent independent developments beyond the 2003 published bound, see [frontier review targets](inverse-frontier-review.md). The [small certificate laboratory](inverse-certificate-lab.md) is a self-contained experiment, not a claim of a new record.
+
 ## Arithmetic-progression sufficiency — Kenneth M. Monks
 
 **Source:** [The sufficiency of arithmetic progressions for the 3x+1 conjecture](https://monks.scranton.edu/content/pubs/SufficiencyRev4.pdf), Proc. AMS 134 (2006), 2861–2872; Theorem 1.1, Corollaries 1.2–1.3, author manuscript p. 2 inspected.
