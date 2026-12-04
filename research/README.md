@@ -8,6 +8,10 @@ Research is the working layer of Open Collatz: programs coordinate people, while
 - [Open questions](../docs/open-questions.md): the current public catalogue and linked issues.
 - [Community](../community/README.md): contribute, review, formalize, propose or synthesize.
 
+## Choose by mathematical interest
+
+[Research priorities and first collaborative portfolio](../docs/research-priorities.md) · [Independent literature and results](../library/literature/README.md). Classical mathematics, independent proposals, computational experiments and existing specialized research all have a place. Coordinated pilots are chosen based on public usefulness, frontier relevance, participant interest and review capacity, not ownership or existing publication volume.
+
 ## Formal-first research
 
 A program can begin with Lean definitions, conjectures and reusable lemmas, not just a written proof awaiting translation. Consult the [formal mathematics map](../library/formal-mathematics.md#browse-the-formal-mathematics) for the existing signed-dynamics, finite-information and word/pressure packages. Select an exact proposition, model and dependency interface; state any unresolved hypotheses. Formal conjectures are open questions, not proofs. The [formalization guide](../docs/formalization/README.md) and [standing issue #23](https://github.com/bruscaj/open-collatz/issues/23) support direct formal research as well as formalization of written arguments.
