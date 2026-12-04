@@ -1460,6 +1460,91 @@
       "lean_coverage": "No new Lean proof or build claimed.",
       "human_reviews": [],
       "limitations": "Abstract finite set dynamics only; no physical universal Collatz interface or fixed forcing existence theorem."
+    },
+    {
+      "id": "GT-06",
+      "title": "Complete positive image rays and exact inverse precision",
+      "manuscript": "certificates/research_migration/inverse_fiber_theory/README.md",
+      "record_type": "Draft research note",
+      "statement": "For a finite T/U schedule with known odd multipliers, each grow mask maps a complete positive dyadic progression bijectively onto a complete positive progression with stride equal to its grow-product. The count function has least period equal to the product of all multipliers, with exact mean and CRT correlations.",
+      "evidence_status": "Written argument and exact scoped computational replay; draft pending mathematical and attribution review.",
+      "artifacts": [
+        "certificates/research_migration/inverse_fiber_theory/README.md",
+        "certificates/research_migration/inverse_fiber_theory/verify.mjs",
+        "certificates/research_migration/inverse_fiber_theory/receipt.json"
+      ],
+      "lean_declarations": [],
+      "lean_coverage": "No new Lean proof or build claimed.",
+      "human_reviews": [],
+      "limitations": "Finite-time positive-coordinate model; no maximum census, first-hit theorem or basin classification."
+    },
+    {
+      "id": "GT-07",
+      "title": "Forcing-word identification from grouped inverse counts",
+      "manuscript": "certificates/research_migration/inverse_fiber_theory/README.md",
+      "record_type": "Draft research note",
+      "statement": "For known multipliers sharing an odd divisor b≥3, the exact excess-count vector modulo b recovers the chronological word. A specified residue-weighted integer also suffices. For multiplier three, two exact named residue means suffice at known length.",
+      "evidence_status": "Written argument and exact scoped computational replay; draft pending mathematical and attribution review.",
+      "artifacts": [
+        "certificates/research_migration/inverse_fiber_theory/README.md",
+        "certificates/research_migration/inverse_fiber_theory/verify.mjs",
+        "certificates/research_migration/inverse_fiber_theory/receipt.json"
+      ],
+      "lean_declarations": [],
+      "lean_coverage": "No new Lean proof or build claimed.",
+      "human_reviews": [],
+      "limitations": "Exact data and known multipliers; no general noisy recovery guarantee."
+    },
+    {
+      "id": "GT-08",
+      "title": "Weighted inverse residue laws and ternary memory",
+      "manuscript": "certificates/research_migration/inverse_fiber_theory/README.md",
+      "record_type": "Draft research note",
+      "statement": "Weighting inverse pairs by the grow-product to a real power s gives an exact finite residue law with independent grow choices of probability a_j^(s−1)/(1+a_j^(s−1)). At modulus 3^d and multiplier three, a shared composite forgets its initial residue after d grows.",
+      "evidence_status": "Written argument and exact scoped computational replay; draft pending mathematical and attribution review.",
+      "artifacts": [
+        "certificates/research_migration/inverse_fiber_theory/README.md",
+        "certificates/research_migration/inverse_fiber_theory/verify.mjs",
+        "certificates/research_migration/inverse_fiber_theory/receipt.json"
+      ],
+      "lean_declarations": [],
+      "lean_coverage": "No new Lean proof or build claimed.",
+      "human_reviews": [],
+      "limitations": "Counting ensemble, not randomization of a deterministic trajectory; no real-height tail or capture claim."
+    },
+    {
+      "id": "GT-12",
+      "title": "Exact finite affine rank cycle criterion",
+      "manuscript": "certificates/research_migration/affine_rank_criterion/README.md",
+      "record_type": "Draft research note",
+      "statement": "For a selected finite rational affine transfer graph with positive gains, an eventually strictly decreasing positive-slope phase-affine rank exists iff every simple cycle has gain less than one or gain one and negative translation. An integer rank and polynomial edge-relaxation decision algorithm follow.",
+      "evidence_status": "Written argument and exact scoped computational replay; draft pending mathematical and attribution review.",
+      "artifacts": [
+        "certificates/research_migration/affine_rank_criterion/README.md",
+        "certificates/research_migration/affine_rank_criterion/verify.mjs",
+        "certificates/research_migration/affine_rank_criterion/receipt.json"
+      ],
+      "lean_declarations": [],
+      "lean_coverage": "No new Lean proof or build claimed.",
+      "human_reviews": [],
+      "limitations": "Legality, source coverage, boundary exceptions and entry theorem remain separate obligations."
+    },
+    {
+      "id": "PROOF-07",
+      "title": "Ceiling for finite robust one-step inverse potentials",
+      "manuscript": "certificates/research_migration/robust_inverse_potential_ceiling/README.md",
+      "record_type": "Draft research note",
+      "statement": "For the stated phase/residue minimum-over-three-lifts operator at any finite ternary precision, with 0≤a<1, b>0 and a+b/3≤1, no strictly positive pointwise subsolution f≤Tf exists.",
+      "evidence_status": "Written argument and exact scoped computational replay; draft pending mathematical and attribution review.",
+      "artifacts": [
+        "certificates/research_migration/robust_inverse_potential_ceiling/README.md",
+        "certificates/research_migration/robust_inverse_potential_ceiling/verify.mjs",
+        "certificates/research_migration/robust_inverse_potential_ceiling/receipt.json"
+      ],
+      "lean_declarations": [],
+      "lean_coverage": "No new Lean proof or build claimed.",
+      "human_reviews": [],
+      "limitations": "Restricted proof format; does not rule out multistep, nonlocal or height-dependent potentials or linear inverse growth."
     }
   ],
   "literature_scope": "Citation keys resolve in papers/periodic_forcing/tex/references.tex. Relationships identify attribution and limits, not a literature-wide priority certification."

@@ -23,6 +23,9 @@ Explore [formalization relationships and references](formalization-links.md) to 
 | First coefficient crossing and actual first descent | [Draft proof and replay](../certificates/research_migration/classical_first_descent/README.md) |
 | Inverse words and certificate algebra | [Draft proof and replay](../certificates/research_migration/inverse_word_algebra/README.md) |
 | Finite union certificate dynamics | [Draft proof and replay](../certificates/research_migration/finite_union_mortality/README.md) |
+| Exact positive inverse fibers and forcing-word recovery | [Draft proof and replay](../certificates/research_migration/inverse_fiber_theory/README.md) |
+| Finite affine-menu rank criterion | [Draft proof and replay](../certificates/research_migration/affine_rank_criterion/README.md) |
+| One-step robust inverse-potential ceiling | [Draft proof and replay](../certificates/research_migration/robust_inverse_potential_ceiling/README.md) |
 
 ## Follow a result
 

@@ -13,5 +13,8 @@ An investigation is a durable entry point into a mathematical question, study or
 | Draft research note | [First coefficient crossing and actual first descent](../../certificates/research_migration/classical_first_descent/README.md) |
 | Draft research note | [Inverse words and certificate algebra](../../certificates/research_migration/inverse_word_algebra/README.md) |
 | Draft research note | [Finite union certificate dynamics](../../certificates/research_migration/finite_union_mortality/README.md) |
+| Draft research note | [Exact positive inverse fibers and forcing-word recovery](../../certificates/research_migration/inverse_fiber_theory/README.md) |
+| Draft research note | [Finite affine-menu rank criterion](../../certificates/research_migration/affine_rank_criterion/README.md) |
+| Draft research note | [One-step robust inverse-potential ceiling](../../certificates/research_migration/robust_inverse_potential_ceiling/README.md) |
 
 Use the [open-question catalogue](../../docs/open-questions.md) for tasks and the [attempt template](../../docs/problems/attempt-template.md) for a durable proof attempt or obstruction. Link the exact issue and source revision, state what was tried and what remains unknown. Avoid generating a new directory for every tentative idea; discussions can remain discussions until a durable record is useful.

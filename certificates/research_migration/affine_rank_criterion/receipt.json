@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "graphs": 12050,
+  "accepted": 1923,
+  "rejected": 10127,
+  "exhaustive_two_type_graphs": 10000,
+  "seeded_graphs": 2048,
+  "neutral_cycle_controls": 2,
+  "neutral_rank_witness": {
+    "w": [
+      "6",
+      "3"
+    ],
+    "c": [
+      "4",
+      "0"
+    ]
+  },
+  "physical_symbolic_paths": [
+    [
+      [
+        "96",
+        "30"
+      ],
+      [
+        "48",
+        "15"
+      ],
+      [
+        "24",
+        "8"
+      ],
+      [
+        "36",
+        "12"
+      ],
+      [
+        "18",
+        "6"
+      ],
+      [
+        "27",
+        "9"
+      ]
+    ],
+    [
+      [
+        "96",
+        "27"
+      ],
+      [
+        "144",
+        "41"
+      ],
+      [
+        "72",
+        "21"
+      ],
+      [
+        "36",
+        "11"
+      ],
+      [
+        "54",
+        "17"
+      ],
+      [
+        "27",
+        "9"
+      ]
+    ]
+  ],
+  "scope": "GT-12 fixed selected finite affine menu, exact rational relaxation and independent simple-cycle enumeration. No optimal cut, compiler completeness, universal arithmetic coverage or Lean claim."
+}

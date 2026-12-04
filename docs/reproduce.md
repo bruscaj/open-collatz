@@ -22,6 +22,14 @@ Full/all verification compares the exact scoped Node.js checkers (Node.js 18+, n
 - [Inverse words and certificate algebra](../certificates/research_migration/inverse_word_algebra/README.md): `node certificates/research_migration/inverse_word_algebra/verify.mjs`.
 - [Finite union certificate dynamics](../certificates/research_migration/finite_union_mortality/README.md): `node certificates/research_migration/finite_union_mortality/verify.mjs`.
 
+### Draft research replay — batch 1B
+
+Additional exact scoped checkers, included in full/all verification (Node.js 18+, no external packages):
+
+- [Exact positive inverse fibers and forcing-word recovery](../certificates/research_migration/inverse_fiber_theory/README.md): `node certificates/research_migration/inverse_fiber_theory/verify.mjs`.
+- [Finite affine-menu rank criterion](../certificates/research_migration/affine_rank_criterion/README.md): `node certificates/research_migration/affine_rank_criterion/verify.mjs`.
+- [One-step robust inverse-potential ceiling](../certificates/research_migration/robust_inverse_potential_ceiling/README.md): `node certificates/research_migration/robust_inverse_potential_ceiling/verify.mjs`.
+
 ### Inverse-depth rate CI: cold dependency caches
 
 The required `external-rate` job retains the full eleven-target verifier and

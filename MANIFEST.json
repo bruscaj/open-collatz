@@ -718,6 +718,21 @@
       "sha256": "ad07456128f0d2dd4c076aae24e1dd3125ede88d2c15d503e536920fb5e34ad0"
     },
     {
+      "path": "certificates/research_migration/affine_rank_criterion/README.md",
+      "bytes": 7097,
+      "sha256": "e929fd0b2467c286fcd582cbc19b2f0a35475363ff756d3c141be5a90600dee5"
+    },
+    {
+      "path": "certificates/research_migration/affine_rank_criterion/receipt.json",
+      "bytes": 1079,
+      "sha256": "4fd0bd119b36e8e500f4efd90307b247e4521993645995cead8a0015808532ee"
+    },
+    {
+      "path": "certificates/research_migration/affine_rank_criterion/verify.mjs",
+      "bytes": 3619,
+      "sha256": "bfdc947975a5c7bcc9478834ae8edbe67339d110cd3085a4b0fdb6376688c77a"
+    },
+    {
       "path": "certificates/research_migration/classical_first_descent/README.md",
       "bytes": 4715,
       "sha256": "b5618e440e2ea63ea04f3a2ad0296e31a31e675062b10a157a6074235d0938b5"
@@ -748,6 +763,21 @@
       "sha256": "4bdda75950b0eaf375c3a0476e1ec46326a7ba3f71770674ee803e37e46fd861"
     },
     {
+      "path": "certificates/research_migration/inverse_fiber_theory/README.md",
+      "bytes": 8333,
+      "sha256": "3f986bc06330b88381ba213754dc4d2ea8ec25ec4cebe06ece0b2712d5515fac"
+    },
+    {
+      "path": "certificates/research_migration/inverse_fiber_theory/receipt.json",
+      "bytes": 389,
+      "sha256": "ca2eaefab21b1c62c72d6ac45c43cf342709025d06712bbb05cceaa1d579620a"
+    },
+    {
+      "path": "certificates/research_migration/inverse_fiber_theory/verify.mjs",
+      "bytes": 5484,
+      "sha256": "e78fe66fe30518c2a5711e59d4b9c56c97d516b8f7368b881aae2705d02ab68f"
+    },
+    {
       "path": "certificates/research_migration/inverse_word_algebra/README.md",
       "bytes": 6093,
       "sha256": "503e251c917377c219b9e2fcafd9c47cbdf3d4a9908cd5929358507828917e82"
@@ -761,6 +791,21 @@
       "path": "certificates/research_migration/inverse_word_algebra/verify.mjs",
       "bytes": 2073,
       "sha256": "51f78b921775ec75d811e52afc600869e041f678f31c8dbbbf54a391e0e04b5d"
+    },
+    {
+      "path": "certificates/research_migration/robust_inverse_potential_ceiling/README.md",
+      "bytes": 4300,
+      "sha256": "2b0fa1f917d5d466fb05267acd0b012805fe2c59014aec2e67d97d296a7ad4ad"
+    },
+    {
+      "path": "certificates/research_migration/robust_inverse_potential_ceiling/receipt.json",
+      "bytes": 401,
+      "sha256": "a338e2b1f1783cabe343d9177241e75edd028f976167ce97e039badb6c9d8401"
+    },
+    {
+      "path": "certificates/research_migration/robust_inverse_potential_ceiling/verify.mjs",
+      "bytes": 1750,
+      "sha256": "b8038c9b5444f7e3ddbad25177aadc4dcd8bfa5f6b7fbd6fbef815a77455a9d3"
     },
     {
       "path": "certificates/seven_step/README.md",
@@ -819,8 +864,8 @@
     },
     {
       "path": "claims.json",
-      "bytes": 92704,
-      "sha256": "1d04fc8f32e07476e57537735025997162fc0f1f028096d64ebba3b77b5982d3"
+      "bytes": 98524,
+      "sha256": "ee13cd95f7ea5cddb6cc5eebc32b9ebcb2a09307ec32b02ce1b00c7be6ebc856"
     },
     {
       "path": "community/README.md",
@@ -1039,8 +1084,8 @@
     },
     {
       "path": "docs/reproduce.md",
-      "bytes": 16379,
-      "sha256": "4c3e9f3422957d1fd1208ff4b24baf3af1e3e017434ddee6e7e03d12521d7cb7"
+      "bytes": 17116,
+      "sha256": "624fe6e42bbd21340297903bc6a001fa3e3e581edcc3b0eeaeb0188e0d7c33b7"
     },
     {
       "path": "docs/research-directions.md",
@@ -1084,8 +1129,8 @@
     },
     {
       "path": "docs/tracks/basin-algebra.md",
-      "bytes": 819,
-      "sha256": "3ff7e055b24dcc7a02a9a7f78eb4f94c93d5a445a56c66833b15d5eb21841dd4"
+      "bytes": 1001,
+      "sha256": "7943d811d692b09c6418fc04314935106cc79743ad5d1db09dc4f3fe907704f4"
     },
     {
       "path": "docs/tracks/forcing-words.md",
@@ -1094,8 +1139,8 @@
     },
     {
       "path": "docs/tracks/inverse-dynamics.md",
-      "bytes": 725,
-      "sha256": "f287c0fd9cb7468832b185a5651dd7e14b2bdadf8caea142622ee038f5c92839"
+      "bytes": 1031,
+      "sha256": "a8db510a982417cd12f53f646b35ea9c37393db00bdb37b39cd716e94c73770a"
     },
     {
       "path": "docs/tracks/perturbation-distance.md",
@@ -3649,8 +3694,8 @@
     },
     {
       "path": "library/README.md",
-      "bytes": 4541,
-      "sha256": "c4a221a5d272d85cbd31aa42d9ef4bd93f11a27d19d235baf097716e46a58459"
+      "bytes": 4980,
+      "sha256": "19edfe03cb06baab921abd6d4d1ac4df69ec2f6c37376532efbb0ce50ca26385"
     },
     {
       "path": "library/formal-mathematics.md",
@@ -3904,8 +3949,8 @@
     },
     {
       "path": "research/investigations/README.md",
-      "bytes": 1924,
-      "sha256": "88fc3e515bca2be3f8ad016af6fd3368278595782d6c6e8e74bf1a7eb21386d0"
+      "bytes": 2363,
+      "sha256": "2e96a31389f730683fb274fa5daa2219850ca8c0fdc7d187adf6c061cf4f749a"
     },
     {
       "path": "research/investigations/seven-step-capture.md",
@@ -3974,8 +4019,8 @@
     },
     {
       "path": "scripts/verify.py",
-      "bytes": 15467,
-      "sha256": "f9a1e638f3c614abd26496c2b0a483fd36283828127b8299a02878ec020c2695"
+      "bytes": 16265,
+      "sha256": "274bd64c2667220f8a5b53deeda76cecae0949e8c5fb2d7bd378153ef34fe93a"
     },
     {
       "path": "scripts/volunteer/Dockerfile.lean",
