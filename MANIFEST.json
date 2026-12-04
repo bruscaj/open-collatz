@@ -3939,8 +3939,43 @@
     },
     {
       "path": "research/investigations/README.md",
-      "bytes": 1501,
-      "sha256": "33ff7effe9c3114e82aaee4253ddff773e4a2829c82f3d205181457288b843e6"
+      "bytes": 1769,
+      "sha256": "6dab171c056d78cdb4cd6ff58d2b9610fb67da9b1ba376a5ae50341d202cc838"
+    },
+    {
+      "path": "research/investigations/logarithmic-chords/README.md",
+      "bytes": 2133,
+      "sha256": "24fc44e67822527f3094434308edc55895b850031a29d1a7491e6c3b6bd50bd1"
+    },
+    {
+      "path": "research/investigations/logarithmic-chords/chord_crossing_and_boundary/README.md",
+      "bytes": 9517,
+      "sha256": "97499c81c08bb4fa046bd52fc876071d24e9c21292f45ae4621123898342d4a2"
+    },
+    {
+      "path": "research/investigations/logarithmic-chords/chord_crossing_and_boundary/receipt.json",
+      "bytes": 749,
+      "sha256": "2bf3d6c287b3174937eb34a2939ce1094a93325daa9d809432137a8fac283203"
+    },
+    {
+      "path": "research/investigations/logarithmic-chords/chord_crossing_and_boundary/verify.mjs",
+      "bytes": 4771,
+      "sha256": "3552bdeec239761d4dfa51c9a5c8ff5cf45950f3e5017da2f52bb259f067777c"
+    },
+    {
+      "path": "research/investigations/logarithmic-chords/chord_observability/README.md",
+      "bytes": 5370,
+      "sha256": "9ac7a7ac2dad033c46d651b92ddf06d514885316283e35778055bbdb0ccbb0b7"
+    },
+    {
+      "path": "research/investigations/logarithmic-chords/chord_observability/receipt.json",
+      "bytes": 565,
+      "sha256": "bfd0af5270041f2c9314d15c5f823b228e6a258d165e834f43fec348fda5fe7e"
+    },
+    {
+      "path": "research/investigations/logarithmic-chords/chord_observability/verify.mjs",
+      "bytes": 3420,
+      "sha256": "b8c9e7682b8115659b0dfb789aa318f482c75621ba82255d5813b6dc3b066088"
     },
     {
       "path": "research/investigations/seven-step-capture.md",

@@ -12,3 +12,7 @@ An investigation is a durable entry point into a mathematical question, study or
 | Broader or unstaffed questions | [Research directions](../../docs/research-directions.md) |
 
 Use the [open-question catalogue](../../docs/open-questions.md) for tasks and the [attempt template](../../docs/problems/attempt-template.md) for a durable proof attempt or obstruction. Link the exact issue and source revision, state what was tried and what remains unknown. Avoid generating a new directory for every tentative idea; discussions can remain discussions until a durable record is useful.
+
+## Review-only geometric inquiry
+
+[Logarithmic-circle observability and obstructions](logarithmic-chords/README.md) records two scoped written arguments and finite controls for review, including negative results. No acceptance or research-priority change is implied.
