@@ -124,8 +124,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 7955,
-      "sha256": "cf1e123fb03a99b37bf4450c3fc6c8dfd98a16986b60f592ec6e6ab16d3ef406"
+      "bytes": 8445,
+      "sha256": "0ba77597bf5adb17eed3bb2930e8ae0707909cfce4a499bc1469802bc055f18e"
     },
     {
       "path": "certificates/exposition/examples.json",
@@ -779,8 +779,8 @@
     },
     {
       "path": "community/README.md",
-      "bytes": 4998,
-      "sha256": "a51a7b3d1f47e707d4780b9b193b26ae7ef5a4707d692f4b1391e250276a06a3"
+      "bytes": 5588,
+      "sha256": "d15400b1f8ab4b47d8a2ee016d0036a1c5dbf20601ae43c348f22b4ec6ddd410"
     },
     {
       "path": "community/ROADMAP.md",
@@ -814,13 +814,13 @@
     },
     {
       "path": "community/pilot.md",
-      "bytes": 10787,
-      "sha256": "492c6c116b132709ffbf9df62447dd96625ad58d310fe35e40f7fc2cd8c763b5"
+      "bytes": 11369,
+      "sha256": "0debd63382c6dcb677cd4067bde1cc826837c6df5128d7dfe203054049a6ae19"
     },
     {
       "path": "community/propose-program.md",
-      "bytes": 2472,
-      "sha256": "0d04f54225bb05ac5d4a428bf10a8bf38f753a431a00b4702d6ec74e49777e51"
+      "bytes": 2804,
+      "sha256": "ab694d49c7c90a298f2e0e1535062013cee8bad59f6d813c73869ed97fce313e"
     },
     {
       "path": "community/reuse-and-credit.md",
@@ -844,8 +844,8 @@
     },
     {
       "path": "docs/README.md",
-      "bytes": 4209,
-      "sha256": "689735f305bfc1d3ab32a02b64b9ce4c19b06535823a85e22fa4f3049ad5a6f7"
+      "bytes": 4384,
+      "sha256": "5a4588fa99a0a59d8a21dee96aadc556ed785871c5d909ca2f6f8d5c17b00d62"
     },
     {
       "path": "docs/agent-coordination.md",
@@ -909,8 +909,8 @@
     },
     {
       "path": "docs/open-questions.md",
-      "bytes": 12431,
-      "sha256": "d4950e01ebcf885679b8d20d3a86294bbc05fd468842705c8805a41a999d38ea"
+      "bytes": 13199,
+      "sha256": "ea9c38d397cb88705a1ddfd11aebca2306b03b4c1488bb965a5f47988d6e5fb0"
     },
     {
       "path": "docs/problems/README.md",
@@ -999,8 +999,13 @@
     },
     {
       "path": "docs/research-directions.md",
-      "bytes": 4985,
-      "sha256": "16854a25458ddc034dc0f43866681ddecb7ef424adb8fb5cd3c63b47c32db247"
+      "bytes": 5295,
+      "sha256": "5a19c882f0cce49c2090ddec7bf8e7b72299a1b9fa91ed28bdfcdfca21f353c2"
+    },
+    {
+      "path": "docs/research-priorities.md",
+      "bytes": 11031,
+      "sha256": "12463a0c9b9bc4302749533a53845fb3f4954043a67db4f036e1857c54b54e5b"
     },
     {
       "path": "docs/research-programs-progress.md",
@@ -1019,8 +1024,8 @@
     },
     {
       "path": "docs/roadmap.md",
-      "bytes": 5345,
-      "sha256": "160a86900bbf287953aa21bd7a0473fd52f587b5e8876d802c78b2b8d48345a9"
+      "bytes": 6569,
+      "sha256": "e22fc247abae9a605c5cec37c207e717b171b91f8d2fc6b7aaf445e1474b49dc"
     },
     {
       "path": "docs/site-data-refresh.md",
@@ -3238,6 +3243,11 @@
       "sha256": "9748f615fcd4569024db32687d641c0f8feceacbc1e5eee6e07550f7755047e3"
     },
     {
+      "path": "lean/frontier/Collatz/SevenStepCertificate.lean",
+      "bytes": 6403,
+      "sha256": "cbbb245ae5fb4925ddaf94a072521d66ecc64163d504fedde6189ff13f5e4c38"
+    },
+    {
       "path": "lean/frontier/Collatz/SevenStepCertificate/A3Recursive.lean",
       "bytes": 5305,
       "sha256": "8f522f185244fd5c1589476e05ddd2e3b93903df729724a3f5f2f36dd8934904"
@@ -3343,11 +3353,6 @@
       "sha256": "55b3b72a71b3ad61bb7f5498b5561aac061559ecf2b66ff38ee4bad00876b157"
     },
     {
-      "path": "lean/frontier/Collatz/SevenStepCertificate.lean",
-      "bytes": 6403,
-      "sha256": "cbbb245ae5fb4925ddaf94a072521d66ecc64163d504fedde6189ff13f5e4c38"
-    },
-    {
       "path": "lean/frontier/CoverAlgebra.lean",
       "bytes": 12968,
       "sha256": "590a1ab178d2de703dbf9753db50da5f55fb4aa72774c785f60b2ab6d50fe3cd"
@@ -3413,6 +3418,11 @@
       "sha256": "7d268d3566ee27e86529f20aad3274bb9570bea82fc6a90dd8d3970cd6683846"
     },
     {
+      "path": "lean/inverse/Collatz.lean",
+      "bytes": 150,
+      "sha256": "2a0155d23de4e4c6f949e1fac3e9ae479b3e9095acfc43a58e5935eecf8cb7fb"
+    },
+    {
       "path": "lean/inverse/Collatz/Admissibility.lean",
       "bytes": 16313,
       "sha256": "3a57cdf6e16952443788413c15a86c9c7652baeb160f0cf8d32b1adee8583de5"
@@ -3466,11 +3476,6 @@
       "path": "lean/inverse/Collatz/Tree.lean",
       "bytes": 7448,
       "sha256": "bdf7416235e7ba3171189876caffc74f6736a8145bc6ed0340f6eaf84ec275e4"
-    },
-    {
-      "path": "lean/inverse/Collatz.lean",
-      "bytes": 150,
-      "sha256": "2a0155d23de4e4c6f949e1fac3e9ae479b3e9095acfc43a58e5935eecf8cb7fb"
     },
     {
       "path": "lean/inverse/Inventory.lean",
@@ -3604,8 +3609,8 @@
     },
     {
       "path": "library/README.md",
-      "bytes": 4118,
-      "sha256": "d1a02aeee90bd44ede71a573b40dc210aa9718b0ac0bc0a8ba08b9da1fc21f78"
+      "bytes": 4577,
+      "sha256": "0f58febccd4d007efe183bb07e4a04ed8f14d5aa1138d2e32c06d6256259a194"
     },
     {
       "path": "library/formal-mathematics.md",
@@ -3616,6 +3621,51 @@
       "path": "library/formalization-links.md",
       "bytes": 6372,
       "sha256": "7f4540c12a890fb4b269eadc69dc622540b5eb41eb7a577c0f0839404fb9bf29"
+    },
+    {
+      "path": "library/literature/README.md",
+      "bytes": 4227,
+      "sha256": "7a44638bbfe694b65861e7067756ab38836820b4e61788463d12c7867edc1740"
+    },
+    {
+      "path": "library/literature/bibliography.md",
+      "bytes": 26544,
+      "sha256": "ac2974a922eeef626a11fd113e7d7eae84d295b1fc3597abc498becb415d2a57"
+    },
+    {
+      "path": "library/literature/classical-theorems.md",
+      "bytes": 8406,
+      "sha256": "bc7206e40345be91a60948c78b543d8ae6a459ff99802af5e983918066c251f8"
+    },
+    {
+      "path": "library/literature/coverage.md",
+      "bytes": 6974,
+      "sha256": "d1d764319497e02cce7901acdd367542d4c5e5f37ea604ba7d25380902676ed3"
+    },
+    {
+      "path": "library/literature/current-work.md",
+      "bytes": 4651,
+      "sha256": "5c5f718473fb9a51e03b40a2443c21e8b9365a43791ca0bc46b1c0491d12e63a"
+    },
+    {
+      "path": "library/literature/cycles-and-computation.md",
+      "bytes": 4418,
+      "sha256": "4d13486ec2801485737be9cb508303d5ca755fc8d80d2493b34e5d51b61561c3"
+    },
+    {
+      "path": "library/literature/other-systems.md",
+      "bytes": 5670,
+      "sha256": "4c6748a7dacbbb97e1f48e0b35e9b0489f8a28c3e86e318fcec62f27f762d825"
+    },
+    {
+      "path": "library/literature/polynomial-and-generalized.md",
+      "bytes": 11768,
+      "sha256": "0e1965e0347f6f3243bc35b405a310de4eef9c79bb40c6853f78fd5ec9cc5c57"
+    },
+    {
+      "path": "library/literature/results.md",
+      "bytes": 11663,
+      "sha256": "fcd931ad4c08a6e7fecf986574284914c78e52e2e2ad2d5a39c125465a7f28b2"
     },
     {
       "path": "library/results/REL-03.md",
@@ -3854,8 +3904,8 @@
     },
     {
       "path": "research/README.md",
-      "bytes": 2321,
-      "sha256": "64e6ffee2fadbb835937faca636bd994e7e0d3b7b1ee419061a87ff8f195e4dc"
+      "bytes": 2810,
+      "sha256": "225ae04f01399a5173708bb581358ca7dbbe28ee76d6adacf2a3148d1ede0a29"
     },
     {
       "path": "research/investigations/README.md",
@@ -3869,8 +3919,8 @@
     },
     {
       "path": "research/programs/README.md",
-      "bytes": 1784,
-      "sha256": "9d947bbdc883f7d409b1c607c52d0b4dfe10baf476096af1969124ee6c22921e"
+      "bytes": 2075,
+      "sha256": "5a9c3fa403eab3ca6b950c2c180f844e7e4c90c4eadba2a0495b00b5e9899f84"
     },
     {
       "path": "scripts/agent-pilot/README.md",

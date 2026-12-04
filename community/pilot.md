@@ -4,6 +4,8 @@ A small pilot should establish that the new organization helps actual people. Do
 
 For the current source/website cutover, evidence gates and first-round records, use the [pilot release checklist](pilot-release.md). The [announcement draft](pilot-announcement.md) is for a limited invitation after that checklist passes. The scenarios below remain the candidate exercises, rather than a new task queue.
 
+Use the [public-value portfolio](../docs/research-priorities.md) to balance the trial. Invite voluntary choice among independent classical reading/review, reproducible computation, symbolic/polynomial exploration, formalization, and existing specialist work. The legacy forced-map scenarios below remain useful tests but should not dominate the first round. Ask whether participants found the activity interesting or enjoyable and would choose to continue, separately from measured friction and reviewed mathematical outputs. No pilot commitments or partnerships are created here.
+
 ## User journeys
 
 | Persona | Try this | Observe |
