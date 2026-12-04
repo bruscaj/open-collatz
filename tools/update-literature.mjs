@@ -80,7 +80,7 @@ function renderLiterature(md,revision){
 <h2 class="subheading" id="references">Browse the bibliography</h2>
 <p>Each entry retains its author credit, citation, source status and review limitations. Search the local index or read by topic.</p>
 <details class="lit-topics"><summary>Browse reference topics (${groups.length})</summary><nav class="library-jump" aria-label="Reference topics">${menu}</nav></details>
-<div id="literature-controls" class="lit-controls" hidden><label for="literature-search">Search references<input id="literature-search" type="search" placeholder="Author, title, theorem, or keyword" autocomplete="off"></label><label for="literature-topic">Topic<select id="literature-topic"><option value="">All topics</option>${options}</select></label><button type="button" class="button" id="literature-clear">Clear filters</button></div>
+<div id="literature-controls" class="lit-controls" hidden><div class="lit-field"><label for="literature-search">Search references</label><input id="literature-search" type="search" placeholder="Author, title, theorem, or keyword" autocomplete="off"></div><div class="lit-field"><label for="literature-topic">Topic</label><select id="literature-topic"><option value="">All topics</option>${options}</select></div><button type="button" class="button" id="literature-clear">Clear filters</button></div>
 <p id="literature-status" role="status" aria-live="polite">${total} references across ${groups.length} topical groups.</p>
 <p id="literature-empty" hidden>No references match. Try a shorter search or another topic.</p>
 <div id="literature-references">${entries}</div>

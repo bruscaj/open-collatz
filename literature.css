@@ -1,6 +1,7 @@
 /* Reuse the site's typography, pathways and controls. */
 .lit-controls { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto; align-items:end; gap:.65rem; margin-block:1rem; }
-.lit-controls label { min-width:0; font:.82rem/1.4 var(--mono); }
+.lit-field { min-width:0; font:.82rem/1.4 var(--mono); }
+.lit-field label { display:block; }
 .lit-controls input,.lit-controls select { display:block; min-width:0; width:100%; max-width:100%; min-height:44px; margin-top:.25rem; padding:.55rem; border:1px solid #a7a9b1; border-radius:2px; color:var(--ink); background:#fff; font:inherit; text-overflow:ellipsis; }
 .lit-controls .button { min-height:44px; }
 .lit-topics { border-block:1px solid var(--line); margin-block:1rem; padding:.7rem 0; }

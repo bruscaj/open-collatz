@@ -38,6 +38,7 @@ test("library and community pathways: literature filters and deep links work loc
  await input.fill("Nashida");await expect(page.locator(".lit-ref:visible").first()).toBeVisible();expect(await page.locator(".lit-ref:visible").count()).toBeLessThan(70);
  await input.fill("no_such_reference_qxrz");await expect(page.locator("#literature-empty")).toBeVisible();await expect(page.locator(".lit-ref:visible")).toHaveCount(0);
  await page.getByRole("button",{name:"Clear filters"}).focus();await page.keyboard.press("Enter");await expect(input).toBeFocused();await expect(page.locator(".lit-ref:visible")).toHaveCount(70);
+ await expect(page.getByRole("combobox",{name:"Topic",exact:true})).toBeVisible();
  await page.getByLabel("Topic",{exact:true}).selectOption("topic-1");await expect(page.locator(".lit-ref:visible")).toHaveCount(7);
  await page.evaluate(()=>location.hash="ref-everett1977");await expect(page.locator("#ref-everett1977")).toBeVisible();await expect(page.getByLabel("Topic",{exact:true})).toHaveValue("");
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
