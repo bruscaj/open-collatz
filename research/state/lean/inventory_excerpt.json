@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "repository": "bruscaj/open-collatz",
+  "commit": "06e8d93207411941a134d4dbc3608b48d49e7f8a",
+  "inventory_path": "lean/inventory.json",
+  "inventory_blob_sha1": "dc794b934e8323ded51bfb42b8faf64871a4c911",
+  "scope": "Selected historical records copied from the pinned public inventory; not a complete inventory or a new assurance receipt.",
+  "projects": {
+    "inverse": {
+      "status": "passed",
+      "lean_version": "4.24.0",
+      "clean_build": true,
+      "theorem_count": 110,
+      "sources_sha256": {
+        "Collatz/Admissibility.lean": "3a57cdf6e16952443788413c15a86c9c7652baeb160f0cf8d32b1adee8583de5",
+        "Collatz/Physical.lean": "eec783e5f87f1ba8418ad85997cd44c6f6f92443fad36add61c6776c65f1b770"
+      },
+      "declarations": [
+        {"axioms": ["propext", "Quot.sound"], "declaration": "Collatz.Physical.coalescence", "statement": "∀ {α : Type} {f : α → α} {target : α → Prop},\n  (∀ (x : α), target x → target (f x)) →\n    ∀ {x y : α} (a b : Nat),\n      Collatz.Physical.run f a x = Collatz.Physical.run f b y →\n        Collatz.Physical.Reaches f target y → Collatz.Physical.Reaches f target x", "source": "Collatz/Physical.lean", "line": 77},
+        {"axioms": ["propext"], "declaration": "Collatz.Physical.reaches_prepend", "statement": "∀ {α : Type} {f : α → α} {target : α → Prop} {x : α} (a : Nat),\n  Collatz.Physical.Reaches f target (Collatz.Physical.run f a x) → Collatz.Physical.Reaches f target x", "source": "Collatz/Physical.lean", "line": 50},
+        {"axioms": ["propext", "Quot.sound"], "declaration": "Collatz.Physical.reaches_tail", "statement": "∀ {α : Type} {f : α → α} {target : α → Prop},\n  (∀ (x : α), target x → target (f x)) →\n    ∀ {x : α},\n      Collatz.Physical.Reaches f target x → ∀ (a : Nat), Collatz.Physical.Reaches f target (Collatz.Physical.run f a x)", "source": "Collatz/Physical.lean", "line": 63},
+        {"axioms": ["propext"], "declaration": "Collatz.Physical.run_add", "statement": "∀ {α : Type} (f : α → α) (a b : Nat) (x : α),\n  Collatz.Physical.run f (a + b) x = Collatz.Physical.run f b (Collatz.Physical.run f a x)", "source": "Collatz/Physical.lean", "line": 23},
+        {"axioms": ["propext", "Quot.sound"], "declaration": "Collatz.Physical.shortcut_lift", "statement": "∀ (n t : Int), Collatz.Physical.shortcut (n + 2 * t) = Collatz.Physical.shortcut n + Collatz.Physical.parityFactor n * t", "source": "Collatz/Admissibility.lean", "line": 366},
+        {"axioms": ["propext", "Quot.sound"], "declaration": "Collatz.Physical.signed_parity_lift", "statement": "∀ (w : Collatz.Physical.Word) (i : Collatz.Physical.Clock w) (n : Int) (k : Nat),\n  ∃ c,\n    0 < c ∧\n      c % 2 = 1 ∧\n        ∀ (q : Int),\n          Collatz.Physical.run (Collatz.Physical.step w) k (i, n + 2 ^ k * q) =\n            ((Collatz.Physical.run (Collatz.Physical.step w) k (i, n)).fst,\n              (Collatz.Physical.run (Collatz.Physical.step w) k (i, n)).snd + c * q)", "source": "Collatz/Admissibility.lean", "line": 373},
+        {"axioms": [], "declaration": "Collatz.Physical.target_invariant", "statement": "∀ {α : Type} {f : α → α} {target : α → Prop},\n  (∀ (x : α), target x → target (f x)) → ∀ (k : Nat) (x : α), target x → target (Collatz.Physical.run f k x)", "source": "Collatz/Physical.lean", "line": 55}
+      ]
+    },
+    "frontier": {
+      "status": "passed",
+      "lean_version": "4.24.0",
+      "clean_build": true,
+      "theorem_count": 624,
+      "sources_sha256": {
+        "Collatz/SevenStepCertificate/B1ComplementWitness.lean": "9954513736f06c9e2431c2a48bf3ffbdd237e74cb04b9cebdb63251db0222bf1",
+        "Collatz/SevenStepCertificate/B1Entry.lean": "5f3cb6c634e316e941edf0ddbf2dd4302cfae24940e48c5bb77283044067f60b",
+        "Collatz/SevenStepCertificate/B1FinalObligation.lean": "e40fe5103c108f3c8ef0e760e13338d2715b604a78184c81f38ee3c69f638eed"
+      },
+      "declarations": [
+        {"axioms": ["Classical.choice", "propext", "Quot.sound"], "declaration": "Collatz.SevenStepCertificate.b1_complement_witness_19", "statement": "∀ (v : Nat), ¬Collatz.SevenStepCertificate.B1SelfCertified (128 * v + 19)", "source": "Collatz/SevenStepCertificate/B1ComplementWitness.lean", "line": 35},
+        {"axioms": ["propext", "Quot.sound", "Classical.choice"], "declaration": "Collatz.SevenStepCertificate.b1_self_certified_progress", "statement": "∀ (t : Nat), 0 < t → Collatz.SevenStepCertificate.B1SelfCertified t → Collatz.SevenStepCertificate.B1SelfProgress t", "source": "Collatz/SevenStepCertificate/B1FinalObligation.lean", "line": 80},
+        {"axioms": ["Classical.choice", "propext", "Quot.sound"], "declaration": "Collatz.SevenStepCertificate.full_b1_of_final_obligation", "statement": "Collatz.SevenStepCertificate.B1FinalObligation → Collatz.SevenStepCertificate.B1Obligation", "source": "Collatz/SevenStepCertificate/B1FinalObligation.lean", "line": 105},
+        {"axioms": ["propext", "Quot.sound", "Classical.choice"], "declaration": "Collatz.SevenStepCertificate.global_capture_iff_final_obligation", "statement": "(∀ (p : Collatz.SevenStepCertificate.Phase) (z : Nat), 0 < z → Collatz.SevenStepCertificate.Captured (p, z)) ↔\n  Collatz.SevenStepCertificate.B1FinalObligation", "source": "Collatz/SevenStepCertificate/B1FinalObligation.lean", "line": 127},
+        {"axioms": ["propext", "Quot.sound"], "declaration": "Collatz.SevenStepCertificate.global_capture_of_b1_alone", "statement": "Collatz.SevenStepCertificate.B1Obligation →\n  ∀ (p : Collatz.SevenStepCertificate.Phase) (z : Nat), 0 < z → Collatz.SevenStepCertificate.Captured (p, z)", "source": "Collatz/SevenStepCertificate/B1Entry.lean", "line": 2085},
+        {"axioms": ["propext", "Quot.sound", "Classical.choice"], "declaration": "Collatz.SevenStepCertificate.global_capture_of_final_obligation", "statement": "Collatz.SevenStepCertificate.B1FinalObligation →\n  ∀ (p : Collatz.SevenStepCertificate.Phase) (z : Nat), 0 < z → Collatz.SevenStepCertificate.Captured (p, z)", "source": "Collatz/SevenStepCertificate/B1FinalObligation.lean", "line": 123}
+      ]
+    }
+  }
+}
