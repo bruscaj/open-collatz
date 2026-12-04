@@ -2,6 +2,8 @@
 
 Version-specific source observations, 3 December 2026. These are potential reading and audit contributions, not new curated local claims, proof acceptance, or assertions of priority. No external author or reviewer has been contacted. The project's own mathematical work receives no preference.
 
+**Later source correction:** [October 2026 limiting-rate research and critical profile continuation](../../research/investigations/classical-kl-critical-repair.md) records the independent conditional rate result, higher numerical reports, exact dependencies and a possible shorter proof. The numerical exponents below are historical source reports, not current verified records.
+
 ## 1. Inverse counting beyond the published 2003 result
 
 Read the original [Krasikov–Lagarias preprint v1](https://arxiv.org/abs/math/0205002v1), pp. 3–5 and 16–17. The statements, lift-minimum definition and published Table 2 were inspected from the actual pages. Their theorem for a fixed target not divisible by 3 is a lower count of orbit ancestors, not an almost-all result.
