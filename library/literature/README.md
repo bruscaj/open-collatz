@@ -20,6 +20,8 @@ These are source-specific editorial references, not independently checked proofs
 - [Classical inverse certificate laboratory](inverse-certificate-lab.md): exact small numerical-analysis and number-theory experiment.
 - [Source-specific frontier review targets](inverse-frontier-review.md): recent inverse-count certificates, existing formalizations and natural-density transport correspondence.
 
+- [Mixed-base rewriting certificate laboratory](rewriting-certificate-lab.md): independent exact replay of published matrix certificates and current modular research.
+
 ## Reading routes
 
 | Mathematical topic | Recommended entry |

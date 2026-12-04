@@ -37,6 +37,8 @@ Priority at launch: make independent classical results easy to understand and re
 
 A second independent entry point is the [inverse certificate laboratory](../library/literature/inverse-certificate-lab.md), which combines mathematical reading, numerical search, exact verification and possible formalization. Its companion [frontier review notes](../library/literature/inverse-frontier-review.md) specify source-pinned contemporary questions and limits. Keep the finite learning exercise distinct from a record claim.
 
+The [mixed-base rewriting lab](../library/literature/rewriting-certificate-lab.md) offers another independent activity based on published witnesses; no need to redo the original SAT search or adopt our earlier methods.
+
 ## Make contributing enjoyable without sacrificing mathematical standards
 
 Offer routes with deliberately different prerequisites:
