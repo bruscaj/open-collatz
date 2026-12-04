@@ -26,6 +26,10 @@ The published range is through the 2^71 threshold. The [live project report](htt
 
 A correctly verified first-descent certificate for every n in a finite interval, together with induction from lower verified starts, suffices for convergence in the interval. It does not certify arbitrary larger starts. For a hypothetical disjoint positive cycle its minimum cannot be in the verified interval; combine this fact with the exact product identity and additional Diophantine bounds. No new cycle-length record is asserted here.
 
+## External classical formalizations and a worked cycle example
+
+[Classical cycle formalization review guide](cycle-formalization-review.md) links five independently maintained proof packages at pinned revisions, separates named assumptions and omitted results, and gives a reproducible short rational-cycle experiment. No external build or new independent proof acceptance is claimed.
+
 ## Independent reproduction targets
 
 - Establish the complete clock and m/K/L convention for the cited cycle articles; do not conflate their headline numbers.

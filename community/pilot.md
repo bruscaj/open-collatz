@@ -10,6 +10,8 @@ Use the [public-value portfolio](../docs/research-priorities.md) to balance the 
 
 Participants can try the [modulo-9 hitting exercise](../library/literature/modular-orbit-hitting.md), [classical inverse certificate laboratory](../library/literature/inverse-certificate-lab.md), [source-specific frontier reading targets](../library/literature/inverse-frontier-review.md), or a [polynomial example](../library/literature/polynomial-and-generalized.md). These are proposed activities, not claimed novel results, reserved tasks or participant assignments. Ask in [pilot #26](https://github.com/bruscaj/open-collatz/issues/26) if you want a reviewer or partner. Source-only independent contributions can use [the existing intake](submissions.md).
 
+For classical cycle and formalization interests, the [external cycle review guide](../library/literature/cycle-formalization-review.md) gives a rational-cycle exercise and five source-linked independent review routes. Choose a short activity or one precise statement to compare; do not start a duplicate formalization before checking the existing project's own audit process.
+
 ## User journeys
 
 | Persona | Try this | Observe |

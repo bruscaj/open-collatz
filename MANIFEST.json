@@ -814,8 +814,8 @@
     },
     {
       "path": "community/pilot.md",
-      "bytes": 12063,
-      "sha256": "1eb97ef4c8b11de80619e8449f782ed3bae6fd051404f4cea174182ebfb0498c"
+      "bytes": 12440,
+      "sha256": "0431c1904b972cd82086d842109fbd14680a008b03ce6fb38bea7b498375d0a2"
     },
     {
       "path": "community/propose-program.md",
@@ -3619,8 +3619,8 @@
     },
     {
       "path": "library/formalization-links.md",
-      "bytes": 6372,
-      "sha256": "7f4540c12a890fb4b269eadc69dc622540b5eb41eb7a577c0f0839404fb9bf29"
+      "bytes": 6824,
+      "sha256": "aa3f3b000a8dfe83f3520af86130b7908d2b914a411f758c7dc5429281954ab7"
     },
     {
       "path": "library/literature/README.md",
@@ -3648,9 +3648,14 @@
       "sha256": "5dd548adc760ec79390461457ca2b20d3baf7d54c80047959d34c8ca3950314c"
     },
     {
+      "path": "library/literature/cycle-formalization-review.md",
+      "bytes": 12294,
+      "sha256": "fbfe2e316bde157572ead2b1d1edb96cc5c5039189bd2e91316d4e74417fd449"
+    },
+    {
       "path": "library/literature/cycles-and-computation.md",
-      "bytes": 4418,
-      "sha256": "4d13486ec2801485737be9cb508303d5ca755fc8d80d2493b34e5d51b61561c3"
+      "bytes": 4805,
+      "sha256": "cd46b1e8b182188d7bb126c9c09db057a46cc07e65194a6a3de82619576a37c1"
     },
     {
       "path": "library/literature/inverse-certificate-lab.md",
