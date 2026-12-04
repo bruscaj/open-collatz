@@ -106,6 +106,9 @@ def main():
             run("inverse finite steering kernel", [py, inv / "certify_ap.py"], inv / "certificate.json")
             run("inverse translation word examples", [py, inv / "certify_translation.py"], inv / "translation_examples.json")
             run("exact worked exposition examples", [py, "certificates/exposition/verify.py"])
+            run("independent classical first-level mixing quick replay",
+                ["node", "certificates/independent_frontier/first_level_mixing/verify.mjs", "--quick"],
+                "certificates/independent_frontier/first_level_mixing/quick.json")
             run("exact inverse worked examples", [py, inv / "worked_examples.py"])
             run("geometry rational certificates and hostile checks", [py, "certificates/geometry/verify.py"])
             run("seven-step independent exact reconstruction", [py, "certificates/seven_step/verify.py"])
@@ -113,6 +116,9 @@ def main():
             run("three-family complete affine reconstruction", [py, "certificates/seven_step/three_family.py"])
             run("three-family hostile mutations", [py, "certificates/seven_step/test_three_family.py"])
             if args.mode in ("full", "all"):
+                run("independent classical first-level mixing full finite replay",
+                    ["node", "certificates/independent_frontier/first_level_mixing/verify.mjs", "--full"],
+                    "certificates/independent_frontier/first_level_mixing/receipt.json")
                 run("rational shadow certificates for the pinned error recursion",
                     ["node", "certificates/frontier/error_shadows/rational_shadows.mjs"],
                     "certificates/frontier/error_shadows/rational_shadows.json")

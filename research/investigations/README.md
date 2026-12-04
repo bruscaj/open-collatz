@@ -4,6 +4,7 @@ An investigation is a durable entry point into a mathematical question, study or
 
 | Type | Existing starting point |
 | --- | --- |
+| Independent classical frontier | [First-level mixing rate (Petojević–Tamura Problem 14.1)](classical-first-level-mixing.md), [issue #102](https://github.com/bruscaj/open-collatz/issues/102) |
 | Precise open problem | [Seven-step capture dossier](seven-step-capture.md), [existing problem index](../../docs/problems/README.md) |
 | Open proof route | [Seven-step capture blueprint](../../docs/blueprints/seven-step-capture.md) |
 | Exploratory study | [Perturbation distance](../../docs/tracks/perturbation-distance.md), [forcing words](../../docs/tracks/forcing-words.md) |

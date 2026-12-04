@@ -678,6 +678,21 @@
       "sha256": "8de9a8d788301bed1a47bb42412dca8d5e270961b60b9c9909c24f1332ffa5e6"
     },
     {
+      "path": "certificates/independent_frontier/first_level_mixing/quick.json",
+      "bytes": 3141,
+      "sha256": "1cc49065f7950e3066bbb5eccc6385d0ec7579a090737c0bf3112541ee699655"
+    },
+    {
+      "path": "certificates/independent_frontier/first_level_mixing/receipt.json",
+      "bytes": 36613,
+      "sha256": "9696b6b8eb1fe8809d114e922bfea8816a44b044cc924f24d94d44cd7e4354d1"
+    },
+    {
+      "path": "certificates/independent_frontier/first_level_mixing/verify.mjs",
+      "bytes": 3915,
+      "sha256": "61fecf3f3b284a74186bfa50b1b49ffed583b4f360fdc45e680866bce5c5381e"
+    },
+    {
       "path": "certificates/inverse/certificate.json",
       "bytes": 19377,
       "sha256": "1c3d4d6984d6cdd3e438572d9534107f59bb81508bdfe6cd5527c413ba022aa7"
@@ -779,8 +794,8 @@
     },
     {
       "path": "community/README.md",
-      "bytes": 5588,
-      "sha256": "d15400b1f8ab4b47d8a2ee016d0036a1c5dbf20601ae43c348f22b4ec6ddd410"
+      "bytes": 5867,
+      "sha256": "5594a9d44ab797bf646cb6ac791b85c5294f3018c2f2dca73e6be9104477a215"
     },
     {
       "path": "community/ROADMAP.md",
@@ -814,13 +829,13 @@
     },
     {
       "path": "community/pilot.md",
-      "bytes": 12922,
-      "sha256": "578acb57ad971e4371d99e8da01a45b8dd59ca868a48b11e818289bb3428ac0a"
+      "bytes": 13725,
+      "sha256": "0ce9d7e5ac5034cb4da8dfbf1e541906e649dc2dd9aa57a6f15cee3892345233"
     },
     {
       "path": "community/propose-program.md",
-      "bytes": 2804,
-      "sha256": "ab694d49c7c90a298f2e0e1535062013cee8bad59f6d813c73869ed97fce313e"
+      "bytes": 3146,
+      "sha256": "c8e37fd858f261a5f57ab9a1705364f344ac76d38bb77a53421c0da9dd7c77d6"
     },
     {
       "path": "community/reuse-and-credit.md",
@@ -899,8 +914,8 @@
     },
     {
       "path": "docs/general/program-template.md",
-      "bytes": 1509,
-      "sha256": "c883ea2de1c370c0106c1e8749120498c73954841d709e0b28ed996fca859d2a"
+      "bytes": 2035,
+      "sha256": "3bc04209cda5653d103a223517c64fb2653e29d06100e49863685ed2feb4ccda"
     },
     {
       "path": "docs/general/related-problems.md",
@@ -909,8 +924,8 @@
     },
     {
       "path": "docs/open-questions.md",
-      "bytes": 13199,
-      "sha256": "ea9c38d397cb88705a1ddfd11aebca2306b03b4c1488bb965a5f47988d6e5fb0"
+      "bytes": 13809,
+      "sha256": "0317abb596b4db0ba114492c5fe460ea1932fcb1ac88b222e677f80165f1b2e0"
     },
     {
       "path": "docs/problems/README.md",
@@ -1004,8 +1019,8 @@
     },
     {
       "path": "docs/research-priorities.md",
-      "bytes": 12138,
-      "sha256": "8bad88cf904da17e16f78292b9aeca81c73e0ecfc08595ce85e5a4911b03d232"
+      "bytes": 25866,
+      "sha256": "6909a67c9e15e49f605fa2a7b161ba88f2474a7b9d85fc8ee6a2dccc491ec9a8"
     },
     {
       "path": "docs/research-programs-progress.md",
@@ -3644,8 +3659,8 @@
     },
     {
       "path": "library/literature/current-work.md",
-      "bytes": 5465,
-      "sha256": "ca54491012b5d53d96d4037819debae88b5ab5645597e56b8bbc1e2eb8bc3e80"
+      "bytes": 9295,
+      "sha256": "cb423dd5a98cd027a1aaabd5c979650ab2326476579544d17c452a02abed5a6f"
     },
     {
       "path": "library/literature/cycle-formalization-review.md",
@@ -3934,13 +3949,18 @@
     },
     {
       "path": "research/README.md",
-      "bytes": 2810,
-      "sha256": "225ae04f01399a5173708bb581358ca7dbbe28ee76d6adacf2a3148d1ede0a29"
+      "bytes": 3358,
+      "sha256": "cbf178477c951bdfd7681fd41df1b757586aa27807264612fb56b1117caff034"
     },
     {
       "path": "research/investigations/README.md",
-      "bytes": 1501,
-      "sha256": "33ff7effe9c3114e82aaee4253ddff773e4a2829c82f3d205181457288b843e6"
+      "bytes": 1698,
+      "sha256": "55ae4d131063ea5fe4ee33c33499eff56d7c35f8e87f5eb4ce48b970bd2e56ad"
+    },
+    {
+      "path": "research/investigations/classical-first-level-mixing.md",
+      "bytes": 5748,
+      "sha256": "a2aafce7df6a3e04c71a37609bd46dc6d0103f2d1a99b1ea3b4a888b1bf80281"
     },
     {
       "path": "research/investigations/seven-step-capture.md",
@@ -3949,8 +3969,8 @@
     },
     {
       "path": "research/programs/README.md",
-      "bytes": 2075,
-      "sha256": "5a9c3fa403eab3ca6b950c2c180f844e7e4c90c4eadba2a0495b00b5e9899f84"
+      "bytes": 2280,
+      "sha256": "8575df0200353dd1e06d5e8095b72dc590f2949a602314d935d465d4760f19ee"
     },
     {
       "path": "scripts/agent-pilot/README.md",
@@ -4009,8 +4029,8 @@
     },
     {
       "path": "scripts/verify.py",
-      "bytes": 14599,
-      "sha256": "fa392fdf94134d0a66bd26376043f6d74ffc8be7a308dead337d00c54711b142"
+      "bytes": 15138,
+      "sha256": "51bce193f8011af5953cbad7cbdb12cbaf7400735802091d02777adb5803cc98"
     },
     {
       "path": "scripts/volunteer/Dockerfile.lean",
