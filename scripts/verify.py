@@ -113,6 +113,15 @@ def main():
             run("three-family complete affine reconstruction", [py, "certificates/seven_step/three_family.py"])
             run("three-family hostile mutations", [py, "certificates/seven_step/test_three_family.py"])
             if args.mode in ("full", "all"):
+                run("draft research replay: inverse_fiber_theory",
+                    ["node", "certificates/research_migration/inverse_fiber_theory/verify.mjs"],
+                    "certificates/research_migration/inverse_fiber_theory/receipt.json")
+                run("draft research replay: affine_rank_criterion",
+                    ["node", "certificates/research_migration/affine_rank_criterion/verify.mjs"],
+                    "certificates/research_migration/affine_rank_criterion/receipt.json")
+                run("draft research replay: robust_inverse_potential_ceiling",
+                    ["node", "certificates/research_migration/robust_inverse_potential_ceiling/verify.mjs"],
+                    "certificates/research_migration/robust_inverse_potential_ceiling/receipt.json")
                 run("documentation links and manifest", [py, "scripts/scoped_ci.py", "docs"])
                 run("draft research replay: classical_first_descent",
                     ["node", "certificates/research_migration/classical_first_descent/verify.mjs"],
