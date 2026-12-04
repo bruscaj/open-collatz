@@ -3624,13 +3624,13 @@
     },
     {
       "path": "library/literature/README.md",
-      "bytes": 5049,
-      "sha256": "162ddc9810a8eb1bcf18d6fb5fe8f5852b25ea67dd127843683411af7ada053f"
+      "bytes": 5868,
+      "sha256": "f6535f7d8ad43998f09ba17edfdc5700be140bd69b0e0c2a27b905f6454b9037"
     },
     {
       "path": "library/literature/bibliography.md",
-      "bytes": 28029,
-      "sha256": "48e41a8a3b334f85bdba9ba310f4faf09dcfb3945717d6298fdba835f35e74fb"
+      "bytes": 30838,
+      "sha256": "1e1b855103b6b58c7e69e65de7d3f9fd977db3ed06ba55f24a2496094c8d3bcb"
     },
     {
       "path": "library/literature/classical-theorems.md",
@@ -3659,13 +3659,13 @@
     },
     {
       "path": "library/literature/inverse-certificate-lab.md",
-      "bytes": 8578,
-      "sha256": "d6285079d6b573e811549b92ca9535bb5b8b71d57866da3b39f05f7c973da9d5"
+      "bytes": 8873,
+      "sha256": "ef50a74fa0e8e037fd99bba64af40317c9071e5149120dba2039cc4fc8620ba6"
     },
     {
       "path": "library/literature/inverse-frontier-review.md",
-      "bytes": 7605,
-      "sha256": "734419e09e1cb2e912b5e329b898e32b4c03aaec421b2e43916a77f9a441e881"
+      "bytes": 9463,
+      "sha256": "a6184ddf4688b69d6c358f2bdcfc25d2b8f8c565d9d65e0ee9cf37d4e52cafcd"
     },
     {
       "path": "library/literature/modular-orbit-hitting.md",
@@ -3939,8 +3939,28 @@
     },
     {
       "path": "research/investigations/README.md",
-      "bytes": 1501,
-      "sha256": "33ff7effe9c3114e82aaee4253ddff773e4a2829c82f3d205181457288b843e6"
+      "bytes": 1658,
+      "sha256": "e089d1a10f252d7156cff7c348c332a9df9c3af3fdf87722541fe1e6ab45c378"
+    },
+    {
+      "path": "research/investigations/classical-kl-atom-floor.md",
+      "bytes": 18673,
+      "sha256": "b8a0d9ec17aea86fa742f5800976d8b8f4251cea0faac8a901c6e8813398db26"
+    },
+    {
+      "path": "research/investigations/classical-kl-critical-repair.md",
+      "bytes": 19832,
+      "sha256": "1c26a7586211f2cd0a4ca4779380a995413719bdac4347fbb9202757cb055fcf"
+    },
+    {
+      "path": "research/investigations/classical-kl-review-checkpoint.md",
+      "bytes": 6045,
+      "sha256": "018432c609242003bfc9a3be44a6a9ae136d4f3ea69422d51177ef1900c604e2"
+    },
+    {
+      "path": "research/investigations/classical-kl-spectrum.md",
+      "bytes": 20061,
+      "sha256": "322f639f19e82fd8346c2632514e2d5978d0ac86e170334687251d76123a3f9e"
     },
     {
       "path": "research/investigations/seven-step-capture.md",

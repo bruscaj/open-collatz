@@ -134,3 +134,19 @@ See [overview](README.md), [result landscape](results.md), and [coverage and cur
 | Reference ID and citation | Source and status | Scope / review target |
 | --- | --- | --- |
 | **de-jesus2026-crossing** — Elias De Jesús (2026), Realizer Bounds and Repetition Constraints at the First Coefficient Crossing in the 3x+1 Problem, v4 revised 25 November. | [Versioned manuscript](https://hexagonmath.org/pdf/2611.00459v4) · statement and dependency remarks inspected, no full proof audit | Reports first-crossing descent for <=81 odd runs, with independent numerical review reported; excludes a restricted class of failures, not all first crossings. |
+
+## Additional independent nonlinear spectral work
+
+| Reference ID and citation | Source and status | Scope / review target |
+| --- | --- | --- |
+| **nikpour-rabbani2026** — Parsa Nikpour and Masoud Rabbani (2026), A Certified Density Exponent for the 3 x + 1 Problem and the Smallest Atom of the Syracuse Random Variable. | [SSRN record](https://doi.org/10.2139/ssrn.7239062) · abstract inspected; revision dated September 28, 2026; full text retrieval unsuccessful | Reports level-20 exponent 0.914947 and a Syracuse-law connection; no large certificate, theorem proof, or publication status independently verified. |
+
+## Independent critical-law and limiting-spectrum literature leads
+
+| Reference ID and citation | Source and status | Scope / review target |
+| --- | --- | --- |
+| **fourier-wren-kl2026** — fourier_wren (public project handle), The Krasikov–Lagarias programs have no ceiling below x^1: lambda_k to 2, via the Syracuse dual, rStation paper 14 v3, October 22, 2026. | [Source](https://rstation.ai/problems/collatz/papers/14/v3) · versioned research manuscript; Sections 3 and 7 inspected; conditional on external atom-floor/mixing inputs | Reports the limiting method rate and stationary-law bridge. Exact proof/dependency audit incomplete. |
+| **el-jaouhari2026-atoms** — N. El Jaouhari (2026), Uniform Syracuse atoms and exact density regularity with quantitative Collatz predecessor counts. | [Source](https://doi.org/10.5281/zenodo.23377671) · secondary source reference; direct primary retrieval unsuccessful | Reported critical uniform atom floor; essential premise to retrieve and independently audit, not verified here. |
+| **muller2026-kl** — Müller (2026), Krasikov–Lagarias level-25 research (bibliographic lead from rStation paper 14). | [Source](https://zenodo.org/records/21643795) · secondary lead; author details/title/full text not independently retrieved | Reported higher exponent 0.93756 and finite spectrum theory. Do not present as accepted record. |
+| **ni-yang2026-kl** — Ni and Yang (2026), Krasikov–Lagarias spectral-operator research (bibliographic lead from rStation paper 14). | [Source](https://zenodo.org/records/22160968) · secondary lead; primary text unavailable in this lookup | Reported higher-level computation and infinite operator; compare exact statements and priority. |
+| **fourier-wren-linear2026** — fourier_wren (public project handle), A uniform linear lower bound for Collatz predecessor counts, from joint Syracuse atoms at fixed valuation, rStation paper 10 v3. | [Source](https://rstation.ai/problems/collatz/papers/10/v3) · versioned research manuscript; abstract and stated dependency inspected | Reports uniform linear count conditional on averaged joint mixing; separate from the finite KL spectral question. |

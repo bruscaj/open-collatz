@@ -2,6 +2,8 @@
 
 Version-specific source observations, 3 December 2026. These are potential reading and audit contributions, not new curated local claims, proof acceptance, or assertions of priority. No external author or reviewer has been contacted. The project's own mathematical work receives no preference.
 
+**Later source correction:** [October 2026 limiting-rate research and critical profile continuation](../../research/investigations/classical-kl-critical-repair.md) records the independent conditional rate result, higher numerical reports, exact dependencies and a possible shorter proof. The numerical exponents below are historical source reports, not current verified records.
+
 ## 1. Inverse counting beyond the published 2003 result
 
 Read the original [Krasikov–Lagarias preprint v1](https://arxiv.org/abs/math/0205002v1), pp. 3–5 and 16–17. The statements, lift-minimum definition and published Table 2 were inspected from the actual pages. Their theorem for a fixed target not divisible by 3 is a lower count of orbit ancestors, not an almost-all result.
@@ -24,6 +26,10 @@ For the newer reported 0.895 claim, check the corresponding margin rather than e
 
 Use the [small inverse certificate laboratory](inverse-certificate-lab.md) to understand the row structure and test an independently written checker. Then choose one named source theorem or certificate level, establish the exact count and hypotheses, and report only a scoped checked conclusion. A full k=17 rerun is an expensive task and not a prerequisite for a useful first contribution. Review existing formalizations before attempting a duplicate. A real open mathematical direction in Section 6 is the limiting optimal feasibility rate; numerical evidence or an approximate extrapolation is not a proof that the rate reaches 2.
 
+## Further independent inverse-growth manuscript
+
+Parsa Nikpour and Masoud Rabbani's [SSRN record](https://doi.org/10.2139/ssrn.7239062), dated August 2, 2026 and revised September 28 in the inspected listing, reports a level-20 exact computational exponent of 0.914947 and connects a nonlinear spectral formulation with the Syracuse random variable. This is an important more recent research lead beyond the earlier reported 0.895. Only the abstract and metadata could be inspected; the full PDF was inaccessible. Do not claim a verified record, proof correspondence or priority on that basis. Compare the two manuscripts' actual methods, assumptions, exact artifacts and bylines. Our [finite spectrum draft](../../research/investigations/classical-kl-spectrum.md) gives a reconstructed finite-dimensional argument and a candidate stationary-law comparison, not an independently accepted improvement.
+
 ## 2. Natural-density transport and formal-artifact correspondence
 
 Idris Ali Shaik, [Quantitative Endpoint Transport for the Collatz Map with a Natural-Density Descent Application, manuscript v2.2.0](https://shaikidris.github.io/cet/paper/), dated 6 September 2026, [versioned manuscript DOI](https://doi.org/10.5281/zenodo.22544006), reports a quantitative arbitrary-target pullback theorem (Theorem 5.3) for the block T^floor(log2 n)(n). Its application Theorem 1.1 uses stretched-logarithmic landing thresholds in natural density. Those are different theorem surfaces from Tao's published logarithmic-density result and from stronger landing-threshold reports.
@@ -35,3 +41,7 @@ Read the exact fixed-total composition setup (Section 3), central Rényi estimat
 A useful independent contribution is to retrieve the exact public operator artifact, match its declared hypotheses, normalization and conclusion with the manuscript, and check the build and axiom closure if possible. Distinguish the selected operator from the full application. The [Collatz Conjecture Challenge](https://ccchallenge.org/) has its own external audit pipeline and lists existing formalization work on Tao's theorem; inspect its current task and audit status before initiating work. Do not create a competing claim registry or claim that a cited theorem is verified by Open Collatz.
 
 Return to [current work](current-work.md), [classical theorem cards](classical-theorems.md) and the [existing formalization link process](../formalization-links.md).
+
+### Marginal floor review route
+
+The [new dependency reconstruction](../../research/investigations/classical-kl-atom-floor.md) uses the selected-block method credited to El Jaouhari in fourier_wren's joint-atom manuscript, but requires only Tao's published marginal mixing theorem. The primary El Jaouhari manuscript remains unavailable in this lookup. The combined KL proof is now a written candidate with a published analytic input; a full independent proof and source-credit audit are still needed. This does not verify the recent joint-atom or linear-count manuscripts.

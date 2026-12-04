@@ -2,7 +2,7 @@
 
 This is the literature-first entrance to Open Collatz. The original conjecture has a large established literature independent of the project's own programs. Our goal is to make that mathematics accessible, accurately attributed, reusable and connected to proofs and open questions. Published work, preprints, computational evidence, formalizations and our local research are different objects.
 
-**Start with [the result landscape](results.md)**, then read the [annotated source index](bibliography.md) (70 selected references and current-work leads in this first pass). The index is a first curated layer, not an exhaustive survey or an assertion that we have verified the papers. See the [coverage plan and editorial requirements](coverage.md).
+**Start with [the result landscape](results.md)**, then read the [annotated source index](bibliography.md) (76 selected references and current-work leads in this first pass). The index is a first curated layer, not an exhaustive survey or an assertion that we have verified the papers. See the [coverage plan and editorial requirements](coverage.md).
 
 For concrete ways to contribute from this literature, see the [public-value research priorities](../../docs/research-priorities.md). The project encourages independent approaches, source review and exploration, not just its existing specialist programs.
 
@@ -13,7 +13,7 @@ For concrete ways to contribute from this literature, see the [public-value rese
 - [Other dynamical systems](other-systems.md) — independent work on 2-adic graphs, rewriting, generalized computability and polynomial maps.
 - [Polynomial and generalized maps](polynomial-and-generalized.md) — exact model definitions, stopping-time theorems, cycle counts, generalized almost-bounded minima and a reproducible finite illustration.
 
-These are source-specific editorial references, not independently checked proofs. The literature index now includes 70 selected references and leads.
+These are source-specific editorial references, not independently checked proofs. The literature index now includes 76 selected references and leads.
 
 ## Independent frontier activities
 
@@ -24,6 +24,11 @@ These are source-specific editorial references, not independently checked proofs
 
 - [Stopping-time laboratory](stopping-time-lab.md): exact first-passage counts, finite ray thresholds, published anomaly census replay and contemporary review targets.
 - [Classical cycle formalization review](cycle-formalization-review.md): pinned external proof references and rational-cycle exercise.
+
+- [Finite KL spectra and averaged ternary law](../../research/investigations/classical-kl-spectrum.md): draft proof review, exact two-sided numerical brackets and necessary stationary-law comparison.
+- [Critical profile repair and comparison proof](../../research/investigations/classical-kl-critical-repair.md): new draft continuation, conditional limiting-rate simplification and more advanced independent literature.
+- [Marginal Syracuse atom-floor dependency reconstruction](../../research/investigations/classical-kl-atom-floor.md): review of the known selected-block argument using the published Tao mixing input, with exact finite controls.
+- [KL review checkpoint](../../research/investigations/classical-kl-review-checkpoint.md): source normalization, proof dependencies and bounded independent review tasks.
 
 ## Reading routes
 
