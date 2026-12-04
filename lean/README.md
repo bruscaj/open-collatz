@@ -17,7 +17,7 @@ neither unconditional seven-step capture nor the ordinary Collatz conjecture
 is proved. The inverse-tree results retain their separate existential-seed
 scope.
 
-The fourth project, [frontier](frontier/), proves the single-B1 equivalence, the explicit five-guard complement theorem, unbounded guarded reductions and legal repayment. Its 32 source modules are audited alongside the original three projects. The original snapshot description above applies to those three projects.
+The fourth project, [frontier](frontier/), proves the single-B1 equivalence, the explicit five-guard complement theorem, unbounded guarded reductions and legal repayment. Its 33 source modules are audited alongside the original three projects. The original snapshot description above applies to those three projects.
 
 ## Reproduce the checks
 
@@ -33,7 +33,7 @@ The runner builds clean temporary copies of all four projects. It discards
 ambient Lean search paths, checks the version, runs the namespace axiom audit,
 and extracts every named public source theorem's elaborated type and transitive
 axiom dependencies. It additionally audits **every theorem declaration in each of the
-51 mathematical modules**, including the release bridge, unused private theorems and
+53 mathematical modules**, including the release bridge, unused private theorems and
 generated theorem helpers. The runner rejects an omitted source module, a mismatch
 between named source theorems and the Lean inventory, unexpected axioms, and a
 mismatch with the saved inventory. A Python text scan enforces the simple
@@ -85,14 +85,22 @@ quantifiers and hypotheses; the summaries below are a reading guide.
 | `inverse/` | 4.24.0 | 10 upstream + 1 release bridge | 110 | 37 |
 | `perturbed/` | 4.19.0 | 6 | 86 | 43 |
 | `sprint/` | 4.24.0 | 2 | 5 | 0 |
-| `frontier/` | 4.24.0 | 32 | 624 | 8 |
-| **Total** | two pinned versions | **51** | **825** | **88** |
+| `frontier/` | 4.24.0 | 34 | 638 | 13 |
+| **Total** | two pinned versions | **53** | **839** | **93** |
 
 The source counts count explicit `theorem` declarations. Generated equations,
 induction helpers, and private declarations are audited too, but they are not
 counted as additional named public results. `inventory.json` records the exact
-statements, source locations, hashes, and axiom closures for the 825 named public
+statements, source locations, hashes, and axiom closures for the 839 named public
 theorems, together with the complete-module audit counts.
+
+The [bounded starter integration](../verification/agent_trials/starter-integration/README.md)
+preserves two separately scoped phase-two shrink declarations: the normalized
+`Nat` run identity and the signed `Int` run identity with safety of every forward
+iterate. Both have axiom closure `[propext, Quot.sound]`. These are declaration
+counts, not counts of distinct mathematical advances or complete paper proofs.
+
+The [typed coordinate bridge](frontier/Collatz/SevenStepCertificate/FamilyCoverBridge.lean) now relates the independent normalized and `FamilyCoverTheory` APIs. It proves the positive/safe domain correspondence, inverse laws, preservation of every iterate and unequal-clock meeting, and equivalence of capture. Its twelve named lemmas are supporting interfaces, not twelve new dynamical results. The [bridge handoff](../verification/agent_trials/starter-integration/coordinate-bridge.md) states the exact domains and validation.
 
 ### General signed physical foundations
 
