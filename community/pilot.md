@@ -14,6 +14,8 @@ For classical cycle and formalization interests, the [external cycle review guid
 
 For symbolic or automated reasoning interests, try the [mixed-base rewriting lab](../library/literature/rewriting-certificate-lab.md): a small arithmetic exercise, exact certificate replay and optional advanced review roles.
 
+For probability, number theory or experimentation interests, the [stopping-time lab](../library/literature/stopping-time-lab.md) compares exact parity counts and actual trajectories, reproduces a small published census and gives independent review tasks.
+
 ## User journeys
 
 | Persona | Try this | Observe |

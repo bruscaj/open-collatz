@@ -12,6 +12,8 @@ Write T(n)=n/2 for even n and (3n+1)/2 for odd n, and C for the ordinary, unshor
 
 **Review:** Statement corroborated by Korec's primary paper and the historical bibliography. Direct retrieval of Terras's original PDF was unsuccessful in this pass. Verify precise versions of the finite stopping-time distributions, and Everett's original indexing, before using further statements. These are not proofs of finite total stopping time for all starts.
 
+For an exact finite counting exercise and a comparison with newer stopping-time work, see the [stopping-time laboratory](stopping-time-lab.md). It keeps coefficient stopping, actual first descent, and later endpoint anomalies separate.
+
 ## Power descent — Ivan Korec
 
 **Source:** [A density estimate for the 3x+1 problem](https://dml.cz/handle/10338.dmlcz/133225), Mathematica Slovaca 44 (1994), 85–89, Theorem 1 (p. 85) and Lemma 1 (p. 86). Primary theorem page inspected on 3 December 2026.
