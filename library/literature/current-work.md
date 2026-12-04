@@ -29,3 +29,7 @@ Record author byline and versioned primary source, exact map and theorem, date a
 ## Additional external collaboration lead
 
 The author-maintained [Collatz / Syracuse conditional cycles research page](https://collatz-lab.org/papers/) lists classical formalization work, conditional research, errata and review records. It is a potential source for exact cycle-theorem correspondence and correction review. Treat it as an external reference, preserve its stated conditions and revision history, and do not infer a proof of cycle exclusion from a conditional theorem or an author's reported check. No partnership or independent audit is claimed. See the [priority portfolio](../../docs/research-priorities.md#complement-dont-duplicate-existing-communities).
+
+### Symbolic termination and modular restrictions
+
+The [rewriting certificate laboratory](rewriting-certificate-lab.md) links ten published proof-log replays and recent independent modular research, with Nashida's reported Lean scope separated from other proof barriers. No new full termination claim or external formalization check.

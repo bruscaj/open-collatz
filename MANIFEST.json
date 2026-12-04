@@ -814,8 +814,8 @@
     },
     {
       "path": "community/pilot.md",
-      "bytes": 12440,
-      "sha256": "0431c1904b972cd82086d842109fbd14680a008b03ce6fb38bea7b498375d0a2"
+      "bytes": 12666,
+      "sha256": "30d81d2829e3747421e306665b0dac861247095dafcb4526187787d9a0483d54"
     },
     {
       "path": "community/propose-program.md",
@@ -1004,8 +1004,8 @@
     },
     {
       "path": "docs/research-priorities.md",
-      "bytes": 11918,
-      "sha256": "4df3f5bc6d62bb980be4b14be31b323baee369e64f1759ff13bed726e56960a6"
+      "bytes": 12138,
+      "sha256": "8bad88cf904da17e16f78292b9aeca81c73e0ecfc08595ce85e5a4911b03d232"
     },
     {
       "path": "docs/research-programs-progress.md",
@@ -3624,8 +3624,8 @@
     },
     {
       "path": "library/literature/README.md",
-      "bytes": 4577,
-      "sha256": "7081dd88f34864c9da414c3749112469ddb10eae29ea6d0a718612f683365241"
+      "bytes": 4745,
+      "sha256": "24ec931ae1fc9ffb25d11b55dcd40b70749d95bc8b2c90869040827fc2f2c35b"
     },
     {
       "path": "library/literature/bibliography.md",
@@ -3644,8 +3644,8 @@
     },
     {
       "path": "library/literature/current-work.md",
-      "bytes": 5130,
-      "sha256": "5dd548adc760ec79390461457ca2b20d3baf7d54c80047959d34c8ca3950314c"
+      "bytes": 5465,
+      "sha256": "ca54491012b5d53d96d4037819debae88b5ab5645597e56b8bbc1e2eb8bc3e80"
     },
     {
       "path": "library/literature/cycle-formalization-review.md",
@@ -3674,8 +3674,8 @@
     },
     {
       "path": "library/literature/other-systems.md",
-      "bytes": 5670,
-      "sha256": "4c6748a7dacbbb97e1f48e0b35e9b0489f8a28c3e86e318fcec62f27f762d825"
+      "bytes": 5912,
+      "sha256": "58db94ee5a49cf968b686467401584bbadc37c06320fe2550eaa534caafbc36f"
     },
     {
       "path": "library/literature/polynomial-and-generalized.md",
@@ -3686,6 +3686,11 @@
       "path": "library/literature/results.md",
       "bytes": 11663,
       "sha256": "fcd931ad4c08a6e7fecf986574284914c78e52e2e2ad2d5a39c125465a7f28b2"
+    },
+    {
+      "path": "library/literature/rewriting-certificate-lab.md",
+      "bytes": 16494,
+      "sha256": "3d60a42373d75724f819b1844cb26e4fe7d5d55f28753e5006a22556147514b8"
     },
     {
       "path": "library/results/REL-03.md",

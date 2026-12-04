@@ -12,6 +12,8 @@ Participants can try the [modulo-9 hitting exercise](../library/literature/modul
 
 For classical cycle and formalization interests, the [external cycle review guide](../library/literature/cycle-formalization-review.md) gives a rational-cycle exercise and five source-linked independent review routes. Choose a short activity or one precise statement to compare; do not start a duplicate formalization before checking the existing project's own audit process.
 
+For symbolic or automated reasoning interests, try the [mixed-base rewriting lab](../library/literature/rewriting-certificate-lab.md): a small arithmetic exercise, exact certificate replay and optional advanced review roles.
+
 ## User journeys
 
 | Persona | Try this | Observe |
