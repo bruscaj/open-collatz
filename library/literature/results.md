@@ -2,7 +2,7 @@
 
 Editorial overview, initial pass 3 December 2026. Citation handles below identify sources in the [bibliography](bibliography.md). The established layer principally refers to published mathematics; newer claims are separately tracked in [current work](current-work.md). This is not an independent proof reconstruction. Some sources are bibliographic leads only; consult their exact statements.
 
-For source-specific statements and evidence boundaries, read the [classical theorem cards](classical-theorems.md), [cycles and computation](cycles-and-computation.md), and [other systems](other-systems.md).
+For source-specific statements and evidence boundaries, read the [classical theorem cards](classical-theorems.md), [cycles and computation](cycles-and-computation.md), [other systems](other-systems.md), and [polynomial and generalized maps](polynomial-and-generalized.md).
 
 ## Definitions and logical structure
 
@@ -63,7 +63,7 @@ Lagarias–Soundararajan (2006) proves approximate Benford behavior for most sta
 
 ## Generalizations and computability
 
-For residue-class maps (a_r n+b_r)/d, integrality, positivity, coprimality and growth assumptions must be stated before transferring conclusions. The 5n+1 problem differs in typical drift. The Gonçalves–Greenfeld–Madrid preprint extends almost-bounded-orbit methods to an explicitly restricted class. Polynomial analogues have their own algebraic termination and periodicity theory (Matthews–Leigh; Behajaina–Paran; Inselmann). Higher-dimensional, signed, rational and real variants are separate domains.
+For residue-class maps (a_r n+b_r)/d, integrality, positivity, coprimality and growth assumptions must be stated before transferring conclusions. The 5n+1 problem differs in typical drift. The Gonçalves–Greenfeld–Madrid 2025 paper extends almost-bounded-orbit methods in logarithmic density to an explicitly restricted class; the preprint theorem's conditions are recorded in the detailed reading page. Polynomial analogues have their own algebraic termination and periodicity theory (Matthews–Leigh; Behajaina–Paran; Inselmann). Higher-dimensional, signed, rational and real variants are separate domains.
 
 Conway and Kurtz–Simon establish computational barriers for generalized problems; Pi^0_2-completeness of a family decision problem does not imply undecidability of the single Collatz conjecture. Yolcu–Aaronson–Heule (2023) encode integer iteration as string rewriting, give a proof-equivalent termination problem, prove a restriction on a previous interpretation method and establish weakenings. Neither a proof-format barrier nor a successful weakening settles the original statement.
 

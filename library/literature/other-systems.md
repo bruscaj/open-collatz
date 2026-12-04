@@ -30,15 +30,15 @@ They construct a mixed binary/ternary string-rewriting system whose termination 
 
 ## Polynomial analogues — Gil Alon, Angelot Behajaina and Elad Paran
 
-[On the stopping time of the Collatz map in F_2[x]](https://doi.org/10.1016/j.ffa.2024.102473), Finite Fields and Their Applications 99 (2024), Article 102473; preprint [arXiv:2401.03210](https://arxiv.org/abs/2401.03210). Published bibliographic metadata and abstract inspected.
+[On the stopping time of the Collatz map in F_2[x]](https://doi.org/10.1016/j.ffa.2024.102473), Finite Fields and Their Applications 99 (2024), Article 102473; preprint [arXiv:2401.03210](https://arxiv.org/abs/2401.03210). Published bibliographic metadata and preprint v1 Theorem 1.1 inspected.
 
 For the polynomial map of that paper the authors improve the general stopping-time upper bound to order degree^(3/2). They also exhibit arbitrarily long arithmetic progressions in certain sequences of stopping times. No corresponding integer bound follows.
 
-Angelot Behajaina and Elad Paran, [The Collatz map analogue in polynomial rings and in completions](https://doi.org/10.1016/j.disc.2024.114273), Discrete Mathematics 348 (2025), Article 114273. The published abstract states eventual periodicity of polynomials for their map over commutative rings of positive characteristic. It additionally describes eventually periodic formal power series and cycle counts over finite coefficient rings. This is eventual periodicity in the named algebraic domain, not reachability of 1 for arbitrary positive integers or arbitrary ring maps.
+Angelot Behajaina and Elad Paran, [The Collatz map analogue in polynomial rings and in completions](https://doi.org/10.1016/j.disc.2024.114273), Discrete Mathematics 348 (2025), Article 114273. Preprint v2 Theorems 1.1, 1.2 and 1.4 were inspected. The positive-characteristic polynomial result and the cycle-count results in completions are distinct statements. It additionally describes eventually periodic formal power series and cycle counts over finite coefficient rings. This is eventual periodicity in the named algebraic domain, not reachability of 1 for arbitrary positive integers or arbitrary ring maps.
 
 ## Generalized almost-bounded orbits
 
-Felipe Gonçalves, Rachel Greenfeld and Jose Madrid, [arXiv:2111.06170](https://arxiv.org/abs/2111.06170): the author abstract reports a generalization of Tao's result to a parameter-restricted family. Do not extend it to arbitrary multipliers or replace its measure by natural density. The full arithmetic hypotheses and current publication version still require statement inspection. See [current work](current-work.md) for related 2026 manuscript leads.
+Felipe Gonçalves, Rachel Greenfeld and Jose Madrid, [Indiana University Mathematics Journal 74 (2025), 1–46](https://doi.org/10.1512/iumj.2025.74.60034): the exact parameters and logarithmic-density conclusion in the [preprint v2 Theorem 1.3](https://arxiv.org/abs/2111.06170v2) are now summarized in [Polynomial and generalized maps](polynomial-and-generalized.md). Do not extend the theorem to arbitrary multipliers or replace its measure by natural density. The full final-version proof remains to be audited. See [current work](current-work.md) for related 2026 manuscript leads.
 
 ## Review tasks not dictated by local research
 

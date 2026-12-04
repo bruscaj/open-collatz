@@ -1,6 +1,6 @@
 # Literature coverage and editorial standards
 
-**Purpose:** avoid founder-topic bias. Build an independent-first, cumulative reading and theorem-reference layer, while keeping the existing local claim catalogue and source evidence. A new entrant should be able to learn or research classical Collatz without reading the project's periodic-forcing paper. The initial 63 entries and leads span eight topical groups plus additional references, not 59 locally verified results.
+**Purpose:** avoid founder-topic bias. Build an independent-first, cumulative reading and theorem-reference layer, while keeping the existing local claim catalogue and source evidence. A new entrant should be able to learn or research classical Collatz without reading the project's periodic-forcing paper. The current 68 entries and leads cover multiple thematic areas, not 68 locally verified results.
 
 ## Coverage audit and next batches
 
@@ -32,3 +32,7 @@ Measure coverage by distinct theorem families, precise statements, original sour
 ## Statement-reading checkpoint — 3 December 2026
 
 Three deeper reading pages are now linked from the literature hub. Primary statement pages were inspected for Korec, Monks and Krasikov–Lagarias; Tao's published theorem and both pages of Hercher's correction were inspected. Other items retain the explicit abstract/bibliographic status, including the failed Terras PDF retrieval. Four additional references were added, and the Behajaina–Paran entry was updated to its 2025 published version. These are not exhaustive bibliography or proof audits. Next: exact statement locators and model translations for the remaining historical and generalized sources, a systematic historical source inventory, and a separate primary-source review of current natural-density manuscripts.
+
+## Generalized and polynomial systems checkpoint
+
+The [new detailed reading page](polynomial-and-generalized.md) gives precise model definitions and theorems from the inspected Alon–Behajaina–Paran preprint v1, Inselmann v2, Behajaina–Paran v2, and Gonçalves–Greenfeld–Madrid v2 (publication record 2025 confirmed). New links include the earlier polynomial papers and independent generalized-map/ergodic/group theory. The degree-1–15 finite polynomial illustration was newly executed and clock identities checked for 65,534 inputs. No primary proof audit or new independent review is claimed. Five new references; maintain prior identifiers when a preprint gains a published version. Next: primary theorem reading of Matthews–Watts and later RCWA, probability/statistics, rationality/periodicity and independent formalization correspondence.

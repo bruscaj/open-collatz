@@ -3619,13 +3619,13 @@
     },
     {
       "path": "library/literature/README.md",
-      "bytes": 3764,
-      "sha256": "76ae6cffef86769d96f541ac5614d615477e66a9cb4947c18b56b099ffcedfd4"
+      "bytes": 3972,
+      "sha256": "57691d0dcbb4b942d1f3551633c7e4828b3de8a7ec34750f1ef01dd067907fa0"
     },
     {
       "path": "library/literature/bibliography.md",
-      "bytes": 24313,
-      "sha256": "9c705130239e054ef5d5496421c15b00a54d0694171fe0c9fd7cb497e6a1ce2f"
+      "bytes": 26544,
+      "sha256": "ac2974a922eeef626a11fd113e7d7eae84d295b1fc3597abc498becb415d2a57"
     },
     {
       "path": "library/literature/classical-theorems.md",
@@ -3634,8 +3634,8 @@
     },
     {
       "path": "library/literature/coverage.md",
-      "bytes": 5887,
-      "sha256": "0fcc55024b3e598908f65c1d1c73ed05d902597521d32215e4f60ed554be1296"
+      "bytes": 6722,
+      "sha256": "3cb6dcc1159d21b016f66f3563ee2635589a6f25122f0b5c6de0e2317c3c40c0"
     },
     {
       "path": "library/literature/current-work.md",
@@ -3649,13 +3649,18 @@
     },
     {
       "path": "library/literature/other-systems.md",
-      "bytes": 5488,
-      "sha256": "fc9a0c79e79991994e1cfca03b09f3ef204af9b279c631b0ff25e3d3813b70a8"
+      "bytes": 5670,
+      "sha256": "4c6748a7dacbbb97e1f48e0b35e9b0489f8a28c3e86e318fcec62f27f762d825"
+    },
+    {
+      "path": "library/literature/polynomial-and-generalized.md",
+      "bytes": 11768,
+      "sha256": "0e1965e0347f6f3243bc35b405a310de4eef9c79bb40c6853f78fd5ec9cc5c57"
     },
     {
       "path": "library/literature/results.md",
-      "bytes": 11495,
-      "sha256": "2ce2f9671f44f808ccc5a41e392e5891f9e8bbc8b171071c4b1ba2cda6a62e8a"
+      "bytes": 11663,
+      "sha256": "fcd931ad4c08a6e7fecf986574284914c78e52e2e2ad2d5a39c125465a7f28b2"
     },
     {
       "path": "library/results/REL-03.md",
