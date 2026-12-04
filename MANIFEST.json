@@ -3624,13 +3624,13 @@
     },
     {
       "path": "library/literature/README.md",
-      "bytes": 4577,
-      "sha256": "7081dd88f34864c9da414c3749112469ddb10eae29ea6d0a718612f683365241"
+      "bytes": 4778,
+      "sha256": "822510d6301f36b5c5146c4690edb8a2405d4e3f7680604500432a4707c0554b"
     },
     {
       "path": "library/literature/bibliography.md",
-      "bytes": 27196,
-      "sha256": "aa604d666321cf7454be9998de3a44673832d9a1b9f85b27e197cab09f3cecc4"
+      "bytes": 27819,
+      "sha256": "16fe52edb9aa81e0b96ec337e37634644311b887695239bd31652dc6c2420e37"
     },
     {
       "path": "library/literature/classical-theorems.md",
@@ -3654,13 +3654,13 @@
     },
     {
       "path": "library/literature/inverse-certificate-lab.md",
-      "bytes": 8578,
-      "sha256": "d6285079d6b573e811549b92ca9535bb5b8b71d57866da3b39f05f7c973da9d5"
+      "bytes": 8873,
+      "sha256": "ef50a74fa0e8e037fd99bba64af40317c9071e5149120dba2039cc4fc8620ba6"
     },
     {
       "path": "library/literature/inverse-frontier-review.md",
-      "bytes": 7605,
-      "sha256": "734419e09e1cb2e912b5e329b898e32b4c03aaec421b2e43916a77f9a441e881"
+      "bytes": 8508,
+      "sha256": "aabbe74787143b693ce0f22655fc2a53b19c841234effd33a779c1d17af64703"
     },
     {
       "path": "library/literature/modular-orbit-hitting.md",
@@ -3924,8 +3924,13 @@
     },
     {
       "path": "research/investigations/README.md",
-      "bytes": 1501,
-      "sha256": "33ff7effe9c3114e82aaee4253ddff773e4a2829c82f3d205181457288b843e6"
+      "bytes": 1658,
+      "sha256": "e089d1a10f252d7156cff7c348c332a9df9c3af3fdf87722541fe1e6ab45c378"
+    },
+    {
+      "path": "research/investigations/classical-kl-spectrum.md",
+      "bytes": 19367,
+      "sha256": "885ce91c1c0e26863eba1708842f61b9b8143f5b73bc2386e9e4402aa53e3e5c"
     },
     {
       "path": "research/investigations/seven-step-capture.md",

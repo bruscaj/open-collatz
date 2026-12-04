@@ -128,3 +128,9 @@ See [overview](README.md), [result landscape](results.md), and [coverage and cur
 | Reference ID and citation | Source and status | Scope / review target |
 | --- | --- | --- |
 | **sharpe2026-inverse-growth** — M. Sharpe (2026), An Improved Lower Bound for the 3x+1 Problem, manuscript revised August 29. | [Pinned manuscript](https://github.com/msharpe248/collatz/blob/ec8174b567d5cab4960024782210b5f5db02bd3a/paper/klbound.tex) · author manuscript; selected source inspected, not independently reproduced | Reports k=17 computational exponent 0.895 and separate end-to-end formalized exponent about 0.8676; audit exact certificate, multiplicative constant, and statement correspondence. |
+
+## Additional independent nonlinear spectral work
+
+| Reference ID and citation | Source and status | Scope / review target |
+| --- | --- | --- |
+| **nikpour-rabbani2026** — Parsa Nikpour and Masoud Rabbani (2026), A Certified Density Exponent for the 3 x + 1 Problem and the Smallest Atom of the Syracuse Random Variable. | [SSRN record](https://doi.org/10.2139/ssrn.7239062) · abstract inspected; revision dated September 28, 2026; full text retrieval unsuccessful | Reports level-20 exponent 0.914947 and a Syracuse-law connection; no large certificate, theorem proof, or publication status independently verified. |
