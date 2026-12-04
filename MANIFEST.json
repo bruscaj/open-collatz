@@ -718,6 +718,51 @@
       "sha256": "ad07456128f0d2dd4c076aae24e1dd3125ede88d2c15d503e536920fb5e34ad0"
     },
     {
+      "path": "certificates/research_migration/classical_first_descent/README.md",
+      "bytes": 4715,
+      "sha256": "b5618e440e2ea63ea04f3a2ad0296e31a31e675062b10a157a6074235d0938b5"
+    },
+    {
+      "path": "certificates/research_migration/classical_first_descent/receipt.json",
+      "bytes": 3460,
+      "sha256": "db95c629fcf8c0535d2ab577c996e17c440d904a49f13f055fd4eed89e8ac7c7"
+    },
+    {
+      "path": "certificates/research_migration/classical_first_descent/verify.mjs",
+      "bytes": 2567,
+      "sha256": "7b09d620756cc4d2d502f68f4fd7322020dc2004462fafee81d628d15be9d258"
+    },
+    {
+      "path": "certificates/research_migration/finite_union_mortality/README.md",
+      "bytes": 7660,
+      "sha256": "f1e9ea9f1745d11bcc428dbd3cfa391e74ca1aec1df546b5cae04d044e67aa3a"
+    },
+    {
+      "path": "certificates/research_migration/finite_union_mortality/receipt.json",
+      "bytes": 1105,
+      "sha256": "2fd70322b07b2b5466305f1c0a9e3d1e9b430ca6c88b6187a7cee574305b5d23"
+    },
+    {
+      "path": "certificates/research_migration/finite_union_mortality/verify.mjs",
+      "bytes": 4455,
+      "sha256": "4bdda75950b0eaf375c3a0476e1ec46326a7ba3f71770674ee803e37e46fd861"
+    },
+    {
+      "path": "certificates/research_migration/inverse_word_algebra/README.md",
+      "bytes": 6093,
+      "sha256": "503e251c917377c219b9e2fcafd9c47cbdf3d4a9908cd5929358507828917e82"
+    },
+    {
+      "path": "certificates/research_migration/inverse_word_algebra/receipt.json",
+      "bytes": 436,
+      "sha256": "770717f19c53b757cf0c2f85ede7d20e8e2766a41fc06178b8ec675da94f4ed8"
+    },
+    {
+      "path": "certificates/research_migration/inverse_word_algebra/verify.mjs",
+      "bytes": 2073,
+      "sha256": "51f78b921775ec75d811e52afc600869e041f678f31c8dbbbf54a391e0e04b5d"
+    },
+    {
       "path": "certificates/seven_step/README.md",
       "bytes": 7610,
       "sha256": "63629d24d6da80f15f1d21d025d1b9a8f6bb68ab3fc2c4f18aa128fa297c45dd"
@@ -774,8 +819,8 @@
     },
     {
       "path": "claims.json",
-      "bytes": 89225,
-      "sha256": "ab9d947a1a916dba942c4ccd24cb1649c688a657c0c739cb8c43c7e784e14000"
+      "bytes": 92704,
+      "sha256": "1d04fc8f32e07476e57537735025997162fc0f1f028096d64ebba3b77b5982d3"
     },
     {
       "path": "community/README.md",
@@ -994,8 +1039,8 @@
     },
     {
       "path": "docs/reproduce.md",
-      "bytes": 15575,
-      "sha256": "d2197418219f5297568900c1fedea38e1fbd61b028ecf7c722c54272295c7b46"
+      "bytes": 16379,
+      "sha256": "4c3e9f3422957d1fd1208ff4b24baf3af1e3e017434ddee6e7e03d12521d7cb7"
     },
     {
       "path": "docs/research-directions.md",
@@ -1044,8 +1089,8 @@
     },
     {
       "path": "docs/tracks/basin-algebra.md",
-      "bytes": 626,
-      "sha256": "8f195dfaa9c1c62c383a346f3bfb931d1a3725d657231b3a1ed1a21c36ae066e"
+      "bytes": 819,
+      "sha256": "3ff7e055b24dcc7a02a9a7f78eb4f94c93d5a445a56c66833b15d5eb21841dd4"
     },
     {
       "path": "docs/tracks/forcing-words.md",
@@ -3609,8 +3654,8 @@
     },
     {
       "path": "library/README.md",
-      "bytes": 4577,
-      "sha256": "0f58febccd4d007efe183bb07e4a04ed8f14d5aa1138d2e32c06d6256259a194"
+      "bytes": 5000,
+      "sha256": "96773b03ffa583e512eb140663fad7d0fe362a2524dc575b7f52f4ddc0fe8c2b"
     },
     {
       "path": "library/formal-mathematics.md",
@@ -3709,8 +3754,8 @@
     },
     {
       "path": "library/topics/classical-dynamics.md",
-      "bytes": 3291,
-      "sha256": "2b411f32ebe30e04c581f1c9f306d5e4e737945352041c1b52e9ca37931b729d"
+      "bytes": 3656,
+      "sha256": "3ab2117ffd00c0ce5a46ebd1af567e0c8e9a12d3cec535245d77b5b434d759c7"
     },
     {
       "path": "library/topics/common-futures.md",
@@ -3939,8 +3984,8 @@
     },
     {
       "path": "research/investigations/README.md",
-      "bytes": 1501,
-      "sha256": "33ff7effe9c3114e82aaee4253ddff773e4a2829c82f3d205181457288b843e6"
+      "bytes": 1924,
+      "sha256": "88fc3e515bca2be3f8ad016af6fd3368278595782d6c6e8e74bf1a7eb21386d0"
     },
     {
       "path": "research/investigations/seven-step-capture.md",
@@ -4009,8 +4054,8 @@
     },
     {
       "path": "scripts/verify.py",
-      "bytes": 14599,
-      "sha256": "fa392fdf94134d0a66bd26376043f6d74ffc8be7a308dead337d00c54711b142"
+      "bytes": 15467,
+      "sha256": "f9a1e638f3c614abd26496c2b0a483fd36283828127b8299a02878ec020c2695"
     },
     {
       "path": "scripts/volunteer/Dockerfile.lean",
