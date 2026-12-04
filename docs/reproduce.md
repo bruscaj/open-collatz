@@ -30,6 +30,13 @@ Additional exact scoped checkers, included in full/all verification (Node.js 18+
 - [Finite affine-menu rank criterion](../certificates/research_migration/affine_rank_criterion/README.md): `node certificates/research_migration/affine_rank_criterion/verify.mjs`.
 - [One-step robust inverse-potential ceiling](../certificates/research_migration/robust_inverse_potential_ceiling/README.md): `node certificates/research_migration/robust_inverse_potential_ceiling/verify.mjs`.
 
+### Draft research replay — batch 2
+
+Additional exact scoped checkers, included in full/all verification (Node.js 18+, no external packages):
+
+- [Whole-ray uniform mergers, finite compiler and precision limits](../certificates/research_migration/whole_ray_partner_compiler/README.md): `node certificates/research_migration/whole_ray_partner_compiler/verify.mjs`.
+- [Limits on predicting the two known forced basins from low bits](../certificates/research_migration/low_bit_basin_prediction/README.md): `node certificates/research_migration/low_bit_basin_prediction/verify.mjs`.
+
 ### Inverse-depth rate CI: cold dependency caches
 
 The required `external-rate` job retains the full eleven-target verifier and

@@ -793,6 +793,21 @@
       "sha256": "51f78b921775ec75d811e52afc600869e041f678f31c8dbbbf54a391e0e04b5d"
     },
     {
+      "path": "certificates/research_migration/low_bit_basin_prediction/README.md",
+      "bytes": 5757,
+      "sha256": "2805f1b9e738e60fd4590acde527bd5d33e1aac799b1dd49d3a157b353f54116"
+    },
+    {
+      "path": "certificates/research_migration/low_bit_basin_prediction/receipt.json",
+      "bytes": 932,
+      "sha256": "c70412d91f2f434533722999401511002c36c5e80bebfbcfd3189bdcc810654d"
+    },
+    {
+      "path": "certificates/research_migration/low_bit_basin_prediction/verify.mjs",
+      "bytes": 2428,
+      "sha256": "e54b7caa3fc71d1e626e058fe3929d87de2ce59f90e7319bda444a9c7b918648"
+    },
+    {
       "path": "certificates/research_migration/robust_inverse_potential_ceiling/README.md",
       "bytes": 4300,
       "sha256": "2b0fa1f917d5d466fb05267acd0b012805fe2c59014aec2e67d97d296a7ad4ad"
@@ -806,6 +821,21 @@
       "path": "certificates/research_migration/robust_inverse_potential_ceiling/verify.mjs",
       "bytes": 1750,
       "sha256": "b8038c9b5444f7e3ddbad25177aadc4dcd8bfa5f6b7fbd6fbef815a77455a9d3"
+    },
+    {
+      "path": "certificates/research_migration/whole_ray_partner_compiler/README.md",
+      "bytes": 10529,
+      "sha256": "2d8bd873ed63298bedc9190675351d179f19768ff24a8d200e1525c44395a3ad"
+    },
+    {
+      "path": "certificates/research_migration/whole_ray_partner_compiler/receipt.json",
+      "bytes": 2705,
+      "sha256": "f94f45459f9feed0d9f3805c876c1b6eb81ee0d7c77aaeb0763a6b1b684df585"
+    },
+    {
+      "path": "certificates/research_migration/whole_ray_partner_compiler/verify.mjs",
+      "bytes": 9648,
+      "sha256": "c03deeb217675b16db576b8d6970104c63e023a56435c6b9291d874d979b08e7"
     },
     {
       "path": "certificates/seven_step/README.md",
@@ -864,8 +894,8 @@
     },
     {
       "path": "claims.json",
-      "bytes": 98524,
-      "sha256": "ee13cd95f7ea5cddb6cc5eebc32b9ebcb2a09307ec32b02ce1b00c7be6ebc856"
+      "bytes": 103469,
+      "sha256": "d6f9c8bf84527953fa8a1059a75daa8c2a36776c6f783e0e7e9510fd46096885"
     },
     {
       "path": "community/README.md",
@@ -1084,8 +1114,8 @@
     },
     {
       "path": "docs/reproduce.md",
-      "bytes": 17116,
-      "sha256": "624fe6e42bbd21340297903bc6a001fa3e3e581edcc3b0eeaeb0188e0d7c33b7"
+      "bytes": 17697,
+      "sha256": "dd2a18730e3d17c3e246c4e38c3c437e50016a698c4760895d7d783ce421ee45"
     },
     {
       "path": "docs/research-directions.md",
@@ -1134,8 +1164,8 @@
     },
     {
       "path": "docs/tracks/basin-algebra.md",
-      "bytes": 1001,
-      "sha256": "7943d811d692b09c6418fc04314935106cc79743ad5d1db09dc4f3fe907704f4"
+      "bytes": 1207,
+      "sha256": "0b482dc509352143788e5e20682ec61cb43f0faf8359e34fc99b22a922e90236"
     },
     {
       "path": "docs/tracks/forcing-words.md",
@@ -1144,8 +1174,8 @@
     },
     {
       "path": "docs/tracks/inverse-dynamics.md",
-      "bytes": 1031,
-      "sha256": "a8db510a982417cd12f53f646b35ea9c37393db00bdb37b39cd716e94c73770a"
+      "bytes": 1219,
+      "sha256": "e38061fa24800ff4d1dc1639ea9e8f801522329bb48df2043fc3e59bc509190b"
     },
     {
       "path": "docs/tracks/perturbation-distance.md",
@@ -3699,8 +3729,8 @@
     },
     {
       "path": "library/README.md",
-      "bytes": 5439,
-      "sha256": "f0c4aefee012bc26800f5a8cb0db5bc35466b2ea13c03347c1e11d0808909b18"
+      "bytes": 5772,
+      "sha256": "3b60c0be926aef5123ae535364ee5cc599c54c5a1a0eb88bd440de2ea555e583"
     },
     {
       "path": "library/formal-mathematics.md",
@@ -4029,8 +4059,8 @@
     },
     {
       "path": "research/investigations/README.md",
-      "bytes": 2363,
-      "sha256": "2e96a31389f730683fb274fa5daa2219850ca8c0fdc7d187adf6c061cf4f749a"
+      "bytes": 2696,
+      "sha256": "d1f562d95ec7f0013128bb210cae4515a9023ce0a965edeaa82ee217dccfc134"
     },
     {
       "path": "research/investigations/seven-step-capture.md",
@@ -4099,8 +4129,8 @@
     },
     {
       "path": "scripts/verify.py",
-      "bytes": 16265,
-      "sha256": "274bd64c2667220f8a5b53deeda76cecae0949e8c5fb2d7bd378153ef34fe93a"
+      "bytes": 16801,
+      "sha256": "371032f1adc5cc58e74f3d5039b75681d6d0660b314e51ea5d5af295d42d2e5c"
     },
     {
       "path": "scripts/volunteer/Dockerfile.lean",

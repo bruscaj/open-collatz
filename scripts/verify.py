@@ -113,6 +113,12 @@ def main():
             run("three-family complete affine reconstruction", [py, "certificates/seven_step/three_family.py"])
             run("three-family hostile mutations", [py, "certificates/seven_step/test_three_family.py"])
             if args.mode in ("full", "all"):
+                run("draft research replay: whole_ray_partner_compiler",
+                    ["node", "certificates/research_migration/whole_ray_partner_compiler/verify.mjs"],
+                    "certificates/research_migration/whole_ray_partner_compiler/receipt.json")
+                run("draft research replay: low_bit_basin_prediction",
+                    ["node", "certificates/research_migration/low_bit_basin_prediction/verify.mjs"],
+                    "certificates/research_migration/low_bit_basin_prediction/receipt.json")
                 run("draft research replay: inverse_fiber_theory",
                     ["node", "certificates/research_migration/inverse_fiber_theory/verify.mjs"],
                     "certificates/research_migration/inverse_fiber_theory/receipt.json")
