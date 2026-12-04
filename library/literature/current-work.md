@@ -12,6 +12,10 @@
 | [Petojević–Tamura, arXiv:2611.39424](https://arxiv.org/abs/2611.39424) (29 November 2026) | Read balanced coalescence and invariant-set density transfer; distinguish integer and prime averages, generalized and classical maps, and conditional RH-dependent conclusions. |
 | [Hercher, corrected cycle paper](https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/hercher5.html) | Both pages of the [14 June 2026 corrigendum](https://cs.uwaterloo.ca/journals/JIS/VOL26/Hercher/corrigendum.pdf) were inspected. It repairs a derivation in Theorem 21; full corrected proof and code remain to be audited. Do not transfer an earlier formalization automatically. |
 
+## Source-specific reviews to attempt
+
+[Inverse-growth and transport review notes](inverse-frontier-review.md) distinguish the recent reported computational and kernel-checked exponents and their scopes, inspect primary 2003 theorem pages and the recent source, and document a formalization-artifact retrieval blocker. Start with a small source-linked comparison before attempting a large proof build. No external result was accepted or independently reproduced by this review.
+
 ## Work with existing formalization efforts
 
 [Collatz Conjecture Challenge](https://ccchallenge.org/) describes formalization, audit and acceptance as separate stages in its [method](https://ccchallenge.org/method). On the access date its catalogue displayed 395 entries; this count and statuses are mutable. Treat its records as external authoritative references to its own workflow, not as Open Collatz verification results. Prefer collaboration, cross-linking, and reviewing existing theorem correspondence to repeating already-completed work. Do not mirror its database or assume its metadata reuse terms.
