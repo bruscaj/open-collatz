@@ -27,6 +27,8 @@ Primary citations: terras1976, everett1977, korec1994, tao2022, applegate-lagari
 
 The central difficulty in composing typical-source bounds is transport: the landing population after a block is neither an independent uniform sample nor an arbitrary fresh start. A useful reading task is to trace exactly how a cited first-passage theorem treats the source measure at subsequent stages.
 
+The [stopping-time laboratory](stopping-time-lab.md) gives exact first-passage counts and a small reproduction of Rozier–Terracol's published anomaly census, with the newer De Jesús and Nashida claims distinguished by scope and source dependencies.
+
 ## Inverse trees and arithmetic structure
 
 A shortcut target y always has the even predecessor 2y, and has an odd predecessor (2y−1)/3 precisely when y≡2 mod 3. At fixed depth a legal branch corresponds to congruence classes. Distinguish fixed-depth preimage counts, cumulative predecessors, and first-hit counts. Inverse growth is a lower bound on an accessible set, not a universal coverage theorem.
