@@ -41,3 +41,7 @@ Read the exact fixed-total composition setup (Section 3), central Rényi estimat
 A useful independent contribution is to retrieve the exact public operator artifact, match its declared hypotheses, normalization and conclusion with the manuscript, and check the build and axiom closure if possible. Distinguish the selected operator from the full application. The [Collatz Conjecture Challenge](https://ccchallenge.org/) has its own external audit pipeline and lists existing formalization work on Tao's theorem; inspect its current task and audit status before initiating work. Do not create a competing claim registry or claim that a cited theorem is verified by Open Collatz.
 
 Return to [current work](current-work.md), [classical theorem cards](classical-theorems.md) and the [existing formalization link process](../formalization-links.md).
+
+### Marginal floor review route
+
+The [new dependency reconstruction](../../research/investigations/classical-kl-atom-floor.md) uses the selected-block method credited to El Jaouhari in fourier_wren's joint-atom manuscript, but requires only Tao's published marginal mixing theorem. The primary El Jaouhari manuscript remains unavailable in this lookup. The combined KL proof is now a written candidate with a published analytic input; a full independent proof and source-credit audit are still needed. This does not verify the recent joint-atom or linear-count manuscripts.

@@ -24,6 +24,8 @@ These are source-specific editorial references, not independently checked proofs
 
 - [Critical profile repair and comparison proof](../../research/investigations/classical-kl-critical-repair.md): new draft continuation, conditional limiting-rate simplification and more advanced independent literature.
 
+- [Marginal Syracuse atom-floor dependency reconstruction](../../research/investigations/classical-kl-atom-floor.md): review of the known selected-block argument using the published Tao mixing input, with exact finite controls.
+
 ## Reading routes
 
 | Mathematical topic | Recommended entry |

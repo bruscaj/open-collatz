@@ -3624,8 +3624,8 @@
     },
     {
       "path": "library/literature/README.md",
-      "bytes": 4999,
-      "sha256": "e3872df8386d1c324a80e182f7e1166dc782249d627410804635507ef168fef4"
+      "bytes": 5228,
+      "sha256": "530aaa32ea15fc9f3e80ee5f865b0931f71ce884e4ba153f514dfef3ad5e38f5"
     },
     {
       "path": "library/literature/bibliography.md",
@@ -3659,8 +3659,8 @@
     },
     {
       "path": "library/literature/inverse-frontier-review.md",
-      "bytes": 8888,
-      "sha256": "997a5377b9c7d41aef0a3a37c60e10e8573b7dcd752413a63120507c0cd04588"
+      "bytes": 9463,
+      "sha256": "a6184ddf4688b69d6c358f2bdcfc25d2b8f8c565d9d65e0ee9cf37d4e52cafcd"
     },
     {
       "path": "library/literature/modular-orbit-hitting.md",
@@ -3928,14 +3928,19 @@
       "sha256": "e089d1a10f252d7156cff7c348c332a9df9c3af3fdf87722541fe1e6ab45c378"
     },
     {
+      "path": "research/investigations/classical-kl-atom-floor.md",
+      "bytes": 18673,
+      "sha256": "b8a0d9ec17aea86fa742f5800976d8b8f4251cea0faac8a901c6e8813398db26"
+    },
+    {
       "path": "research/investigations/classical-kl-critical-repair.md",
-      "bytes": 19255,
-      "sha256": "99819d99912f1051837619b6975e30866b672ce8f69bd56e2f4019c98a6572d6"
+      "bytes": 19832,
+      "sha256": "1c26a7586211f2cd0a4ca4779380a995413719bdac4347fbb9202757cb055fcf"
     },
     {
       "path": "research/investigations/classical-kl-spectrum.md",
-      "bytes": 19743,
-      "sha256": "2bd1d3399fa234d18e1620fc2c5eb27d58cb770a53368e040ac8b5f4b00c3ff0"
+      "bytes": 20061,
+      "sha256": "322f639f19e82fd8346c2632514e2d5978d0ac86e170334687251d76123a3f9e"
     },
     {
       "path": "research/investigations/seven-step-capture.md",
