@@ -6,6 +6,10 @@ These are mainly tasks from the current programs, not a complete list of Collatz
 
 The catalogue draws from several longer planning inventories with overlapping targets. Each row states a distinct public question or review task at a useful level of detail. The supporting claim summaries for newer work are in the [published manuscript update](../tex/research_updates.tex) and the [perturbation and basin register](../tex/perturbation_basin_register.tex).
 
+## Independent classical and public-value entry points
+
+Start with the [priority portfolio](research-priorities.md) and [independent literature](../library/literature/README.md) before selecting an existing local task. Candidate contributions include a source-pinned density theorem review, a corrected cycle-bound audit, an exact modular sufficient-set example, an inverse inequality replay, a rewriting weakening or a polynomial stopping-time explanation. These are proposed first tasks, not reserved assignments or assertions of novelty. Coordinate through the existing review, formalization and research-question routes; do not assume a new issue is necessary. The remaining detailed rows describe the existing programs and do not exhaust the classical frontier.
+
 ## How to read the catalogue
 
 Question status describes the remaining task. Evidence describes what has been established and at what scope. The stable GitHub issue numbers identify active work, and [claims.json](../claims.json) identifies individual recorded results.

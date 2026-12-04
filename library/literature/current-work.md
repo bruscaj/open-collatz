@@ -21,3 +21,7 @@ The [Monks 2006 formalization project](https://github.com/tcosmo/Monks2006_lean)
 ## How to add a recent result
 
 Record author byline and versioned primary source, exact map and theorem, date and status, scope of any reported formalization and proof gaps. List any errata. A new manuscript starts as a reference for assessment, not a theorem certified by this project. Open an existing review or reference issue, not a new duplicate queue. The public [submission policy](../../community/submissions.md) supports listing-only or explicit opt-in checking and integration.
+
+## Additional external collaboration lead
+
+The author-maintained [Collatz / Syracuse conditional cycles research page](https://collatz-lab.org/papers/) lists classical formalization work, conditional research, errata and review records. It is a potential source for exact cycle-theorem correspondence and correction review. Treat it as an external reference, preserve its stated conditions and revision history, and do not infer a proof of cycle exclusion from a conditional theorem or an author's reported check. No partnership or independent audit is claimed. See the [priority portfolio](../../docs/research-priorities.md#complement-dont-duplicate-existing-communities).

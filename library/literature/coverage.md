@@ -36,3 +36,5 @@ Three deeper reading pages are now linked from the literature hub. Primary state
 ## Generalized and polynomial systems checkpoint
 
 The [new detailed reading page](polynomial-and-generalized.md) gives precise model definitions and theorems from the inspected Alon–Behajaina–Paran preprint v1, Inselmann v2, Behajaina–Paran v2, and Gonçalves–Greenfeld–Madrid v2 (publication record 2025 confirmed). New links include the earlier polynomial papers and independent generalized-map/ergodic/group theory. The degree-1–15 finite polynomial illustration was newly executed and clock identities checked for 65,534 inputs. No primary proof audit or new independent review is claimed. Five new references; maintain prior identifiers when a preprint gains a published version. Next: primary theorem reading of Matthews–Watts and later RCWA, probability/statistics, rationality/periodicity and independent formalization correspondence.
+
+The [public-value priority policy](../../docs/research-priorities.md) separates editorial coverage from proof-frontier selection and participation. The catalogue and external review routes should serve new contributors as well as current specialists.

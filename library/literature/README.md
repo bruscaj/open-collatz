@@ -4,6 +4,8 @@ This is the literature-first entrance to Open Collatz. The original conjecture h
 
 **Start with [the result landscape](results.md)**, then read the [annotated source index](bibliography.md) (68 selected references and current-work leads in this first pass). The index is a first curated layer, not an exhaustive survey or an assertion that we have verified the papers. See the [coverage plan and editorial requirements](coverage.md).
 
+For concrete ways to contribute from this literature, see the [public-value research priorities](../../docs/research-priorities.md). The project encourages independent approaches, source review and exploration, not just its existing specialist programs.
+
 ## Detailed mathematical reading cards
 
 - [Classical theorems](classical-theorems.md) — first descent, density, stopping time, inverse counts and sufficient sets.
