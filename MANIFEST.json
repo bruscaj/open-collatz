@@ -814,8 +814,8 @@
     },
     {
       "path": "community/pilot.md",
-      "bytes": 12666,
-      "sha256": "30d81d2829e3747421e306665b0dac861247095dafcb4526187787d9a0483d54"
+      "bytes": 12922,
+      "sha256": "578acb57ad971e4371d99e8da01a45b8dd59ca868a48b11e818289bb3428ac0a"
     },
     {
       "path": "community/propose-program.md",
@@ -3624,18 +3624,18 @@
     },
     {
       "path": "library/literature/README.md",
-      "bytes": 4745,
-      "sha256": "24ec931ae1fc9ffb25d11b55dcd40b70749d95bc8b2c90869040827fc2f2c35b"
+      "bytes": 5049,
+      "sha256": "162ddc9810a8eb1bcf18d6fb5fe8f5852b25ea67dd127843683411af7ada053f"
     },
     {
       "path": "library/literature/bibliography.md",
-      "bytes": 27196,
-      "sha256": "aa604d666321cf7454be9998de3a44673832d9a1b9f85b27e197cab09f3cecc4"
+      "bytes": 28029,
+      "sha256": "48e41a8a3b334f85bdba9ba310f4faf09dcfb3945717d6298fdba835f35e74fb"
     },
     {
       "path": "library/literature/classical-theorems.md",
-      "bytes": 9010,
-      "sha256": "c713f12c699afff72ce429f1fcfefdc60ebcdccff6f142871fc9647495db03b0"
+      "bytes": 9247,
+      "sha256": "77920f6c8673a066fe9f8b075a52e043646096cd6a53d3951fc263ddbf59036e"
     },
     {
       "path": "library/literature/coverage.md",
@@ -3684,13 +3684,18 @@
     },
     {
       "path": "library/literature/results.md",
-      "bytes": 11663,
-      "sha256": "fcd931ad4c08a6e7fecf986574284914c78e52e2e2ad2d5a39c125465a7f28b2"
+      "bytes": 11916,
+      "sha256": "9316180c442c00d9a1ff07b137deaf73a006932a0fd4fe3753ac6be7da8cf787"
     },
     {
       "path": "library/literature/rewriting-certificate-lab.md",
       "bytes": 16494,
       "sha256": "3d60a42373d75724f819b1844cb26e4fe7d5d55f28753e5006a22556147514b8"
+    },
+    {
+      "path": "library/literature/stopping-time-lab.md",
+      "bytes": 15354,
+      "sha256": "34f03094258735f0ca7e610d901b5e84f38a7d800081901c2f9ac32a2dd85329"
     },
     {
       "path": "library/results/REL-03.md",
