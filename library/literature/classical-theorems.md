@@ -74,6 +74,10 @@ through integer k<=2 log(n)/log(4/3). In particular each fixed positive power th
 
 **Review:** Abstract-level statement inspection, not theorem numbering or proof audit. These forward-visit examples are stronger than common-future sufficiency for those specific sets. They do not extend to every residue class.
 
+## A worked collaborative example
+
+[Every orbit hits 2 modulo 9](modular-orbit-hitting.md) reconstructs Corollary 5.8 of the four Monks authors' preprint using a nine-vertex graph and an elementary valuation argument. Includes a loose clock bound, exact finite experiment, and optional proof/formalization tasks. It does not prove universal capture.
+
 ## A separation to retain
 
 An exact finite parity cylinder, a typical-source descent theorem, an inverse lower count, an orbit-equivalence reduction, and a proof of convergence on a sufficient set are five different mathematical objects. No implication from the first four to universal convergence is established just by placing them together. For the complete landscape see [results](results.md).

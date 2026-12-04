@@ -31,6 +31,10 @@ The following is a short initial portfolio, not a replacement for the [existing 
 
 Priority at launch: make independent classical results easy to understand and reproduce, then choose a bounded classical frontier problem with actual participants. Existing programs can continue in parallel as individual research and review without becoming the single active coordinated pilot by default. The [program acceptance process](../community/propose-program.md) still requires a consenting coordinator and demonstrated review capacity. Reuse standing issues and source-linked discussions rather than create a ticket for each table row.
 
+## First independent worked exercise
+
+[Every orbit hits 2 modulo 9](../library/literature/modular-orbit-hitting.md) is a short, source-linked classical exercise with finite graph exploration, an arithmetic proof, exact reproduction and optional advanced extensions. It is a suggested activity, not an allocated task or a novelty claim. Use it to test whether the reader, experimenter, proof and review roles actually support enjoyable collaboration.
+
 ## Make contributing enjoyable without sacrificing mathematical standards
 
 Offer routes with deliberately different prerequisites:
