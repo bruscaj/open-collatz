@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scope": "Selected manuscript results plus later research updates. Development-project proof status and unformalized draft results are distinguished; new additions do not enlarge the Lean source inventory in this release.",
+  "scope": "Selected manuscript results, research registers and scoped draft notes. Evidence, formal coverage and independent review are distinguished; draft records are not accepted curated claims.",
   "claims": [
     {
       "id": "REL-01",
@@ -1409,6 +1409,57 @@
       "limitations": "Four explicit exclusions are non-theory/admin or separate external-question items. Full source derivations and checkers are not bundled; the digest does not independently verify all results or rerun all historical checks.",
       "record_type": "Research register",
       "lean_coverage": "Reproduces ledger claims, evidence descriptions, and limits for 335 additional entries; preserves written, conditional, Lean, finite-certificate, and observational status as recorded. Not an independent proof audit."
+    },
+    {
+      "id": "CIG-D01",
+      "title": "Bounded-horizon first coefficient crossing",
+      "manuscript": "certificates/research_migration/classical_first_descent/README.md",
+      "record_type": "Draft research note",
+      "statement": "For ordinary shortcut Collatz, every integer n≥2 whose first coefficient crossing occurs by 4096 shortcut steps has its first strict descent at that crossing. Exact survivor counts follow on complete dyadic blocks.",
+      "evidence_status": "Written argument and exact scoped computational replay; draft pending mathematical and attribution review.",
+      "artifacts": [
+        "certificates/research_migration/classical_first_descent/README.md",
+        "certificates/research_migration/classical_first_descent/verify.mjs",
+        "certificates/research_migration/classical_first_descent/receipt.json"
+      ],
+      "lean_declarations": [],
+      "lean_coverage": "No new Lean proof or build claimed.",
+      "human_reviews": [],
+      "limitations": "Does not force a crossing to occur; classical stopping-time adaptation, no record, novelty or convergence claim."
+    },
+    {
+      "id": "DRAFT-CLASSICAL-INVERSE-WORDS",
+      "title": "Guarded inverse words and GCD closure",
+      "manuscript": "certificates/research_migration/inverse_word_algebra/README.md",
+      "record_type": "Draft research note",
+      "statement": "An inverse word of length l with r inverse odd operations has an affine action with denominator 3^r and exactly one legal residue modulo 3^r. Shifted multiplication has restricted same-successor closure; using Monks's theorem, gcd closure of the terminating basin is equivalent to Collatz.",
+      "evidence_status": "Written argument and exact scoped computational replay; draft pending mathematical and attribution review.",
+      "artifacts": [
+        "certificates/research_migration/inverse_word_algebra/README.md",
+        "certificates/research_migration/inverse_word_algebra/verify.mjs",
+        "certificates/research_migration/inverse_word_algebra/receipt.json"
+      ],
+      "lean_declarations": [],
+      "lean_coverage": "No new Lean proof or build claimed.",
+      "human_reviews": [],
+      "limitations": "No universal gcd synthesis or arbitrary basin closure."
+    },
+    {
+      "id": "DRAFT-FINITE-UNION-MORTALITY",
+      "title": "Finite union mortality and coverage potentials",
+      "manuscript": "certificates/research_migration/finite_union_mortality/README.md",
+      "record_type": "Draft research note",
+      "statement": "For a supplied full-support iid law and positive integer row-subcritical weights, global mortality is equivalent to every type reaching a strict deficit or branch-and-remerge witness. Under a fixed full-support law, expected extinction of mortal finite union systems has a nonnegative coverage representation.",
+      "evidence_status": "Written argument and exact scoped computational replay; draft pending mathematical and attribution review.",
+      "artifacts": [
+        "certificates/research_migration/finite_union_mortality/README.md",
+        "certificates/research_migration/finite_union_mortality/verify.mjs",
+        "certificates/research_migration/finite_union_mortality/receipt.json"
+      ],
+      "lean_declarations": [],
+      "lean_coverage": "No new Lean proof or build claimed.",
+      "human_reviews": [],
+      "limitations": "Abstract finite set dynamics only; no physical universal Collatz interface or fixed forcing existence theorem."
     }
   ],
   "literature_scope": "Citation keys resolve in papers/periodic_forcing/tex/references.tex. Relationships identify attribution and limits, not a literature-wide priority certification."

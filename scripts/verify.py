@@ -113,6 +113,16 @@ def main():
             run("three-family complete affine reconstruction", [py, "certificates/seven_step/three_family.py"])
             run("three-family hostile mutations", [py, "certificates/seven_step/test_three_family.py"])
             if args.mode in ("full", "all"):
+                run("documentation links and manifest", [py, "scripts/scoped_ci.py", "docs"])
+                run("draft research replay: classical_first_descent",
+                    ["node", "certificates/research_migration/classical_first_descent/verify.mjs"],
+                    "certificates/research_migration/classical_first_descent/receipt.json")
+                run("draft research replay: inverse_word_algebra",
+                    ["node", "certificates/research_migration/inverse_word_algebra/verify.mjs"],
+                    "certificates/research_migration/inverse_word_algebra/receipt.json")
+                run("draft research replay: finite_union_mortality",
+                    ["node", "certificates/research_migration/finite_union_mortality/verify.mjs"],
+                    "certificates/research_migration/finite_union_mortality/receipt.json")
                 run("rational shadow certificates for the pinned error recursion",
                     ["node", "certificates/frontier/error_shadows/rational_shadows.mjs"],
                     "certificates/frontier/error_shadows/rational_shadows.json")

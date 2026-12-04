@@ -10,5 +10,8 @@ An investigation is a durable entry point into a mathematical question, study or
 | Reusable method | [Basin algebra](../../docs/tracks/basin-algebra.md), [theory and studies](../../docs/theory/README.md) |
 | Source-specific review targets | [M4, R8, R9 and O3-prime](../../docs/tracks/related-problems.md) |
 | Broader or unstaffed questions | [Research directions](../../docs/research-directions.md) |
+| Draft research note | [First coefficient crossing and actual first descent](../../certificates/research_migration/classical_first_descent/README.md) |
+| Draft research note | [Inverse words and certificate algebra](../../certificates/research_migration/inverse_word_algebra/README.md) |
+| Draft research note | [Finite union certificate dynamics](../../certificates/research_migration/finite_union_mortality/README.md) |
 
 Use the [open-question catalogue](../../docs/open-questions.md) for tasks and the [attempt template](../../docs/problems/attempt-template.md) for a durable proof attempt or obstruction. Link the exact issue and source revision, state what was tried and what remains unknown. Avoid generating a new directory for every tentative idea; discussions can remain discussions until a durable record is useful.

@@ -14,6 +14,14 @@ uncertain diff, use the full suite. Pushes to `main` and manual dispatches also
 run the full suite. The required `evidence` check reports the selected scope
 and confirms that every selected job passed.
 
+### Draft research replay — batch 1A
+
+Full/all verification compares the exact scoped Node.js checkers (Node.js 18+, no external packages) with committed JSON receipts. These checks do not replace mathematical and attribution review.
+
+- [First coefficient crossing and actual first descent](../certificates/research_migration/classical_first_descent/README.md): `node certificates/research_migration/classical_first_descent/verify.mjs`.
+- [Inverse words and certificate algebra](../certificates/research_migration/inverse_word_algebra/README.md): `node certificates/research_migration/inverse_word_algebra/verify.mjs`.
+- [Finite union certificate dynamics](../certificates/research_migration/finite_union_mortality/README.md): `node certificates/research_migration/finite_union_mortality/verify.mjs`.
+
 ### Inverse-depth rate CI: cold dependency caches
 
 The required `external-rate` job retains the full eleven-target verifier and

@@ -5,3 +5,5 @@
 - [Worked two-clock examples](../../certificates/frontier/basin_frontier/PROOF.md)
 - [Formal cover algebra](../../lean/frontier/CoverAlgebra.lean)
 - [One-ray review #4](https://github.com/bruscaj/open-collatz/issues/4) and [guarded composition #19](https://github.com/bruscaj/open-collatz/issues/19)
+
+- [Finite union mortality and coverage potentials](../../certificates/research_migration/finite_union_mortality/README.md) — abstract finite certificate dynamics; physical coverage is open.

@@ -20,6 +20,9 @@ Explore [formalization relationships and references](formalization-links.md) to 
 | Inverse dynamics and pressure | [Track and mathematics](../docs/tracks/inverse-dynamics.md) |
 | Forcing words and synchronization | [Track and mathematics](../docs/tracks/forcing-words.md) |
 | Finite-information potentials and admissible words | [Research papers](../papers/README.md) and [related problems](../docs/general/related-problems.md) |
+| First coefficient crossing and actual first descent | [Draft proof and replay](../certificates/research_migration/classical_first_descent/README.md) |
+| Inverse words and certificate algebra | [Draft proof and replay](../certificates/research_migration/inverse_word_algebra/README.md) |
+| Finite union certificate dynamics | [Draft proof and replay](../certificates/research_migration/finite_union_mortality/README.md) |
 
 ## Follow a result
 
