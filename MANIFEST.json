@@ -1004,8 +1004,8 @@
     },
     {
       "path": "docs/research-priorities.md",
-      "bytes": 11031,
-      "sha256": "12463a0c9b9bc4302749533a53845fb3f4954043a67db4f036e1857c54b54e5b"
+      "bytes": 11482,
+      "sha256": "1af7e99189dcb16b8327406d934307891d98f7eb19444a4cfb267557726e64e5"
     },
     {
       "path": "docs/research-programs-progress.md",
@@ -3634,8 +3634,8 @@
     },
     {
       "path": "library/literature/classical-theorems.md",
-      "bytes": 8406,
-      "sha256": "bc7206e40345be91a60948c78b543d8ae6a459ff99802af5e983918066c251f8"
+      "bytes": 8757,
+      "sha256": "24c7c4a70e3bbfc38d57483804bec309b5da87fe37d77115183f4f5ac617acb1"
     },
     {
       "path": "library/literature/coverage.md",
@@ -3651,6 +3651,11 @@
       "path": "library/literature/cycles-and-computation.md",
       "bytes": 4418,
       "sha256": "4d13486ec2801485737be9cb508303d5ca755fc8d80d2493b34e5d51b61561c3"
+    },
+    {
+      "path": "library/literature/modular-orbit-hitting.md",
+      "bytes": 7506,
+      "sha256": "566f7b5be971e04ca601d9329099f8bc489dcd390d92e198d8231c4a227fbd29"
     },
     {
       "path": "library/literature/other-systems.md",
