@@ -48,3 +48,34 @@ test("literature source snapshot has unique IDs and evidence boundaries",()=>{
  const ids=[...html.matchAll(/data-reference="([^"]+)"/g)].map(m=>m[1]);expect(ids).toHaveLength(70);expect(new Set(ids).size).toBe(70);
  expect(html).toContain("Current source bibliography");expect(html).toContain("not a catalogue of verified theorems");
 });
+
+test("library and community pathways: optional mathematical play and discussion without JavaScript",async({browser,baseURL})=>{
+ const context=await browser.newContext({javaScriptEnabled:false,viewport:{width:320,height:800}});
+ try{
+  const page=await context.newPage();await page.goto(new URL("index.html",baseURL).href);
+  await page.getByRole("link",{name:"Try a mathematical question ↗",exact:true}).click();
+  await expect(page.getByRole("heading",{name:"Play with a mathematical question"})).toBeVisible();
+  for(const [id,answer,link,target] of [
+   ["play-meeting","They first share 10","Compare the two paths ↗","library.html#orbit-explorer"],
+   ["play-backwards","10 has predecessors 20 and 3","Explore inverse growth and modular structure ↗","literature.html#activities"],
+   ["play-parity","9k + 4","Investigate another parity pattern ↗","library.html#parity-lab"]
+  ]){
+   const card=page.locator("#"+id),detail=card.locator("details");
+   await expect(detail).not.toHaveAttribute("open","");
+   await card.getByText("Show one worked example",{exact:true}).focus();await page.keyboard.press("Enter");
+   await expect(detail).toHaveAttribute("open","");
+   await expect(detail.locator("p")).toContainText(answer);
+   await expect(card.getByRole("link",{name:link,exact:true})).toHaveAttribute("href",target);
+  }
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+  await page.getByRole("link",{name:"find ways to explore together ↗",exact:true}).click();
+  await expect(page.locator("#explore-together")).toBeVisible();
+  await expect(page.locator("#informal-discussion")).toContainText("A useful conversation need not become a task or pull request");
+  await expect(page.locator("#formal-research")).toBeVisible();
+  await expect(page.locator("#formal-submission")).toBeVisible();
+  await page.locator("#informal-discussion").getByRole("link",{name:"Read and join the forum ↗"}).click();
+  await expect(page.getByRole("heading",{name:"Community forum"})).toBeVisible();
+  await expect(page.getByRole("link",{name:"Start a discussion ↗"})).toHaveAttribute("href","https://github.com/bruscaj/open-collatz/discussions/new/choose");
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+ }finally{await context.close()}
+});
