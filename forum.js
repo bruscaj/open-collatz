@@ -43,7 +43,6 @@
 
   async function loadForum() {
     try {
-      let items;
       // The older feed remains available during migration and as a fallback.
       for (const url of [
         "https://raw.githubusercontent.com/bruscaj/open-collatz/site-data/forum.json",
@@ -55,15 +54,15 @@
           if (!response.ok) continue;
           const candidate = await response.json();
           if (!Array.isArray(candidate)) continue;
-          items = candidate;
-          break;
+          const rendered = candidate.map(thread);
+          threads.replaceChildren(...rendered);
+          status.textContent = candidate.length
+            ? "Saved discussions. Open a thread to read it; GitHub may have newer replies."
+            : "No discussions are saved here yet. See GitHub for current threads or start a discussion.";
+          return;
         } catch { /* Try the next saved copy. */ }
       }
-      if (!items) throw new Error("No saved forum feed available");
-      threads.replaceChildren(...items.map(thread));
-      status.textContent = items.length
-        ? "Saved discussions. Open a thread to read it; GitHub may have newer replies."
-        : "No discussions are saved here yet. See GitHub for current threads or start a discussion.";
+      throw new Error("No saved forum feed available");
     } catch {
       status.textContent = "The latest threads couldn’t be loaded. You can browse the forum on GitHub.";
     }
