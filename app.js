@@ -120,8 +120,9 @@ async function loadView(name, refresh = false) {
     snapshotSources.delete(name);
     return rows;
   } catch {
-    const snapshot = await getPublicSnapshot();
-    const rows = views[name].map(snapshot.views[name], snapshot.revision);
+    const {snapshot, rows} = await getPublicSnapshot(snapshot => ({
+      snapshot, rows: views[name].map(snapshot.views[name], snapshot.revision),
+    }));
     loaded.set(name, rows);
     loadedAt.delete(name);
     snapshotSources.set(name, snapshot.capturedAt);
