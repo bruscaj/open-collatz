@@ -153,6 +153,11 @@ def main():
                     "certificates/frontier/paired_switching/verification.json")
                 run("affine-pair recurrence", [py, "certificates/frontier/paired_recurrence/verify.py"],
                     "certificates/frontier/paired_recurrence/verification.json")
+                paired_replay = "certificates/frontier/paired_recurrence/independent_transition_check.py"
+                run("independent paired transition replay", [py, paired_replay])
+                run("independent paired transition replay under optimized Python", [py, "-O", paired_replay])
+                run("independent paired transition hostile controls under optimized Python",
+                    [py, "-O", "certificates/frontier/paired_recurrence/test_independent_transition_check.py"])
                 run("maximum-prefix selector", [py, "certificates/frontier/paired_recurrence/prefix_selector.py"],
                     "certificates/frontier/paired_recurrence/prefix_selector_verification.json")
                 run("equal-count obstructions", [py, "certificates/frontier/basin_frontier/obstructions.py"],
