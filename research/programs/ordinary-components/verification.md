@@ -45,3 +45,36 @@ Pinned source revision: `bb56fa8e3ab08f53213f6a5a2214703680668f43`. Original sou
 All 139 Markdown target rows, JSON target records and JSON coverage records are unchanged in substance and ordering from the source. The JSON metadata identifies the original blob pins rather than implying byte identity of the edited public Markdown. Evidence and logical/implication notes are editorially adapted: private coordination logs and inaccessible links removed or replaced with source locators, external literature links retained, overlapping results and unimported source proof notes explicitly qualified. The catalogue status is a snapshot, not a new external source audit, independent proof audit or completed-theorem count. No claim-registry, paper or website promotion.
 
 A standalone structural checker is supplied: `node verify_catalogue.js`. It validates the one-to-one 139-row/index/coverage correspondence, 12 axes, status of K02 and local navigation; it cannot certify any mathematical argument or external result. The migration executes its function body and checks the complete public payload manifest. Public checkout invocation/CI, Lean, independent mathematical and attribution/reuse review remain gates.
+
+## Third migration: CCA01–12 source proofs
+
+Source revision: `bb56fa8e3ab08f53213f6a5a2214703680668f43`. Original source blob identifiers:
+
+- `CCA01_CCA05_STRUCTURAL_BRIDGES_AND_LIMITS.md`: `21c9d53de4d187abeb5f837352794647eda6a5ea`
+- `CCA06_FORBIDDEN_LANGUAGE_ENDPOINT.md`: `dbf1e43a06f4d040d3e3aa2fe7f4a22cbdf668b3`
+- `CCA08_CCA11_PAIRED_INVERSE_PROTECTION.md`: `ed2e983db59b89db2fbacc56de737356fa73f023`
+- `CCA12_FREQUENCY_POLYTOPE_AND_COMPACTNESS.md`: `8d1d11aa8039975f371aaed65a5c7050dc148242`
+- `verify_cca08_10.js`: `1e5760463ae7f8900e01865a090af9d9e166fc31`
+- `verify_cca12_frequency.js`: `83932fbf53b613dc0b9579dae71dbee29c4f3e70`
+
+The four mathematical notes were editorially adapted to remove private coordination links and preserve scope and credit, including the later CT43 recurrence antecedent and OCM32 compactness result. The CCA06 source version overlaps the earlier public reconstruction. No new result is counted twice. External manuscript statements (including BC, PD and Weaver's gap-four prior art) retain reported/conditional status; published Diophantine specializations remain subject to exact source review.
+
+Fresh execution of the two byte-identical source scripts in an exact JavaScript runtime (output captured locally; public Node checkout/CI not run):
+
+| Control | Result |
+| --- | ---: |
+| Odd seeds through 8,192 / ticks | 4,096 / 242,178 |
+| Maximum odd departures / extra guard | 96 / 97 |
+| Signed reference route checks | 24,194 |
+| Matched splits / off-cycle splits | 954 / 930 |
+| Anchor-side cases / small-source arrivals | 350 / 6 |
+| CRT exposed endpoints / finite inverse checks | 216 / 60,036 |
+| Credited Paper179 merger replay ticks | 1,360 |
+| All-start census / ticks / distinct visited targets | 8,192 / 452,045 / 13,026 |
+| Tested small gap-four pairs / all-arrival protected prefixes | 110 / 96 |
+| Mixed triple systems / decisive | 64 / 39 |
+| Joint-infinite feasible systems / zero-switch feasible / positive-switch forced nonvacuously | 25 / 16 / 9 |
+
+All assertions passed. The four inclusion-minimal nonvacuous positive-switch families were CCD+CDD, CDD+DCC, CCD+DDC, DCC+DDC. This graph calculation concerns abstract ordered type words only. Finite gap-four protection is not evidence that the two roots lie in independent full components; the exact finite census cannot prove the asymptotic CCA10 theorem.
+
+The original CCA01–07 historical receipt (blob `0cda0d3b9e957cc8533ebe7a7061fdab0325f883`) records 640 CRT pairs, 12,800 protected forward ticks, 11,442 one-run inverse endpoint tests, 1,675 unit-lift routes and 8,350 replay ticks. Those particular diagnostics were not freshly rerun; no original standalone CCA01–05 checker was present in the pinned source. CCA06 finite classification is freshly covered by the frequency checker. Written proofs, dependency and attribution review, Lean and full public CI remain open.
