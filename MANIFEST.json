@@ -3953,9 +3953,39 @@
       "sha256": "8aee281cb83ab7636ccf68fe577e9736b2d4227dd383ee6a0d1c7598a828ef37"
     },
     {
+      "path": "research/programs/ordinary-components/CCA07_COVERAGE_IMPLICATIONS_AND_LIMITS.md",
+      "bytes": 21037,
+      "sha256": "115d0a24d4430ffe0823d742d3553419979c76ca8e9d5657a871e0074cf053ca"
+    },
+    {
+      "path": "research/programs/ordinary-components/COVERAGE_MATRIX.json",
+      "bytes": 33744,
+      "sha256": "d2cf6c018af7746ede8d886637b7336dbb8d43b45e29391dd4ccb7f2edb46239"
+    },
+    {
+      "path": "research/programs/ordinary-components/EVIDENCE.md",
+      "bytes": 74744,
+      "sha256": "fa8f1984bbbf5fc5ddf5dc0acf868c490f881859263be8c189366310e2a58b9b"
+    },
+    {
+      "path": "research/programs/ordinary-components/LEADERBOARD.md",
+      "bytes": 36073,
+      "sha256": "89c0ec862db456f69f61f92b4d1ba223054ec8f4530cd2db90c58c610667e14f"
+    },
+    {
+      "path": "research/programs/ordinary-components/LOGIC_AND_BASELINES.md",
+      "bytes": 27974,
+      "sha256": "c6b1056508b2d280971c4f86175a390940a8c759725774a7f68de91dbc7f589e"
+    },
+    {
       "path": "research/programs/ordinary-components/README.md",
-      "bytes": 6622,
-      "sha256": "7affc98fff6c7347574cdea48bf9b8d0c906242c3af86dbe29bc77a13fc7b16a"
+      "bytes": 7491,
+      "sha256": "4b1cf572a1b2f25a2cb6a5d62482b4996e62d850d49472cea686707cf9a1042b"
+    },
+    {
+      "path": "research/programs/ordinary-components/TARGET_INDEX.json",
+      "bytes": 36022,
+      "sha256": "6a46c2e16bd9bf043fbcf3d03ca8e436727c6a06a9a182e6bc9ad730884219ee"
     },
     {
       "path": "research/programs/ordinary-components/proofs.md",
@@ -3964,13 +3994,18 @@
     },
     {
       "path": "research/programs/ordinary-components/verification.md",
-      "bytes": 2081,
-      "sha256": "8370462b8626145dd1148b77ef5f6f61791c3de337d4c316970aa5a4db19a4d9"
+      "bytes": 3792,
+      "sha256": "5d759a4d816b9a98321b6dceaa5a460f73f00ad61ac1365afca014d054ce2def"
     },
     {
       "path": "research/programs/ordinary-components/verify.js",
       "bytes": 2253,
       "sha256": "34df06d694dbbd6fa4a69e39ecb4f7b8bffab41159da028fe6988018aaea37af"
+    },
+    {
+      "path": "research/programs/ordinary-components/verify_catalogue.js",
+      "bytes": 2613,
+      "sha256": "73515f145b5b4e6b09e63b368c205bb8fcc774fcb6900fd8c829652538555729"
     },
     {
       "path": "scripts/agent-pilot/README.md",
