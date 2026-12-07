@@ -29,7 +29,7 @@ function verifyCatalogue(table, index, coverage, documents) {
 }
 if(typeof module!=="undefined" && typeof require!=="undefined" && require.main===module) {
   const fs=require("node:fs"), path=require("node:path");
-  const names=["README.md","proofs.md","verification.md","LEADERBOARD.md","EVIDENCE.md","LOGIC_AND_BASELINES.md","CCA07_COVERAGE_IMPLICATIONS_AND_LIMITS.md","TARGET_INDEX.json","COVERAGE_MATRIX.json","verify_catalogue.js","verify.js"];
+  const names=fs.readdirSync(__dirname).filter(n=>/\.(md|json|js)$/.test(n) && fs.statSync(path.join(__dirname,n)).isFile()).sort();
   const docs=Object.fromEntries(names.map(n=>[n,fs.readFileSync(path.join(__dirname,n),"utf8")]));
   console.log(JSON.stringify(verifyCatalogue(docs["LEADERBOARD.md"],JSON.parse(docs["TARGET_INDEX.json"]),JSON.parse(docs["COVERAGE_MATRIX.json"]),Object.fromEntries(Object.entries(docs).filter(([n])=>n.endsWith(".md")).concat(names.filter(n=>!n.endsWith(".md")).map(n=>[n,""])))),null,2));
 }
