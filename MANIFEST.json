@@ -4074,8 +4074,8 @@
     },
     {
       "path": "research/integration.md",
-      "bytes": 8543,
-      "sha256": "4530726a18317832edc171556a48ca93ba0c36336e28cdf37a4d2a3efe7c7c59"
+      "bytes": 8813,
+      "sha256": "76d497b86e0a47971679b76888cd2df34480028c27233982570a3cb157b00c3e"
     },
     {
       "path": "research/investigations/README.md",
@@ -4109,13 +4109,18 @@
     },
     {
       "path": "research/investigations/controlled-inverse-capacity/README.md",
-      "bytes": 8730,
-      "sha256": "52a67399cbaeae9ba392b2803b7bdff099dd6e13dbbf246ccb208cbc0b33040b"
+      "bytes": 9538,
+      "sha256": "6484b378eafb6a837f68ce31f303871a07d4b94161db2d9c468f14a06ab0b70a"
     },
     {
       "path": "research/investigations/controlled-inverse-capacity/one-block.md",
       "bytes": 13533,
       "sha256": "6ce128ceeed7c32f923bd05cbed121cc387113a68beecdadaee75913a1907661"
+    },
+    {
+      "path": "research/investigations/controlled-inverse-capacity/protected-record-bridges.md",
+      "bytes": 25427,
+      "sha256": "30926a1689657a55a1c2eaff0b96b18fbc1d327dc9251273d899f57f27b02df0"
     },
     {
       "path": "research/investigations/controlled-inverse-capacity/reciprocal-capacity.md",
@@ -4139,8 +4144,8 @@
     },
     {
       "path": "research/investigations/controlled-inverse-capacity/verification.md",
-      "bytes": 6613,
-      "sha256": "a91a15fc459bf2c1919ced048fe2158168bba52ad4df9187e87f926768305d21"
+      "bytes": 7577,
+      "sha256": "79d2ad1c1360623940464a6c463ae8abcfc7bb2dc667d50b95c286bf57cc6853"
     },
     {
       "path": "research/investigations/controlled-inverse-capacity/verify_ce100_104.js",
@@ -4166,6 +4171,11 @@
       "path": "research/investigations/controlled-inverse-capacity/verify_ce122_126.js",
       "bytes": 6015,
       "sha256": "24f262b627785345de9aeaeaa33c23a612a79b2263a1ad47bafd6f940122eee3"
+    },
+    {
+      "path": "research/investigations/controlled-inverse-capacity/verify_ce128_133.js",
+      "bytes": 6767,
+      "sha256": "06146556c482c0ab781caef54e7dbe87dd58cffe856fc7ef5d4e2c4e23d322c6"
     },
     {
       "path": "research/investigations/controlled-inverse-capacity/verify_ce96_99.js",
@@ -4244,8 +4254,8 @@
     },
     {
       "path": "research/investigations/inverse-gain-collision-banks/README.md",
-      "bytes": 9899,
-      "sha256": "18070779d1615e175fc2a1121546522543ceabf8ed4ea05a19438dfb44caf4df"
+      "bytes": 10053,
+      "sha256": "60e028247f260979bd0991257ef037ddab05228bd60cda92e7057d815eef5efc"
     },
     {
       "path": "research/investigations/inverse-gain-collision-banks/collision-banks.md",
@@ -4259,8 +4269,8 @@
     },
     {
       "path": "research/investigations/inverse-gain-collision-banks/grade-gap-shadow.md",
-      "bytes": 20182,
-      "sha256": "312b087609cefef7184eec909c8889f519a1109728b5b541ea5c9e1a55c41cff"
+      "bytes": 20312,
+      "sha256": "28a21671718859d6be53d99f92d7a1fad922e83bf04a988fdabfba9672dc7e6f"
     },
     {
       "path": "research/investigations/inverse-gain-collision-banks/ig121_126_verify.py",
@@ -4284,8 +4294,8 @@
     },
     {
       "path": "research/investigations/inverse-gain-collision-banks/matched-affinity-and-common-terminal.md",
-      "bytes": 30781,
-      "sha256": "ae407b24096aee617e370caee04b14b902a8ed4e59adbd4248dbc7f26805039e"
+      "bytes": 30893,
+      "sha256": "54bb0d5fba0ae3823d13759184ea6b4fd4ff3f5d411d40b8d510a84daee9e59b"
     },
     {
       "path": "research/investigations/inverse-gain-collision-banks/multi-anchor-correction.md",
@@ -4299,8 +4309,8 @@
     },
     {
       "path": "research/investigations/inverse-gain-collision-banks/verification.md",
-      "bytes": 7582,
-      "sha256": "fd618d78ed3d342de36ad412fe677c86dc0ddd04bb95189798c8e45fdafb12b8"
+      "bytes": 7690,
+      "sha256": "1b7740765ee43f5ebb8846bb37a3933ff2ee36848a8e4bc24642d6161d51f791"
     },
     {
       "path": "research/investigations/inverse-gain-collision-banks/verify_ig104_107.js",
@@ -4639,8 +4649,8 @@
     },
     {
       "path": "scripts/verify_research_drafts.py",
-      "bytes": 7925,
-      "sha256": "89d0049fb44fd3ef52ba8babdc68d8bf2888b7114bafc4c2a0101c635072d531"
+      "bytes": 7952,
+      "sha256": "f9ea5379772e648257e9bb770f0b59d422e5a0751f6306e5037fc5092b23584c"
     },
     {
       "path": "scripts/volunteer/Dockerfile.lean",

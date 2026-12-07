@@ -32,6 +32,7 @@ CCA_FILES = (
 CE_FILES = (
     "verify_ce96_99.js", "verify_ce100_104.js", "verify_ce106_110.js",
     "verify_ce111_114.js", "verify_ce115_121.js", "verify_ce122_126.js",
+    "verify_ce128_133.js",
 )
 IG_FILES = (
     "verify_ig104_107.js", "verify_ig109_112.js",
