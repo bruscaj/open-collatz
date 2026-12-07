@@ -124,8 +124,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8445,
-      "sha256": "0ba77597bf5adb17eed3bb2930e8ae0707909cfce4a499bc1469802bc055f18e"
+      "bytes": 9555,
+      "sha256": "e530517d9d985f1d7ada1059c9faf09be12b5a541bc0eb014c84fc1a76b6af2d"
     },
     {
       "path": "certificates/exposition/examples.json",
@@ -1024,8 +1024,8 @@
     },
     {
       "path": "docs/general/README.md",
-      "bytes": 2050,
-      "sha256": "dcf714200f5f26ff9b2a0b9ebd9a804aba0a70e51ddbada677c0288c03bdfc84"
+      "bytes": 2434,
+      "sha256": "699cf37bbb9651d8a2d8f73dac3dd20e1028dda438fd49dffe615e761b520711"
     },
     {
       "path": "docs/general/periodic-forcing.md",
@@ -1139,8 +1139,8 @@
     },
     {
       "path": "docs/research-priorities.md",
-      "bytes": 25866,
-      "sha256": "6909a67c9e15e49f605fa2a7b161ba88f2474a7b9d85fc8ee6a2dccc491ec9a8"
+      "bytes": 26538,
+      "sha256": "7d955ceee39b60dd3c81d96453b2a81d8698d903db9e5e3ec15b4f4f6ff59c22"
     },
     {
       "path": "docs/research-programs-progress.md",
@@ -1159,8 +1159,8 @@
     },
     {
       "path": "docs/roadmap.md",
-      "bytes": 6569,
-      "sha256": "e22fc247abae9a605c5cec37c207e717b171b91f8d2fc6b7aaf445e1474b49dc"
+      "bytes": 7693,
+      "sha256": "edc46798727e6f965bd9672cf82ac7345c08b4bfe4a7e390b06ce877baf33c3e"
     },
     {
       "path": "docs/site-data-refresh.md",
@@ -4069,8 +4069,8 @@
     },
     {
       "path": "research/README.md",
-      "bytes": 3499,
-      "sha256": "6d865ff925ba629e9dae009fdc69610c86a7baadf3d11c1a2c4f85a13495b4c6"
+      "bytes": 4144,
+      "sha256": "07a0b9d4ef14dd43cbc2d5926676da6047745ec3c1350a98cad95ac9cda8c07e"
     },
     {
       "path": "research/integration.md",
@@ -4449,8 +4449,8 @@
     },
     {
       "path": "research/programs/README.md",
-      "bytes": 2425,
-      "sha256": "2f774333f1c94182b7cc7f19d74c8c310de9d745444b69c4b188a5a75bfa294a"
+      "bytes": 2768,
+      "sha256": "fdf7459d1180e816d156cc152f11dc37cb5c76bb57ee45536005e38ea1939c6a"
     },
     {
       "path": "research/programs/ordinary-components/CCA01_CCA05_STRUCTURAL_BRIDGES_AND_LIMITS.md",
@@ -4539,8 +4539,8 @@
     },
     {
       "path": "research/programs/ordinary-components/README.md",
-      "bytes": 15397,
-      "sha256": "faae5136fad6c68235e1c8132522f312f63de00ee119689138da156b1d49dd76"
+      "bytes": 17022,
+      "sha256": "6325f53fad2ae60fe5d40ca1d075e20f49c64c8d74a9e10dec8e08f10614e283"
     },
     {
       "path": "research/programs/ordinary-components/TARGET_INDEX.json",
