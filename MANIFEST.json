@@ -3999,8 +3999,18 @@
     },
     {
       "path": "research/programs/ordinary-components/CCA29_CCA32_UNIVERSAL_VIRTUAL_GRAMMAR_AND_COLLISION_AGE.md",
-      "bytes": 30322,
-      "sha256": "1379506f486ac23a3fe89fb1b167b290dd9065f82c6d79324edf32136b21fc2f"
+      "bytes": 30338,
+      "sha256": "adcfe2ae5cc79d69f6d708919917069cf3ba90d7936ace62326a885a80b3433d"
+    },
+    {
+      "path": "research/programs/ordinary-components/CCA33_CCA36_RECIPROCAL_OCCUPATION_AND_SHORT_RUNS.md",
+      "bytes": 28432,
+      "sha256": "5c1405d549b7e60f9bacdc3a239ad1cf2dd5fe78fa72e32a607e4196481f6e0c"
+    },
+    {
+      "path": "research/programs/ordinary-components/CCA37_CCA40_MIXED_ADIC_STRAND_LIFETIMES_AND_COLLISION_FLUX.md",
+      "bytes": 20987,
+      "sha256": "5c8aa62c21c7beb7b296f67b3a9c30b163cd7717cc5608af3e47e0e75bc7b5fe"
     },
     {
       "path": "research/programs/ordinary-components/COVERAGE_MATRIX.json",
@@ -4009,13 +4019,13 @@
     },
     {
       "path": "research/programs/ordinary-components/EVIDENCE.md",
-      "bytes": 75697,
-      "sha256": "485cfe1c5baff717a21604112ab428563d5ca2368ffa427b5c49277f1adf06d7"
+      "bytes": 75909,
+      "sha256": "6ca2ce3b4943d9c8e3c21b63c2c7986403632d94eab7cb78c78c234967383f67"
     },
     {
       "path": "research/programs/ordinary-components/LEADERBOARD.md",
-      "bytes": 36727,
-      "sha256": "81e99a03ade82defd97ee2ee7015b7117ff116e810c81182cba004a7e26256f6"
+      "bytes": 36953,
+      "sha256": "b4e2f755608d2a8c0ea92ce84f24c8e123b1de3020009a593bd29c1dbcd1662f"
     },
     {
       "path": "research/programs/ordinary-components/LOGIC_AND_BASELINES.md",
@@ -4024,8 +4034,8 @@
     },
     {
       "path": "research/programs/ordinary-components/README.md",
-      "bytes": 12643,
-      "sha256": "084b795313008b04bcc6a969c79a2832a0f614e629849b267ae185ad1fcf5bfb"
+      "bytes": 14105,
+      "sha256": "1b36427b619e9a4dc9aab4b655d556f8a9316bc5f382d5e9074c995db87ba04f"
     },
     {
       "path": "research/programs/ordinary-components/TARGET_INDEX.json",
@@ -4039,8 +4049,8 @@
     },
     {
       "path": "research/programs/ordinary-components/verification.md",
-      "bytes": 11647,
-      "sha256": "6625e73081e1124e54b29988e5daa8038b4c2a504c318e43633f01376a892d1b"
+      "bytes": 13657,
+      "sha256": "ea9ed0cff853fb7aafdb6df8985e4cbbc49c3f0e563806b6e58a4bf68bf622e4"
     },
     {
       "path": "research/programs/ordinary-components/verify.js",
@@ -4086,6 +4096,16 @@
       "path": "research/programs/ordinary-components/verify_cca29_32.js",
       "bytes": 4662,
       "sha256": "beaed5433291f443bd71124207edb35760114502179a6ba64ec240f5930d5e6e"
+    },
+    {
+      "path": "research/programs/ordinary-components/verify_cca33_36.js",
+      "bytes": 4003,
+      "sha256": "67b70abd6812a8c794ad0ebd32aade864cc1939dcf932b1eabb3b2d7d1fe9930"
+    },
+    {
+      "path": "research/programs/ordinary-components/verify_cca37_40.js",
+      "bytes": 3783,
+      "sha256": "18c72ebb9de6a923c83c14914ae1c239e198dafd1de79abcf615a0bba8dd99d2"
     },
     {
       "path": "scripts/agent-pilot/README.md",
