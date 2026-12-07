@@ -3949,8 +3949,28 @@
     },
     {
       "path": "research/programs/README.md",
-      "bytes": 2075,
-      "sha256": "5a9c3fa403eab3ca6b950c2c180f844e7e4c90c4eadba2a0495b00b5e9899f84"
+      "bytes": 2364,
+      "sha256": "8aee281cb83ab7636ccf68fe577e9736b2d4227dd383ee6a0d1c7598a828ef37"
+    },
+    {
+      "path": "research/programs/ordinary-components/README.md",
+      "bytes": 6622,
+      "sha256": "7affc98fff6c7347574cdea48bf9b8d0c906242c3af86dbe29bc77a13fc7b16a"
+    },
+    {
+      "path": "research/programs/ordinary-components/proofs.md",
+      "bytes": 11090,
+      "sha256": "e9b169848f8a6b206717199f9482ece65fb2a934e9a8d3ab91146ebdcae52cb5"
+    },
+    {
+      "path": "research/programs/ordinary-components/verification.md",
+      "bytes": 2081,
+      "sha256": "8370462b8626145dd1148b77ef5f6f61791c3de337d4c316970aa5a4db19a4d9"
+    },
+    {
+      "path": "research/programs/ordinary-components/verify.js",
+      "bytes": 2253,
+      "sha256": "34df06d694dbbd6fa4a69e39ecb4f7b8bffab41159da028fe6988018aaea37af"
     },
     {
       "path": "scripts/agent-pilot/README.md",

@@ -7,6 +7,10 @@ A program coordinates research around a coherent objective. It may reference sev
 | Periodic forcing and basin structure | [Program guide](../../docs/general/periodic-forcing.md), [seven-step investigation](../investigations/seven-step-capture.md), [canonical blueprint](../../docs/blueprints/seven-step-capture.md) |
 | Classical Syracuse potentials and admissible words | [Program guide](../../docs/general/related-problems.md), [paper index](../../papers/README.md) |
 
+## Proposed research direction (review draft)
+
+- [Ordinary Collatz component configurations](ordinary-components/README.md): component counts, ordered-type constraints, true phases, virtual dynamics and compulsory collision capacity. No active team or new cardinality theorem is implied.
+
 For independent starting points beyond the currently coordinated programs, see the [literature landscape](../../library/literature/results.md) and [coverage plan](../../library/literature/coverage.md). The reading areas do not imply new active teams, staffing or formalization commitments.
 
 The [current program index](../../docs/general/README.md) and [roadmap](../../docs/roadmap.md) remain authoritative for their mathematical scope. This list does not assert that any program has an independent coordinator or active volunteer team.

@@ -1,0 +1,52 @@
+# Ordinary Collatz: component configurations
+
+**Proposed research direction; draft for mathematical review.** This is a classical positive-integer program, not a result about periodic forcing or a claim that the conjecture has been resolved. It does not activate a volunteer team or change the existing public pilot.
+
+## Question and definitions
+
+Use the shortcut map T(n)=n/2 for even n and T(n)=(3n+1)/2 for odd n, on positive integers. Two numbers are in the same full component if their forward iterates meet, allowing unequal clocks. Each component has a least positive integer, its full minimum. A component is cyclic if it contains a periodic orbit, and divergent otherwise (its forward rays tend to infinity). Exclude the known component containing 1 when counting cyclic components.
+
+Let C and D be the numbers (possibly infinite) of nontrivial cyclic and divergent full components. The immediate structural target, called K02 or C15 in the source research, is **not (C is infinite and D is infinite)**. This is strictly weaker as a target than proving C=D=0; even finite C and D would not settle the conjecture. Neither K02 nor an improved unrestricted component-count bound is established by this package.
+
+When there are infinitely many exceptional components, list their minima in increasing order and record their types as a binary C/D word. This word is not the parity history of a Collatz trajectory. Inside a divergent component one may instead study synchronous phases (equal-clock merger classes), and the binary word of successive minimum-amplitude phases. Those are two different mathematical objects.
+
+## First reviewable package
+
+| Local research ID | Result or task | Evidence and scope |
+| --- | --- | --- |
+| CCA-baseline | Every exceptional full minimum is 3 or 7 modulo 12; the resulting gap is at least four | Elementary written proof; not a claim of novelty |
+| CCA06 | Finite eventual forbidden-word portfolios have an exact strongly connected component criterion; four minimal sufficient mixed-triple pairs | Written proof and exact finite control; abstract words only |
+| CCA21/29 | A hypothetical divergent component has a proper minimum-amplitude phase line; its virtual word never contains 0000 | Reconstructed written argument; exact local arithmetic controls only; independent review and Lean pending |
+| CCA29-pair | Every run of two or three virtual even steps before an odd step supplies a gap-one, three-clock equal-amplitude merger | Reconstructed written argument; not a component-count theorem |
+
+Read the [self-contained arguments](proofs.md) and [verification record](verification.md). These local source IDs are research-draft labels, not accepted entries in the canonical claim registry.
+
+## Research portfolio
+
+These axes deliberately separate arithmetic restrictions from logical receivers. A meaningful new theorem need not improve a counting exponent, but its actual scope and relevance to component configurations should be explicit.
+
+| Axis | Useful next target | Remaining obstruction |
+| --- | --- | --- |
+| Representative counts | Strictly improve a same-scope established bound; then subpower or logarithmic counts | A restricted population or finite launch count is not the full component count |
+| Gaps and local clusters | Exclude a genuine recurring fixed-distance pair or mixed local motif | Sparsity alone does not make every gap grow |
+| Cross-type separation | Control cyclic/divergent pairs in sliding relative-height windows | Need actual cross-component arithmetic, not disjointness alone |
+| Ordered types and frequencies | Prove an eventual exclusion of a mixed triple, or an independent run-frequency constraint | A symbolic implication does not prove that a Collatz type word obeys it |
+| Basin density and scale recurrence | Relate full minima, true phases, and accessible physical vertices | Basin mass is not forward-phase coverage |
+| Virtual dynamics | Extend the 0000 exclusion; identify selected collision sources with a controlled rank or clock | A virtual word is not necessarily realized by a physical ray |
+| Witness/connector capacity | Produce and count compulsory actual cross-type witnesses with matching normalization | Existing scoped supply and capacity estimates do not yet compose |
+| Cardinality | Exclude simultaneous infinity, then pursue finiteness or stronger targets | No unconditional K02 theorem |
+
+## First contributor tasks
+
+1. Review the amplitude construction and inverse dominance, especially the uniform phase-packing estimate and the quantifiers in the virtual exclusion.
+2. Reimplement the short inverse-route calculation and test the forbidden-word graph independently. Finite tests cannot establish the all-depth theorem.
+3. Seek an arithmetic condition forcing one of the mixed-triple exclusions for the actual ordered component word. Alternatively show a scoped countermodel to a proposed sufficient condition.
+4. Find a true selected collision population upper bound at the same rank and normalization as a compulsory witness lower bound. Do not count arbitrary finite candidates as distinct components.
+
+## Provenance and limits
+
+This is an editorial reconstruction of the December 6, 2026 internal ordinary-Collatz research, particularly the component-configuration coordination and component-count work. Source revision identifiers for maintainer traceability: bb56fa8e3ab08f53213f6a5a2214703680668f43 (CCA06, CCA21, CCA29); 34d33687a28ef08d01733a3d9f05a48944043786 (parallel component-count direction). Earlier phase-packing and correction work (BA226/CC61/MP3) and parallel connector and inverse-gain lanes (CE111–114, IG109–112) are credited in the source research. No claim of independent priority is made. ChatGPT assisted in the source research, reconstruction, and checker; human authorship/byline and independent review have not been adjudicated. The public arguments below stand on their own without private links.
+
+The wider literature and independent research remain essential: see the [public literature library](../../../library/literature/README.md) and [research priorities](../../../docs/research-priorities.md). This direction complements, rather than replaces, independent mathematical work or the existing forced-map program.
+
+Next migration candidates (not imported or verified here): the full 139-target configuration registry, critical resolvent and inverse-gain estimates, mixed-adic corridor and selected-witness capacity, and restricted cycle/profile counts. Preserve assumptions, immutable source revisions, exact checks and reviewer status in each subsequent contribution.
