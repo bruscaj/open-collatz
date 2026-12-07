@@ -1,8 +1,8 @@
 {
-  "version": "2026-12-06-v1.9",
+  "version": "2026-12-06-v1.10",
   "source": "LEADERBOARD.md",
-  "original_source_blob_sha": "15ffdd439b6390b39fe5ba82b1f643926fa298bc",
-  "original_index_blob_sha": "1dfb11da963e5eebd45ce7b41b164943532c8c62",
+  "original_source_blob_sha": "5ab70245544501230ec11af8f4d4b5ec6b65a5ca",
+  "original_index_blob_sha": "0a0f37a1153f91e3d2204a62141bbae22810ba98",
   "authoritative": "LEADERBOARD.md target rows; exact pinned target records, not a count of verified theorems",
   "targets": [
     {
@@ -201,7 +201,7 @@
       "id": "MX12",
       "axis": "MX",
       "target": "Pair/triple constraints conditioned on actual cycle geometry and divergent record history, stronger than separate estimates",
-      "evidence_and_status": "W restricted #93 MP/CRW/ISC/MADC/SCC; CCA29 four-even true-phase nontracking; CCA36 published 14/29 inverse certificate with actual floor-safe transfer improves same-scope MADC2 gap exponent to .832429; no compulsory alignment/high-excursion upper. CCA37–39 new actual D strand receiver under compatible floor/phase guards; CCA40 exact multi-odd pair, not itself mixed exclusion."
+      "evidence_and_status": "W restricted #93 MP/CRW/ISC/MADC/SCC; CCA29 four-even true-phase nontracking; CCA36 published 14/29 inverse certificate with actual floor-safe transfer improves same-scope MADC2 gap exponent to .832429; no compulsory alignment/high-excursion upper. CCA37–39 new actual D strand receiver under compatible floor/phase guards; CCA40 exact multi-odd pair, not itself mixed exclusion. CCA43 same-component outgoing clock transfer is not distinct-component mixed contact or compulsory alignment."
     },
     {
       "id": "LC01",
@@ -453,7 +453,7 @@
       "id": "SC10",
       "axis": "SC",
       "target": "Restrict higher/lower cutoffs of actual old rays conditional on a new cycle birth",
-      "evidence_and_status": "W #93 MP/CRW/ISC/MADC/SCC; CCA34 bounded reciprocal occupation implies O(log H) future phases; CCA35 near-critical old-record labels supply deep virtual return or many true future phases. Reduced-period coverage/independent sparse-label complement O. CCA39 subpower-cap multiple distinct exits or virtual return; reduced phase coverage open."
+      "evidence_and_status": "W #93 MP/CRW/ISC/MADC/SCC; CCA34 bounded reciprocal occupation implies O(log H) future phases; CCA35 near-critical old-record labels supply deep virtual return or many true future phases. Reduced-period coverage/independent sparse-label complement O. CCA39 subpower-cap multiple distinct exits or virtual return; reduced phase coverage open. CCA43 comparable/polylog cap, not CCA39b square-root-log expanded cap; no new mixed-birth theorem."
     },
     {
       "id": "BD01",
@@ -621,7 +621,7 @@
       "id": "DY11",
       "axis": "DY",
       "target": "Whole-component (not arbitrary target) selection with good witnesses or bound the complement",
-      "evidence_and_status": "W IG106 near-min break or restricted count; CCA29/30 actual short pairs/young births; CCA34 actual full-min fast-sector power saving; CCA35 near-min high-occupation or return/phase witness. General collision-bearing upper and late onset O. CCA37–38 actual two-ended birth/exit clocks O(loglog M) and polylog rank outside arbitrary log-power exceptional count; CCA40 compulsory multi-odd pair and finite-sieve obstruction."
+      "evidence_and_status": "W IG106 near-min break or restricted count; CCA29/30 actual short pairs/young births; CCA34 actual full-min fast-sector power saving; CCA35 near-min high-occupation or return/phase witness. General collision-bearing upper and late onset O. CCA37–38 actual two-ended birth/exit clocks O(loglog M) and polylog rank outside arbitrary log-power exceptional count; CCA40 compulsory multi-odd pair and finite-sieve obstruction. CCA41–43 W: actual whole-sheet outgoing counted merger clock O((loglog M)^3) at comparable/polylog rank outside arbitrary log-power exceptions relative to elementary envelope. Short-bank capacity and larger subpower cap remain O."
     },
     {
       "id": "DY12",
@@ -645,13 +645,13 @@
       "id": "CP03",
       "axis": "CP",
       "target": "Normalize repeated visits / overlap within one component; independent labels counted once",
-      "evidence_and_status": "W CCA29/30 collision receiver and age, CCA34 exact tail and ghost-boundary criterion, CCA35 one-label reciprocal occupation resource; large virtual U does NOT imply large actual sheet size. General selected collision incidence/upper O. CCA37–39 mixed-adic lifetime count and distinct exit witness lower; CCA40 exact birth/death flux and protected finite short-collision saturation."
+      "evidence_and_status": "W CCA29/30 collision receiver and age, CCA34 exact tail and ghost-boundary criterion, CCA35 one-label reciprocal occupation resource; large virtual U does NOT imply large actual sheet size. General selected collision incidence/upper O. CCA37–39 mixed-adic lifetime count and distinct exit witness lower; CCA40 exact birth/death flux and protected finite short-collision saturation. CCA41–44 W: paired critical affinity and independent long-merger label upper, exact fused/common-measure endpoint; short merged bank not suppressed."
     },
     {
       "id": "CP04",
       "axis": "CP",
       "target": "Same-clock cycle-conditioned actual protected path capacity, stronger than independent packing",
-      "evidence_and_status": "W #93 MP/CRW/ISC/MADC/SCC restricted mixed capacity; CCA36 classical floor-safe inverse certificate strengthens compatible lattice upper; CCA34/35 calibrated phase-supply split. No uniform reduced-residue coverage or sparse complement upper. CCA38–39 actual restricted near-min and subpower-cap old-record collision supply; selector and reduced residue transfer open."
+      "evidence_and_status": "W #93 MP/CRW/ISC/MADC/SCC restricted mixed capacity; CCA36 classical floor-safe inverse certificate strengthens compatible lattice upper; CCA34/35 calibrated phase-supply split. No uniform reduced-residue coverage or sparse complement upper. CCA38–39 actual restricted near-min and subpower-cap old-record collision supply; selector and reduced residue transfer open. CCA43 outgoing clock receiver only under matching actual D floor/cap guard; no mixed upper."
     },
     {
       "id": "CP05",
@@ -839,5 +839,12 @@
       "target": "C=D=0, K=1, ordinary Collatz",
       "evidence_and_status": "O."
     }
-  ]
+  ],
+  "source_revision": "26ffcdf2f555db299b0e0e667603a9ea86cffd7a",
+  "previous_source_snapshot": {
+    "version": "2026-12-06-v1.9",
+    "source_revision": "bb56fa8e3ab08f53213f6a5a2214703680668f43",
+    "original_source_blob_sha": "15ffdd439b6390b39fe5ba82b1f643926fa298bc",
+    "original_index_blob_sha": "1dfb11da963e5eebd45ce7b41b164943532c8c62"
+  }
 }
