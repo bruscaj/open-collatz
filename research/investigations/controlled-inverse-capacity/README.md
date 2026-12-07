@@ -17,7 +17,6 @@ The question is whether compulsory actual inverse witnesses and uniform capacity
 | CE103 | Actual phase offsets, height-clock ceiling and few-anchor obstruction for bounded odd-block languages. No unrestricted phase accessibility. |
 | CE104 | Ternary valuation resonance and adjacent-deep clock obstruction; localized precursor counts have their stated rank/floor hypotheses. |
 | CE105 | Conditional correction to the phase cap: the old square-root-log cap gives o(P) phases under L. A new compatible cap does not establish the necessary lower bound. |
-
 | CE106 | Exact bounded-even decoder: valuation control and an entry-clock-independent multiplicity bound. |
 | CE107 | Sparse-even inverse saturation, conditional on L for critical moment summability. |
 | CE108–109 | Low-even first-merger grammar; exact adjacent-triple counterfamily with maximal finite grade, not an actual divergent sheet. |
