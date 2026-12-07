@@ -1,6 +1,6 @@
 # CCA07 — Coverage, implication DAG and limit-space audit
 
-**Review draft, December 6, 2026.** Read the [target catalogue](LEADERBOARD.md), [evidence register](EVIDENCE.md), [baseline arguments](LOGIC_AND_BASELINES.md) and [public reconstruction of CCA06](proofs.md). The [coverage matrix](COVERAGE_MATRIX.json) has one historical scope-aware disposition for every one of the 139 target families. A proved implication is not a proved antecedent. Some CCA01–05 proof sources are not yet imported; statements below referring to those are source-summary claims pending review.
+**Review draft, December 6, 2026.** Read the [target catalogue](LEADERBOARD.md), [evidence register](EVIDENCE.md), [baseline arguments](LOGIC_AND_BASELINES.md) and [public reconstruction of CCA06](proofs.md). The [coverage matrix](COVERAGE_MATRIX.json) has one historical scope-aware disposition for every one of the 139 target families. A proved implication is not a proved antecedent. The [CCA01–05](CCA01_CCA05_STRUCTURAL_BRIDGES_AND_LIMITS.md) source notes and [CCA06](CCA06_FORBIDDEN_LANGUAGE_ENDPOINT.md) are now included as review drafts; their availability does not establish independent proof certification. See [CCA12](CCA12_FREQUENCY_POLYTOPE_AND_COMPACTNESS.md) for the later abstract frequency endpoint.
 
 ## 1. Current covered frontier and residuals
 
