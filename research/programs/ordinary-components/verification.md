@@ -78,3 +78,32 @@ Fresh execution of the two byte-identical source scripts in an exact JavaScript 
 All assertions passed. The four inclusion-minimal nonvacuous positive-switch families were CCD+CDD, CDD+DCC, CCD+DDC, DCC+DDC. This graph calculation concerns abstract ordered type words only. Finite gap-four protection is not evidence that the two roots lie in independent full components; the exact finite census cannot prove the asymptotic CCA10 theorem.
 
 The original CCA01–07 historical receipt (blob `0cda0d3b9e957cc8533ebe7a7061fdab0325f883`) records 640 CRT pairs, 12,800 protected forward ticks, 11,442 one-run inverse endpoint tests, 1,675 unit-lift routes and 8,350 replay ticks. Those particular diagnostics were not freshly rerun; no original standalone CCA01–05 checker was present in the pinned source. CCA06 finite classification is freshly covered by the frequency checker. Written proofs, dependency and attribution review, Lean and full public CI remain open.
+
+
+## Fourth migration: CCA13–20
+
+Pinned source revision `bb56fa8e3ab08f53213f6a5a2214703680668f43`. Original proof blobs `4bdcc23f518459d5bd9f60a1d8eb4e1310641029` and `6f8a20710ac957411a173c043c5bc398fa1e5de9`; source checkers `2b80c3a0cf7b00c63446e239d2fb8c94fea657b7` and `3d35dda1a37a27200e0a4d5ed1d4a1083c4db58a`. Proof notes are editorially adapted for public navigation, attribution and explicit dependency scope. The original scripts are preserved byte-for-byte.
+
+Fresh JavaScript execution of both original source scripts passed:
+
+| Control | Count or result |
+| --- | --- |
+| Completed ordinary starts | 16,384 |
+| Uncached shortcut ticks | 52,179 |
+| Each of phase-equivariance, dyadic and ternary identity checks | 16,384 |
+| Natural dyadic / ternary TV checks | 13 / 13 |
+| Harmonic TV checks | 6 |
+| Line-vector / quotient-distribution checks | 2,798 / 19,586 |
+| Sharp-block / joint-variation checks | 496 / 400 |
+| Auxiliary-map equivariance / tail / low-hit controls | 4,096 / 8,292 / 1,243 |
+| Root-window cases / inverse witnesses / clock-gap checks | 36 / 306 / 270 |
+| Witness replay ticks | 176,822 |
+| Age-protected witnesses / replay ticks | 147 / 30,588 |
+| First-crossing clock levels / simultaneous witnesses | 41 / 123 |
+| Full finite-quotient coverage controls | 7 of 8 (p=23: 20 of 23 residues) |
+| Rational-approximation resonance checks | 4,138 |
+| Finite inverse nodes / sheet layers | 4,710 / 144 |
+| Counted collision controls / all-odd-run congruences | 52 / 63 |
+| Rational periodic-prefix controls / ticks | 25 / 1,075 |
+
+The incomplete finite quotient control is retained, not discarded. Auxiliary divergence, rational approximation clocks and finite minimum-grade sheets are not ordinary exceptional components or actual all-depth divergent sheets. CCA13's logarithmic statement uses Tao; natural tightness, balanced coalescence and positive lower density are separately named assumptions (NT, BC, PD). CCA17's L and Q_q compression bounds are reported/written inputs, not independently certified here. CCA18–20 retain the inherited BA226/CC61/JV1/MP framework and quantitative rotation input where used. The later CCA25/CE112/IG109 exclusion of actual virtual 110 does not invalidate the earlier relaxed scalar obstruction. Independent mathematical review, precise external-statement checks, public Node/CI and Lean remain outstanding.
