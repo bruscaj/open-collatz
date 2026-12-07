@@ -136,3 +136,26 @@ All three source scripts passed fresh JavaScript execution:
 | Pure three-zero finite rational profiles / ticks | 22 / 3,542 |
 
 The CCA21–24 guard scan's three adjacency-only exclusions were already impossible under full fractional feasibility; it gave no extra exclusions at the tested precision. Preserve this negative result. Later CCA25 excludes actual eventual virtual 110, so the CCA23 conditional count and gap3/5 obligation do not constitute a nonempty actual supply bank. CCA28's large-even-budget envelope is a relaxation superseded by CCA29–32 for the stated nested families, not an unrestricted subpower count. CE112/IG109 independently overlap CCA25; CE116–117 supplies stronger complementary threshold/three-zero restrictions. CCA30 rechecks the inherited finite 25/10 certificate; its all-time deductions are written arguments. All-phase amplitude claims, external literature comparisons, independent review, Lean, and public Node/CI remain review gates. No observed exceptional component.
+
+
+## Sixth migration: CCA33–40 (pinned CCA01–40 sequence complete)
+
+Pinned source revision `bb56fa8e3ab08f53213f6a5a2214703680668f43`; source proof blobs `406be39202a2a93b174161153c9e64fe5b1ba708` and `a9f82a46b9a53f3b3a9390b33f847549341e402e`; original checker blobs `1486d7f2df8dd03dd39a6e72708136f39a31690c` and `cbf7ce0fe030d7c0774a2ef042dd8b3e9d87d34b`. Editorial proof adaptations remove operational references and preserve dependencies and complementary credit, including CE122–127, IG104–112, and Applegate–Lagarias (2003). The two checkers are unchanged.
+
+Fresh JavaScript execution of both original scripts passed:
+
+| Control | Count |
+| --- | ---: |
+| Exact offset transitions / physical ticks | 2,500 / 7,895 |
+| Formal periodic correction profiles | 21 |
+| Reciprocal hazard / ghost recurrence identities (each) | 14,338 |
+| Endpoint identities | 1,534 |
+| Variable certificate padding cases | 482 |
+| Depth-3/4 double-zero local fibres | 512 |
+| Old-candidate controls / equal-count short mergers | 6,141 / 751 |
+| Incoming ternary words / replay ticks | 2,047 / 27,651 |
+| CRT product rows / residue-cell occurrences | 175 / 216,832 |
+| Protected finite counted pairs / replay ticks | 1,962 / 40,880 |
+| Rotation lower-bound rows | 11 |
+
+The source receipts `dbd326a6121648ab6c534e158040630e3c766afe` and `fb3874f3976766fbd1d19bc15b0030378b8d0e29` preserve the original accounting. The 14/29 Applegate–Lagarias certificate is a published computer-assisted input, not independently rebuilt; padding tests check the transfer arithmetic only. CCA39b is analytic. The protected finite pairs and local maximal-grade controls do not prove all-depth membership or actual independent component labels. CE122–127 and CCA33–35 overlap; record independent arguments rather than double-counted discoveries. No K02, unrestricted count or formal-certification claim. Later CCA41–44 is outside the pinned sequence. Independent proof, source and attribution review and hosted CI remain gates.
