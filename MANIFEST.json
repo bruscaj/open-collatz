@@ -3939,8 +3939,38 @@
     },
     {
       "path": "research/investigations/README.md",
-      "bytes": 1501,
-      "sha256": "33ff7effe9c3114e82aaee4253ddff773e4a2829c82f3d205181457288b843e6"
+      "bytes": 1652,
+      "sha256": "7cb8ba3fd710eb994effa53846e182b551fd98bdf1a43072e0fed0b1c43002e7"
+    },
+    {
+      "path": "research/investigations/inverse-gain-collision-banks/README.md",
+      "bytes": 5307,
+      "sha256": "cfe65fa67244e52777862f89a3543761e155e5479bb1344a985fee09165939af"
+    },
+    {
+      "path": "research/investigations/inverse-gain-collision-banks/collision-banks.md",
+      "bytes": 30289,
+      "sha256": "63ce06cb839a4b9ddd35b7b35871282578cdd7ddb0bb508da05cfd907c8939b6"
+    },
+    {
+      "path": "research/investigations/inverse-gain-collision-banks/separated-zero-realization.md",
+      "bytes": 25640,
+      "sha256": "25233eca2ecfee7e3ffa60ee669f262eb9e13e0d58f3aa0f656f08eb45c6418e"
+    },
+    {
+      "path": "research/investigations/inverse-gain-collision-banks/verification.md",
+      "bytes": 2789,
+      "sha256": "4233645ac1155b08e988c11ffaa225dfa7b3df5bcf2b36ed7eb2a22325c8fb7d"
+    },
+    {
+      "path": "research/investigations/inverse-gain-collision-banks/verify_ig104_107.js",
+      "bytes": 8905,
+      "sha256": "0b9a0520a1fdf97e1ca88b548e096ba86baf2bcee642f3faebbdb13fcb87fb85"
+    },
+    {
+      "path": "research/investigations/inverse-gain-collision-banks/verify_ig109_112.js",
+      "bytes": 4686,
+      "sha256": "ea709e9a2efca9c4a77aeb23239242f240baa032306f052bd4dcb28819b097f8"
     },
     {
       "path": "research/investigations/seven-step-capture.md",
