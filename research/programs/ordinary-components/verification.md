@@ -107,3 +107,32 @@ Fresh JavaScript execution of both original source scripts passed:
 | Rational periodic-prefix controls / ticks | 25 / 1,075 |
 
 The incomplete finite quotient control is retained, not discarded. Auxiliary divergence, rational approximation clocks and finite minimum-grade sheets are not ordinary exceptional components or actual all-depth divergent sheets. CCA13's logarithmic statement uses Tao; natural tightness, balanced coalescence and positive lower density are separately named assumptions (NT, BC, PD). CCA17's L and Q_q compression bounds are reported/written inputs, not independently certified here. CCA18–20 retain the inherited BA226/CC61/JV1/MP framework and quantitative rotation input where used. The later CCA25/CE112/IG109 exclusion of actual virtual 110 does not invalidate the earlier relaxed scalar obstruction. Independent mathematical review, precise external-statement checks, public Node/CI and Lean remain outstanding.
+
+
+## Fifth migration: CCA21–32
+
+Source revision `bb56fa8e3ab08f53213f6a5a2214703680668f43`. Original proof blobs `4622801803e79d846987ea512d71c94da5d455a4`, `ca9b0806f5827a183fd18603ee4f828c82581a88`, `19035c72e205b71d0cf44a7f720333ba17cfb48c`. Exact original script blobs `7689b0267b0a5072ba6a5e6999ec4868e7e46e1a`, `ab08d85b5658db35f48ad927699826c5e45ad3ed`, `d8a8ab5f357b6d3889e643c5c8637014a36cde2c`. Editorial proof adaptations remove private operational references, retain source dependencies and explicit successor corrections, and link overlapping public drafts.
+
+All three source scripts passed fresh JavaScript execution:
+
+| Control | Count or result |
+| --- | --- |
+| CCA21 finite target trees / vertices / sheets | 11 / 7,525 / 187 |
+| Exact defect / dominance checks | 310 / 310 |
+| Excess-grade checks | 3,061 |
+| Virtual profile / digit-alphabet cases | 10 / 39 |
+| Finite fractional feasibility at length 7 | 49,605 words |
+| Recursive finite inverse guards | 39,387,382 nodes; no new exclusions among fully feasible words |
+| CCA25 affine-offset checks / ticks | 7,888 / 25,496 |
+| Finite forward grade/singleton checks | 150,693 |
+| Length-6 fractional-feasible / forward-surviving words | 11,813 / 51 |
+| Rational correction profiles / alphabet checks | 15 / 18 |
+| Finite grade-lift block / merger checks | 72 / 24 |
+| CCA29 five-clock inverse tests / adjacent path replays | 2,000 / 4,000 |
+| Pruned 25/10 certificate DP cells | 2,922,896 |
+| Unit residues modulo 3^11 | 118,098; all passed |
+| Short-block / offset / grade checks | 560 / 1,488 / 5,544 |
+| Three-zero rows / grade-loss controls | 680 / 85 |
+| Pure three-zero finite rational profiles / ticks | 22 / 3,542 |
+
+The CCA21–24 guard scan's three adjacency-only exclusions were already impossible under full fractional feasibility; it gave no extra exclusions at the tested precision. Preserve this negative result. Later CCA25 excludes actual eventual virtual 110, so the CCA23 conditional count and gap3/5 obligation do not constitute a nonempty actual supply bank. CCA28's large-even-budget envelope is a relaxation superseded by CCA29–32 for the stated nested families, not an unrestricted subpower count. CE112/IG109 independently overlap CCA25; CE116–117 supplies stronger complementary threshold/three-zero restrictions. CCA30 rechecks the inherited finite 25/10 certificate; its all-time deductions are written arguments. All-phase amplitude claims, external literature comparisons, independent review, Lean, and public Node/CI remain review gates. No observed exceptional component.
