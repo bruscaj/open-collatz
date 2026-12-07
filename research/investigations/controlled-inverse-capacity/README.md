@@ -18,8 +18,17 @@ The question is whether compulsory actual inverse witnesses and uniform capacity
 | CE104 | Ternary valuation resonance and adjacent-deep clock obstruction; localized precursor counts have their stated rank/floor hypotheses. |
 | CE105 | Conditional correction to the phase cap: the old square-root-log cap gives o(P) phases under L. A new compatible cap does not establish the necessary lower bound. |
 
+| CE106 | Exact bounded-even decoder: valuation control and an entry-clock-independent multiplicity bound. |
+| CE107 | Sparse-even inverse saturation, conditional on L for critical moment summability. |
+| CE108–109 | Low-even first-merger grammar; exact adjacent-triple counterfamily with maximal finite grade, not an actual divergent sheet. |
+| CE110 | Minimum-sheet strand age/lifetime and matched-cycle birth/exit obligations, under the stated actual-sheet hypotheses. |
+| CE111–112 | Elementary amplitude foundation and all-depth companion propagation for isolated zeros with at least two intervening ones; independently overlapping CCA/IG results. |
+| CE113–114 | Grade-one physical realization for two-zero blocks with odd runs of length at least seven; restricted onset/full-minimum counts, not unrestricted counts. |
+
 - [CE96–99: one-block saturation and witnesses](one-block.md)
 - [CE100–105: suffix capacity, phase clocks and resonance](suffix-and-clocks.md)
+- [CE106–110: sparse-even decoding and finite optimality](sparse-even-decoding.md)
+- [CE111–114: companion propagation and virtual realization](virtual-realization.md)
 - [Exact replay and provenance](verification.md)
 
 ## Input discipline
@@ -36,3 +45,7 @@ For CE98 quantitative mesh, the written argument invokes the stated specializati
 4. Check the source-specific calibration and distinguish a contradiction strategy from a feasible construction: a lower at the old cap would contradict L, rather than being a generic expectation under L.
 
 This investigation complements ordinary component-configuration research; it neither replaces existing work nor asserts adoption. All statements remain draft, with byline/reuse and independent mathematical review pending. Material ChatGPT assistance is disclosed.
+
+## Additional structural review tasks (CE106–114)
+
+Check the shifted-numerator valuation induction and exact finite inverse enumeration independently. The four-even adjacent triple provides a concrete negative control against replacing all-depth minimum amplitude by maximal finite grade. Check the companion-offset propagation, common-future contradiction and grade-one realization against the actual amplitude definitions. The separately derived isolated-zero result is corroboration of overlapping CCA/IG work, not another independent discovery claim. The restricted count requires a bounded-rank onset or the explicit global minimum guard; an arbitrary eventual onset has no known uniform relation to full component minimum. Unrestricted K02 remains open.
