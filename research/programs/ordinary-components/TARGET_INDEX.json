@@ -1,0 +1,843 @@
+{
+  "version": "2026-12-06-v1.9",
+  "source": "LEADERBOARD.md",
+  "original_source_blob_sha": "15ffdd439b6390b39fe5ba82b1f643926fa298bc",
+  "original_index_blob_sha": "1dfb11da963e5eebd45ce7b41b164943532c8c62",
+  "authoritative": "LEADERBOARD.md target rows; exact pinned target records, not a count of verified theorems",
+  "targets": [
+    {
+      "id": "SP01",
+      "axis": "SP",
+      "target": "Zero natural density of minima / representatives",
+      "evidence_and_status": "P: Terras–Everett; Korec–Znám/García–Tal. Distinguish all seed populations."
+    },
+    {
+      "id": "SP02",
+      "axis": "SP",
+      "target": "Uniform zero upper Banach density of representatives",
+      "evidence_and_status": "P: García–Tal synchronous transversal transfers to unequal-clock components."
+    },
+    {
+      "id": "SP03",
+      "axis": "SP",
+      "target": "Strict power count $O(X^{1-\\delta})$; separate uniform translated-interval version",
+      "evidence_and_status": "P classical initial $\\eta=H_2(\\log_3 2)$; W/R uniform translated $\\eta$, log gains, strict power. E01–03."
+    },
+    {
+      "id": "SP04",
+      "axis": "SP",
+      "target": "Endpoint summability $\\sum m_A^{-q}<\\infty$ at current critical upper exponent, log refinements",
+      "evidence_and_status": "W/R log gain at eta; strict power gives this too. Actual critical abscissa unknown. No zero-power inference."
+    },
+    {
+      "id": "SP05",
+      "axis": "SP",
+      "target": "Subpower growth: every positive-power upper",
+      "evidence_and_status": "W restricted cycle families; unrestricted O."
+    },
+    {
+      "id": "SP06",
+      "axis": "SP",
+      "target": "Polylogarithmic growth",
+      "evidence_and_status": "Restricted only, O unrestricted."
+    },
+    {
+      "id": "SP07",
+      "axis": "SP",
+      "target": "Subpolylogarithmic growth, e.g. loglog",
+      "evidence_and_status": "W restricted, O unrestricted; not finite."
+    },
+    {
+      "id": "SP08",
+      "axis": "SP",
+      "target": "Same growth classes along an unbounded subsequence; separate liminf/limsup",
+      "evidence_and_status": "O nontrivial variants; bounded subsequence equivalent to finite by monotonicity."
+    },
+    {
+      "id": "SP09",
+      "axis": "SP",
+      "target": "Explicit near-zero moment control; log/iterated-log weights",
+      "evidence_and_status": "E identities; O unrestricted near-zero rate."
+    },
+    {
+      "id": "SP10",
+      "axis": "SP",
+      "target": "Uniform bounded count or moment as s→0",
+      "evidence_and_status": "Equivalent to cardinality, not a weaker proof; O."
+    },
+    {
+      "id": "GP01",
+      "axis": "GP",
+      "target": "Positive separation; exact residue restrictions on full minima",
+      "evidence_and_status": "E: exceptional m≡3 or 7 (mod 12), separation ≥4; additional mod16 and one-run inverse mod9 guards. CCA04 gives gap-four residue set; not exclusion."
+    },
+    {
+      "id": "GP02",
+      "axis": "GP",
+      "target": "Unbounded successive gaps in each infinite family; average gap diverges",
+      "evidence_and_status": "E from zero density; not all gaps diverge."
+    },
+    {
+      "id": "GP03",
+      "axis": "GP",
+      "target": "Uniform bounded size of connected h-neighborhood clusters for each fixed h; quantitative as h grows",
+      "evidence_and_status": "E from uniform local sparsity; r≪h^{q/(1−q)} under uniform power bound; large gaps syndetic in rank (CCA01)."
+    },
+    {
+      "id": "GP04",
+      "axis": "GP",
+      "target": "An additional admissible fixed difference h absent entirely or eventually (separate variants)",
+      "evidence_and_status": "O unrestricted. CCA11 imports known protected gap-four merger cylinder (Paper179); CCA08–10 strengthen early guard limits, including exposed endpoints and unrestricted incoming times on a growing segment."
+    },
+    {
+      "id": "GP05",
+      "axis": "GP",
+      "target": "For each fixed h, close consecutive pairs are o(number of minima)",
+      "evidence_and_status": "O; natural-density-zero of pairs trivial and insufficient."
+    },
+    {
+      "id": "GP06",
+      "axis": "GP",
+      "target": "Every fixed h has only finitely many close pairs; successive gaps→infinity",
+      "evidence_and_status": "O; disjunctive .either weaker than C15."
+    },
+    {
+      "id": "GP07",
+      "axis": "GP",
+      "target": "Eventually all consecutive minima have ratio ≥1+epsilon (fixed positive epsilon)",
+      "evidence_and_status": "O; implies GP06, not conversely."
+    },
+    {
+      "id": "GP08",
+      "axis": "GP",
+      "target": "Successive ratios→infinity",
+      "evidence_and_status": "O; may still be infinite."
+    },
+    {
+      "id": "GP09",
+      "axis": "GP",
+      "target": "Eventually next minimum ≥ previous minimum^(1+delta), delta>0",
+      "evidence_and_status": "W restricted OCM30 clock-direction anchors, not full minima. O general."
+    },
+    {
+      "id": "GP10",
+      "axis": "GP",
+      "target": "Gap-spectrum restrictions: recurring differences, normalized gap distribution, density of large vs small gaps",
+      "evidence_and_status": "Partial: syndetic large gaps from CCA01; actual close-pair rarity and type-sensitive distribution O."
+    },
+    {
+      "id": "GP11",
+      "axis": "GP",
+      "target": "Infinite population cannot have arbitrarily large additive / multiplicative / power gaps",
+      "evidence_and_status": "Additive bounded-gap version is false IF family infinite by GP02; multiplicative and higher anti-lacunarity targets AR."
+    },
+    {
+      "id": "MX01",
+      "axis": "MX",
+      "target": "Type-sensitive residue pair constraint not implied by GP01 and separate guards",
+      "evidence_and_status": "O."
+    },
+    {
+      "id": "MX02",
+      "axis": "MX",
+      "target": "Some admissible fixed oriented difference h occurs with zero relative frequency, e.g. $D_{=h}(X)=o(N(X))$ when N→infinity",
+      "evidence_and_status": "O. Fixed h incident degree bounded; direct from finite minority but not vice versa."
+    },
+    {
+      "id": "MX03",
+      "axis": "MX",
+      "target": "A specified admissible fixed cross-type difference occurs only finitely often",
+      "evidence_and_status": "O type-specific; type-blind merger cylinder Paper179/CCA11 excludes both full minima there, no global fixed-distance theorem."
+    },
+    {
+      "id": "MX04",
+      "axis": "MX",
+      "target": "All cross pairs within some fixed nontrivial h eventually absent",
+      "evidence_and_status": "O; choose h≥4, not trivial h<4."
+    },
+    {
+      "id": "MX05",
+      "axis": "MX",
+      "target": "All fixed h eventually excluded: $\\Delta(Y)\\to\\infty$",
+      "evidence_and_status": "O."
+    },
+    {
+      "id": "MX06",
+      "axis": "MX",
+      "target": "Growing additive threshold h(Y)→infinity with specified quantitative rate",
+      "evidence_and_status": "O; existence of some rate equivalent to MX05, record rates within level."
+    },
+    {
+      "id": "MX07",
+      "axis": "MX",
+      "target": "$\\liminf R(Y)>1$",
+      "evidence_and_status": "O; uniform relative separation."
+    },
+    {
+      "id": "MX08",
+      "axis": "MX",
+      "target": "$R(Y)\\to\\infty$",
+      "evidence_and_status": "O; fixed multiplicative proximity eventually absent."
+    },
+    {
+      "id": "MX09",
+      "axis": "MX",
+      "target": "$\\liminf P(Y)>1$",
+      "evidence_and_status": "O; power separation."
+    },
+    {
+      "id": "MX10",
+      "axis": "MX",
+      "target": "$P(Y)\\to\\infty$",
+      "evidence_and_status": "O; arbitrarily large power separation."
+    },
+    {
+      "id": "MX11",
+      "axis": "MX",
+      "target": "For some Y there are no cross pairs with both minima≥Y",
+      "evidence_and_status": "O, exactly C15."
+    },
+    {
+      "id": "MX12",
+      "axis": "MX",
+      "target": "Pair/triple constraints conditioned on actual cycle geometry and divergent record history, stronger than separate estimates",
+      "evidence_and_status": "W restricted #93 MP/CRW/ISC/MADC/SCC; CCA29 four-even true-phase nontracking; CCA36 published 14/29 inverse certificate with actual floor-safe transfer improves same-scope MADC2 gap exponent to .832429; no compulsory alignment/high-excursion upper. CCA37–39 new actual D strand receiver under compatible floor/phase guards; CCA40 exact multi-odd pair, not itself mixed exclusion."
+    },
+    {
+      "id": "LC01",
+      "axis": "LC",
+      "target": "Fixed h: local occupancy / bounded cluster cardinality",
+      "evidence_and_status": "E, trivial finite interval bound strengthened by GP03."
+    },
+    {
+      "id": "LC02",
+      "axis": "LC",
+      "target": "Type-blind forbidden admissible finite translate pattern not implied by separate residue constraints",
+      "evidence_and_status": "Restricted pair-cylinder prohibition from Paper179/CCA11, beyond separate residue guards. General forbidden gap/triple O; CCA08–10 exact residual protection."
+    },
+    {
+      "id": "LC03",
+      "axis": "LC",
+      "target": "Forbid a specified admissible mixed triple (e.g. C,D,C at offsets 0,h1,h2), with all-pair vs consecutive requirement explicit",
+      "evidence_and_status": "O."
+    },
+    {
+      "id": "LC04",
+      "axis": "LC",
+      "target": "Mixed cluster bound strictly below strongest separate occupancy benchmark for same neighborhood",
+      "evidence_and_status": "O; ensure a genuine gain, not substitution."
+    },
+    {
+      "id": "LC05",
+      "axis": "LC",
+      "target": "Uniform bound on number of opposite-type neighbors in expanding windows, stronger than separate power packing",
+      "evidence_and_status": "O."
+    },
+    {
+      "id": "LC06",
+      "axis": "LC",
+      "target": "Relative fraction of minima participating in any fixed-size mixed cluster tends to zero",
+      "evidence_and_status": "O; C15 implies this if total infinite."
+    },
+    {
+      "id": "LC07",
+      "axis": "LC",
+      "target": "Large homogeneous vs mixed clusters must have systematically different gap/height profiles",
+      "evidence_and_status": "O, formulate a fixed parameter inequality."
+    },
+    {
+      "id": "LC08",
+      "axis": "LC",
+      "target": "Mixed clusters eventually vanish for each fixed h / L",
+      "evidence_and_status": "Equivalent to MX05 / MX08 for those metrics."
+    },
+    {
+      "id": "LC09",
+      "axis": "LC",
+      "target": "Mixed graph has bounded matching number at unrestricted tail or at an actually forced neighborhood scale",
+      "evidence_and_status": "Unrestricted complete bipartite version equivalent C15; fixed h bounded matching much weaker. O arithmetic."
+    },
+    {
+      "id": "OS01",
+      "axis": "OS",
+      "target": "Nontrivial constraints on pair frequencies CC/CD/DC/DD beyond binary flow identity",
+      "evidence_and_status": "E binary flow identity; CCA12 exact cycle-frequency polytope for finite hypothetical bans. O ordinary arithmetic gain."
+    },
+    {
+      "id": "OS02",
+      "axis": "OS",
+      "target": "Specified mixed word u of length≥3 has zero asymptotic frequency",
+      "evidence_and_status": "O; C15 sufficient."
+    },
+    {
+      "id": "OS03",
+      "axis": "OS",
+      "target": "A specified mixed word length≥3 occurs only finitely often",
+      "evidence_and_status": "O arithmetic. CCA06 finite-SCC criterion; #98 OCM32 and CCA12 establish countable eventual-ban and closed local-frequency finite-witness endpoints."
+    },
+    {
+      "id": "OS04",
+      "axis": "OS",
+      "target": "Eventually no arbitrarily long alternating blocks (bounded alternating run length)",
+      "evidence_and_status": "O; C15 implies tail form."
+    },
+    {
+      "id": "OS05",
+      "axis": "OS",
+      "target": "Restrictions on shortest recurring homogeneous run; e.g. no isolated D at large ranks (CDC eventually forbidden)",
+      "evidence_and_status": "Same statement as OS03 for CDC, alias not new theorem."
+    },
+    {
+      "id": "OS06",
+      "axis": "OS",
+      "target": "Under joint infinity, homogeneous runs of at least one type / both types have unbounded length",
+      "evidence_and_status": "O; conditional on joint infinity and may be vacuous under C15."
+    },
+    {
+      "id": "OS07",
+      "axis": "OS",
+      "target": "Uniform upper on C-runs / D-runs / both, including terminal infinite run",
+      "evidence_and_status": "O; complementary proliferation condition, NOT implied by C15."
+    },
+    {
+      "id": "OS08",
+      "axis": "OS",
+      "target": "Switch density $r(n)/n$ has zero liminf or zero limit (separate)",
+      "evidence_and_status": "O arithmetic; CCA12 exact minimum switch-cycle mean under finite bans, zero-density vs finite switches distinct."
+    },
+    {
+      "id": "OS09",
+      "axis": "OS",
+      "target": "Tail/recurrent factor language has a forbidden word; full factor language variant separately",
+      "evidence_and_status": "O arithmetic; CCA06 finite-SCC, #98 OCM32 countable eventual-ban endpoint and CCA12 closed local-frequency extension."
+    },
+    {
+      "id": "OS10",
+      "axis": "OS",
+      "target": "Zero symbolic entropy, $\\lim \\log p(k)/k=0$",
+      "evidence_and_status": "O; subexponential (strict entropy <log 2 is weaker)."
+    },
+    {
+      "id": "OS11",
+      "axis": "OS",
+      "target": "Polynomial then linear factor complexity (distinct rate classes)",
+      "evidence_and_status": "O; upper bound alone not arithmetic progress."
+    },
+    {
+      "id": "OS12",
+      "axis": "OS",
+      "target": "Bounded factor complexity, equivalently eventual periodicity for infinite one-sided sequence",
+      "evidence_and_status": "O; standard combinatorics, no ordinary theorem."
+    },
+    {
+      "id": "OS13",
+      "axis": "OS",
+      "target": "Exclude nonconstant eventual periodicity under joint infinity",
+      "evidence_and_status": "O; complementary to OS12; CCA12 identifies four minimal nonvacuous mixed-triple pairs forcing eventual alternation conditional joint infinity."
+    },
+    {
+      "id": "OS14",
+      "axis": "OS",
+      "target": "Finitely many type switches / eventual single type or finite word",
+      "evidence_and_status": "O, C15."
+    },
+    {
+      "id": "FR01",
+      "axis": "FR",
+      "target": "Exclude convergence to a specified interior frequency (e.g. 1/2), or restrict frequency limit set",
+      "evidence_and_status": "O ordinary; CCA12 completely characterizes limiting frequency vectors in finite allowed word graphs."
+    },
+    {
+      "id": "FR02",
+      "axis": "FR",
+      "target": "Rank frequency converges (to unspecified value)",
+      "evidence_and_status": "O, distinct from imbalance."
+    },
+    {
+      "id": "FR03",
+      "axis": "FR",
+      "target": "$\\liminf b(n)/n=0$",
+      "evidence_and_status": "O; allows oscillating dominance."
+    },
+    {
+      "id": "FR04",
+      "axis": "FR",
+      "target": "$b(n)/n\\to0$",
+      "evidence_and_status": "O; then one fixed type has zero relative frequency, since fractions change O(1/n)."
+    },
+    {
+      "id": "FR05",
+      "axis": "FR",
+      "target": "Minority rank count has a power saving",
+      "evidence_and_status": "O."
+    },
+    {
+      "id": "FR06",
+      "axis": "FR",
+      "target": "Minority rank count subpower, polylog, subpolylog (record class)",
+      "evidence_and_status": "O."
+    },
+    {
+      "id": "FR07",
+      "axis": "FR",
+      "target": "Bounded minority rank count",
+      "evidence_and_status": "O, C15."
+    },
+    {
+      "id": "FR08",
+      "axis": "FR",
+      "target": "Both integer-scale upper counting dimensions cannot be positive",
+      "evidence_and_status": "O, CSP R8; distinct from rank imbalance and not inferred from FR03/04."
+    },
+    {
+      "id": "FR09",
+      "axis": "FR",
+      "target": "Type-switch frequency vs minority frequency, asymmetry, oscillation",
+      "evidence_and_status": "E switch/minority relation; CCA12 robust bound on switches in terms of forbidden occurrences for decisive finite mixed bans. O arithmetic gain."
+    },
+    {
+      "id": "SC01",
+      "axis": "SC",
+      "target": "Uniform integer-shell occupancy",
+      "evidence_and_status": "P/W type-blind bound, SP02/03."
+    },
+    {
+      "id": "SC02",
+      "axis": "SC",
+      "target": "Bounds on mixed births in fixed multiplicative shells beyond independent estimates",
+      "evidence_and_status": "O."
+    },
+    {
+      "id": "SC03",
+      "axis": "SC",
+      "target": "Infinitely many unmixed shells for a specified L",
+      "evidence_and_status": "O; includes empty shells, weaker than SC04."
+    },
+    {
+      "id": "SC04",
+      "axis": "SC",
+      "target": "Among occupied shells, mixed shells have zero frequency (liminf vs limit)",
+      "evidence_and_status": "O, define denominator; no implication from integer density zero."
+    },
+    {
+      "id": "SC05",
+      "axis": "SC",
+      "target": "Mixed shells have zero asymptotic grid/log-time frequency among all shells",
+      "evidence_and_status": "O; different from SC04."
+    },
+    {
+      "id": "SC06",
+      "axis": "SC",
+      "target": "Only finitely many mixed fixed-grid shells for each specified fixed L",
+      "evidence_and_status": "O; for all real periods equivalent to MX08 (CCA02); one fixed grid can conceal nearby pairs."
+    },
+    {
+      "id": "SC07",
+      "axis": "SC",
+      "target": "Every fixed sliding relative window eventually unmixed",
+      "evidence_and_status": "O, equivalent MX08."
+    },
+    {
+      "id": "SC08",
+      "axis": "SC",
+      "target": "At least one type is finite or has unbounded multiplicative successive gaps",
+      "evidence_and_status": "O; MX08 under joint infinity forces unbounded multiplicative gaps in BOTH types bracketing opposite-type births (CCA02)."
+    },
+    {
+      "id": "SC09",
+      "axis": "SC",
+      "target": "Restrictions on bursts/recurrence across scales; joint occupancy in multiple windows",
+      "evidence_and_status": "O; quantify shell gaps or finite motifs."
+    },
+    {
+      "id": "SC10",
+      "axis": "SC",
+      "target": "Restrict higher/lower cutoffs of actual old rays conditional on a new cycle birth",
+      "evidence_and_status": "W #93 MP/CRW/ISC/MADC/SCC; CCA34 bounded reciprocal occupation implies O(log H) future phases; CCA35 near-critical old-record labels supply deep virtual return or many true future phases. Reduced-period coverage/independent sparse-label complement O. CCA39 subpower-cap multiple distinct exits or virtual return; reduced phase coverage open."
+    },
+    {
+      "id": "BD01",
+      "axis": "BD",
+      "target": "Each full component infinite; polynomial lower growth for fixed target",
+      "evidence_and_status": "E doubling; P Krasikov–Lagarias fixed-unit ≥X^.84 eventually, onset depends on target."
+    },
+    {
+      "id": "BD02",
+      "axis": "BD",
+      "target": "Every fixed component positive lower natural density",
+      "evidence_and_status": "R (PD), no uniform constant; E transfer because every component contains unit."
+    },
+    {
+      "id": "BD03",
+      "axis": "BD",
+      "target": "Existence of log densities / canonical component measure",
+      "evidence_and_status": "R/W canonical full-basin log law; CCA13 forward-phase-bounded-below D sets log-null from published Tao; CCA14 fixed phase quotient allocation C on BC. Keep full and phase density distinct."
+    },
+    {
+      "id": "BD04",
+      "axis": "BD",
+      "target": "Existence of natural densities of all invariant unions / component distributions",
+      "evidence_and_status": "R/C natural basin distributions; CCA15 fixed finite phase quotient natural allocation conditional BC without assuming component density existence. Whole future D half-set natural-null conditional NT."
+    },
+    {
+      "id": "BD05",
+      "axis": "BD",
+      "target": "Total exceptional seed upper density strictly below one",
+      "evidence_and_status": "R/C from positive density of known basin (PD or explicit convergence)."
+    },
+    {
+      "id": "BD06",
+      "axis": "BD",
+      "target": "High-minimum tail mass tends to zero",
+      "evidence_and_status": "P logarithmic via Tao; R natural power via NASH."
+    },
+    {
+      "id": "BD07",
+      "axis": "BD",
+      "target": "Quantitative tail decay (power, superpower, faster scales); uniform finite-X versions separate",
+      "evidence_and_status": "R NASH exponent ~3.5e−6; stronger R Wren transfer, no cold audit."
+    },
+    {
+      "id": "BD08",
+      "axis": "BD",
+      "target": "Individual mass upper/lower as function of full min and structural geometry, uniform target constants",
+      "evidence_and_status": "R/C root bounds; CCA13–15 phase-mass geometry; CCA36 conditional J05 positive-log-mass consumer bounds backward amplitude growth rate. Uniform full-min relative lower O."
+    },
+    {
+      "id": "BD09",
+      "axis": "BD",
+      "target": "Bound number of components of mass ≥epsilon",
+      "evidence_and_status": "E using sum of lower densities≤1. Upper densities cannot simply sum; for natural density existence use exact additive masses."
+    },
+    {
+      "id": "BD10",
+      "axis": "BD",
+      "target": "Restrict ratios of successive masses in minimum order (monotonicity, bounded ratios, decay)",
+      "evidence_and_status": "O; specify each type, .either and mixed adjacency."
+    },
+    {
+      "id": "BD11",
+      "axis": "BD",
+      "target": "Type-sensitive mass-vs-minimum laws and density ranking",
+      "evidence_and_status": "Partial C CCA13–15 type-specific phase density; CCA36 under J05 and positive log mass, backward virtual odd density liminf>=1/2, high incoming grades if smaller backward expansion. Full-min density law O."
+    },
+    {
+      "id": "BD12",
+      "axis": "BD",
+      "target": "Additional density-space separation: cross-type ratios eventually bounded away from one /→infinity, for high minima",
+      "evidence_and_status": "O; use positive weights and ratio max/min. Avoid absolute gaps→infinity for masses≤1 (impossible for infinite population)."
+    },
+    {
+      "id": "BD13",
+      "axis": "BD",
+      "target": "Joint density tradeoff beyond separate or additive bounds, or geometry-conditioned cap",
+      "evidence_and_status": "W/C CCA14/15 joint phase concentration and deficient-quotient mass upper (BC); full-basin mixed density tradeoff O. CCA16 no future-phase lower from PD."
+    },
+    {
+      "id": "BD14",
+      "axis": "BD",
+      "target": "Uniform positive mass floor for specified type or disjunction of types",
+      "evidence_and_status": "O; implies corresponding finite count. Under PD, finite family also has positive floor (if nonempty)."
+    },
+    {
+      "id": "BD15",
+      "axis": "BD",
+      "target": "One type has zero tail density at some fixed minimum cutoff",
+      "evidence_and_status": "C on PD exactly C15 for upper or lower natural density; O."
+    },
+    {
+      "id": "BD16",
+      "axis": "BD",
+      "target": "Both types eventually zero tail mass / all exception mass zero",
+      "evidence_and_status": "C on PD finite total / Collatz respectively; O."
+    },
+    {
+      "id": "BD17",
+      "axis": "BD",
+      "target": "Density anti-sparsity: under joint infinity arbitrarily small comparable cross-type positive masses or specified compulsory decay constraint",
+      "evidence_and_status": "O; complementary to BD12."
+    },
+    {
+      "id": "DY01",
+      "axis": "DY",
+      "target": "Every progression meets every full component; thickness",
+      "evidence_and_status": "P Monks sufficiency; W OCM25 relative thickness (review scope); does not imply min residues or density."
+    },
+    {
+      "id": "DY02",
+      "axis": "DY",
+      "target": "Each fixed full component intersects every sufficiently high relative interval of ratio 1+epsilon; finite families simultaneous",
+      "evidence_and_status": "E logarithmic phase construction, logic note."
+    },
+    {
+      "id": "DY03",
+      "axis": "DY",
+      "target": "Each divergent ray crosses every large height with bounded overshoot",
+      "evidence_and_status": "E actual shortcut ratio≤3/2+o(1), no min-birth frequency."
+    },
+    {
+      "id": "DY04",
+      "axis": "DY",
+      "target": "Uniform shrinking-window recurrence and target-dependent onset",
+      "evidence_and_status": "W CCA05/CT43 shrinking windows; CCA18 distinct future phases and common-clock banks (credit CE98/IG99); CCA19 full quotient recurrence at exponential onset. Polynomial width/period-cap coverage O."
+    },
+    {
+      "id": "DY05",
+      "axis": "DY",
+      "target": "Arithmetic relation among closely placed independent physical seeds/branches, especially cross-type",
+      "evidence_and_status": "W local conditional/finite mergers; O general."
+    },
+    {
+      "id": "DY06",
+      "axis": "DY",
+      "target": "Restricted cycles by period/number of descents/extrema",
+      "evidence_and_status": "P restricted published cycle exclusions (Hercher corrected <=91 local minima); R recent Lean m<=100 report conditional finite verification, not independently rebuilt. Unrestricted period/profile coverage O."
+    },
+    {
+      "id": "DY07",
+      "axis": "DY",
+      "target": "Global restrictions on effective cycle height, period, defect, shape; actual divergent excursion/run/return classes",
+      "evidence_and_status": "W/R restricted. Distinguish core-min/onset vs full-min; see E06–07."
+    },
+    {
+      "id": "DY08",
+      "axis": "DY",
+      "target": "Quantitative control of growing complexity, locked profiles and scale-aware witnesses",
+      "evidence_and_status": "W CCA29 universal no0000; CCA25 separated-zero realization; #100 CE116/117 stronger high-run multiple-zero exclusion; CCA33 isolated-zero short r1 allowed if all run-start U−1<=2, actual realization and new periodic family exclusion. General nonuniform-width virtual words O. CCA37 floor-conditioned long minimum-strand population bound; CCA40 exact double-zero birth/exit multiplicity and compulsory multi-odd pair."
+    },
+    {
+      "id": "DY09",
+      "axis": "DY",
+      "target": "Decompose all components into controlled classes with a bounded/count-sensitive residual",
+      "evidence_and_status": "O; cannot union infinitely many fixed-parameter estimates."
+    },
+    {
+      "id": "DY10",
+      "axis": "DY",
+      "target": "Actual independent ray occupation/record burden, recurring old rays at new cyclic births",
+      "evidence_and_status": "W #93 restricted actual profiles; CCA34 exact reciprocal occupation endpoint and fast-growth equivalence; CCA35 compulsory high-occupation duty cycle and return/phase alternative outside smaller selected count. Compulsory normalized low-rank share O. CCA39 subpower-cap return or multiple distinct actual strand exits, not merely phase supply."
+    },
+    {
+      "id": "DY11",
+      "axis": "DY",
+      "target": "Whole-component (not arbitrary target) selection with good witnesses or bound the complement",
+      "evidence_and_status": "W IG106 near-min break or restricted count; CCA29/30 actual short pairs/young births; CCA34 actual full-min fast-sector power saving; CCA35 near-min high-occupation or return/phase witness. General collision-bearing upper and late onset O. CCA37–38 actual two-ended birth/exit clocks O(loglog M) and polylog rank outside arbitrary log-power exceptional count; CCA40 compulsory multi-odd pair and finite-sieve obstruction."
+    },
+    {
+      "id": "DY12",
+      "axis": "DY",
+      "target": "Physical adjacency label graph: infinitely recurring boundary edges, fixed-pair edges vs moving labels, finite-family type contacts",
+      "evidence_and_status": "W CCA05 (credit #78 CT43 inverse phase nets) actual shrinking-window boundary lower; CCA14/15 C on BC joint timing-phase concentration upper. Direct arbitrary mixed contacts O."
+    },
+    {
+      "id": "CP01",
+      "axis": "CP",
+      "target": "Fixed-target lower cost and finite family additive disjoint packing",
+      "evidence_and_status": "P/E and W relative variants."
+    },
+    {
+      "id": "CP02",
+      "axis": "CP",
+      "target": "Uniform relative root-dependent lower cost, all finite families and controlled onset",
+      "evidence_and_status": "W/C KL relative consumers; verify exact hypotheses."
+    },
+    {
+      "id": "CP03",
+      "axis": "CP",
+      "target": "Normalize repeated visits / overlap within one component; independent labels counted once",
+      "evidence_and_status": "W CCA29/30 collision receiver and age, CCA34 exact tail and ghost-boundary criterion, CCA35 one-label reciprocal occupation resource; large virtual U does NOT imply large actual sheet size. General selected collision incidence/upper O. CCA37–39 mixed-adic lifetime count and distinct exit witness lower; CCA40 exact birth/death flux and protected finite short-collision saturation."
+    },
+    {
+      "id": "CP04",
+      "axis": "CP",
+      "target": "Same-clock cycle-conditioned actual protected path capacity, stronger than independent packing",
+      "evidence_and_status": "W #93 MP/CRW/ISC/MADC/SCC restricted mixed capacity; CCA36 classical floor-safe inverse certificate strengthens compatible lattice upper; CCA34/35 calibrated phase-supply split. No uniform reduced-residue coverage or sparse complement upper. CCA38–39 actual restricted near-min and subpower-cap old-record collision supply; selector and reduced residue transfer open."
+    },
+    {
+      "id": "CP05",
+      "axis": "CP",
+      "target": "Type-dependent shared charge; actual mixed constraint nonredundant vs separate strongest bounds",
+      "evidence_and_status": "W #93 restricted mixed upper; CCA24 low-peak repeated-word matching; CCA36 sharper inverse-dominance near-contact upper with existing selector guards. CCA35 return/occupation alternative does not force mixed contact; arbitrary mixed upper O."
+    },
+    {
+      "id": "CP06",
+      "axis": "CP",
+      "target": "Reusable conditioned contraction or rank reduction, with actual surviving labels and uniform accumulated errors",
+      "evidence_and_status": "O; NEG finite prefix / fixed shift / scalar / spectral walls."
+    },
+    {
+      "id": "CP07",
+      "axis": "CP",
+      "target": "Nonvanishing normalized cost per independent component or mixed pair / bounded actual rank",
+      "evidence_and_status": "O; CP01 alone can decay with root."
+    },
+    {
+      "id": "CP08",
+      "axis": "CP",
+      "target": "Independently finite shared capacity of same quantity, enough to bound component count / minority",
+      "evidence_and_status": "O; exact kernel/cokernel dimensions not proof."
+    },
+    {
+      "id": "CP09",
+      "axis": "CP",
+      "target": "Mixed product/count inequality stronger than product of separate counts",
+      "evidence_and_status": "O; specify an actual additional saving, not product factorization."
+    },
+    {
+      "id": "CP10",
+      "axis": "CP",
+      "target": "Paired/minority moment near zero or bounded cumulative old-ray interaction at cyclic birth scales",
+      "evidence_and_status": "W exact equivalence/criterion, O actual upper."
+    },
+    {
+      "id": "AR01",
+      "axis": "AR",
+      "target": "Joint infinity forces infinitely many cross pairs within a specified fixed additive distance",
+      "evidence_and_status": "O; complements MX05."
+    },
+    {
+      "id": "AR02",
+      "axis": "AR",
+      "target": "Joint infinity forces fixed relative proximity or one type has bounded multiplicative gaps",
+      "evidence_and_status": "O; complements MX08."
+    },
+    {
+      "id": "AR03",
+      "axis": "AR",
+      "target": "Joint infinity forces specified recurrent mixed word length≥3 or unbounded alternating blocks",
+      "evidence_and_status": "E disjunctive recurrence of extension triples under joint infinity (CCA06); O specified word forcing. OCM32/CCA12 limit of eventual-ban catalogues."
+    },
+    {
+      "id": "AR04",
+      "axis": "AR",
+      "target": "Joint infinity forces positive upper switch frequency or positive upper minority rank proportion",
+      "evidence_and_status": "E/C abstract receiver: CCA12 gives positive minimum switch rate or eventual alternation from certain hypothetical bans; ordinary arithmetic antecedents O."
+    },
+    {
+      "id": "AR05",
+      "axis": "AR",
+      "target": "Joint infinity forces positive counting-dimension gap for minority (or prescribed weaker growth floor)",
+      "evidence_and_status": "O; complements SP05.M/FR08 where appropriate."
+    },
+    {
+      "id": "AR06",
+      "axis": "AR",
+      "target": "Infinite type must have anti-lacunarity in multiplicative/power scales, or specified growth/recurrence law",
+      "evidence_and_status": "Partial W universal no0000 CCA29; CCA36 published-input v>= (14/29)L−34 on every actual virtual interval; CCA34 sum 1/V diverges, CCA35 high V duty cycle in near-critical class. Full-min birth anti-lacunarity O."
+    },
+    {
+      "id": "AR07",
+      "axis": "AR",
+      "target": "Any exception forces another independent exceptional component",
+      "evidence_and_status": "O; inverse branches remain same component."
+    },
+    {
+      "id": "AR08",
+      "axis": "AR",
+      "target": "A cyclic/divergent exception forces another of same type",
+      "evidence_and_status": "O."
+    },
+    {
+      "id": "AR09",
+      "axis": "AR",
+      "target": "An exception of one type forces existence of other type",
+      "evidence_and_status": "O."
+    },
+    {
+      "id": "AR10",
+      "axis": "AR",
+      "target": "Exception implies infinitely many total / infinitely many same-type components",
+      "evidence_and_status": "O; NEG polynomial-germ amplification architecture MR."
+    },
+    {
+      "id": "AR11",
+      "axis": "AR",
+      "target": "Infinity of one type implies infinity of other",
+      "evidence_and_status": "O; bounded opposite run lengths imply appropriate direction."
+    },
+    {
+      "id": "AR12",
+      "axis": "AR",
+      "target": "Any exception implies joint infinity",
+      "evidence_and_status": "O; with C15 proves Collatz."
+    },
+    {
+      "id": "K01",
+      "axis": "K",
+      "target": "At most countable",
+      "evidence_and_status": "E trivial."
+    },
+    {
+      "id": "K02",
+      "axis": "K",
+      "target": "NOT(C=∞ AND D=∞), equivalently min(C,D)<∞",
+      "evidence_and_status": "O; principal C15 / CSP K4.1."
+    },
+    {
+      "id": "K03",
+      "axis": "K",
+      "target": "Explicit finite mixed corner excluded: C<a or D<b, positive finite a,b",
+      "evidence_and_status": "O; stronger than K02."
+    },
+    {
+      "id": "K04",
+      "axis": "K",
+      "target": "Infinite C implies D≤b (or vice versa) for a fixed finite b",
+      "evidence_and_status": "O; stronger than K02."
+    },
+    {
+      "id": "K05",
+      "axis": "K",
+      "target": "No coexistence: C=0 or D=0",
+      "evidence_and_status": "O; incomparable with finite total."
+    },
+    {
+      "id": "K06",
+      "axis": "K",
+      "target": "C finite",
+      "evidence_and_status": "O."
+    },
+    {
+      "id": "K07",
+      "axis": "K",
+      "target": "D finite",
+      "evidence_and_status": "O."
+    },
+    {
+      "id": "K08",
+      "axis": "K",
+      "target": "Both finite",
+      "evidence_and_status": "O; K06 and K07."
+    },
+    {
+      "id": "K09",
+      "axis": "K",
+      "target": "Explicit finite separate/total/weighted counts",
+      "evidence_and_status": "O; parameter families, preserve exact forbidden configurations."
+    },
+    {
+      "id": "K10",
+      "axis": "K",
+      "target": "C=0",
+      "evidence_and_status": "O; not finite total."
+    },
+    {
+      "id": "K11",
+      "axis": "K",
+      "target": "D=0",
+      "evidence_and_status": "O; not finite total."
+    },
+    {
+      "id": "K12",
+      "axis": "K",
+      "target": "At most one exceptional component (C+D≤1)",
+      "evidence_and_status": "O."
+    },
+    {
+      "id": "K13",
+      "axis": "K",
+      "target": "C=D=0, K=1, ordinary Collatz",
+      "evidence_and_status": "O."
+    }
+  ]
+}
