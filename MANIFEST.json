@@ -3944,13 +3944,18 @@
     },
     {
       "path": "research/investigations/controlled-inverse-capacity/README.md",
-      "bytes": 4823,
-      "sha256": "99d969e8c515824fbd8f2a0553dec044dc5ff95be0b0b123a2e80463b5691865"
+      "bytes": 6590,
+      "sha256": "dda8a395c9e20b3d9f2d5b42bb15dcd296b640bbde41f632b19ecec795b46cab"
     },
     {
       "path": "research/investigations/controlled-inverse-capacity/one-block.md",
       "bytes": 13533,
       "sha256": "6ce128ceeed7c32f923bd05cbed121cc387113a68beecdadaee75913a1907661"
+    },
+    {
+      "path": "research/investigations/controlled-inverse-capacity/sparse-even-decoding.md",
+      "bytes": 22406,
+      "sha256": "0e7b5d4896ff90cb16c86dfbee8e37e18d8cd4bf2fb10f2ec4decbf00f107ef4"
     },
     {
       "path": "research/investigations/controlled-inverse-capacity/suffix-and-clocks.md",
@@ -3959,8 +3964,8 @@
     },
     {
       "path": "research/investigations/controlled-inverse-capacity/verification.md",
-      "bytes": 2483,
-      "sha256": "22be55b1dd040d019df54f1348fb677cd48e298f9276672a5a0ef3755c050044"
+      "bytes": 4240,
+      "sha256": "e28079c8e1b91213db16c44cbc654e6b808e795adb8985bd2f914cf2eec87bda"
     },
     {
       "path": "research/investigations/controlled-inverse-capacity/verify_ce100_104.js",
@@ -3968,9 +3973,24 @@
       "sha256": "55d781c4ce00fa6dcf724a6844b07221b4e6917ac5c145bdaa5f70a895e9b260"
     },
     {
+      "path": "research/investigations/controlled-inverse-capacity/verify_ce106_110.js",
+      "bytes": 7795,
+      "sha256": "c493a9e832100e566e71283443918f4b39bc9f509664761832523b665d6970f6"
+    },
+    {
+      "path": "research/investigations/controlled-inverse-capacity/verify_ce111_114.js",
+      "bytes": 4442,
+      "sha256": "57db8e75e4f042f3f755e3e23cb077c978df7df1b4a94b94426eff3ce536014f"
+    },
+    {
       "path": "research/investigations/controlled-inverse-capacity/verify_ce96_99.js",
       "bytes": 4812,
       "sha256": "e3cb88bc8197dc5f427a7c843a71f8e9c8fa533168c2de88761724ff7dbe860a"
+    },
+    {
+      "path": "research/investigations/controlled-inverse-capacity/virtual-realization.md",
+      "bytes": 19936,
+      "sha256": "9829a31519daef92140c105b377d053265752cef72a949f3a1428c0536333dda"
     },
     {
       "path": "research/investigations/seven-step-capture.md",
