@@ -3944,13 +3944,23 @@
     },
     {
       "path": "research/investigations/controlled-inverse-capacity/README.md",
-      "bytes": 6589,
-      "sha256": "0cd8bf3c3d3892ba69961716e4acc973ffbec7b9713c97d457a53e5ed04f42b1"
+      "bytes": 8730,
+      "sha256": "52a67399cbaeae9ba392b2803b7bdff099dd6e13dbbf246ccb208cbc0b33040b"
     },
     {
       "path": "research/investigations/controlled-inverse-capacity/one-block.md",
       "bytes": 13533,
       "sha256": "6ce128ceeed7c32f923bd05cbed121cc387113a68beecdadaee75913a1907661"
+    },
+    {
+      "path": "research/investigations/controlled-inverse-capacity/reciprocal-capacity.md",
+      "bytes": 21929,
+      "sha256": "6976c13feeb0f25e82128c297daf2142a03e1dc0a7c8b9954e5a823fc90a888a"
+    },
+    {
+      "path": "research/investigations/controlled-inverse-capacity/signed-carries.md",
+      "bytes": 26788,
+      "sha256": "1184ce6eb6577fef0e2f19af16ee845c604233c374d734b7ed881f92b2f01322"
     },
     {
       "path": "research/investigations/controlled-inverse-capacity/sparse-even-decoding.md",
@@ -3964,8 +3974,8 @@
     },
     {
       "path": "research/investigations/controlled-inverse-capacity/verification.md",
-      "bytes": 4240,
-      "sha256": "e28079c8e1b91213db16c44cbc654e6b808e795adb8985bd2f914cf2eec87bda"
+      "bytes": 6613,
+      "sha256": "a91a15fc459bf2c1919ced048fe2158168bba52ad4df9187e87f926768305d21"
     },
     {
       "path": "research/investigations/controlled-inverse-capacity/verify_ce100_104.js",
@@ -3981,6 +3991,16 @@
       "path": "research/investigations/controlled-inverse-capacity/verify_ce111_114.js",
       "bytes": 4442,
       "sha256": "57db8e75e4f042f3f755e3e23cb077c978df7df1b4a94b94426eff3ce536014f"
+    },
+    {
+      "path": "research/investigations/controlled-inverse-capacity/verify_ce115_121.js",
+      "bytes": 6976,
+      "sha256": "ba0379318e482e4c9c5eb09a01ff61da020790a6fd15d1dccd00fc899b995f1a"
+    },
+    {
+      "path": "research/investigations/controlled-inverse-capacity/verify_ce122_126.js",
+      "bytes": 6015,
+      "sha256": "24f262b627785345de9aeaeaa33c23a612a79b2263a1ad47bafd6f940122eee3"
     },
     {
       "path": "research/investigations/controlled-inverse-capacity/verify_ce96_99.js",
