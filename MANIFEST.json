@@ -3944,8 +3944,8 @@
     },
     {
       "path": "research/investigations/inverse-gain-collision-banks/README.md",
-      "bytes": 7748,
-      "sha256": "16aaa9b1c787f25ea39a7f1f5b866de80140862f706a304ec2dc2f1e5afeb3fc"
+      "bytes": 9899,
+      "sha256": "18070779d1615e175fc2a1121546522543ceabf8ed4ea05a19438dfb44caf4df"
     },
     {
       "path": "research/investigations/inverse-gain-collision-banks/collision-banks.md",
@@ -3978,6 +3978,16 @@
       "sha256": "2424340e521107e9745d098e5e405f2d678f1175364a16a3d5ba3959a2b9ab20"
     },
     {
+      "path": "research/investigations/inverse-gain-collision-banks/ig132_137_verify.txt",
+      "bytes": 867,
+      "sha256": "84669ac49df6ce28f21ddc4555ed576f930e6dd14d73a1d7ea0d17d259645371"
+    },
+    {
+      "path": "research/investigations/inverse-gain-collision-banks/matched-affinity-and-common-terminal.md",
+      "bytes": 30781,
+      "sha256": "ae407b24096aee617e370caee04b14b902a8ed4e59adbd4248dbc7f26805039e"
+    },
+    {
       "path": "research/investigations/inverse-gain-collision-banks/multi-anchor-correction.md",
       "bytes": 16069,
       "sha256": "1eb0440b66be3beaddcbfbe67531da67f41a380d3d8de0d6bc52366d180922a0"
@@ -3989,8 +3999,8 @@
     },
     {
       "path": "research/investigations/inverse-gain-collision-banks/verification.md",
-      "bytes": 5577,
-      "sha256": "3723e491abcedc52ae9404a3295038e11faa539a580206d212b015035960b2f1"
+      "bytes": 7582,
+      "sha256": "fd618d78ed3d342de36ad412fe677c86dc0ddd04bb95189798c8e45fdafb12b8"
     },
     {
       "path": "research/investigations/inverse-gain-collision-banks/verify_ig104_107.js",
@@ -4006,6 +4016,11 @@
       "path": "research/investigations/inverse-gain-collision-banks/verify_ig127_131.js",
       "bytes": 4112,
       "sha256": "8545ee702d46bced7acc4cdaf6ba0e2313510588d1a203187c6cdecd3c40a7d7"
+    },
+    {
+      "path": "research/investigations/inverse-gain-collision-banks/verify_ig132_137.js",
+      "bytes": 7527,
+      "sha256": "cebd598ef3f5e33b886d99ecbe7654db22609faccba173f939d7226f7e55241c"
     },
     {
       "path": "research/investigations/seven-step-capture.md",
