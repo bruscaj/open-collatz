@@ -6,14 +6,18 @@ test("counterexample catalogue renders source fields, filters, deep links and mo
   await page.setViewportSize({width:390,height:844});
   await page.goto("counterexamples.html#K02");
   await expect(page.locator("#K02")).toBeVisible();
+  await expect(page.getByRole("combobox",{name:"Research track",exact:true})).toBeVisible();
+  await expect(page.getByRole("combobox",{name:"Historical coverage disposition",exact:true})).toBeVisible();
   const rows=page.locator(".catalogue-target");
   const total=await rows.count();
-  expect(total).toBeGreaterThan(0);
+  expect(total).toBe(139);
+  await expect(page.locator(".catalogue-track")).toHaveCount(12);
+  await expect(page.locator("#snapshot-status")).toContainText(/Review preview|Source snapshot/);
   await expect(page.locator("#catalogue-count")).toHaveText(total+" of "+total+" target families.");
-  await page.getByLabel("Research track",{exact:true}).selectOption("GP");
+  await page.getByRole("combobox",{name:"Research track",exact:true}).selectOption("GP");
   await expect(page.locator("#GP04")).toBeVisible();
   await expect(page.locator("#K02")).toBeHidden();
-  await page.getByLabel("Historical coverage disposition",{exact:true}).selectOption("open");
+  await page.getByRole("combobox",{name:"Historical coverage disposition",exact:true}).selectOption("open");
   expect(await page.locator('.catalogue-target:not([hidden])').count()).toBeGreaterThan(0);
   expect(await page.locator('.catalogue-target:not([hidden]):not([data-axis="GP"][data-disposition="open"])').count()).toBe(0);
   await page.getByLabel("Search IDs, statements, evidence or gaps").fill("no-such-target-987");
@@ -21,7 +25,7 @@ test("counterexample catalogue renders source fields, filters, deep links and mo
   await page.getByRole("button",{name:"Clear filters"}).click();
   await expect(page.locator("#target-search")).toBeFocused();
   await expect(page.locator("#K02")).toBeVisible();
-  await page.getByLabel("Research track",{exact:true}).selectOption("GP");
+  await page.getByRole("combobox",{name:"Research track",exact:true}).selectOption("GP");
   await page.evaluate(()=>{location.hash="DY08"});
   await expect(page.locator("#DY08")).toBeVisible();
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBe(true);
@@ -31,12 +35,14 @@ test("no-JavaScript catalogue has every source target and works from Research", 
   const context=await browser.newContext({javaScriptEnabled:false,baseURL});
   try {
     const page=await context.newPage();
+    await page.goto("index.html");
+    await expect(page.getByRole("link",{name:"Counterexample research catalogue",exact:false})).toHaveAttribute("href","counterexamples.html");
     await page.goto("research.html");
     await page.getByRole("link",{name:/Browse the counterexample target catalogue/}).click();
     await expect(page.locator("#K02")).toBeVisible();
     await expect(page.locator("#catalogue-filters")).toBeHidden();
     const ids=await page.locator(".catalogue-target").evaluateAll(nodes=>nodes.map(n=>n.id));
-    expect(ids.length).toBeGreaterThan(0);
+    expect(ids.length).toBe(139);
     expect(new Set(ids).size).toBe(ids.length);
     await expect(page.locator("#K02 .catalogue-gap")).not.toBeEmpty();
   } finally { await context.close(); }

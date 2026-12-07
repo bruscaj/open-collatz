@@ -83,9 +83,9 @@ ${rows.map(r=>{
 <p class="quickstart-note">Source catalogue ${esc(index.version)} · coverage snapshot ${esc(matrix.date)} · <a href="https://github.com/bruscaj/open-collatz/tree/${revision}">repository revision ${revision.slice(0,12)} ↗</a>. Generated from <a href="${root}TARGET_INDEX.json">target index</a> and <a href="${root}COVERAGE_MATRIX.json">coverage matrix</a>; source wording is retained, including plain-text mathematical notation.</p>
 <h2 class="subheading" id="catalogue">Browse research targets</h2>
 <div class="catalogue-filters" id="catalogue-filters" hidden>
-<label for="target-search">Search IDs, statements, evidence or gaps<input type="search" id="target-search" autocomplete="off"></label>
-<label for="target-axis">Research track<select id="target-axis"><option value="">All tracks</option>${axes}</select></label>
-<label for="target-disposition">Historical coverage disposition<select id="target-disposition"><option value="">All dispositions</option>${opts}</select></label>
+<div class="catalogue-field"><label for="target-search">Search IDs, statements, evidence or gaps</label><input type="search" id="target-search" autocomplete="off"></div>
+<div class="catalogue-field"><label for="target-axis">Research track</label><select id="target-axis"><option value="">All tracks</option>${axes}</select></div>
+<div class="catalogue-field"><label for="target-disposition">Historical coverage disposition</label><select id="target-disposition"><option value="">All dispositions</option>${opts}</select></div>
 <button class="button" type="button" id="target-reset">Clear filters</button>
 </div>
 <p id="catalogue-count" role="status" aria-live="polite">${index.targets.length} target families. Browse by track below.</p>
