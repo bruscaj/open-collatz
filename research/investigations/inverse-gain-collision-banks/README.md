@@ -70,3 +70,15 @@ Pinned later source revision `426216cb58526edc1f062a0ffd6217c8a5de622a` covers I
 Read [matched affinity and common terminal](matched-affinity-and-common-terminal.md). Run `node verify_ig132_137.js`; the [source receipt](ig132_137_verify.txt) is preserved exactly. IG133 removes the physical excursion-height factor only under its normalized gap and matched-history constraints. IG135's reconstruction is a conditional finite reduction of complete low sheets, not a uniform bound on all full-component populations. IG136 shows why merely counting local optimal collisions on the two low-rank wings of the same target cannot close the argument. The remaining inverse-horizon problem requires full maximum-odd-count constraints, not depth-three tests. The [CE128–133 note](../controlled-inverse-capacity/protected-record-bridges.md) is now included; its inherited source dependencies and independent mathematical review remain outstanding.
 
 The public draft now covers IG104–112 and IG117–137 (30 numbered investigations). IG113–116 remains an archival gap. Source revision for this continuation: `05ffd282de05ea1031be7d6e29b6c9c1b6e895c8`. No accepted-claim promotion.
+
+
+## Pruned unit isolation, signed-shadow limits and dual-deficit switches (IG138–149)
+
+| Package | Exact scope |
+| --- | --- |
+| [IG138–143: pruned isolation and signed shadows](pruned-isolation-and-signed-shadows.md) | Finite full/pruned max-score gap, dead-arm compression, compulsory unit pair (sharpened by IG144), all-future isolation conditional on actual grade-bank synchronization, signed nonperiodic decay and negative-cycle eventual periodicity, fixed-shadow lift wall. |
+| [IG144–149: unit flags and dual deficits](unit-flags-and-dual-deficit-switches.md) | Exact two-residue flag, sharp two-clock repair, four-clock compulsory pair; time-adaptive isolation and two-window dual-deficit receiver; scoped local-edit/short-merger obstructions; uniform inverse-certificate slope ceiling (not a matching lower bound). |
+
+IG144 sharpens IG139's compulsory pair from eight to four clocks; IG145 shares IG140's isolation mechanism and adds a simultaneous clock profile. These are not independent duplicates. The positive lifted examples in IG143/148 are finite trajectories, not actual divergent components. IG146 remains an absolute-exception estimate and does not prove a strict full-component exponent or existence of surviving labels. CE142/144 and CCA45–46 proofs are not yet included here; the original inherited scope is retained. See [verification](verification.md#continuation-ig138149) for exact source blobs and replay results. K02 remains open.
+
+This follow-up adds twelve numbered investigations (IG138–149) to the thirty previously staged; IG15–103, IG01–14 and IG113–116 are not supplied by this package. The parent integration remains unchanged. No accepted-claim promotion.
