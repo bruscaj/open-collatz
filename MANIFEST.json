@@ -4013,19 +4013,24 @@
       "sha256": "5c8aa62c21c7beb7b296f67b3a9c30b163cd7717cc5608af3e47e0e75bc7b5fe"
     },
     {
+      "path": "research/programs/ordinary-components/CCA41_CCA44_CRITICAL_ENTROPY_PAIRED_AFFINITY_AND_OUTGOING_CLOCKS.md",
+      "bytes": 17170,
+      "sha256": "22d41cfbf609ccb334079144133a11ed1439c07cee9d4bb9a446858333f25451"
+    },
+    {
       "path": "research/programs/ordinary-components/COVERAGE_MATRIX.json",
-      "bytes": 33744,
-      "sha256": "d2cf6c018af7746ede8d886637b7336dbb8d43b45e29391dd4ccb7f2edb46239"
+      "bytes": 34900,
+      "sha256": "709fc54288b0a878f419830ee4e43958b619b94c9dcccc9e78b0a54ab190f3da"
     },
     {
       "path": "research/programs/ordinary-components/EVIDENCE.md",
-      "bytes": 75909,
-      "sha256": "6ca2ce3b4943d9c8e3c21b63c2c7986403632d94eab7cb78c78c234967383f67"
+      "bytes": 78020,
+      "sha256": "63114a1409227524f80f730312b681016208fc67a5920843efbe500f27371122"
     },
     {
       "path": "research/programs/ordinary-components/LEADERBOARD.md",
-      "bytes": 36953,
-      "sha256": "b4e2f755608d2a8c0ea92ce84f24c8e123b1de3020009a593bd29c1dbcd1662f"
+      "bytes": 37849,
+      "sha256": "a1f4557a98bde5b3b0c27ff7020dd25ffb708140697b092216c969afd4acd9de"
     },
     {
       "path": "research/programs/ordinary-components/LOGIC_AND_BASELINES.md",
@@ -4034,13 +4039,13 @@
     },
     {
       "path": "research/programs/ordinary-components/README.md",
-      "bytes": 14105,
-      "sha256": "1b36427b619e9a4dc9aab4b655d556f8a9316bc5f382d5e9074c995db87ba04f"
+      "bytes": 15350,
+      "sha256": "650c1ecf970883ed994e12ebb2982962a49bf4c5e71c3969b919c3d25350e50c"
     },
     {
       "path": "research/programs/ordinary-components/TARGET_INDEX.json",
-      "bytes": 36022,
-      "sha256": "6a46c2e16bd9bf043fbcf3d03ca8e436727c6a06a9a182e6bc9ad730884219ee"
+      "bytes": 37060,
+      "sha256": "4ccfca2da780db8c15024dc7911cae4a0f6447e55dc9b326bf91c0feefaa4084"
     },
     {
       "path": "research/programs/ordinary-components/proofs.md",
@@ -4049,8 +4054,8 @@
     },
     {
       "path": "research/programs/ordinary-components/verification.md",
-      "bytes": 13657,
-      "sha256": "ea9ed0cff853fb7aafdb6df8985e4cbbc49c3f0e563806b6e58a4bf68bf622e4"
+      "bytes": 15289,
+      "sha256": "679e0ada2d7b1a17f25b6010de319c62557b23b49f30f29da4348fbeff72d2c7"
     },
     {
       "path": "research/programs/ordinary-components/verify.js",
@@ -4106,6 +4111,11 @@
       "path": "research/programs/ordinary-components/verify_cca37_40.js",
       "bytes": 3783,
       "sha256": "18c72ebb9de6a923c83c14914ae1c239e198dafd1de79abcf615a0bba8dd99d2"
+    },
+    {
+      "path": "research/programs/ordinary-components/verify_cca41_44.js",
+      "bytes": 2878,
+      "sha256": "d24bd5ecba014a3de1f853bb8acc492aca1996230efdb0bc556bff756fc2224b"
     },
     {
       "path": "scripts/agent-pilot/README.md",
