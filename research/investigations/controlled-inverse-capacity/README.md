@@ -23,11 +23,20 @@ The question is whether compulsory actual inverse witnesses and uniform capacity
 | CE110 | Minimum-sheet strand age/lifetime and matched-cycle birth/exit obligations, under the stated actual-sheet hypotheses. |
 | CE111–112 | Elementary amplitude foundation and all-depth companion propagation for isolated zeros with at least two intervening ones; independently overlapping CCA/IG results. |
 | CE113–114 | Grade-one physical realization for two-zero blocks with odd runs of length at least seven; restricted onset/full-minimum counts, not unrestricted counts. |
+| CE115 | Exact signed carry transport and correction bounds on actual higher grades. |
+| CE116–117 | Deterministic reset digits and bounded-grade realization in mixed one/two-zero runs (r>=4) and one/two/three-zero runs (r>=6). |
+| CE118–119 | General fixed bounded-zero, sufficiently long odd-run theorem; periodic exclusion, finite-grade transduction and mandatory synchronization. Earlier B=12 collapse is superseded as an ordinary grammar restriction by the universal no-0000 result, but the mechanism remains useful. |
+| CE120–121 | Restricted phase/onset counts, finite terminal reserves and initial short-run restrictions. |
+| CE122–123 | Independent W<=2 isolated-zero realization, guarded finite receiver and restricted language count; overlapping CCA33 credited. |
+| CE124–125 | Scattered reciprocal-tail exponential capacity and marked-window entropy; basic scalar identities and related duty-cycle bounds overlap CCA34–35. |
+| CE126–127 | Integrated exponential moment at one comparable suffix record per independent label, endpoint estimate and sharp abstract/relaxed-method limitations. |
 
 - [CE96–99: one-block saturation and witnesses](one-block.md)
 - [CE100–105: suffix capacity, phase clocks and resonance](suffix-and-clocks.md)
 - [CE106–110: sparse-even decoding and finite optimality](sparse-even-decoding.md)
 - [CE111–114: companion propagation and virtual realization](virtual-realization.md)
+- [CE115–121: signed carries and bounded-zero rigidity](signed-carries.md)
+- [CE122–127: short runs and reciprocal-tail capacity](reciprocal-capacity.md)
 - [Exact replay and provenance](verification.md)
 
 ## Input discipline
@@ -48,3 +57,7 @@ This investigation complements ordinary component-configuration research; it nei
 ## Additional structural review tasks (CE106–114)
 
 Check the shifted-numerator valuation induction and exact finite inverse enumeration independently. The four-even adjacent triple provides a concrete negative control against replacing all-depth minimum amplitude by maximal finite grade. Check the companion-offset propagation, common-future contradiction and grade-one realization against the actual amplitude definitions. The separately derived isolated-zero result is corroboration of overlapping CCA/IG work, not another independent discovery claim. The restricted count requires a bounded-rank onset or the explicit global minimum guard; an arbitrary eventual onset has no known uniform relation to full component minimum. Unrestricted K02 remains open.
+
+## Additional structural review tasks (CE115–127)
+
+Independently review the signed-carry translation, exhaustive bounded-even stopping rule, local table completeness and the common-future synchronization argument. The finite transducer graph alone is not an infinite-tail proof. The universal no-0000 result supersedes large-B grammar screens for actual ordinary virtual words; retain the earlier general mechanism without double counting. In the nonuniform capacity note, verify the shared tail-product identity, one-record-per-label hypothesis, tilted-binomial estimate and Hölder endpoint; do not infer large sheet multiplicity from large correction width. The relaxed scalar and abstract weighted examples delimit the stated method, not actual Collatz dynamics. The remaining high-correction/high-return sector and actual low-rank phase supply remain open.
