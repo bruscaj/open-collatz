@@ -3988,19 +3988,34 @@
       "sha256": "8952fad60808049fed3246a131fc9a2beb3bcdca0ccce51fb9a587d9dcb0f0ed"
     },
     {
+      "path": "research/programs/ordinary-components/CCA21_CCA24_VIRTUAL_CORRECTION_AND_DIGIT_RIGIDITY.md",
+      "bytes": 29599,
+      "sha256": "d5f18fa7d524da73021c15c4e7bf673c27a9f4ffc55d46987ec0c00c24a55240"
+    },
+    {
+      "path": "research/programs/ordinary-components/CCA25_CCA28_FORWARD_GRADE_AND_VIRTUAL_WORD_RIGIDITY.md",
+      "bytes": 31208,
+      "sha256": "952ae3834b03eee04f449f7be2df28ac7b87a24f09b392628fce39fee939a8cc"
+    },
+    {
+      "path": "research/programs/ordinary-components/CCA29_CCA32_UNIVERSAL_VIRTUAL_GRAMMAR_AND_COLLISION_AGE.md",
+      "bytes": 30322,
+      "sha256": "1379506f486ac23a3fe89fb1b167b290dd9065f82c6d79324edf32136b21fc2f"
+    },
+    {
       "path": "research/programs/ordinary-components/COVERAGE_MATRIX.json",
       "bytes": 33744,
       "sha256": "d2cf6c018af7746ede8d886637b7336dbb8d43b45e29391dd4ccb7f2edb46239"
     },
     {
       "path": "research/programs/ordinary-components/EVIDENCE.md",
-      "bytes": 75413,
-      "sha256": "ca9095fd546e786a5b80fef1664940cb11db5c335ff1eff6eb8dacb46e147b9c"
+      "bytes": 75697,
+      "sha256": "485cfe1c5baff717a21604112ab428563d5ca2368ffa427b5c49277f1adf06d7"
     },
     {
       "path": "research/programs/ordinary-components/LEADERBOARD.md",
-      "bytes": 36483,
-      "sha256": "25ddbb0dfe08c98bb0d3f1fed959b3dbd7b52bbe94383e48f36fbf6cd4710c3c"
+      "bytes": 36727,
+      "sha256": "81e99a03ade82defd97ee2ee7015b7117ff116e810c81182cba004a7e26256f6"
     },
     {
       "path": "research/programs/ordinary-components/LOGIC_AND_BASELINES.md",
@@ -4009,8 +4024,8 @@
     },
     {
       "path": "research/programs/ordinary-components/README.md",
-      "bytes": 10591,
-      "sha256": "a3481835d520e6b86a1031ed15355fe2347c4d9d4ac31bc057db00cdfb48d8cd"
+      "bytes": 12643,
+      "sha256": "084b795313008b04bcc6a969c79a2832a0f614e629849b267ae185ad1fcf5bfb"
     },
     {
       "path": "research/programs/ordinary-components/TARGET_INDEX.json",
@@ -4024,8 +4039,8 @@
     },
     {
       "path": "research/programs/ordinary-components/verification.md",
-      "bytes": 9066,
-      "sha256": "426b6c748a6fb8401b1c9224ee8e0445c618c57d73cf883ca04e71d450a47d74"
+      "bytes": 11647,
+      "sha256": "6625e73081e1124e54b29988e5daa8038b4c2a504c318e43633f01376a892d1b"
     },
     {
       "path": "research/programs/ordinary-components/verify.js",
@@ -4056,6 +4071,21 @@
       "path": "research/programs/ordinary-components/verify_cca17_20.js",
       "bytes": 6941,
       "sha256": "e566da6cd2f11ffdc1384e0364aaef9df52f03b240d832adc7efe7b6cdbb091b"
+    },
+    {
+      "path": "research/programs/ordinary-components/verify_cca21_24.js",
+      "bytes": 5798,
+      "sha256": "95fa0f72328bde729c558b3fc2d093ebb1d790dc9e1564e2bce7be369e3840b4"
+    },
+    {
+      "path": "research/programs/ordinary-components/verify_cca25_28.js",
+      "bytes": 6455,
+      "sha256": "4227a9bdc4fc1a2c29243da168e765a2ed226946d362019fbf3f3e189aeebec9"
+    },
+    {
+      "path": "research/programs/ordinary-components/verify_cca29_32.js",
+      "bytes": 4662,
+      "sha256": "beaed5433291f443bd71124207edb35760114502179a6ba64ec240f5930d5e6e"
     },
     {
       "path": "scripts/agent-pilot/README.md",
