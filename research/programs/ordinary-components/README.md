@@ -53,7 +53,7 @@ The wider literature and independent research remain essential: see the [public 
 
 The December 6 v1.9 registry now preserves all 139 target families across 12 axes and their exact historical evidence/status rows. Read the [target catalogue](LEADERBOARD.md), [logic and baseline arguments](LOGIC_AND_BASELINES.md), [implication and limit audit](CCA07_COVERAGE_IMPLICATIONS_AND_LIMITS.md), [evidence register](EVIDENCE.md), [target index](TARGET_INDEX.json) and [coverage matrix](COVERAGE_MATRIX.json). These are research-navigation and dependency resources, not 139 completed theorems. Statuses are historical and not independently revalidated. Source references that remain unavailable publicly are explicitly marked or recorded as provenance locators, not represented as accepted proofs. Related connector proofs CE96–127 are in [Open Collatz PR #110](https://github.com/bruscaj/open-collatz/pull/110).
 
-Next migration candidates: CCA33–40 source proof notes and exact checkers, critical resolvent and inverse-gain estimates, mixed-adic corridors and selected-witness capacity, and restricted cycle/profile counts. Keep mathematical scope and exact source pins. Do not equate source-level evidence with independently checked or formalized mathematics.
+Next migration candidates: CCA41–44 and later source proof notes and exact checkers, critical resolvent and inverse-gain estimates, mixed-adic corridors and selected-witness capacity, and restricted cycle/profile counts. Keep mathematical scope and exact source pins. Do not equate source-level evidence with independently checked or formalized mathematics.
 
 ## Early proof packages (CCA01–12)
 
@@ -90,3 +90,13 @@ Run `node verify_cca13_16.js` and `node verify_cca17_20.js`. Their finite checks
 | [CCA29–32: universal virtual grammar and collision age](CCA29_CCA32_UNIVERSAL_VIRTUAL_GRAMMAR_AND_COLLISION_AGE.md) | Universal no-0000 and adjacent counted-pair results, uniform backward grade and young-birth bounds, high-run two-zero threshold, restricted three-zero arithmetic and nested subpower envelope. CCA29 overlaps the earlier public reconstruction. The inherited 25/10 pruned inverse certificate is rechecked, not new. CE117 closes the earlier actual high-run three-zero ambiguity at its stated scope. |
 
 Run `node verify_cca21_24.js`, `node verify_cca25_28.js` and `node verify_cca29_32.js`. All original checkers remain byte-identical to the pinned source. Finite inverse trees, formal profiles, finite positive lifts and residue tests are not observed exceptional components or independent all-time proofs. Virtual-word constraints are not restrictions on the ordered full-component C/D word. The exact no-four-zero result does not establish convergence or K02. See [connector-geometry draft #110](https://github.com/bruscaj/open-collatz/pull/110) for independent companion arguments and stronger overlapping thresholds.
+
+
+## Reciprocal occupation, strand lifetimes and collision flux (CCA33–40)
+
+| Package | Scope and dependency boundary |
+| --- | --- |
+| [CCA33–36: short-run realization and reciprocal occupation](CCA33_CCA36_RECIPROCAL_OCCUPATION_AND_SHORT_RUNS.md) | Bounded-W isolated-zero realization, actual occupation and fast-sector bounds, compulsory return-versus-phase supply and the floor-safe transfer of a published inverse certificate. CE122–127 overlaps; the published 14/29 certificate is an input, not a new computation. |
+| [CCA37–40: mixed-adic strand lifetimes and collision flux](CCA37_CCA40_MIXED_ADIC_STRAND_LIFETIMES_AND_COLLISION_FLUX.md) | Future-floor-conditioned CRT count, uniform short entire-strand bounds, subpower-cap return/exit witnesses including CCA39b, and exact local double-zero flux with finite-sieve obstruction. Incoming birth/exit ages do not bound outgoing merger clocks. |
+
+Run `node verify_cca33_36.js` and `node verify_cca37_40.js`. These verify exact finite offsets, formal profiles, scalar identities, CRT arithmetic and finite counted pairs, not actual exceptional components or all-depth minimum-sheet membership. The complete pinned CCA01–40 sequence is now represented by public review notes and scoped evidence. CCA41–44 was added at a later private checkpoint and is not part of this pinned snapshot. The 139-target catalogue remains at its stated historical revision. No new theorem-status promotion.
