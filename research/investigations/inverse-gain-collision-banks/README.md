@@ -38,7 +38,7 @@ Independently review the prefix-free macro-block endpoint, whole-minimum shell s
 
 The public catalogue records research-draft status only. AI materially assisted the original research, checker construction and editorial migration; independent human mathematical review, byline/reuse clearance and formal verification are outstanding. The public review drafts retain original labels and pinned provenance, with no duplicate priority or accepted-claim promotion. This is not an activated volunteer program.
 
-Next migration: IG132–137 (matched affinity and common-terminal structure, added in the later source revision); recover IG15–103 in coherent packages, including earlier conditional inputs and negative controls. IG01–14 and IG113–116 archival coverage must be checked separately rather than assumed from numbering.
+Next migration: IG81–103 and earlier coherent IG15–80 packages; recover missing source notes separately in coherent packages, including earlier conditional inputs and negative controls. IG01–14 and IG113–116 archival coverage must be checked separately rather than assumed from numbering.
 
 
 ## Grade escape, correction capacity and actual return bounds (IG117–131)
@@ -53,4 +53,20 @@ Run `python3 ig121_126_verify.py` and `node verify_ig127_131.js`; the accompanyi
 
 The selected-record envelope A_L=2^(eta L)/(L+1)^1.5 is an absolute counting upper, not a measured actual population. An exceptional count bounded by epsilon A_L need not leave any actual good label, and cannot automatically be normalized against a stronger global packing upper. The exact mixed-adic count uses a physical prefix and a true-phase minimum partner with matched binary/ternary precision, not an independence assumption. The all-depth return-bearing sector, outgoing collision incidence and reduced cyclic residue coverage remain open. No proof that all virtual words are physically realized. IG127–131 inherits CE128 and should be reviewed together with the original proof once transferred; the prior CE96–127 draft alone does not provide that full source.
 
-Pinned later source revision `426216cb58526edc1f062a0ffd6217c8a5de622a` covers IG117–131 in this batch, in addition to IG104–112. IG113–116 remains an archival gap; IG132–137 is a subsequent source extension. These are not a continuous completed sequence through IG131.
+Pinned later source revision `426216cb58526edc1f062a0ffd6217c8a5de622a` covers IG117–131 in this batch, in addition to IG104–112. IG113–116 remains an archival gap; IG132–137 is included separately below at its later pinned source revision. These are not a continuous completed sequence through IG137.
+
+
+## Matched affinity and common-terminal reconstruction (IG132–137)
+
+| Result | Exact scope |
+| --- | --- |
+| IG132 | Affine grade-different extension of CCA41–42 critical biased two-arm affinity. No fair-Haar improvement or new independent origin of the overlap mechanism. |
+| IG133 | Matched incoming prefix and outgoing paired parity capacity at arbitrary excursion rank, with bounded normalized arithmetic gap and sufficient remaining clock. |
+| IG134 | Grade-capped outgoing synchronization at arbitrary eligible near-floor true phases; separate inherited CE128 reciprocal input. |
+| IG135 | Exact complete low-rank minimum-sheet reconstruction at a common finite terminal, outside absolute envelope exceptions under the specified rank, floor, grade and clock guards. |
+| IG136 | Literal positive-integer finite two-wing construction: local optimality, protected excursion and common-terminal short fusions do not establish scarcity. Not full inverse-horizon optimality or actual divergent components. |
+| IG137 | Exploratory renewal penalty on large zero-grade valuation resets. No global improved affinity exponent inferred. |
+
+Read [matched affinity and common terminal](matched-affinity-and-common-terminal.md). Run `node verify_ig132_137.js`; the [source receipt](ig132_137_verify.txt) is preserved exactly. IG133 removes the physical excursion-height factor only under its normalized gap and matched-history constraints. IG135's reconstruction is a conditional finite reduction of complete low sheets, not a uniform bound on all full-component populations. IG136 shows why merely counting local optimal collisions on the two low-rank wings of the same target cannot close the argument. The remaining inverse-horizon problem requires full maximum-odd-count constraints, not depth-three tests. CE128–133's inherited source dependencies and independent mathematical review remain outstanding.
+
+The public draft now covers IG104–112 and IG117–137 (30 numbered investigations). IG113–116 remains an archival gap. Source revision for this continuation: `05ffd282de05ea1031be7d6e29b6c9c1b6e895c8`. No accepted-claim promotion.
