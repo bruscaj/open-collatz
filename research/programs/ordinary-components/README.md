@@ -53,7 +53,7 @@ The wider literature and independent research remain essential: see the [public 
 
 The December 6 v1.9 registry now preserves all 139 target families across 12 axes and their exact historical evidence/status rows. Read the [target catalogue](LEADERBOARD.md), [logic and baseline arguments](LOGIC_AND_BASELINES.md), [implication and limit audit](CCA07_COVERAGE_IMPLICATIONS_AND_LIMITS.md), [evidence register](EVIDENCE.md), [target index](TARGET_INDEX.json) and [coverage matrix](COVERAGE_MATRIX.json). These are research-navigation and dependency resources, not 139 completed theorems. Statuses are historical and not independently revalidated. Source references that remain unavailable publicly are explicitly marked or recorded as provenance locators, not represented as accepted proofs. Related connector proofs CE96–127 are in [Open Collatz PR #110](https://github.com/bruscaj/open-collatz/pull/110).
 
-Next migration candidates: CCA21–40 source proof notes and exact checkers, critical resolvent and inverse-gain estimates, mixed-adic corridors and selected-witness capacity, and restricted cycle/profile counts. Keep mathematical scope and exact source pins. Do not equate source-level evidence with independently checked or formalized mathematics.
+Next migration candidates: CCA33–40 source proof notes and exact checkers, critical resolvent and inverse-gain estimates, mixed-adic corridors and selected-witness capacity, and restricted cycle/profile counts. Keep mathematical scope and exact source pins. Do not equate source-level evidence with independently checked or formalized mathematics.
 
 ## Early proof packages (CCA01–12)
 
@@ -79,3 +79,14 @@ The next two source notes are included as review drafts.
 | [CCA17–20: calibrated phase witnesses and collisions](CCA17_CCA20_CALIBRATED_PHASE_WITNESSES_AND_COLLISIONS.md) | Calibrate phase caps to their assumed packing bounds; construct actual inverse-clock witnesses and fixed-quotient recurrence; obtain conditional minimum-sheet collision obligations under cyclic shadowing. |
 
 Run `node verify_cca13_16.js` and `node verify_cca17_20.js`. Their finite checks cover the known ordinary cycle and finite inverse trees, plus clearly marked auxiliary models and rational-approximation clocks. They do not exhibit an exceptional ordinary component, establish an external analytic premise, or verify the all-scale conclusions. CCA16's older cap is recalibrated in CCA17 under the stronger reported compression assumptions. The periodic-110 scalar model of CCA20 is only a relaxed obstruction; actual eventual virtual 110 is excluded by later source results (CCA25/CE112/IG109). Keep the density, true-phase accessibility and counted-collision populations separate.
+
+
+## Virtual correction, forward-grade rigidity and universal grammar (CCA21–32)
+
+| Package | Scope and dependency boundary |
+| --- | --- |
+| [CCA21–24: virtual correction and digit rigidity](CCA21_CCA24_VIRTUAL_CORRECTION_AND_DIGIT_RIGIDITY.md) | Elementary phase-packing and amplitude foundation, correction majorant, restricted physical realization, conditional rational-digit and mixed-cycle charges. The specific eventual virtual-110 supplier is vacuous under the later CCA25 result. |
+| [CCA25–28: forward-grade and virtual-word rigidity](CCA25_CCA28_FORWARD_GRADE_AND_VIRTUAL_WORD_RIGIDITY.md) | Actual isolated-zero tail realization with at least two intervening odds; restricted onset/full-minimum counting; multi-zero high-run digit reduction and uniform descriptor envelope. CE112/IG109 independently overlap; the large-zero-budget relaxation is superseded at actual-sheet scope by CCA29–32. |
+| [CCA29–32: universal virtual grammar and collision age](CCA29_CCA32_UNIVERSAL_VIRTUAL_GRAMMAR_AND_COLLISION_AGE.md) | Universal no-0000 and adjacent counted-pair results, uniform backward grade and young-birth bounds, high-run two-zero threshold, restricted three-zero arithmetic and nested subpower envelope. CCA29 overlaps the earlier public reconstruction. The inherited 25/10 pruned inverse certificate is rechecked, not new. CE117 closes the earlier actual high-run three-zero ambiguity at its stated scope. |
+
+Run `node verify_cca21_24.js`, `node verify_cca25_28.js` and `node verify_cca29_32.js`. All original checkers remain byte-identical to the pinned source. Finite inverse trees, formal profiles, finite positive lifts and residue tests are not observed exceptional components or independent all-time proofs. Virtual-word constraints are not restrictions on the ordered full-component C/D word. The exact no-four-zero result does not establish convergence or K02. See [connector-geometry draft #110](https://github.com/bruscaj/open-collatz/pull/110) for independent companion arguments and stronger overlapping thresholds.
