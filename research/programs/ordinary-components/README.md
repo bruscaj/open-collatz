@@ -53,4 +53,17 @@ The wider literature and independent research remain essential: see the [public 
 
 The December 6 v1.9 registry now preserves all 139 target families across 12 axes and their exact historical evidence/status rows. Read the [target catalogue](LEADERBOARD.md), [logic and baseline arguments](LOGIC_AND_BASELINES.md), [implication and limit audit](CCA07_COVERAGE_IMPLICATIONS_AND_LIMITS.md), [evidence register](EVIDENCE.md), [target index](TARGET_INDEX.json) and [coverage matrix](COVERAGE_MATRIX.json). These are research-navigation and dependency resources, not 139 completed theorems. Statuses are historical and not independently revalidated. Source references that remain unavailable publicly are explicitly marked or recorded as provenance locators, not represented as accepted proofs. Related connector proofs CE96–127 are in [Open Collatz PR #110](https://github.com/bruscaj/open-collatz/pull/110).
 
-Next migration candidates: remaining CCA source proof notes and exact checkers, critical resolvent and inverse-gain estimates, mixed-adic corridors and selected-witness capacity, and restricted cycle/profile counts. Keep mathematical scope and exact source pins. Do not equate source-level evidence with independently checked or formalized mathematics.
+Next migration candidates: CCA13–40 source proof notes and exact checkers, critical resolvent and inverse-gain estimates, mixed-adic corridors and selected-witness capacity, and restricted cycle/profile counts. Keep mathematical scope and exact source pins. Do not equate source-level evidence with independently checked or formalized mathematics.
+
+## Early proof packages (CCA01–12)
+
+The following source notes are now included as review drafts, alongside the original public reconstruction and CCA07 audit. Their source claims and external dependencies remain subject to mathematical review.
+
+| Package | Scope |
+| --- | --- |
+| [CCA01–05: structural bridges and limits](CCA01_CCA05_STRUCTURAL_BRIDGES_AND_LIMITS.md) | Uniform sparsity consequences, transformed-scale switches, arbitrary-word numerical countermodels, one-run inverse screens and uniform seed recurrence. |
+| [CCA06: forbidden-language endpoint](CCA06_FORBIDDEN_LANGUAGE_ENDPOINT.md) | Complete finite-SCC criterion; corroborates the earlier public reconstruction. |
+| [CCA08–11: paired inverse protection](CCA08_CCA11_PAIRED_INVERSE_PROTECTION.md) | Gap-four CRT families, matched+extra inverse guards, all-arrival protection of an exposed finite prefix and a credited known merger cylinder. Not a proof of distinct full components. |
+| [CCA12: frequency polytope and compactness](CCA12_FREQUENCY_POLYTOPE_AND_COMPACTNESS.md) | Exact local-frequency and eventual-ban logical endpoints; abstract words, not actual component types. OCM32 is credited, with its full source proof still pending migration. |
+
+Run `node verify_cca08_10.js`, `node verify_cca12_frequency.js` and `node verify_catalogue.js`. The first two are original exact finite checkers; the last validates research navigation and target consistency. None is a formal proof of the all-scale claims. The CCA01–05 finite diagnostics are recorded as historical evidence; there was no separate original checker file in the pinned source.
