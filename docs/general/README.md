@@ -8,6 +8,7 @@ Research assets are organized by purpose as well as by program. The [periodic-fo
 
 Explore [other Collatz questions and directions](../research-directions.md), or [propose a research program](../propose-program.md) with a small first task.
 
+- [Collatz Counterexample Structure](../../research/programs/ordinary-components/README.md): ordinary positive-integer full-component configurations, [research target catalogue](../../research/programs/ordinary-components/LEADERBOARD.md), and scope-specific evidence; principal intermediate target K02 open. Program visibility does not imply accepted mathematical claims or staffing.
 - [Periodic forcing and basin structure](periodic-forcing.md): the shortcut map with a fixed periodic impulse word, including perturbation distance, basin algebra, and the seven-step capture question. Its [paper](../../papers/periodic_forcing/paper.pdf) is a paper about this program, not a project-wide survey.
 - [Classical Syracuse potentials and admissible words](related-problems.md): manuscripts and evidence for related open problems, with separate scopes and verification status.
 

@@ -15,6 +15,12 @@ For other classical and generalized questions, see [research directions](researc
 
 See the [proposed portfolio and selection rubric](research-priorities.md). These are provisional priorities, not a claim of a ranked probability of proving Collatz or active staffing.
 
+## Collatz Counterexample Structure
+
+The [ordinary-component program](../research/programs/ordinary-components/README.md) is a principal research direction on the original conjecture. Its [target catalogue](../research/programs/ordinary-components/LEADERBOARD.md) connects concrete questions about sparsity, gaps, type patterns, dynamics, capacities and cardinality to exact statements and existing evidence. The intermediate target K02 excludes simultaneous infinity of nontrivial cyclic and divergent full components. It remains open, and would not by itself prove Collatz.
+
+The [program proposal #115](https://github.com/bruscaj/open-collatz/issues/115) records a bounded initial DY08 review, then candidate gap, word and shared-capacity targets. Each investigation must distinguish physical orbit parity, virtual phase words and ordered full-component types. Independent mathematical review and result-specific attribution remain separate from code checks. Promote the program as an entry point, not a staffed pilot or a promise of a proof; the public-value selection process and independent research remain available.
+
 ## Existing specialized research programs (optional)
 
 The following sections preserve the previously developed periodic-forcing and related tasks. Their mathematical targets and evidence are unchanged.

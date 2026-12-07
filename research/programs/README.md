@@ -4,9 +4,11 @@ A program coordinates research around a coherent objective. It may reference sev
 
 | Existing direction | Public starting point |
 | --- | --- |
+| Collatz Counterexample Structure (ordinary components; research under review) | [Program and definitions](ordinary-components/README.md), [target catalogue](ordinary-components/LEADERBOARD.md), [coordination proposal #115](https://github.com/bruscaj/open-collatz/issues/115) |
 | Periodic forcing and basin structure | [Program guide](../../docs/general/periodic-forcing.md), [seven-step investigation](../investigations/seven-step-capture.md), [canonical blueprint](../../docs/blueprints/seven-step-capture.md) |
 | Classical Syracuse potentials and admissible words | [Program guide](../../docs/general/related-problems.md), [paper index](../../papers/README.md) |
-| Ordinary component configurations (review draft) | [Component configuration program and 139-target catalogue](ordinary-components/README.md) |
+
+The counterexample catalogue is a principal program entry point. Its research targets retain their individual evidence and review status; visibility does not certify results or activate a collaborative team.
 
 For independent starting points beyond the currently coordinated programs, see the [literature landscape](../../library/literature/results.md) and [coverage plan](../../library/literature/coverage.md). The reading areas do not imply new active teams, staffing or formalization commitments.
 

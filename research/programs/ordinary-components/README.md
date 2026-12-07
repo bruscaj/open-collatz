@@ -1,6 +1,8 @@
-# Ordinary Collatz: component configurations
+# Collatz Counterexample Structure — ordinary component configurations
 
-**Proposed research direction; draft for mathematical review.** This is a classical positive-integer program, not a result about periodic forcing or a claim that the conjecture has been resolved. It does not activate a volunteer team or change the existing public pilot.
+**Principal ordinary-Collatz research direction; results and evidence retain their draft/review scope.** Study the constraints on any hypothetical counterexamples to the positive-integer Collatz conjecture. No exceptional positive component is known at this snapshot. This is not a result about periodic forcing or a claim that the conjecture has been resolved. Program visibility does not activate a volunteer team or change the existing public pilot.
+
+[Research target catalogue](LEADERBOARD.md) · [Logical baselines](LOGIC_AND_BASELINES.md) · [Evidence and source locators](EVIDENCE.md) · [Program coordination proposal #115](https://github.com/bruscaj/open-collatz/issues/115)
 
 ## Question and definitions
 
@@ -37,6 +39,12 @@ These axes deliberately separate arithmetic restrictions from logical receivers.
 | Cardinality | Exclude simultaneous infinity, then pursue finiteness or stronger targets | No unconditional K02 theorem |
 
 ## First contributor tasks
+
+Begin wherever the mathematics is interesting. The proposed bounded shared trial in [#115](https://github.com/bruscaj/open-collatz/issues/115) starts with DY08 (review CCA21/29's universal no-0000 restriction for the virtual minimum-amplitude word). An [AI-assisted review checkpoint](https://github.com/bruscaj/open-collatz/issues/115#issuecomment-7494700517) records a rederivation and exact bounded-word residue control; independent human review and Lean formalization remain pending. The next useful output is an independent, source-pinned proof review or a precise gap/correction, not another finite test presented as a universal theorem.
+
+Other candidate investigations are GP04/MX03 (an actual fixed-distance restriction on full-component minima), OS03 (an arithmetic exclusion for the ordered C/D type word), and CP03/CP04 (matching selected distinct-label witness supply and capacity). These are distinct targets, not automatic consequences of the virtual-word restriction. No coordinator or review capacity is asserted; the [program proposal process](../../../community/propose-program.md) governs any coordinated trial.
+
+The existing tasks remain available independently:
 
 1. Review the amplitude construction and inverse dominance, especially the uniform phase-packing estimate and the quantifiers in the virtual exclusion.
 2. Reimplement the short inverse-route calculation and test the forbidden-word graph independently. Finite tests cannot establish the all-depth theorem.
