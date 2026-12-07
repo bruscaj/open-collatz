@@ -52,3 +52,8 @@ For prior research, see [the existing source guide](../../docs/research-directio
 - [Research directions](../../docs/research-directions.md) lists open starting points, and [Community](../../community/README.md) describes ways to contribute a source, review, formalization or investigation.
 
 This is an editorial introduction based on the existing source guide and elementary derivations. The example arithmetic was checked during preparation; no new Lean proof or independent human review is claimed. Corrections and improved explanations are welcome.
+
+## Draft research packages for review
+
+- [First coefficient crossing](../../certificates/research_migration/classical_first_descent/README.md): bounded-horizon descent, not a universal stopping-time bound.
+- [Inverse-word algebra](../../certificates/research_migration/inverse_word_algebra/README.md): guarded reverse actions and proof-equivalent closure targets.

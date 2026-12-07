@@ -3,6 +3,7 @@
 Research is the working layer of Open Collatz: programs coordinate people, while investigations capture mathematical questions, studies and approaches. A program may link several investigations; an investigation can support several programs. The [library](../library/README.md) consolidates the mathematics that emerges.
 
 - [Programs](programs/README.md): coordinated directions, existing research and how to propose new ones.
+- [Integrated research review index](integration.md): source-pinned packages, shared definitions, overlapping proof scopes and review gates.
 - [Investigations](investigations/README.md): open problems, exploratory studies, proof routes and mathematical methods.
 - [Current research roadmap](../docs/roadmap.md): existing mathematical priorities.
 - [Open questions](../docs/open-questions.md): the current public catalogue and linked issues.
@@ -11,6 +12,10 @@ Research is the working layer of Open Collatz: programs coordinate people, while
 ## Choose by mathematical interest
 
 [Research priorities and first collaborative portfolio](../docs/research-priorities.md) · [Independent literature and results](../library/literature/README.md). Classical mathematics, independent proposals, computational experiments and existing specialized research all have a place. Coordinated pilots are chosen based on public usefulness, frontier relevance, participant interest and review capacity, not ownership or existing publication volume.
+
+## Find a promising shared research direction
+
+Use the [focused research process](../docs/research-priorities.md#focused-research-identify-promising-directions-and-work-together) to compare current approaches, inspect [candidate focuses](../docs/research-priorities.md#current-focus-candidates--worked-planning-example), suggest alternatives or volunteer for a bounded investigation. Focus choices direct shared effort and remain revisable; you can still explore any mathematical question independently. No team is staffed by listing a candidate.
 
 ## Formal-first research
 

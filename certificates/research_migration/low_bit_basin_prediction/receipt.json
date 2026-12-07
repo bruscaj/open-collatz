@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "cycle_periods": [
+    3,
+    9
+  ],
+  "ambiguous_pairs": 78,
+  "cylinders": 1533,
+  "whole_ray_lift_controls": 4599,
+  "finite_window": 4096,
+  "frontiers": [
+    {
+      "bits": 3,
+      "min_errors_no_abstention": 1940,
+      "min_abstentions_zero_errors": 4096
+    },
+    {
+      "bits": 6,
+      "min_errors_no_abstention": 1818,
+      "min_abstentions_zero_errors": 4096
+    },
+    {
+      "bits": 9,
+      "min_errors_no_abstention": 1480,
+      "min_abstentions_zero_errors": 4064
+    },
+    {
+      "bits": 11,
+      "min_errors_no_abstention": 1044,
+      "min_abstentions_zero_errors": 2088
+    },
+    {
+      "bits": 12,
+      "min_errors_no_abstention": 0,
+      "min_abstentions_zero_errors": 0
+    }
+  ],
+  "scope": "Exact forced-map controls; the all-window lower bound uses existing inverse-growth theorem. No all-basin classification, limiting shell law, or ordinary Collatz conclusion."
+}

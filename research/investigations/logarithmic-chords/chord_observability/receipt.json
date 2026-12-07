@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "known_phase_reconstructions": 13507,
+  "exact_edge_corrections": 46150,
+  "short_horizon_ambiguity_controls": 13507,
+  "high_height_radial_incidence_controls": 45919,
+  "minimum_proper_radial_probes": 2,
+  "deep_even_run_controls": 195,
+  "largest_seed_bitlength": 336,
+  "correction_spacing_controls": 1024,
+  "scope": "CT-01 only, exact mantissa reconstruction and radial incidence arithmetic. Supporting-line reconstruction is a written geometric argument, not a numeric intersection experiment. No finite-precision or capture claim."
+}

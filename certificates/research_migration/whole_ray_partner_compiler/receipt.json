@@ -1,0 +1,154 @@
+{
+  "status": "PASS",
+  "rows": 43,
+  "ray_target_pairs": 166,
+  "states": 11382,
+  "maxDistance": 377,
+  "maxPartner": 12,
+  "minimum_residual_rows": 3,
+  "minimum_equal_phase_share": "3/16",
+  "residual": [
+    {
+      "phase": 2,
+      "trace": "G",
+      "M": "2",
+      "r": "0"
+    },
+    {
+      "phase": 2,
+      "trace": "SGG",
+      "M": "8",
+      "r": "3"
+    },
+    {
+      "phase": 5,
+      "trace": "GGG",
+      "M": "8",
+      "r": "2"
+    }
+  ],
+  "count_budget_2": {
+    "feasible": false,
+    "nodes": 265
+  },
+  "mass_budget_95_of_512": {
+    "feasible": false,
+    "nodes": 321
+  },
+  "precision_table": [
+    {
+      "extra_binary": 0,
+      "extra_ternary": 0,
+      "atoms": 43,
+      "residual": 3,
+      "share": "3/16"
+    },
+    {
+      "extra_binary": 1,
+      "extra_ternary": 0,
+      "atoms": 86,
+      "residual": 6,
+      "share": "3/16"
+    },
+    {
+      "extra_binary": 0,
+      "extra_ternary": 1,
+      "atoms": 129,
+      "residual": 9,
+      "share": "3/16"
+    },
+    {
+      "extra_binary": 1,
+      "extra_ternary": 1,
+      "atoms": 258,
+      "residual": 18,
+      "share": "3/16"
+    },
+    {
+      "extra_binary": 2,
+      "extra_ternary": 0,
+      "atoms": 172,
+      "residual": 11,
+      "share": "23/128"
+    },
+    {
+      "extra_binary": 0,
+      "extra_ternary": 2,
+      "atoms": 387,
+      "residual": 24,
+      "share": "17/96"
+    },
+    {
+      "extra_binary": 2,
+      "extra_ternary": 1,
+      "atoms": 516,
+      "residual": 32,
+      "share": "65/384"
+    },
+    {
+      "extra_binary": 1,
+      "extra_ternary": 2,
+      "atoms": 774,
+      "residual": 48,
+      "share": "17/96"
+    },
+    {
+      "extra_binary": 2,
+      "extra_ternary": 2,
+      "atoms": 1548,
+      "residual": 87,
+      "share": "31/192"
+    }
+  ],
+  "all_grow_dyadic_controls": 55,
+  "one_trit_controls": 55,
+  "direct_rate_bound_checks": 6,
+  "upper_policy_boundary_starts": [
+    {
+      "phase": 1,
+      "m": "1",
+      "clock": 4
+    },
+    {
+      "phase": 1,
+      "m": "5",
+      "clock": 18
+    },
+    {
+      "phase": 2,
+      "m": "1",
+      "clock": 10
+    },
+    {
+      "phase": 2,
+      "m": "5",
+      "clock": 17
+    },
+    {
+      "phase": 2,
+      "m": "7",
+      "clock": 17
+    },
+    {
+      "phase": 2,
+      "m": "15",
+      "clock": 17
+    },
+    {
+      "phase": 3,
+      "m": "1",
+      "clock": 2
+    },
+    {
+      "phase": 5,
+      "m": "1",
+      "clock": 0
+    },
+    {
+      "phase": 5,
+      "m": "3",
+      "clock": 14
+    }
+  ],
+  "scope": "Unrefined selected uniform-history bank and stated fixed-rank precision tests; finite boundaries checked for explicit upper policy only. No capture or general optimality on refinements."
+}

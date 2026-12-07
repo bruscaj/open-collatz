@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "bounded_positive_integer_potential_checks": 10416,
+  "strict_threshold_checks": 5208,
+  "critical_threshold_checks": 5208,
+  "critical_equal_lift_cases": 114,
+  "boundary_a1_b0_feasible": true,
+  "scope": "Finite arithmetic controls; proof is the separate exact averaging and precision descent argument. No universal finite/multistep or inverse-growth impossibility claim."
+}
