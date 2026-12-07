@@ -72,3 +72,27 @@ The two scripts and two source receipts remain byte-identical. Fresh Python exec
 IG117–120 historical diagnostics in the source note include 2,688 rational floor/discount cases, 16,031 physical affine ticks and 1,260 matrix/word comparisons; their original standalone Python script was not present at the pinned revision. Do not count them as newly replayed. IG113–116 is still an archival gap.
 
 The exact controls concern finite formal profiles, local integer identities and auxiliary probability/scheduling models, not observed exceptional Collatz components. IG121's forward-record envelope is a baseline reconstruction and IG119 is not a new SP04 numerical record. The stronger published 14/29 inverse input in IG123 is not rebuilt, and is not required for IG124–126. IG127–131 retains the CE128 floor-conditioned reciprocal lemma as an inherited dependency pending public source migration/review. Relative exceptional bounds are absolute elementary-envelope estimates, not actual-population majority claims. Preserve the distinction between marginal-model sharpness and actual Collatz sharpness. Independent mathematical and attribution/reuse review, hosted CI and formal verification remain outstanding. No K02, unrestricted count or accepted-claim promotion.
+
+
+## Continuation: IG132–137
+
+Pinned source revision `05ffd282de05ea1031be7d6e29b6c9c1b6e895c8`. Original proof blob `7670fe9975d750b7b11edd42fce3c28927ec17e0`, exact script blob `c9b9f908f1d818c114623cfceab10e709fe514d0`, source receipt blob `1c7823e94a8924ac35af042abf937d57e641279f`. The proof is editorially adapted; the script and receipt remain byte-identical. Fresh execution of the original JavaScript body reproduced every saved count exactly.
+
+| Control | Count |
+| --- | ---: |
+| Affine pair residue traces | 43,350 |
+| Affine lift identities | 348,160 |
+| Deterministic parity branches | 304,810 |
+| Forced shadow bits | 34,916 |
+| Zero-grade matching blocks | 9,632 |
+| Rational weight identities / exact reset identities | 43,350 / 3,262 |
+| Order checks | 16,382 |
+| Matched CRT / paired AP parity checks | 30,991 / 251,517 |
+| Finite forests / sheets | 540 / 3,240 |
+| Inverse-horizon / nonzero-grade switch checks | 3,795 / 774 |
+| Conditional finite reconstructions | 10,110 |
+| Protected word lifts / terminal correction identities (each) | 8,217 |
+| Local-optimal collision gadgets | 2,351 |
+| Small finite two-wing examples | 8 |
+
+The two-wing examples are bounded finite half-window tests, not empirical verification of the asymptotic logarithmic-window construction. Finite target forests are not actual divergent full sheets. IG132 credits CCA41–42 for the biased affinity mechanism; IG133 adds matched incoming history and joint suffix completion. IG134–135 retain inherited CE128 floor-sensitive capacity and IG128/130 comparison inputs. IG136 is a scoped obstruction to local tests, not to full two-horizon inverse optimality. IG137's renewal estimate is exploratory; no global improved rate established. Optional Matveev-based simplicity of finite candidates is a distinct external input, not independently audited. No actual-component majority claim or K02 theorem. Independent proof review, source/attribution clearance, public CI and formal verification remain gates.
