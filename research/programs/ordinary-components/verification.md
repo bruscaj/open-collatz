@@ -159,3 +159,22 @@ Fresh JavaScript execution of both original scripts passed:
 | Rotation lower-bound rows | 11 |
 
 The source receipts `dbd326a6121648ab6c534e158040630e3c766afe` and `fb3874f3976766fbd1d19bc15b0030378b8d0e29` preserve the original accounting. The 14/29 Applegate–Lagarias certificate is a published computer-assisted input, not independently rebuilt; padding tests check the transfer arithmetic only. CCA39b is analytic. The protected finite pairs and local maximal-grade controls do not prove all-depth membership or actual independent component labels. CE122–127 and CCA33–35 overlap; record independent arguments rather than double-counted discoveries. No K02, unrestricted count or formal-certification claim. Later CCA41–44 is outside the pinned sequence. Independent proof, source and attribution review and hosted CI remain gates.
+
+
+## Seventh migration: CCA41–44 and catalogue v1.10
+
+Pinned source revision `26ffcdf2f555db299b0e0e667603a9ea86cffd7a`. Source proof blob `1e3e102b94ca5e764ed6010645331ccce77d538e`; original exact checker blob `de611e6bbf9b063cec7bb4023f7b5923ae1fe4a6`. Updated source catalogue blob `5ab70245544501230ec11af8f4d4b5ec6b65a5ca`, index blob `0a0f37a1153f91e3d2204a62141bbae22810ba98`, coverage blob `b94bf2d0a7e5e6a6be10075be57f224d5fb8b934`, evidence blob `548cbfd67cfd6e65eb493e5379dae521ec9a75a1`. Five target/coverage records changed in the source, and all 139 IDs and coverage dispositions were preserved. Both original snapshot provenance and updated provenance remain recorded in JSON metadata. Public editorial changes remove private operational coordination while retaining mathematical assumptions, related work and limitations.
+
+Exact original checker replay passed:
+
+| Control | Count |
+| --- | ---: |
+| Paired residue traces | 98,256 |
+| Affine lift checks | 1,081,344 |
+| Matching blocks | 272,816 |
+| Forced shadow bits | 106,672 |
+| Equal-grade valuation blocks | 87,658 |
+| Rational-weight branch checks | 98,256 |
+| Fused state observations | 22,032 |
+
+These are finite affine, LTE and rational-weight identity checks. They do not independently establish the analytic critical-entropy tail or actual all-time exceptional components. The outgoing-clock result controls only the stated rank/floor sector and elementary-envelope exceptional count. Short compulsory multi-odd collision incidence and larger subpower caps remain open. Independent proof, source and attribution review, Lean and hosted CI remain gates.
