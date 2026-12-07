@@ -1,18 +1,18 @@
 # Public-value research priorities and collaboration
 
-Proposed maintainer priorities, December 2026. Open Collatz exists to help people understand and make progress on Collatz-type mathematics. The amount of work already invested in a topic, the founder's preferences, the number of local claims, and the ease of generating another draft do not confer priority. The original conjecture and the broad independent literature are the shared starting point. Existing specialized programs remain welcome, but are neither the project's curriculum nor its research agenda by default.
+Proposed maintainer priorities, December 2026. Open Collatz exists to make Collatz-type mathematics a shared, enjoyable pursuit: a place to learn, explore, exchange ideas, and advance research together. Hobbyists and experts are equally welcome; mathematical curiosity needs no credentials or publication target. The amount of work already invested in a topic, the founder's preferences, the number of local claims, and the ease of generating another draft do not confer priority. The original conjecture and the broad independent literature are the shared starting point. Existing specialized programs remain welcome, but are neither the project's curriculum nor its research agenda by default.
 
 ## Three equally important dimensions
 
-Assess proposals by these dimensions. Use the scores as an explanation of editorial choices, not as a numerical probability of solving Collatz or an automatic funding or acceptance decision.
+Consider these dimensions when planning the **shared project portfolio** and allocating limited maintainer or reviewer time. They are qualitative questions, not a leaderboard or a condition for participation. Comparative mathematical judgments about which research direction is most promising for a particular goal are encouraged in the optional focused-research process below; they are not rankings of people or their worth to the community.
 
-| Dimension | 0 — unclear | 1 — scoped | 2 — substantial | 3 — compelling |
-| --- | --- | --- | --- | --- |
-| Public usefulness | No distinct audience or durable output | Useful to a specific investigation | Reusable explanation, evidence, or method | Broadly reusable resource that removes a major barrier to understanding or contributing |
-| Frontier contribution | No known gap or distinguishable claim | Clear special case or documented obstacle | Relevant missing lemma, independent audit, or improvement of a known result | Specific consequential gap with a plausible, source-grounded path and falsifiable intermediate targets |
-| Collaboration and enjoyment | No understandable entry point | Mostly solitary specialized work | Several meaningful bounded roles and a feedback loop | Welcoming across skill levels, separable work, shared experiments or proofs, and a realistic path to credit and synthesis |
+| Dimension | Planning question |
+| --- | --- |
+| Public usefulness | Can people learn from this, reuse the mathematics or find a useful entry point? |
+| Frontier research | Is there a precise open question, a plausible intermediate result, a valuable synthesis or an unexplored connection? |
+| Collaboration and enjoyment | Is this interesting to participants? Can people with different backgrounds explore it together, at a pace they choose? |
 
-Apply a feasibility gate separately: exact problem and domain, current prior art, an achievable first output, an integration or review route, and appropriate rights/attribution. A large frontier score does not bypass the gate. Unknowns stay unknown; an ambitious problem may be valuable but not ready. A fun learning activity can be excellent without being novel, and a technical paper audit can be valuable without being accessible to a beginner. Do not require every task to score highly on all axes.
+No single activity needs to satisfy all three. A beautiful visualization, a surprising finite pattern, a puzzle, a clear explanation of an established theorem, a reproducible failed approach, and a difficult proof can all be worthwhile. Exploratory work may begin without a known research payoff. Before making a public mathematical claim or starting a substantial coordinated program, check the precise statement, relevant prior work, evidence, attribution and realistic review capacity. Apply rigor to claims, not as an entrance test for people. Incomplete or informal ideas may remain in discussions without being promoted to verified results.
 
 ## A proposed portfolio for the first public contributor cycles
 
@@ -49,7 +49,7 @@ Offer routes with deliberately different prerequisites:
 - **Prove or disprove:** choose a bounded sublemma, establish a counterexample or scope-specific barrier, or give an explicitly conditional argument.
 - **Formalize or audit:** link a suitable existing formalization, then review a precise source correspondence. Do not reimplement an external project merely to have a local proof.
 
-Use pairs or small voluntary groups with complementary roles (reader, experimenter, proof developer, independent reviewer, synthesizer). Credit each actual contribution, including a negative result or a clear explanation. No minimum output, artificial leaderboard, mandatory AI or mandatory Lean. A productive session may produce a better question or a reason to stop. Prefer useful shared mathematical artifacts over volume of commits. Do not claim anyone has agreed to take on a task until they have.
+Use pairs or small voluntary groups with complementary roles (reader, experimenter, proof developer, independent reviewer, synthesizer). Offer open-ended play alongside bounded research tasks: a pattern-sharing discussion, a mathematical puzzle, a visual experiment, a reading group or an informal joint exploration. A participant may join for a single question, keep their work private, change directions or simply enjoy learning; a polished output is optional. Credit each actual contribution, including a negative result or a clear explanation. No minimum output, artificial leaderboard, mandatory AI or mandatory Lean. A productive session may produce a better question or a reason to stop. Prefer useful shared mathematical artifacts over volume of commits. Do not claim anyone has agreed to take on a task until they have.
 
 ## Complement, don't duplicate, existing communities
 
@@ -64,9 +64,81 @@ These are external references and possible collaboration routes, not announced p
 
 Search the external literature and relevant repositories before starting a substantive formalization or claiming novelty. Link external efforts with their original bylines and licences, and allow independent authors to maintain their own work. A new contribution should have a clear added value, not merely a new home. No outreach, coordination commitment, or external endorsement is implied by these links.
 
+## Focused research: identify promising directions and work together
+
+Anyone may investigate any question independently, share an unfinished idea, or join a discussion without approval. Separately, people who want a coordinated attempt at mathematical progress can opt into a focused research cycle. **Select directions, not winners.** It is useful and legitimate to conclude that one approach currently has a more credible path to a given mathematical objective than another, while keeping both available for exploration. This is a revisable allocation of shared attention and resources, not an exclusive endorsement, a competition, or a verdict on an author.
+
+### How a direction becomes a focus
+
+1. **Surface ideas.** Share a conjecture, pattern, approach, external paper or obstacle in its existing issue or a [discussion](https://github.com/bruscaj/open-collatz/discussions). A rough idea is welcome. Use the existing [program proposal](../community/propose-program.md) only when coordinated work would benefit from it; no duplicate issue for every thought.
+2. **Understand and compare.** Volunteers, including people who did not originate the idea, help state the exact question, find the relevant literature, explain the proof dependencies and test one plausible failure mode. Invite criticism, variants, combinations and minority perspectives. Separate evidence from conjecture.
+3. **Select a bounded trial.** At a planning checkpoint, compare a small number of options against the same stated objective. Explain which appears most promising now and why; include uncertainty, objections, and a competing or unconventional option. Ask who actually wants to investigate, experiment, review, explain, or coordinate. Interest signals (including reactions) are useful for forming groups but do not establish mathematical promise. Do not use a popularity vote, founder preference, seniority, or existing code volume as the decision rule.
+4. **Work together.** Keep the first pilot to one active coordinated focus until there is review capacity for more. Agree on one or two bounded work packages, a consenting coordinator, a checkpoint and a realistic review route. A participant may contribute a small computation, picture, explanation, literature comparison or proof step, or simply follow the discussion. No minimum output or commitment. Leave room for speculative parallel exploration and do not assign volunteers or compute resources without consent.
+5. **Reassess and synthesize.** At the agreed checkpoint, inspect actual evidence, unresolved dependencies and what participants want to do next. Choose to deepen the approach, combine it with another, change the target, or pause it with a useful handoff. Preserve negative results and alternative directions. A new paper, counterexample or participant insight can change the focus at any time.
+
+### Comparing mathematical opportunities
+
+For the chosen objective, write a short comparative assessment. The criteria below can support a qualitative ranking of candidate *directions* when evidence permits one; never present a numerical score as a probability of solving Collatz. Different objectives (a direct proof route, reusable mathematics, or learning together) may reasonably select different focuses.
+
+| Criterion | Questions to ask |
+| --- | --- |
+| Consequence | If the next lemma were proved, what would it actually imply? Does it remove a real proof dependency, strengthen a known result, or expose a reusable structure? Distinguish conditional, model-specific and pointwise conclusions. |
+| Evidence and novelty | What is the strongest relevant known result and its actual scope? Is the gap still open? What positive evidence, counterexamples, exact computations or unresolved assumptions support or challenge this route? |
+| Path to progress | Is there a specific intermediate proposition or falsifiable experiment? Are the dependencies known? Can a small trial meaningfully distinguish a promising route from an unproductive one? |
+| Complementarity | Could this connect existing approaches, reduce duplication, or reveal a neglected mechanism? What would we learn even if the main idea fails? |
+| Collaboration and feasibility | Are there useful roles for participants with different interests and sufficient review capacity? Are the tools, source data and compute budget available? |
+
+Distinguish promising but uncertain directions from established techniques. A high-upside speculative idea may merit a small trial even with little evidence. Conversely, a technically feasible computation may be low priority if it merely repeats an existing result. Do not require new ideas to use the founding project's methods. When a serious disagreement cannot be resolved, record the competing hypotheses and run a discriminating test rather than forcing consensus. Keep the temporary independent-source sampling trial below separate from voluntary participation.
+
+### Current focus candidates — worked planning example
+
+This is a dated comparative snapshot for the 4 December 2026 pilot, not a live staffing registry or a declaration that any team has formed. The proposed first coordinated focus is classical first-level mixing, conditional on participant and reviewer consent. It has a concrete starting point; the density bridge deserves a parallel source review because of its potentially larger mathematical consequence. A focus choice is not a claim that one is intrinsically the best possible proof strategy.
+
+| Direction | Promise and main uncertainty | Suggested next action |
+| --- | --- | --- |
+| [Classical mixing, #102](https://github.com/bruscaj/open-collatz/issues/102) | Precisely stated external open problem; exact benchmark and cancellation obstruction; no asymptotic rate proved | Proposed first bounded trial: compare reachable-histogram cancellation with truncated energy; choose one source comparison and one collision estimate or counterexample. |
+| [Density-to-pointwise bridge, #22](https://github.com/bruscaj/open-collatz/issues/22#issuecomment-7403747842) | Potentially direct consequence for the conjecture if the reported predecessor theorem holds; premise and exact proof scope need audit | Parallel reading/review option: map the three reported declarations and identify a missing density-one estimate. Do not assume the claimed external theorem is verified. |
+| [Classical inverse growth, #97](https://github.com/bruscaj/open-collatz/pull/97) | A concrete operator proof route and exact finite evidence; possible overlap with newer results | Compare source theorem surfaces and assess whether the missing estimate remains independently useful before extending the computation. |
+| [Symbolic termination](../library/literature/rewriting-certificate-lab.md) | Direct links to certificate-based approaches; known barriers may restrict the proposed proof format | Read one source-specific obstruction, then test a genuinely different certificate class. |
+| [Existing forcing/capture program](../research/programs/README.md) | Concrete conditional reductions in a different map; transfer to classical Collatz is not established | Remains available for focused or independent work; specify the actual implication and next missing lemma if proposing a trial. |
+
+No program is activated by this table. Use [pilot issue #26](https://github.com/bruscaj/open-collatz/issues/26) for voluntary interest and planning, and the corresponding mathematical issue or discussion for evidence. Update this comparison only at a meaningful checkpoint, not after every commit. Do not create a separate task-management or voting system.
+
+### Small focus decision record
+
+Keep the record in the existing issue or program page, and link it from the portfolio when a decision has actually been made.
+
+- Objective and candidate directions, including one credible alternative.
+- Sources, mathematical dependencies, reasons for the provisional choice, doubts and what would change it.
+- Bounded first investigation, optional roles, consenting coordinator and available review capacity.
+- Checkpoint or stop condition, evidence links, and next decision: deepen / combine / redirect / pause.
+- Optional participant feedback: was it interesting, useful and enjoyable?
+
+If no one is ready to coordinate, leave the direction as a candidate; individual exploration can continue. The focus decision never changes the proof/evidence status of a claim.
+
+## Frontier-first selection trial and measurable bias audit
+
+The 4 December 2026 open-issue inventory (excluding PRs) had 24 entries: 18 founding-program-specific mathematical tasks (#3–5, #7–21) and six general community, review, maintenance or overview tasks (#22–24, #26, #36–37). This is an editorial classification of a dated queue, not a measurement of research effort or a judgment against any author. A literature library alone does not correct the active queue.
+
+For the next three **new discretionary mathematical investigation cycles**, reserve at least two opportunities for independent-source classical or closely related frontier targets, after checking the source, tractability and review requirements above. Review this trial after the three cycles; it is not a permanent origin quota, an acceptance requirement, a constraint on volunteered interests, or a guarantee of reviewer capacity. Exclude migration, preservation, verification maintenance and launch work from the comparison, and report them separately. Do not mistake a large collection of related PRs for independent progress. Give independent and local ideas room to develop, combine, or inspire one another. The trial concerns only maintainers' discretionary frontier-investigation time; it does not restrict self-directed exploration, learning, puzzles, experiments, discussion, or volunteer proposals, and does not rank ideas or people. A local research question can be selected when it is a useful next investigation, or explored simply because participants are interested.
+
+At each cycle, write down the exact open statement, original source/version, best known baseline and newer-work checks, possible implication for the ordinary conjecture, bounded intermediate output, likely blocker, and available reviewing role. Explain why the selected target is a useful next opportunity, what other possibilities remain available, and what participants found interesting. Record a negative result, useful connection, change of direction or stopping decision without treating it as a failure. Rotate at least one independent-source comparison into the candidate set; invite voluntary community feedback through [#26](https://github.com/bruscaj/open-collatz/issues/26). Never count tasks, citation volume, generated code, or Lean declaration totals as proof of frontier impact.
+
+Current research options (proposed, not a ranked list or an exclusive agenda):
+
+| Candidate mathematical frontier | Concrete next checkpoint | Limits |
+| --- | --- | --- |
+| Classical mixing and invariant-set transfer | [Petojević–Tamura Problem 14.1](../research/investigations/classical-first-level-mixing.md); exact finite benchmark and a truncated second-moment estimate target; #102 | Mixing is not pointwise convergence. |
+| Density of the basin of 1 | [Recent external work](../library/literature/current-work.md#additional-independent-frontier-sources-4-december-2026): check positive predecessor density and the implication from upper-density-one convergence, then find a genuine missing estimate for the premise | Natural-density almost-boundedness alone does not prove convergence density one. |
+| Classical inverse growth | [Inverse-frontier review](../library/literature/inverse-frontier-review.md): compare the limiting KL rate with later positive-density predecessor reports before selecting an improvement | An improved old exponent may be mathematically superseded while the method-specific question remains open. |
+| Rewriting and proof-system barriers | [Independent rewriting lab](../library/literature/rewriting-certificate-lab.md): verify the exact scope of the modern matrix-interpretation barriers and select a genuinely uncovered proof format | Do not treat failed certificate classes as general impossibility. |
+| Cycle arithmetic and computation | [Cycle formalization review](../library/literature/cycle-formalization-review.md): a corrected inequality or an effective improvement beyond the named existing bound | Avoid redundant huge scans or claims of eliminating divergent orbits. |
+
+This cycle starts with #102 because the recent paper states a precise open question, supplies exact benchmarks, permits numerical and proof work in parallel, and offers optional entry points for hobbyists and specialists: explore a small histogram, visualize cancellation, reproduce a benchmark, or investigate an analytic estimate. It does not make #102 an exclusive research program or displace existing review obligations. The next choice should be re-evaluated against the actual results, newer literature and reviewer availability.
+
 ## How to make priority decisions transparent
 
-At the next contributor trial, invite participants to choose from independent classical, computational, formalization, exposition and specialist options. Ask what they wanted to investigate, what they learned, whether the task was enjoyable, whether they would continue, and what prevented progress. Record useful outputs, dependencies resolved, reproducibility and review burden separately from enjoyment and interest. Ask for voluntary feedback, not private identities; do not rank contributors. Use the [pilot](../community/pilot.md) and existing discussion route.
+At the next contributor trial, invite participants to choose from independent classical, computational, formalization, exposition and specialist options. Ask what they wanted to investigate, what they learned, whether the task was enjoyable, whether they would continue, and what prevented progress. Record useful outputs, dependencies resolved, reproducibility and review burden separately from enjoyment and interest. Ask whether participants felt welcome, could pursue what interested them, and found someone to learn or explore with. No submission or research result is needed for a worthwhile visit; these questions are voluntary community feedback, not performance indicators for individuals. Ask for voluntary feedback, not private identities; do not rank contributors. Use the [pilot](../community/pilot.md) and existing discussion route.
 
 For the next planning cycle, give substantial attention to independent literature and classical questions before allocating more effort to migration of existing local ideas. Decide which tasks to pursue based on the concrete outputs, real reviewer availability and community interest. Do not assume a higher number of existing forced-map papers means higher frontier potential. Preserve unmerged or exploratory work with explicit status; publication priority and archival completeness are separate.
 

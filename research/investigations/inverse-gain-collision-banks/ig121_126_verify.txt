@@ -1,0 +1,9 @@
+finite grade-envelope (cases, interval checks): (459, 24057)
+mixed-adic escape (congruence cases, CRT checks): (16560, 16176)
+grade-dependent majorant (cases, word controls): (125, 112952)
+Cramer root diagnostics (lambda,tau,1/tau,kappa/tau,rational lower/upper):
+('1/4', 3.843185642377363, 0.2602008055435512, 0.13952163258096534, '5227/2000', '1307/500')
+('2/5', 1.9454127624271411, 0.5140297315374744, 0.2756266153344399, '7377/5000', '14759/10000')
+('14/29', 1.2146142835050884, 0.8233066361727918, 0.4414632220435018, '417/400', '1043/1000')
+exact exponent/clock accounting checks: 41640
+PASS. Finite controls supplement written proofs; no actual exceptional D sampled.

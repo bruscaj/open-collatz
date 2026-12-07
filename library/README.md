@@ -24,6 +24,14 @@ Explore [formalization relationships and references](formalization-links.md) to 
 | Inverse dynamics and pressure | [Track and mathematics](../docs/tracks/inverse-dynamics.md) |
 | Forcing words and synchronization | [Track and mathematics](../docs/tracks/forcing-words.md) |
 | Finite-information potentials and admissible words | [Research papers](../papers/README.md) and [related problems](../docs/general/related-problems.md) |
+| First coefficient crossing and actual first descent | [Draft proof and replay](../certificates/research_migration/classical_first_descent/README.md) |
+| Inverse words and certificate algebra | [Draft proof and replay](../certificates/research_migration/inverse_word_algebra/README.md) |
+| Finite union certificate dynamics | [Draft proof and replay](../certificates/research_migration/finite_union_mortality/README.md) |
+| Exact positive inverse fibers and forcing-word recovery | [Draft proof and replay](../certificates/research_migration/inverse_fiber_theory/README.md) |
+| Finite affine-menu rank criterion | [Draft proof and replay](../certificates/research_migration/affine_rank_criterion/README.md) |
+| One-step robust inverse-potential ceiling | [Draft proof and replay](../certificates/research_migration/robust_inverse_potential_ceiling/README.md) |
+| Whole-ray uniform mergers, finite compiler and precision limits | [Draft proof and replay](../certificates/research_migration/whole_ray_partner_compiler/README.md) |
+| Limits on predicting the two known forced basins from low bits | [Draft proof and replay](../certificates/research_migration/low_bit_basin_prediction/README.md) |
 
 ## Follow a result
 

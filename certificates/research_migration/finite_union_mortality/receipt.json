@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "census": [
+    {
+      "types": 2,
+      "modules": 3,
+      "banks": 1764,
+      "mortal": 1620,
+      "max_shortest_word": 3
+    },
+    {
+      "types": 3,
+      "modules": 2,
+      "banks": 10648,
+      "mortal": 8200,
+      "max_shortest_word": 6
+    }
+  ],
+  "total_subcritical_banks": 12412,
+  "weighted_controls": 2,
+  "disjoint_critical_control_shortest_word": 4,
+  "global_vs_singleton_control": true,
+  "population_example": {
+    "potential": [
+      0,
+      12,
+      11,
+      16
+    ],
+    "mean_matrix_numerator": [
+      [
+        3,
+        2
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "denominator": 4,
+    "dual_excess_numerator": [
+      1,
+      1
+    ],
+    "shortest_word": 2
+  },
+  "population_census": {
+    "banks": 4096,
+    "mortal": 2571,
+    "strict_linear_possible": 1656,
+    "mortal_without_strict_linear": 915,
+    "all_generators_individually_nonmortal": 672
+  },
+  "scope": "Abstract finite union systems; graph theorem needs a supplied row-subcritical law. No physical universal certificate interface or Collatz convergence."
+}

@@ -106,6 +106,9 @@ def main():
             run("inverse finite steering kernel", [py, inv / "certify_ap.py"], inv / "certificate.json")
             run("inverse translation word examples", [py, inv / "certify_translation.py"], inv / "translation_examples.json")
             run("exact worked exposition examples", [py, "certificates/exposition/verify.py"])
+            run("independent classical first-level mixing quick replay",
+                ["node", "certificates/independent_frontier/first_level_mixing/verify.mjs", "--quick"],
+                "certificates/independent_frontier/first_level_mixing/quick.json")
             run("exact inverse worked examples", [py, inv / "worked_examples.py"])
             run("geometry rational certificates and hostile checks", [py, "certificates/geometry/verify.py"])
             run("seven-step independent exact reconstruction", [py, "certificates/seven_step/verify.py"])
@@ -113,6 +116,35 @@ def main():
             run("three-family complete affine reconstruction", [py, "certificates/seven_step/three_family.py"])
             run("three-family hostile mutations", [py, "certificates/seven_step/test_three_family.py"])
             if args.mode in ("full", "all"):
+                run("independent classical first-level mixing full finite replay",
+                    ["node", "certificates/independent_frontier/first_level_mixing/verify.mjs", "--full"],
+                    "certificates/independent_frontier/first_level_mixing/receipt.json")
+                run("integrated research draft exact replays", [py, "scripts/verify_research_drafts.py"])
+                run("draft research replay: whole_ray_partner_compiler",
+                    ["node", "certificates/research_migration/whole_ray_partner_compiler/verify.mjs"],
+                    "certificates/research_migration/whole_ray_partner_compiler/receipt.json")
+                run("draft research replay: low_bit_basin_prediction",
+                    ["node", "certificates/research_migration/low_bit_basin_prediction/verify.mjs"],
+                    "certificates/research_migration/low_bit_basin_prediction/receipt.json")
+                run("draft research replay: inverse_fiber_theory",
+                    ["node", "certificates/research_migration/inverse_fiber_theory/verify.mjs"],
+                    "certificates/research_migration/inverse_fiber_theory/receipt.json")
+                run("draft research replay: affine_rank_criterion",
+                    ["node", "certificates/research_migration/affine_rank_criterion/verify.mjs"],
+                    "certificates/research_migration/affine_rank_criterion/receipt.json")
+                run("draft research replay: robust_inverse_potential_ceiling",
+                    ["node", "certificates/research_migration/robust_inverse_potential_ceiling/verify.mjs"],
+                    "certificates/research_migration/robust_inverse_potential_ceiling/receipt.json")
+                run("documentation links and manifest", [py, "scripts/scoped_ci.py", "docs"])
+                run("draft research replay: classical_first_descent",
+                    ["node", "certificates/research_migration/classical_first_descent/verify.mjs"],
+                    "certificates/research_migration/classical_first_descent/receipt.json")
+                run("draft research replay: inverse_word_algebra",
+                    ["node", "certificates/research_migration/inverse_word_algebra/verify.mjs"],
+                    "certificates/research_migration/inverse_word_algebra/receipt.json")
+                run("draft research replay: finite_union_mortality",
+                    ["node", "certificates/research_migration/finite_union_mortality/verify.mjs"],
+                    "certificates/research_migration/finite_union_mortality/receipt.json")
                 run("rational shadow certificates for the pinned error recursion",
                     ["node", "certificates/frontier/error_shadows/rational_shadows.mjs"],
                     "certificates/frontier/error_shadows/rational_shadows.json")

@@ -1,0 +1,1516 @@
+{
+  "status": "PASS",
+  "source": "arXiv:2611.39424v1, Section 9 and Appendix A.1; Problem 14.1",
+  "smallIndependentSliceControls": 45,
+  "publishedBenchmarkHorizons": [
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24
+  ],
+  "extensionHorizons": [
+    26
+  ],
+  "results": [
+    {
+      "n": 12,
+      "numerator": 1383,
+      "denominator": 4096,
+      "slices": [
+        {
+          "q": 0,
+          "C": 1,
+          "spread": 1,
+          "topSq": 1,
+          "parSq": 1,
+          "energyNumerator": "2",
+          "energyDenominator": "1"
+        },
+        {
+          "q": 1,
+          "C": 12,
+          "spread": 0,
+          "topSq": 24,
+          "parSq": 72,
+          "energyNumerator": "0",
+          "energyDenominator": "144"
+        },
+        {
+          "q": 2,
+          "C": 66,
+          "spread": 4,
+          "topSq": 252,
+          "parSq": 748,
+          "energyNumerator": "72",
+          "energyDenominator": "4356"
+        },
+        {
+          "q": 3,
+          "C": 220,
+          "spread": 20,
+          "topSq": 984,
+          "parSq": 2902,
+          "energyNumerator": "1350",
+          "energyDenominator": "48400"
+        },
+        {
+          "q": 4,
+          "C": 495,
+          "spread": 64,
+          "topSq": 1823,
+          "parSq": 5293,
+          "energyNumerator": "14256",
+          "energyDenominator": "245025"
+        },
+        {
+          "q": 5,
+          "C": 792,
+          "spread": 148,
+          "topSq": 1926,
+          "parSq": 5396,
+          "energyNumerator": "92826",
+          "energyDenominator": "627264"
+        },
+        {
+          "q": 6,
+          "C": 924,
+          "spread": 278,
+          "topSq": 1426,
+          "parSq": 3660,
+          "energyNumerator": "450522",
+          "energyDenominator": "853776"
+        },
+        {
+          "q": 7,
+          "C": 792,
+          "spread": 351,
+          "topSq": 908,
+          "parSq": 2014,
+          "energyNumerator": "1552770",
+          "energyDenominator": "627264"
+        },
+        {
+          "q": 8,
+          "C": 495,
+          "spread": 290,
+          "topSq": 509,
+          "parSq": 947,
+          "energyNumerator": "3805380",
+          "energyDenominator": "245025"
+        },
+        {
+          "q": 9,
+          "C": 220,
+          "spread": 158,
+          "topSq": 220,
+          "parSq": 344,
+          "energyNumerator": "6219828",
+          "energyDenominator": "48400"
+        },
+        {
+          "q": 10,
+          "C": 66,
+          "spread": 56,
+          "topSq": 66,
+          "parSq": 86,
+          "energyNumerator": "6613488",
+          "energyDenominator": "4356"
+        },
+        {
+          "q": 11,
+          "C": 12,
+          "spread": 12,
+          "topSq": 12,
+          "parSq": 12,
+          "energyNumerator": "4251528",
+          "energyDenominator": "144"
+        },
+        {
+          "q": 12,
+          "C": 1,
+          "spread": 1,
+          "topSq": 1,
+          "parSq": 1,
+          "energyNumerator": "1062882",
+          "energyDenominator": "1"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "numerator": 5118,
+      "denominator": 16384,
+      "slices": [
+        {
+          "q": 0,
+          "C": 1,
+          "spread": 1,
+          "topSq": 1,
+          "parSq": 1,
+          "energyNumerator": "2",
+          "energyDenominator": "1"
+        },
+        {
+          "q": 1,
+          "C": 14,
+          "spread": 2,
+          "topSq": 34,
+          "parSq": 98,
+          "energyNumerator": "12",
+          "energyDenominator": "196"
+        },
+        {
+          "q": 2,
+          "C": 91,
+          "spread": 4,
+          "topSq": 471,
+          "parSq": 1405,
+          "energyNumerator": "72",
+          "energyDenominator": "8281"
+        },
+        {
+          "q": 3,
+          "C": 364,
+          "spread": 20,
+          "topSq": 2602,
+          "parSq": 7754,
+          "energyNumerator": "1404",
+          "energyDenominator": "132496"
+        },
+        {
+          "q": 4,
+          "C": 1001,
+          "spread": 82,
+          "topSq": 6967,
+          "parSq": 20639,
+          "energyNumerator": "21222",
+          "energyDenominator": "1002001"
+        },
+        {
+          "q": 5,
+          "C": 2002,
+          "spread": 229,
+          "topSq": 10336,
+          "parSq": 30224,
+          "energyNumerator": "190512",
+          "energyDenominator": "4008004"
+        },
+        {
+          "q": 6,
+          "C": 3003,
+          "spread": 510,
+          "topSq": 9619,
+          "parSq": 27401,
+          "energyNumerator": "1061424",
+          "energyDenominator": "9018009"
+        },
+        {
+          "q": 7,
+          "C": 3432,
+          "spread": 941,
+          "topSq": 6602,
+          "parSq": 17572,
+          "energyNumerator": "4885758",
+          "energyDenominator": "11778624"
+        },
+        {
+          "q": 8,
+          "C": 3003,
+          "spread": 1230,
+          "topSq": 3951,
+          "parSq": 9269,
+          "energyNumerator": "16953624",
+          "energyDenominator": "9018009"
+        },
+        {
+          "q": 9,
+          "C": 2002,
+          "spread": 1074,
+          "topSq": 2176,
+          "parSq": 4368,
+          "energyNumerator": "42515280",
+          "energyDenominator": "4008004"
+        },
+        {
+          "q": 10,
+          "C": 1001,
+          "spread": 654,
+          "topSq": 1019,
+          "parSq": 1749,
+          "energyNumerator": "77236092",
+          "energyDenominator": "1002001"
+        },
+        {
+          "q": 11,
+          "C": 364,
+          "spread": 277,
+          "topSq": 364,
+          "parSq": 538,
+          "energyNumerator": "98139438",
+          "energyDenominator": "132496"
+        },
+        {
+          "q": 12,
+          "C": 91,
+          "spread": 79,
+          "topSq": 91,
+          "parSq": 115,
+          "energyNumerator": "83967678",
+          "energyDenominator": "8281"
+        },
+        {
+          "q": 13,
+          "C": 14,
+          "spread": 14,
+          "topSq": 14,
+          "parSq": 14,
+          "energyNumerator": "44641044",
+          "energyDenominator": "196"
+        },
+        {
+          "q": 14,
+          "C": 1,
+          "spread": 1,
+          "topSq": 1,
+          "parSq": 1,
+          "energyNumerator": "9565938",
+          "energyDenominator": "1"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "numerator": 18945,
+      "denominator": 65536,
+      "slices": [
+        {
+          "q": 0,
+          "C": 1,
+          "spread": 1,
+          "topSq": 1,
+          "parSq": 1,
+          "energyNumerator": "2",
+          "energyDenominator": "1"
+        },
+        {
+          "q": 1,
+          "C": 16,
+          "spread": 2,
+          "topSq": 44,
+          "parSq": 128,
+          "energyNumerator": "12",
+          "energyDenominator": "256"
+        },
+        {
+          "q": 2,
+          "C": 120,
+          "spread": 3,
+          "topSq": 816,
+          "parSq": 2442,
+          "energyNumerator": "54",
+          "energyDenominator": "14400"
+        },
+        {
+          "q": 3,
+          "C": 560,
+          "spread": 21,
+          "topSq": 6052,
+          "parSq": 18092,
+          "energyNumerator": "1728",
+          "energyDenominator": "313600"
+        },
+        {
+          "q": 4,
+          "C": 1820,
+          "spread": 97,
+          "topSq": 22192,
+          "parSq": 66194,
+          "energyNumerator": "30942",
+          "energyDenominator": "3312400"
+        },
+        {
+          "q": 5,
+          "C": 4368,
+          "spread": 314,
+          "topSq": 45496,
+          "parSq": 135146,
+          "energyNumerator": "326106",
+          "energyDenominator": "19079424"
+        },
+        {
+          "q": 6,
+          "C": 8008,
+          "spread": 813,
+          "topSq": 57210,
+          "parSq": 168400,
+          "energyNumerator": "2354670",
+          "energyDenominator": "64128064"
+        },
+        {
+          "q": 7,
+          "C": 11440,
+          "spread": 1756,
+          "topSq": 48388,
+          "parSq": 139542,
+          "energyNumerator": "12295314",
+          "energyDenominator": "130873600"
+        },
+        {
+          "q": 8,
+          "C": 12870,
+          "spread": 3183,
+          "topSq": 31218,
+          "parSq": 85584,
+          "energyNumerator": "52947270",
+          "energyDenominator": "165636900"
+        },
+        {
+          "q": 9,
+          "C": 11440,
+          "spread": 4274,
+          "topSq": 17758,
+          "parSq": 43896,
+          "energyNumerator": "184587174",
+          "energyDenominator": "130873600"
+        },
+        {
+          "q": 10,
+          "C": 8008,
+          "spread": 3991,
+          "topSq": 9532,
+          "parSq": 20428,
+          "energyNumerator": "482312232",
+          "energyDenominator": "64128064"
+        },
+        {
+          "q": 11,
+          "C": 4368,
+          "spread": 2644,
+          "topSq": 4608,
+          "parSq": 8520,
+          "energyNumerator": "939587688",
+          "energyDenominator": "19079424"
+        },
+        {
+          "q": 12,
+          "C": 1820,
+          "spread": 1279,
+          "topSq": 1842,
+          "parSq": 2968,
+          "energyNumerator": "1359426078",
+          "energyDenominator": "3312400"
+        },
+        {
+          "q": 13,
+          "C": 560,
+          "spread": 444,
+          "topSq": 560,
+          "parSq": 792,
+          "energyNumerator": "1415758824",
+          "energyDenominator": "313600"
+        },
+        {
+          "q": 14,
+          "C": 120,
+          "spread": 106,
+          "topSq": 120,
+          "parSq": 148,
+          "energyNumerator": "1013989428",
+          "energyDenominator": "14400"
+        },
+        {
+          "q": 15,
+          "C": 16,
+          "spread": 16,
+          "topSq": 16,
+          "parSq": 16,
+          "energyNumerator": "459165024",
+          "energyDenominator": "256"
+        },
+        {
+          "q": 16,
+          "C": 1,
+          "spread": 1,
+          "topSq": 1,
+          "parSq": 1,
+          "energyNumerator": "86093442",
+          "energyDenominator": "1"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "numerator": 70227,
+      "denominator": 262144,
+      "slices": [
+        {
+          "q": 0,
+          "C": 1,
+          "spread": 1,
+          "topSq": 1,
+          "parSq": 1,
+          "energyNumerator": "2",
+          "energyDenominator": "1"
+        },
+        {
+          "q": 1,
+          "C": 18,
+          "spread": 0,
+          "topSq": 54,
+          "parSq": 162,
+          "energyNumerator": "0",
+          "energyDenominator": "324"
+        },
+        {
+          "q": 2,
+          "C": 153,
+          "spread": 0,
+          "topSq": 1317,
+          "parSq": 3951,
+          "energyNumerator": "0",
+          "energyDenominator": "23409"
+        },
+        {
+          "q": 3,
+          "C": 816,
+          "spread": 19,
+          "topSq": 12722,
+          "parSq": 38112,
+          "energyNumerator": "1458",
+          "energyDenominator": "665856"
+        },
+        {
+          "q": 4,
+          "C": 3060,
+          "spread": 108,
+          "topSq": 61388,
+          "parSq": 183696,
+          "energyNumerator": "37908",
+          "energyDenominator": "9363600"
+        },
+        {
+          "q": 5,
+          "C": 8568,
+          "spread": 408,
+          "topSq": 167830,
+          "parSq": 501340,
+          "energyNumerator": "522450",
+          "energyDenominator": "73410624"
+        },
+        {
+          "q": 6,
+          "C": 18564,
+          "spread": 1153,
+          "topSq": 282136,
+          "parSq": 840374,
+          "energyNumerator": "4398786",
+          "energyDenominator": "344622096"
+        },
+        {
+          "q": 7,
+          "C": 31824,
+          "spread": 2853,
+          "topSq": 312328,
+          "parSq": 924046,
+          "energyNumerator": "28295406",
+          "energyDenominator": "1012766976"
+        },
+        {
+          "q": 8,
+          "C": 43758,
+          "spread": 6039,
+          "topSq": 245032,
+          "parSq": 713336,
+          "energyNumerator": "142767360",
+          "energyDenominator": "1914762564"
+        },
+        {
+          "q": 9,
+          "C": 48620,
+          "spread": 10812,
+          "topSq": 150388,
+          "parSq": 421434,
+          "energyNumerator": "585175590",
+          "energyDenominator": "2363904400"
+        },
+        {
+          "q": 10,
+          "C": 43758,
+          "spread": 14933,
+          "topSq": 81838,
+          "parSq": 211230,
+          "energyNumerator": "2024435916",
+          "energyDenominator": "1914762564"
+        },
+        {
+          "q": 11,
+          "C": 31824,
+          "spread": 14664,
+          "topSq": 42584,
+          "parSq": 96982,
+          "energyNumerator": "5450813190",
+          "energyDenominator": "1012766976"
+        },
+        {
+          "q": 12,
+          "C": 18564,
+          "spread": 10518,
+          "topSq": 20816,
+          "parSq": 41156,
+          "energyNumerator": "11315441772",
+          "energyDenominator": "344622096"
+        },
+        {
+          "q": 13,
+          "C": 8568,
+          "spread": 5631,
+          "topSq": 8882,
+          "parSq": 15364,
+          "energyNumerator": "17987152086",
+          "energyDenominator": "73410624"
+        },
+        {
+          "q": 14,
+          "C": 3060,
+          "spread": 2265,
+          "topSq": 3086,
+          "parSq": 4728,
+          "energyNumerator": "21666849570",
+          "energyDenominator": "9363600"
+        },
+        {
+          "q": 15,
+          "C": 816,
+          "spread": 667,
+          "topSq": 816,
+          "parSq": 1114,
+          "energyNumerator": "19141441938",
+          "energyDenominator": "665856"
+        },
+        {
+          "q": 16,
+          "C": 153,
+          "spread": 137,
+          "topSq": 153,
+          "parSq": 185,
+          "energyNumerator": "11794801554",
+          "energyDenominator": "23409"
+        },
+        {
+          "q": 17,
+          "C": 18,
+          "spread": 18,
+          "topSq": 18,
+          "parSq": 18,
+          "energyNumerator": "4649045868",
+          "energyDenominator": "324"
+        },
+        {
+          "q": 18,
+          "C": 1,
+          "spread": 1,
+          "topSq": 1,
+          "parSq": 1,
+          "energyNumerator": "774840978",
+          "energyDenominator": "1"
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "numerator": 260286,
+      "denominator": 1048576,
+      "slices": [
+        {
+          "q": 0,
+          "C": 1,
+          "spread": 1,
+          "topSq": 1,
+          "parSq": 1,
+          "energyNumerator": "2",
+          "energyDenominator": "1"
+        },
+        {
+          "q": 1,
+          "C": 20,
+          "spread": 2,
+          "topSq": 68,
+          "parSq": 200,
+          "energyNumerator": "12",
+          "energyDenominator": "400"
+        },
+        {
+          "q": 2,
+          "C": 190,
+          "spread": 1,
+          "topSq": 2024,
+          "parSq": 6070,
+          "energyNumerator": "18",
+          "energyDenominator": "36100"
+        },
+        {
+          "q": 3,
+          "C": 1140,
+          "spread": 19,
+          "topSq": 24656,
+          "parSq": 73914,
+          "energyNumerator": "1458",
+          "energyDenominator": "1299600"
+        },
+        {
+          "q": 4,
+          "C": 4845,
+          "spread": 113,
+          "topSq": 151787,
+          "parSq": 454857,
+          "energyNumerator": "40824",
+          "energyDenominator": "23474025"
+        },
+        {
+          "q": 5,
+          "C": 15504,
+          "spread": 471,
+          "topSq": 535558,
+          "parSq": 1603704,
+          "energyNumerator": "721710",
+          "energyDenominator": "240374016"
+        },
+        {
+          "q": 6,
+          "C": 38760,
+          "spread": 1526,
+          "topSq": 1172616,
+          "parSq": 3507494,
+          "energyNumerator": "7548066",
+          "energyDenominator": "1502337600"
+        },
+        {
+          "q": 7,
+          "C": 77520,
+          "spread": 4205,
+          "topSq": 1690194,
+          "parSq": 5044226,
+          "energyNumerator": "57640572",
+          "energyDenominator": "6009350400"
+        },
+        {
+          "q": 8,
+          "C": 125970,
+          "spread": 9862,
+          "topSq": 1691262,
+          "parSq": 5022036,
+          "energyNumerator": "339531750",
+          "energyDenominator": "15868440900"
+        },
+        {
+          "q": 9,
+          "C": 167960,
+          "spread": 20570,
+          "topSq": 1247484,
+          "parSq": 3659340,
+          "energyNumerator": "1635893496",
+          "energyDenominator": "28210561600"
+        },
+        {
+          "q": 10,
+          "C": 184756,
+          "spread": 36853,
+          "topSq": 735628,
+          "parSq": 2095560,
+          "energyNumerator": "6573570876",
+          "energyDenominator": "34134779536"
+        },
+        {
+          "q": 11,
+          "C": 167960,
+          "spread": 52125,
+          "topSq": 385102,
+          "parSq": 1028694,
+          "energyNumerator": "22428935964",
+          "energyDenominator": "28210561600"
+        },
+        {
+          "q": 12,
+          "C": 125970,
+          "spread": 53770,
+          "topSq": 193980,
+          "parSq": 465728,
+          "energyNumerator": "61759821492",
+          "energyDenominator": "15868440900"
+        },
+        {
+          "q": 13,
+          "C": 77520,
+          "spread": 41075,
+          "topSq": 94330,
+          "parSq": 198656,
+          "energyNumerator": "134455635882",
+          "energyDenominator": "6009350400"
+        },
+        {
+          "q": 14,
+          "C": 38760,
+          "spread": 24005,
+          "topSq": 41908,
+          "parSq": 77380,
+          "energyNumerator": "231227853336",
+          "energyDenominator": "1502337600"
+        },
+        {
+          "q": 15,
+          "C": 15504,
+          "spread": 10813,
+          "topSq": 15900,
+          "parSq": 26050,
+          "energyNumerator": "310653836550",
+          "energyDenominator": "240374016"
+        },
+        {
+          "q": 16,
+          "C": 4845,
+          "spread": 3728,
+          "topSq": 4875,
+          "parSq": 7169,
+          "energyNumerator": "320956351776",
+          "energyDenominator": "23474025"
+        },
+        {
+          "q": 17,
+          "C": 1140,
+          "spread": 954,
+          "topSq": 1140,
+          "parSq": 1512,
+          "energyNumerator": "246399431004",
+          "energyDenominator": "1299600"
+        },
+        {
+          "q": 18,
+          "C": 190,
+          "spread": 172,
+          "topSq": 190,
+          "parSq": 226,
+          "energyNumerator": "133272648216",
+          "energyDenominator": "36100"
+        },
+        {
+          "q": 19,
+          "C": 20,
+          "spread": 20,
+          "topSq": 20,
+          "parSq": 20,
+          "energyNumerator": "46490458680",
+          "energyDenominator": "400"
+        },
+        {
+          "q": 20,
+          "C": 1,
+          "spread": 1,
+          "topSq": 1,
+          "parSq": 1,
+          "energyNumerator": "6973568802",
+          "energyDenominator": "1"
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "numerator": 965955,
+      "denominator": 4194304,
+      "slices": [
+        {
+          "q": 0,
+          "C": 1,
+          "spread": 1,
+          "topSq": 1,
+          "parSq": 1,
+          "energyNumerator": "2",
+          "energyDenominator": "1"
+        },
+        {
+          "q": 1,
+          "C": 22,
+          "spread": 2,
+          "topSq": 82,
+          "parSq": 242,
+          "energyNumerator": "12",
+          "energyDenominator": "484"
+        },
+        {
+          "q": 2,
+          "C": 231,
+          "spread": 4,
+          "topSq": 2993,
+          "parSq": 8971,
+          "energyNumerator": "72",
+          "energyDenominator": "53361"
+        },
+        {
+          "q": 3,
+          "C": 1540,
+          "spread": 21,
+          "topSq": 44774,
+          "parSq": 134262,
+          "energyNumerator": "1620",
+          "energyDenominator": "2371600"
+        },
+        {
+          "q": 4,
+          "C": 7315,
+          "spread": 114,
+          "topSq": 342729,
+          "parSq": 1027665,
+          "energyNumerator": "42282",
+          "energyDenominator": "53509225"
+        },
+        {
+          "q": 5,
+          "C": 26334,
+          "spread": 530,
+          "topSq": 1519152,
+          "parSq": 4553550,
+          "energyNumerator": "949158",
+          "energyDenominator": "693479556"
+        },
+        {
+          "q": 6,
+          "C": 74613,
+          "spread": 1925,
+          "topSq": 4217973,
+          "parSq": 12637263,
+          "energyNumerator": "12142224",
+          "energyDenominator": "5567099769"
+        },
+        {
+          "q": 7,
+          "C": 170544,
+          "spread": 5689,
+          "topSq": 7756352,
+          "parSq": 23221072,
+          "energyNumerator": "104941008",
+          "energyDenominator": "29085255936"
+        },
+        {
+          "q": 8,
+          "C": 319770,
+          "spread": 14908,
+          "topSq": 9882500,
+          "parSq": 29534828,
+          "energyNumerator": "739240992",
+          "energyDenominator": "102252852900"
+        },
+        {
+          "q": 9,
+          "C": 497420,
+          "spread": 34054,
+          "topSq": 9106630,
+          "parSq": 27113780,
+          "energyNumerator": "4056863130",
+          "energyDenominator": "247426656400"
+        },
+        {
+          "q": 10,
+          "C": 646646,
+          "spread": 70266,
+          "topSq": 6382530,
+          "parSq": 18828780,
+          "energyNumerator": "18825411690",
+          "energyDenominator": "418151049316"
+        },
+        {
+          "q": 11,
+          "C": 705432,
+          "spread": 125831,
+          "topSq": 3640010,
+          "parSq": 10501152,
+          "energyNumerator": "74202981066",
+          "energyDenominator": "497634306624"
+        },
+        {
+          "q": 12,
+          "C": 646646,
+          "spread": 182017,
+          "topSq": 1844944,
+          "parSq": 5062836,
+          "energyNumerator": "250838026236",
+          "energyDenominator": "418151049316"
+        },
+        {
+          "q": 13,
+          "C": 497420,
+          "spread": 196327,
+          "topSq": 899720,
+          "parSq": 2258918,
+          "energyNumerator": "701887946166",
+          "energyDenominator": "247426656400"
+        },
+        {
+          "q": 14,
+          "C": 319770,
+          "spread": 158773,
+          "topSq": 431132,
+          "parSq": 961396,
+          "energyNumerator": "1587945708000",
+          "energyDenominator": "102252852900"
+        },
+        {
+          "q": 15,
+          "C": 170544,
+          "spread": 99619,
+          "topSq": 195366,
+          "parSq": 383774,
+          "energyNumerator": "2903128259868",
+          "energyDenominator": "29085255936"
+        },
+        {
+          "q": 16,
+          "C": 74613,
+          "spread": 49319,
+          "topSq": 78841,
+          "parSq": 137465,
+          "energyNumerator": "4264122088818",
+          "energyDenominator": "5567099769"
+        },
+        {
+          "q": 17,
+          "C": 26334,
+          "spread": 19208,
+          "topSq": 26820,
+          "parSq": 42016,
+          "energyNumerator": "4964664426372",
+          "energyDenominator": "693479556"
+        },
+        {
+          "q": 18,
+          "C": 7315,
+          "spread": 5800,
+          "topSq": 7349,
+          "parSq": 10447,
+          "energyNumerator": "4494077672400",
+          "energyDenominator": "53509225"
+        },
+        {
+          "q": 19,
+          "C": 1540,
+          "spread": 1313,
+          "topSq": 1540,
+          "parSq": 1994,
+          "energyNumerator": "3052098612342",
+          "energyDenominator": "2371600"
+        },
+        {
+          "q": 20,
+          "C": 231,
+          "spread": 211,
+          "topSq": 231,
+          "parSq": 271,
+          "energyNumerator": "1471423017222",
+          "energyDenominator": "53361"
+        },
+        {
+          "q": 21,
+          "C": 22,
+          "spread": 22,
+          "topSq": 22,
+          "parSq": 22,
+          "energyNumerator": "460255540932",
+          "energyDenominator": "484"
+        },
+        {
+          "q": 22,
+          "C": 1,
+          "spread": 1,
+          "topSq": 1,
+          "parSq": 1,
+          "energyNumerator": "62762119218",
+          "energyDenominator": "1"
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "numerator": 3585706,
+      "denominator": 16777216,
+      "slices": [
+        {
+          "q": 0,
+          "C": 1,
+          "spread": 1,
+          "topSq": 1,
+          "parSq": 1,
+          "energyNumerator": "2",
+          "energyDenominator": "1"
+        },
+        {
+          "q": 1,
+          "C": 24,
+          "spread": 0,
+          "topSq": 96,
+          "parSq": 288,
+          "energyNumerator": "0",
+          "energyDenominator": "576"
+        },
+        {
+          "q": 2,
+          "C": 276,
+          "spread": 4,
+          "topSq": 4264,
+          "parSq": 12784,
+          "energyNumerator": "72",
+          "energyDenominator": "76176"
+        },
+        {
+          "q": 3,
+          "C": 2024,
+          "spread": 21,
+          "topSq": 77106,
+          "parSq": 231256,
+          "energyNumerator": "1674",
+          "energyDenominator": "4096576"
+        },
+        {
+          "q": 4,
+          "C": 10626,
+          "spread": 123,
+          "topSq": 718392,
+          "parSq": 2154582,
+          "energyNumerator": "48114",
+          "energyDenominator": "112911876"
+        },
+        {
+          "q": 5,
+          "C": 42504,
+          "spread": 608,
+          "topSq": 3910802,
+          "parSq": 11727496,
+          "energyNumerator": "1193130",
+          "energyDenominator": "1806590016"
+        },
+        {
+          "q": 6,
+          "C": 134596,
+          "spread": 2380,
+          "topSq": 13453274,
+          "parSq": 40334914,
+          "energyNumerator": "18157932",
+          "energyDenominator": "18116083216"
+        },
+        {
+          "q": 7,
+          "C": 346104,
+          "spread": 7473,
+          "topSq": 30879358,
+          "parSq": 92555580,
+          "energyNumerator": "180414378",
+          "energyDenominator": "119787978816"
+        },
+        {
+          "q": 8,
+          "C": 735471,
+          "spread": 20920,
+          "topSq": 49305457,
+          "parSq": 147697763,
+          "energyNumerator": "1434287088",
+          "energyDenominator": "540917591841"
+        },
+        {
+          "q": 9,
+          "C": 1307504,
+          "spread": 52249,
+          "topSq": 56762196,
+          "parSq": 169820632,
+          "energyNumerator": "9171411948",
+          "energyDenominator": "1709566710016"
+        },
+        {
+          "q": 10,
+          "C": 1961256,
+          "spread": 117095,
+          "topSq": 48841216,
+          "parSq": 145708094,
+          "energyNumerator": "48157648146",
+          "energyDenominator": "3846525097536"
+        },
+        {
+          "q": 11,
+          "C": 2496144,
+          "spread": 238537,
+          "topSq": 32784880,
+          "parSq": 97133596,
+          "energyNumerator": "216304281468",
+          "energyDenominator": "6230734868736"
+        },
+        {
+          "q": 12,
+          "C": 2704156,
+          "spread": 429645,
+          "topSq": 18177520,
+          "parSq": 52950240,
+          "energyNumerator": "840909723120",
+          "energyDenominator": "7312459672336"
+        },
+        {
+          "q": 13,
+          "C": 2496144,
+          "spread": 634697,
+          "topSq": 8968368,
+          "parSq": 25136048,
+          "energyNumerator": "2820446669088",
+          "energyDenominator": "6230734868736"
+        },
+        {
+          "q": 14,
+          "C": 1961256,
+          "spread": 714118,
+          "topSq": 4244378,
+          "parSq": 11060490,
+          "energyNumerator": "8000204400036",
+          "energyDenominator": "3846525097536"
+        },
+        {
+          "q": 15,
+          "C": 1307504,
+          "spread": 608340,
+          "topSq": 1992398,
+          "parSq": 4674600,
+          "energyNumerator": "18690800164758",
+          "energyDenominator": "1709566710016"
+        },
+        {
+          "q": 16,
+          "C": 735471,
+          "spread": 406072,
+          "topSq": 907769,
+          "parSq": 1889025,
+          "energyNumerator": "35913104489322",
+          "energyDenominator": "540917591841"
+        },
+        {
+          "q": 17,
+          "C": 346104,
+          "spread": 217162,
+          "topSq": 381276,
+          "parSq": 705340,
+          "energyNumerator": "56626411793544",
+          "energyDenominator": "119787978816"
+        },
+        {
+          "q": 18,
+          "C": 134596,
+          "spread": 93495,
+          "topSq": 140104,
+          "parSq": 232808,
+          "energyNumerator": "72642891369456",
+          "energyDenominator": "18116083216"
+        },
+        {
+          "q": 19,
+          "C": 42504,
+          "spread": 32106,
+          "topSq": 43088,
+          "parSq": 65020,
+          "energyNumerator": "74668325685948",
+          "energyDenominator": "1806590016"
+        },
+        {
+          "q": 20,
+          "C": 10626,
+          "spread": 8629,
+          "topSq": 10664,
+          "parSq": 14734,
+          "energyNumerator": "60174925192458",
+          "energyDenominator": "112911876"
+        },
+        {
+          "q": 21,
+          "C": 2024,
+          "spread": 1752,
+          "topSq": 2024,
+          "parSq": 2568,
+          "energyNumerator": "36653077623312",
+          "energyDenominator": "4096576"
+        },
+        {
+          "q": 22,
+          "C": 276,
+          "spread": 254,
+          "topSq": 276,
+          "parSq": 320,
+          "energyNumerator": "15941578281372",
+          "energyDenominator": "76176"
+        },
+        {
+          "q": 23,
+          "C": 24,
+          "spread": 24,
+          "topSq": 24,
+          "parSq": 24,
+          "energyNumerator": "4518872583696",
+          "energyDenominator": "576"
+        },
+        {
+          "q": 24,
+          "C": 1,
+          "spread": 1,
+          "topSq": 1,
+          "parSq": 1,
+          "energyNumerator": "564859072962",
+          "energyDenominator": "1"
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "numerator": 13325369,
+      "denominator": 67108864,
+      "slices": [
+        {
+          "q": 0,
+          "C": 1,
+          "spread": 1,
+          "topSq": 1,
+          "parSq": 1,
+          "energyNumerator": "2",
+          "energyDenominator": "1"
+        },
+        {
+          "q": 1,
+          "C": 26,
+          "spread": 2,
+          "topSq": 114,
+          "parSq": 338,
+          "energyNumerator": "12",
+          "energyDenominator": "676"
+        },
+        {
+          "q": 2,
+          "C": 325,
+          "spread": 3,
+          "topSq": 5901,
+          "parSq": 17697,
+          "energyNumerator": "54",
+          "energyDenominator": "105625"
+        },
+        {
+          "q": 3,
+          "C": 2600,
+          "spread": 21,
+          "topSq": 126894,
+          "parSq": 380624,
+          "energyNumerator": "1566",
+          "energyDenominator": "6760000"
+        },
+        {
+          "q": 4,
+          "C": 14950,
+          "spread": 134,
+          "topSq": 1415090,
+          "parSq": 4244566,
+          "energyNumerator": "57024",
+          "energyDenominator": "223502500"
+        },
+        {
+          "q": 5,
+          "C": 65780,
+          "spread": 707,
+          "topSq": 9286160,
+          "parSq": 27852046,
+          "energyNumerator": "1563462",
+          "energyDenominator": "4327008400"
+        },
+        {
+          "q": 6,
+          "C": 230230,
+          "spread": 2900,
+          "topSq": 38803304,
+          "parSq": 116373708,
+          "energyNumerator": "26392716",
+          "energyDenominator": "53005852900"
+        },
+        {
+          "q": 7,
+          "C": 657800,
+          "spread": 9612,
+          "topSq": 108979528,
+          "parSq": 326805150,
+          "energyNumerator": "291820158",
+          "energyDenominator": "432700840000"
+        },
+        {
+          "q": 8,
+          "C": 1562275,
+          "spread": 28447,
+          "topSq": 214157051,
+          "parSq": 642074357,
+          "energyNumerator": "2603378556",
+          "energyDenominator": "2440703175625"
+        },
+        {
+          "q": 9,
+          "C": 3124550,
+          "spread": 75754,
+          "topSq": 304203610,
+          "parSq": 911652146,
+          "energyNumerator": "18869777172",
+          "energyDenominator": "9762812702500"
+        },
+        {
+          "q": 10,
+          "C": 5311735,
+          "spread": 183197,
+          "topSq": 321711261,
+          "parSq": 963211781,
+          "energyNumerator": "113492296098",
+          "energyDenominator": "28214528710225"
+        },
+        {
+          "q": 11,
+          "C": 7726160,
+          "spread": 403343,
+          "topSq": 261214944,
+          "parSq": 780407736,
+          "energyNumerator": "573441845112",
+          "energyDenominator": "59693548345600"
+        },
+        {
+          "q": 12,
+          "C": 9657700,
+          "spread": 811548,
+          "topSq": 168976124,
+          "parSq": 502236840,
+          "energyNumerator": "2493272457612",
+          "energyDenominator": "93271169290000"
+        },
+        {
+          "q": 13,
+          "C": 10400600,
+          "spread": 1466127,
+          "topSq": 91452018,
+          "parSq": 268361466,
+          "energyNumerator": "9557309523924",
+          "energyDenominator": "108172480360000"
+        },
+        {
+          "q": 14,
+          "C": 9657700,
+          "spread": 2210749,
+          "topSq": 44126352,
+          "parSq": 125708704,
+          "energyNumerator": "31904086835088",
+          "energyDenominator": "93271169290000"
+        },
+        {
+          "q": 15,
+          "C": 7726160,
+          "spread": 2586497,
+          "topSq": 20326954,
+          "parSq": 54616008,
+          "energyNumerator": "91328698114578",
+          "energyDenominator": "59693548345600"
+        },
+        {
+          "q": 16,
+          "C": 5311735,
+          "spread": 2313550,
+          "topSq": 9322745,
+          "parSq": 22870227,
+          "energyNumerator": "219452528031768",
+          "energyDenominator": "28214528710225"
+        },
+        {
+          "q": 17,
+          "C": 3124550,
+          "spread": 1631954,
+          "topSq": 4226800,
+          "parSq": 9275628,
+          "energyNumerator": "439692811057836",
+          "energyDenominator": "9762812702500"
+        },
+        {
+          "q": 18,
+          "C": 1562275,
+          "spread": 932509,
+          "topSq": 1817985,
+          "parSq": 3556833,
+          "energyNumerator": "734983932932658",
+          "energyDenominator": "2440703175625"
+        },
+        {
+          "q": 19,
+          "C": 657800,
+          "spread": 435931,
+          "topSq": 706068,
+          "parSq": 1240908,
+          "energyNumerator": "1019647335953232",
+          "energyDenominator": "432700840000"
+        },
+        {
+          "q": 20,
+          "C": 230230,
+          "spread": 166296,
+          "topSq": 237234,
+          "parSq": 378494,
+          "energyNumerator": "1161824456688408",
+          "energyDenominator": "53005852900"
+        },
+        {
+          "q": 21,
+          "C": 65780,
+          "spread": 51101,
+          "topSq": 66470,
+          "parSq": 97172,
+          "energyNumerator": "1069445590768314",
+          "energyDenominator": "4327008400"
+        },
+        {
+          "q": 22,
+          "C": 14950,
+          "spread": 12379,
+          "topSq": 14992,
+          "parSq": 20218,
+          "energyNumerator": "776932273799622",
+          "energyDenominator": "223502500"
+        },
+        {
+          "q": 23,
+          "C": 2600,
+          "spread": 2279,
+          "topSq": 2600,
+          "parSq": 3242,
+          "energyNumerator": "429104609093466",
+          "energyDenominator": "6760000"
+        },
+        {
+          "q": 24,
+          "C": 325,
+          "spread": 301,
+          "topSq": 325,
+          "parSq": 373,
+          "energyNumerator": "170022580961562",
+          "energyDenominator": "105625"
+        },
+        {
+          "q": 25,
+          "C": 26,
+          "spread": 26,
+          "topSq": 26,
+          "parSq": 26,
+          "energyNumerator": "44059007691036",
+          "energyDenominator": "676"
+        },
+        {
+          "q": 26,
+          "C": 1,
+          "spread": 1,
+          "topSq": 1,
+          "parSq": 1,
+          "energyNumerator": "5083731656658",
+          "energyDenominator": "1"
+        }
+      ]
+    }
+  ],
+  "scope": "Exact finite parity-subset histograms only; no asymptotic rate, novelty, or pointwise Collatz conclusion."
+}
