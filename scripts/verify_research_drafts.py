@@ -9,6 +9,7 @@ release or Lean checks are replaced.
 from __future__ import annotations
 
 import json
+import re
 import os
 from pathlib import Path
 import shutil
@@ -37,6 +38,7 @@ CE_FILES = (
 IG_FILES = (
     "verify_ig104_107.js", "verify_ig109_112.js",
     "verify_ig127_131.js", "verify_ig132_137.js",
+    "verify_ig138_143.js", "verify_ig144_149.js",
 )
 
 def require(condition, message):
@@ -87,7 +89,7 @@ def main():
             require(bool(proc.stdout.strip()), f"No output: {folder / name}")
             report = {"checker": str(folder / name), "status": "pass"}
             records = None
-            if kind in ("json", "json_pass"):
+            if kind in ("json", "json_pass", "json_pair_pass"):
                 records = json_records(proc.stdout)
                 report["records"] = records
             if receipt:
@@ -98,6 +100,16 @@ def main():
                     prefix, sep, tail = expected.partition(b"\nPASS")
                     require(bool(sep) and bool(tail.strip()), f"Invalid saved receipt: {receipt}")
                     require(records == json_records(prefix), f"JSON receipt mismatch: {receipt}")
+                elif kind == "json_pair_pass":
+                    # The historical IG144–149 receipt has two JSON records,
+                    # separated by a PASS line and the supplemental-check label.
+                    match = re.fullmatch(
+                        r"(\{.*?\})\nPASS[^\n]*\n\n"
+                        r"Additional executed exact controls for compulsory pair relation y1=3y0\+4:\n"
+                        r"(\{.*?\})\nPASS\.\n", expected.decode("utf-8"), re.DOTALL)
+                    require(match is not None, f"Invalid paired receipt: {receipt}")
+                    require(records == [json.loads(match.group(1)), json.loads(match.group(2))],
+                            f"JSON paired receipt mismatch: {receipt}")
                 elif kind == "grade_python":
                     # Floating root displays are diagnostics. The script itself
                     # asserts exact rational sign brackets; compare the exact
@@ -159,8 +171,11 @@ def main():
             replay(CE, name, kind="json")
         for name in IG_FILES:
             receipt = {"verify_ig127_131.js": "ig127_131_verify.txt",
-                       "verify_ig132_137.js": "ig132_137_verify.txt"}.get(name)
-            replay(IG, name, receipt=receipt, kind="json_pass" if receipt else "json")
+                       "verify_ig132_137.js": "ig132_137_verify.txt",
+                       "verify_ig138_143.js": "ig138_143_verify.txt",
+                       "verify_ig144_149.js": "ig144_149_verify.txt"}.get(name)
+            kind = "json_pair_pass" if name == "verify_ig144_149.js" else ("json_pass" if receipt else "json")
+            replay(IG, name, receipt=receipt, kind=kind)
         replay(IG, "ig121_126_verify.py", receipt="ig121_126_verify.txt",
                kind="grade_python")
     print(json.dumps({"status": "pass", "replays": len(reports),

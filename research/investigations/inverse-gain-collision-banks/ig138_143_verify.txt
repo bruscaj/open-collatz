@@ -1,0 +1,19 @@
+{
+  "unit_banks": 702,
+  "unit_four_clock_extensions": 486,
+  "dead_companion_transforms": 2954,
+  "dead_age_bounds": 2954,
+  "dead_multiplicity_bounds": 2612,
+  "exact_short_mergers": 2954,
+  "finite_cut_inequalities": 383,
+  "finite_Bellman_margins": 193,
+  "grade_histogram_stability": 2067,
+  "signed_nonperiodic_simple_paths": 415,
+  "rational_cycles": 7,
+  "rational_cycle_ticks": 61,
+  "adaptive_lift_banks": 360,
+  "lift_word_identities": 14783,
+  "lift_maxima": 360,
+  "lift_branch_margin_checks": 4918
+}
+PASS. Exact integer/BigInt tests; signed and finite horizon analogues, not asymptotic proof or actual divergent-component samples.

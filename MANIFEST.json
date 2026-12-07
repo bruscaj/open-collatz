@@ -4074,8 +4074,8 @@
     },
     {
       "path": "research/integration.md",
-      "bytes": 8813,
-      "sha256": "76d497b86e0a47971679b76888cd2df34480028c27233982570a3cb157b00c3e"
+      "bytes": 9687,
+      "sha256": "8a6d963a36e0931c64df93ed71541945eb16ffb87826571bdf847fdc8a62520a"
     },
     {
       "path": "research/investigations/README.md",
@@ -4254,8 +4254,8 @@
     },
     {
       "path": "research/investigations/inverse-gain-collision-banks/README.md",
-      "bytes": 10053,
-      "sha256": "60e028247f260979bd0991257ef037ddab05228bd60cda92e7057d815eef5efc"
+      "bytes": 11764,
+      "sha256": "ecfeddbe0173fa86340f2aff5b87a323017bbd1fdc83038b9b53f0f1df68c90f"
     },
     {
       "path": "research/investigations/inverse-gain-collision-banks/collision-banks.md",
@@ -4293,6 +4293,16 @@
       "sha256": "84669ac49df6ce28f21ddc4555ed576f930e6dd14d73a1d7ea0d17d259645371"
     },
     {
+      "path": "research/investigations/inverse-gain-collision-banks/ig138_143_verify.txt",
+      "bytes": 645,
+      "sha256": "023765c4051da1396ddd61b29a8a4fccaeed2d9450d435e9bbc9044327198a44"
+    },
+    {
+      "path": "research/investigations/inverse-gain-collision-banks/ig144_149_verify.txt",
+      "bytes": 812,
+      "sha256": "b9481cf1228639fda9325d9863429f71d5ae653c3a669b2d8a86a0ee57124d9c"
+    },
+    {
       "path": "research/investigations/inverse-gain-collision-banks/matched-affinity-and-common-terminal.md",
       "bytes": 30893,
       "sha256": "54bb0d5fba0ae3823d13759184ea6b4fd4ff3f5d411d40b8d510a84daee9e59b"
@@ -4303,14 +4313,24 @@
       "sha256": "1eb0440b66be3beaddcbfbe67531da67f41a380d3d8de0d6bc52366d180922a0"
     },
     {
+      "path": "research/investigations/inverse-gain-collision-banks/pruned-isolation-and-signed-shadows.md",
+      "bytes": 29365,
+      "sha256": "7e52f22edc33c9b6b229ba9ec9370f61ff86d05b12ebaf205e5fc5aac2169265"
+    },
+    {
       "path": "research/investigations/inverse-gain-collision-banks/separated-zero-realization.md",
       "bytes": 25640,
       "sha256": "25233eca2ecfee7e3ffa60ee669f262eb9e13e0d58f3aa0f656f08eb45c6418e"
     },
     {
+      "path": "research/investigations/inverse-gain-collision-banks/unit-flags-and-dual-deficit-switches.md",
+      "bytes": 23419,
+      "sha256": "0b7baec295606082f889bc2044beb62ebe5b1c673178e7b27d22d5716067030b"
+    },
+    {
       "path": "research/investigations/inverse-gain-collision-banks/verification.md",
-      "bytes": 7690,
-      "sha256": "1b7740765ee43f5ebb8846bb37a3933ff2ee36848a8e4bc24642d6161d51f791"
+      "bytes": 10618,
+      "sha256": "00b65ee3cf2bc8e28251ac2443158d859af7b559ca187ef350913adb0bc771ad"
     },
     {
       "path": "research/investigations/inverse-gain-collision-banks/verify_ig104_107.js",
@@ -4331,6 +4351,16 @@
       "path": "research/investigations/inverse-gain-collision-banks/verify_ig132_137.js",
       "bytes": 7527,
       "sha256": "cebd598ef3f5e33b886d99ecbe7654db22609faccba173f939d7226f7e55241c"
+    },
+    {
+      "path": "research/investigations/inverse-gain-collision-banks/verify_ig138_143.js",
+      "bytes": 6187,
+      "sha256": "fd0e5a8a6e9e3ab956e4ba5732aca072bafa6710c4d60f29979ab9b2be013888"
+    },
+    {
+      "path": "research/investigations/inverse-gain-collision-banks/verify_ig144_149.js",
+      "bytes": 7855,
+      "sha256": "70c3592c1bd36bd5c6f470ed4b2e514d0947f52a188c61c70db1f398c26dc141"
     },
     {
       "path": "research/investigations/logarithmic-chords/README.md",
@@ -4649,8 +4679,8 @@
     },
     {
       "path": "scripts/verify_research_drafts.py",
-      "bytes": 7952,
-      "sha256": "f9ea5379772e648257e9bb770f0b59d422e5a0751f6306e5037fc5092b23584c"
+      "bytes": 8996,
+      "sha256": "6c79f3f145897965934ae9daaf8c565c2cd3c839500d88dc86ad8d94952a7117"
     },
     {
       "path": "scripts/volunteer/Dockerfile.lean",

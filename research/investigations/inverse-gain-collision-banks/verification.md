@@ -96,3 +96,42 @@ Pinned source revision `05ffd282de05ea1031be7d6e29b6c9c1b6e895c8`. Original proo
 | Small finite two-wing examples | 8 |
 
 The two-wing examples are bounded finite half-window tests, not empirical verification of the asymptotic logarithmic-window construction. Finite target forests are not actual divergent full sheets. IG132 credits CCA41–42 for the biased affinity mechanism; IG133 adds matched incoming history and joint suffix completion. IG134–135 retain inherited CE128 floor-sensitive capacity and IG128/130 comparison inputs. IG136 is a scoped obstruction to local tests, not to full two-horizon inverse optimality. IG137's renewal estimate is exploratory; no global improved rate established. Optional Matveev-based simplicity of finite candidates is a distinct external input, not independently audited. No actual-component majority claim or K02 theorem. Independent proof review, source/attribution clearance, public CI and formal verification remain gates.
+
+
+## Continuation: IG138–149
+
+Source revision `176f57b4a6ad57bb7283e56ad6f3afde85b3ad5b` (December 7, 2026 readback). Original source paths relative to the inverse-gain research directory and Git blob IDs:
+
+| Original source file | Git blob |
+| --- | --- |
+| `IG138_IG143_PRUNED_ISOLATION_AND_SIGNED_SHADOW_LIMITS.md` | `ed68dc26dd87998ab701f8b360471d585e9550fb` |
+| `IG144_IG149_UNIT_FLAGS_AND_DUAL_DEFICIT_SWITCHES.md` | `f439173248c3ef25da860500d196397cd0502b68` |
+| `verify_ig138_143.js` | `86c58d620fd20089dc5d74a10ba822d709824245` |
+| `verify_ig144_149.js` | `90e77a717b58fdc24c7fc3cf9fe547b6abf67a12` |
+| `ig138_143_verify.txt` | `e93b856ad79f91f6d2b6a3408184985bbcd28440` |
+| `ig144_149_verify.txt` | `d0ab0efe1acdf9f860885f41070e1dd36ff539be` |
+
+The two proof notes are editorial adaptations: private coordination and operational logs removed from the introduction; mathematical arguments, literature, limitations and prior-result credit retained. The four executable/receipt files are preserved byte-for-byte. Independent review and byline/reuse clearance remain pending. The cited later CCA45–48, CE140–145 and CSP-MIC packages are not yet migrated. CE128–133 and IG134–135 are already source-linked in the parent candidate; their independent review remains pending.
+
+Run:
+
+```sh
+node verify_ig138_143.js
+node verify_ig144_149.js
+```
+
+Fresh execution of both complete original JavaScript source bodies in an isolated JavaScript runtime reproduced every JSON counter in both historical receipts (one and two records respectively). This is not a fresh Node checkout or full hosted release run. The new allowlisted runner compares all three structured counter records, including the compulsory-form pair supplement. It retains the historical explanatory text without interpreting it as a theorem certificate.
+
+| Selected control | Count |
+| --- | ---: |
+| IG138–143 finite unit banks / short merges | 702 / 2,954 |
+| Signed simple paths / adaptive full-tree lifts | 415 / 360 |
+| Exact inverse-word lifts / branch-margin checks | 14,783 / 4,918 |
+| IG144–149 finite layers / exact dead companions | 1,680 / 9,043 |
+| Live rescues / exact residue triggers | 4,781 / 2,296 |
+| Finite Bellman gaps / unit grade values | 8,379 / 38,700 |
+| Rank codes / even-block controls | 4,088 / 79,369 |
+| Exact compulsory-form pairs / replay ticks | 24 / 444 |
+| Complete small ternary weighted census identities | 36 |
+
+These bounded exact controls are not observations of exceptional ordinary components, not asymptotic proof checks and not independent Lean verification. Shared IG138/144 and IG140/145 results remain cross-credited. The classical inverse expectation and 14/29 certificate input are not new independent discoveries; IG149 establishes a scoped certificate ceiling, not the actual limiting slope. Full candidate CI, scope review, attribution/reuse, and parent integration clearance remain release gates.
