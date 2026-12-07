@@ -53,7 +53,7 @@ The wider literature and independent research remain essential: see the [public 
 
 The December 6 v1.9 registry now preserves all 139 target families across 12 axes and their exact historical evidence/status rows. Read the [target catalogue](LEADERBOARD.md), [logic and baseline arguments](LOGIC_AND_BASELINES.md), [implication and limit audit](CCA07_COVERAGE_IMPLICATIONS_AND_LIMITS.md), [evidence register](EVIDENCE.md), [target index](TARGET_INDEX.json) and [coverage matrix](COVERAGE_MATRIX.json). These are research-navigation and dependency resources, not 139 completed theorems. Statuses are historical and not independently revalidated. Source references that remain unavailable publicly are explicitly marked or recorded as provenance locators, not represented as accepted proofs. Related connector proofs CE96–127 are in [Open Collatz PR #110](https://github.com/bruscaj/open-collatz/pull/110).
 
-Next migration candidates: CCA13–40 source proof notes and exact checkers, critical resolvent and inverse-gain estimates, mixed-adic corridors and selected-witness capacity, and restricted cycle/profile counts. Keep mathematical scope and exact source pins. Do not equate source-level evidence with independently checked or formalized mathematics.
+Next migration candidates: CCA21–40 source proof notes and exact checkers, critical resolvent and inverse-gain estimates, mixed-adic corridors and selected-witness capacity, and restricted cycle/profile counts. Keep mathematical scope and exact source pins. Do not equate source-level evidence with independently checked or formalized mathematics.
 
 ## Early proof packages (CCA01–12)
 
@@ -67,3 +67,15 @@ The following source notes are now included as review drafts, alongside the orig
 | [CCA12: frequency polytope and compactness](CCA12_FREQUENCY_POLYTOPE_AND_COMPACTNESS.md) | Exact local-frequency and eventual-ban logical endpoints; abstract words, not actual component types. OCM32 is credited, with its full source proof still pending migration. |
 
 Run `node verify_cca08_10.js`, `node verify_cca12_frequency.js` and `node verify_catalogue.js`. The first two are original exact finite checkers; the last validates research navigation and target consistency. None is a formal proof of the all-scale claims. The CCA01–05 finite diagnostics are recorded as historical evidence; there was no separate original checker file in the pinned source.
+
+
+## Phase density, accessible-phase witnesses, and collision obligations (CCA13–20)
+
+The next two source notes are included as review drafts.
+
+| Package | Scope and dependency boundary |
+| --- | --- |
+| [CCA13–16: phase density and accessibility](CCA13_CCA16_PHASE_DENSITY_AND_ACCESSIBILITY.md) | Logarithmic forward-phase escape (using published Tao); conditional joint phase-distribution and fixed-quotient bounds; the density-to-future-phase-supply obstruction. |
+| [CCA17–20: calibrated phase witnesses and collisions](CCA17_CCA20_CALIBRATED_PHASE_WITNESSES_AND_COLLISIONS.md) | Calibrate phase caps to their assumed packing bounds; construct actual inverse-clock witnesses and fixed-quotient recurrence; obtain conditional minimum-sheet collision obligations under cyclic shadowing. |
+
+Run `node verify_cca13_16.js` and `node verify_cca17_20.js`. Their finite checks cover the known ordinary cycle and finite inverse trees, plus clearly marked auxiliary models and rational-approximation clocks. They do not exhibit an exceptional ordinary component, establish an external analytic premise, or verify the all-scale conclusions. CCA16's older cap is recalibrated in CCA17 under the stronger reported compression assumptions. The periodic-110 scalar model of CCA20 is only a relaxed obstruction; actual eventual virtual 110 is excluded by later source results (CCA25/CE112/IG109). Keep the density, true-phase accessibility and counted-collision populations separate.
