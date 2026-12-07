@@ -59,3 +59,35 @@ Byte-identical source script blobs: `9aa4ac719c0d05e05b23c4a8f5c626e4e94f9588`, 
 | Lifted blocks / literal ticks | 596 / 13,684 |
 
 No actual divergent sheet was observed. The finite families do not establish all-depth optimality, and the finite carry tables are not the infinite-tail proof. The CE107 logarithmic endpoint is conditional on L; CE111–114 use the elementary phase packing argument. The public Node invocation, full CI, independent proof review, Lean and byline/reuse gates remain outstanding. The source notes and public draft are not an exhaustive prior-art audit.
+
+## Continuation: CE115–127
+
+Two more written proof notes were adapted from the same pinned December 6 source revision, proof blob IDs `bafa6b1b212c6d088a31ed2ff95cd2c5d55f7819` and `3fd07118d13f196f5e133b1dbc8f69d0ec9f6631`. Mathematical statements, literature, corrections, source result labels and scoped countermodels retained; private coordination and operational notes omitted. The isolated-zero and scalar tail/duty-cycle overlaps with CCA25/27/33–35 and IG109/111 are explicitly credited. The earlier large-B grammar analysis is not an improvement over the independently obtained universal no-0000 restriction.
+
+Run from this directory:
+
+```sh
+node verify_ce115_121.js
+node verify_ce122_126.js
+```
+
+Byte-identical source script blobs: `fa3fd778e7227d12ddd9d3651664b1bf4c3fe1fa` and `44121e0506dc84e13a6dd6431e59c134453a39aa`. Fresh exact JavaScript function-body replays passed:
+
+| Control | Count |
+| --- | ---: |
+| Local base / companion rows | 40 / 27 |
+| Raw digit seeds | 2,725 |
+| Successful signed returns and positive companions (each) | 203 |
+| Grade transitions | 144 |
+| Grade graph states / edges / live states | 14 / 33 / 5 |
+| Physical carry replays | 406 |
+| Constructed finite recurrence families / blocks | 124 / 658 |
+| Literal ticks, CE115–121 | 49,788 |
+| Short-run carry banks / rows | 9 / 12 |
+| Positive carry translations / ticks | 864 / 6,480 |
+| Periodic scalar / contracting-prefix controls | 8 / 6 |
+| Scalar phase steps | 1,062 |
+| Tail-product, scattered, density, moment-input checks (each) | 1,559 |
+| Shared resource / grammar checks | 14 / 56 |
+
+The source records two corrected checker assumptions: an extra B3 digit20/r7 row excluded by the width bound, and a negative-grade endpoint erroneously retained before the grade guard. The corrected scripts replayed successfully. No actual divergent component or nontrivial positive cycle was observed. The finite tables and scalar profiles do not prove the all-depth statements or realize exceptional integer components. CE126 is an analytic moment argument; CE127 supplies relaxed method-limit controls, not a counterexample to Collatz. No new external L/L_gamma reliance for CE115–127; inherited definitions and mathematical arguments still require independent review. Public Node invocation, repository CI, Lean, attribution/reuse and full prior-art review remain pending.
