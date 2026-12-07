@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
-  "original_source_index_blob": "1dfb11da963e5eebd45ce7b41b164943532c8c62",
-  "original_coverage_blob_sha": "14c3516c416140ad84102d5dc8198cf4d06f5a39",
+  "original_source_index_blob": "0a0f37a1153f91e3d2204a62141bbae22810ba98",
+  "original_coverage_blob_sha": "b94bf2d0a7e5e6a6be10075be57f224d5fb8b934",
   "source_index": "TARGET_INDEX.json",
   "scope": "Disposition of target families, not a count of completed theorems. Variants and proof confidence retained in source and CCA07. Historical dispositions preserved verbatim; not independent public proof certification.",
   "targets": [
@@ -200,8 +200,8 @@
     {
       "id": "MX12",
       "disposition": "restricted-upper-and-lower-gates",
-      "source": "CSP-MP/CRW/ISC/MADC/SCC; CCA29/36; CCA37–40",
-      "remaining_capability": "Actual matching selectors/floor and independent mixed-pair upper or compulsory alignment, not just separate D witness lower."
+      "source": "CSP-MP/CRW/ISC/MADC/SCC; CCA29/36; CCA37–40; CCA41–44 (restricted W; no qualitative promotion)",
+      "remaining_capability": "Actual matching selectors/floor and independent mixed-pair upper or compulsory alignment, not just separate D witness lower. Actual mixed calibration/independent upper remains open; same-sheet outgoing control is not mixed contact."
     },
     {
       "id": "LC01",
@@ -452,8 +452,8 @@
     {
       "id": "SC10",
       "disposition": "restricted-mixed-progress",
-      "source": "CCA34/35/36; CSP-MP/CRW/ISC/MADC; CCA37–40",
-      "remaining_capability": "Compulsory normalized old-record low-rank phase share or bound on mismatched/return complement."
+      "source": "CCA34/35/36; CSP-MP/CRW/ISC/MADC; CCA37–40; CCA41–44 (restricted W; no qualitative promotion)",
+      "remaining_capability": "Compulsory normalized old-record low-rank phase share or bound on mismatched/return complement. Actual mixed calibration/independent upper remains open; same-sheet outgoing control is not mixed contact."
     },
     {
       "id": "BD01",
@@ -620,8 +620,8 @@
     {
       "id": "DY11",
       "disposition": "open-with-new-restricted-coverage",
-      "source": "CCA29/30/34/35; IG106; CE110; CCA37–40",
-      "remaining_capability": "General selected collision-bearing upper beyond short birth-to-exit clocks, sparse exceptions and late onset."
+      "source": "CCA29/30/34/35; IG106; CE110; CCA37–40; CCA41–44 (restricted W; no qualitative promotion)",
+      "remaining_capability": "General selected collision-bearing upper beyond short birth-to-exit clocks, sparse exceptions and late onset. Bound short compulsory multi-odd bank and extend outgoing-clock control beyond polylog rank; sparse exceptions unresolved."
     },
     {
       "id": "DY12",
@@ -644,14 +644,14 @@
     {
       "id": "CP03",
       "disposition": "partial-structural-and-conditional",
-      "source": "CCA29/30/34/35; IG106; CE110; CCA37–40",
-      "remaining_capability": "Independent upper on actual collision exit bank, especially multi-odd outgoing merger or actual relative rank capacity."
+      "source": "CCA29/30/34/35; IG106; CE110; CCA37–40; CCA41–44 (restricted W; no qualitative promotion)",
+      "remaining_capability": "Independent upper on actual collision exit bank, especially multi-odd outgoing merger or actual relative rank capacity. Bound short compulsory multi-odd bank and extend outgoing-clock control beyond polylog rank; sparse exceptions unresolved."
     },
     {
       "id": "CP04",
       "disposition": "restricted-mixed-upper-missing-lower",
-      "source": "MP/CRW/ISC/MADC/SCC; CCA34–36; CCA37–40",
-      "remaining_capability": "Actual compatible reduced-phase coverage or independent mixed complement upper; short D strand clocks not merger clocks."
+      "source": "MP/CRW/ISC/MADC/SCC; CCA34–36; CCA37–40; CCA41–44 (restricted W; no qualitative promotion)",
+      "remaining_capability": "Actual compatible reduced-phase coverage or independent mixed complement upper; short D strand clocks not merger clocks. Actual mixed calibration/independent upper remains open; same-sheet outgoing control is not mixed contact."
     },
     {
       "id": "CP05",
@@ -839,5 +839,11 @@
       "source": "CCA07 cardinality graph",
       "remaining_capability": "No ordinary unrestricted qualitative theorem; precise variants and complementary portfolios recorded."
     }
-  ]
+  ],
+  "source_revision": "26ffcdf2f555db299b0e0e667603a9ea86cffd7a",
+  "previous_source_snapshot": {
+    "source_revision": "bb56fa8e3ab08f53213f6a5a2214703680668f43",
+    "original_source_index_blob": "1dfb11da963e5eebd45ce7b41b164943532c8c62",
+    "original_coverage_blob_sha": "14c3516c416140ad84102d5dc8198cf4d06f5a39"
+  }
 }
