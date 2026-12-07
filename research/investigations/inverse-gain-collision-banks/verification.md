@@ -38,3 +38,37 @@ Fresh execution of the exact original source scripts in a JavaScript runtime pas
 Finite fixed-terminal counted minimum-grade sheets are not actual all-depth divergent minimum sheets. Synthetic cyclic words are not observed exceptional cycles. Exact finite checks support algebra and combinatorial identities; they do not establish the all-depth propagation, asymptotic count or Diophantine theorem. The restricted realization overlaps independently developed CCA25 and CE112; the exact populations and finite reserve add a complementary scope. The Wu–Wang input for IG107/108 and earlier source-dependent transfers retain their separate review requirements. No actual positive exceptional component was observed.
 
 The public Node checkout invocation, hosted release workflow, independent mathematical and attribution/reuse review, and Lean certification remain outstanding. No canonical claim, paper or website promotion. No implication of independently certified priority or accepted theorem status.
+
+
+## Continuation: IG117–131
+
+Pinned source revision `426216cb58526edc1f062a0ffd6217c8a5de622a`. Original proof and control blobs:
+
+| Original file | Source Git blob |
+| --- | --- |
+| IG117_IG120_MULTI_ANCHOR_CORRECTION_AND_GRADE_CAPACITY.md | `b40dca7a0689389a669eb11415513839789c7aa9` |
+| IG121_IG126_GRADE_ESCAPE_MIXED_ADIC_AND_VIRTUAL_RETURN.md | `ba13041053be17696118ea2da38218d38ea535c8` |
+| IG127_IG131_GRADE_GAP_SHADOW_AND_BULK_RETURN.md | `2f3815f25ab03ef0c87a153484f1195ae8ea4e1e` |
+| ig121_126_verify.py | `0df2d653e558351915fa904413e02bcf55e34016` |
+| ig121_126_verify.txt | `dec6171c94d96511e4d3961307bb0651eafd4446` |
+| verify_ig127_131.js | `3ae10120169c6e2884ecfd84302b56a5fe18f4f4` |
+| ig127_131_verify.txt | `ba6bbf1cb38b88aa7166a516c176823fd6789060` |
+
+The two scripts and two source receipts remain byte-identical. Fresh Python execution from a file whose Git blob was verified against the pinned source, and fresh execution of the JavaScript function body, passed.
+
+| Control | Count |
+| --- | ---: |
+| IG121–126 relaxed schedule cases / interval checks | 459 / 24,057 |
+| Mixed-adic congruence cases / CRT reconstructions | 16,560 / 16,176 |
+| Grade-majorant profiles / finite word controls | 125 / 112,952 |
+| Cramér root rational sign brackets | 3 |
+| Exact exponent/clock accounting checks | 41,640 |
+| IG127–131 affine prefixes / matched CRT | 8,192 / 78,751 |
+| Offset progressions | 1,200 |
+| Finite equal-clock grade-different pairs / local budget controls (each) | 4,994 |
+| Rational-proxy first-hit partitions | 112 |
+| Marginal-model inequalities | 223 |
+
+IG117–120 historical diagnostics in the source note include 2,688 rational floor/discount cases, 16,031 physical affine ticks and 1,260 matrix/word comparisons; their original standalone Python script was not present at the pinned revision. Do not count them as newly replayed. IG113–116 is still an archival gap.
+
+The exact controls concern finite formal profiles, local integer identities and auxiliary probability/scheduling models, not observed exceptional Collatz components. IG121's forward-record envelope is a baseline reconstruction and IG119 is not a new SP04 numerical record. The stronger published 14/29 inverse input in IG123 is not rebuilt, and is not required for IG124–126. IG127–131 retains the CE128 floor-conditioned reciprocal lemma as an inherited dependency pending public source migration/review. Relative exceptional bounds are absolute elementary-envelope estimates, not actual-population majority claims. Preserve the distinction between marginal-model sharpness and actual Collatz sharpness. Independent mathematical and attribution/reuse review, hosted CI and formal verification remain outstanding. No K02, unrestricted count or accepted-claim promotion.
