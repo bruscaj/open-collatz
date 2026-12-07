@@ -3939,8 +3939,38 @@
     },
     {
       "path": "research/investigations/README.md",
-      "bytes": 1501,
-      "sha256": "33ff7effe9c3114e82aaee4253ddff773e4a2829c82f3d205181457288b843e6"
+      "bytes": 1639,
+      "sha256": "964d7588b625fe8150b708035d59e741d9e0fceccdd6af23cc5938edb3059b92"
+    },
+    {
+      "path": "research/investigations/controlled-inverse-capacity/README.md",
+      "bytes": 4823,
+      "sha256": "99d969e8c515824fbd8f2a0553dec044dc5ff95be0b0b123a2e80463b5691865"
+    },
+    {
+      "path": "research/investigations/controlled-inverse-capacity/one-block.md",
+      "bytes": 13533,
+      "sha256": "6ce128ceeed7c32f923bd05cbed121cc387113a68beecdadaee75913a1907661"
+    },
+    {
+      "path": "research/investigations/controlled-inverse-capacity/suffix-and-clocks.md",
+      "bytes": 18780,
+      "sha256": "0c87f983396672e70c7c30a4b6eb2e514943b3ee40ba073d774ef189b5349a58"
+    },
+    {
+      "path": "research/investigations/controlled-inverse-capacity/verification.md",
+      "bytes": 2483,
+      "sha256": "22be55b1dd040d019df54f1348fb677cd48e298f9276672a5a0ef3755c050044"
+    },
+    {
+      "path": "research/investigations/controlled-inverse-capacity/verify_ce100_104.js",
+      "bytes": 7122,
+      "sha256": "55d781c4ce00fa6dcf724a6844b07221b4e6917ac5c145bdaa5f70a895e9b260"
+    },
+    {
+      "path": "research/investigations/controlled-inverse-capacity/verify_ce96_99.js",
+      "bytes": 4812,
+      "sha256": "e3cb88bc8197dc5f427a7c843a71f8e9c8fa533168c2de88761724ff7dbe860a"
     },
     {
       "path": "research/investigations/seven-step-capture.md",
