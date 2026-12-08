@@ -129,11 +129,80 @@ jobs:
         working-directory: lean/external_analysis
         run: |
           lake resolve-deps
-          python3 - <<'PYTHON'
+          set -o pipefail
+          python3 - <<'PYTHON' 2>&1 | tee /tmp/external-analysis-cache-fetch.log
           from pathlib import Path
           import subprocess
           subprocess.run(['lake', 'exe', 'cache', 'get', *Path('cache-imports.txt').read_text().split()], check=True)
           PYTHON
+      - name: Record depth-one verification input observations
+        working-directory: lean/external_analysis
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          import json
+          import os
+          import platform
+          from pathlib import Path
+          import shutil
+          import subprocess
+          import sys
+
+          def command(*args):
+              return subprocess.check_output(args, text=True).strip()
+
+          def digest(path):
+              result = hashlib.sha256()
+              with Path(path).open("rb") as source:
+                  for block in iter(lambda: source.read(1024 * 1024), b""):
+                      result.update(block)
+              return result.hexdigest()
+
+          # Record actual checkout separately from the Actions event SHA.
+          # These are observations, not a trusted cache/reuse authorization.
+          context = {key: os.environ.get(key) for key in (
+              "GITHUB_REPOSITORY", "GITHUB_EVENT_NAME", "GITHUB_RUN_ID",
+              "GITHUB_RUN_ATTEMPT", "GITHUB_JOB", "GITHUB_SHA",
+              "GITHUB_WORKFLOW_REF", "GITHUB_WORKFLOW_SHA",
+              "RUNNER_OS", "RUNNER_ARCH", "ImageOS", "ImageVersion",
+          )}
+          files = ("lake-manifest.json", "lean-toolchain", "cache-imports.txt",
+                   "verify.py", "test_mutations.py", "inventory.json")
+          record = {
+              "schema": 1,
+              "scope": "external-analysis-h1 input observations only",
+              "reuse_eligible": False,
+              "limitations": [
+                  "Does not establish identity of all generated dependency artifacts.",
+                  "Does not attest the workflow or runner independently of the run.",
+                  "Use with successful verification and mutation reports, not alone.",
+              ],
+              "actions_context": context,
+              "checkout_commit": command("git", "rev-parse", "HEAD"),
+              "checkout_tree": command("git", "rev-parse", "HEAD^{tree}"),
+              "package_tree": command("git", "rev-parse", "HEAD:lean/external_analysis"),
+              "checkout_workflow_blob": command(
+                  "git", "rev-parse", "HEAD:.github/workflows/verify.yml"),
+              "tracked_package_changes": command(
+                  "git", "diff", "--name-only", "HEAD", "--", ".").splitlines(),
+              "file_sha256": {name: digest(name) for name in files},
+              "lean_archive_sha256": digest(Path(os.environ["RUNNER_TEMP"]) / "lean.tar.zst"),
+              "cache_fetch_log_sha256": digest("/tmp/external-analysis-cache-fetch.log"),
+              "tools": {
+                  "python": sys.version,
+                  "platform": platform.platform(),
+                  "lean": command("lean", "--version"),
+                  "lake": command("lake", "--version"),
+                  "git": command("git", "--version"),
+                  "system_packages": command("dpkg-query", "-W", "bubblewrap", "zstd"),
+                  "lean_path": shutil.which("lean"),
+                  "lake_path": shutil.which("lake"),
+              },
+              "resolved_dependency_revisions": "Recorded and checked by verify.py in the existing report.",
+          }
+          Path("/tmp/external-analysis-inputs.json").write_text(
+              json.dumps(record, indent=2, sort_keys=True) + "\n")
+          PY
       - name: Depth-one clean build, complete closure replay and frozen comparison
         run: |
           git rev-parse HEAD HEAD^{tree} > /tmp/external-analysis-source-tree.txt
@@ -147,6 +216,8 @@ jobs:
           name: external-analysis-h1-${{ github.sha }}
           path: |
             /tmp/external-analysis-source-tree.txt
+            /tmp/external-analysis-inputs.json
+            /tmp/external-analysis-cache-fetch.log
             /tmp/external-analysis.json
             /tmp/external-analysis-mutations.json
             /tmp/external-analysis-mutations-logs/

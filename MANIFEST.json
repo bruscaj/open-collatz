@@ -79,8 +79,8 @@
     },
     {
       "path": ".github/workflows/verify.yml",
-      "bytes": 28773,
-      "sha256": "c3480d68444f7d49f51ca81755a4a4bc3d7f2c9e252b5dfa4fa50fd481153a8d"
+      "bytes": 32338,
+      "sha256": "2e12016bc81868d7e5dfea06c7be8905b401ae2370ea67e5098756502b7f78b8"
     },
     {
       "path": ".github/workflows/volunteer-queue.yml",
