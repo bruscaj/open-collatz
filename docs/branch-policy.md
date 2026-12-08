@@ -144,3 +144,32 @@ At inspection, Open Collatz had 33 branches: four permanent, twelve heads of ope
 | `research/external-problem-audit` | main |
 
 These are **retirement candidates, not deletions or approvals**. Recheck their heads, active references and owner intent before deletion. The other twelve diverged from the selected target; a previously squashed PR can still look divergent. Retain until each is reconciled. In particular, confirm whether ci/integration-preview is still used by a workflow. Do not clean up the component drafts #83/#85/#86 while the consolidated #87 is unresolved; #84/#88 are separate website work. This dated inventory is a baseline for discussion, not a second branch registry or a live list.
+
+## Follow-up branch audit (2026-12-07)
+
+Read-only classification at main `eff4ba249f793d2798b4f9395beb2c6b42ae7486` and gh-pages `001db8cce335983734f0c8590d191c3b5c0e1dfd`, using 69 upstream branch refs and the 99 returned PR records. Eight open PRs target main; seven have upstream heads and #119 is contributor-fork work. No currently open PR in the retrieved set uses another topic branch as its base. This does not check all local worktrees or external links.
+
+| Disposition at inspection | Count | Action |
+| --- | ---: | --- |
+| Permanent main, gh-pages, site-data, volunteer-state | 4 | Retain. |
+| Upstream heads of open PRs | 7 | Retain through review/integration. |
+| Exact current head matches merged PR | 48 (34 main, 14 gh-pages) | Candidates only. Check ancestry, citations, workflow references and owner intent before retirement. |
+| Other closed PR heads | 7 | Distinguish parked/superseded from integrated-through-another-release; preserve unique and stacked work. |
+| No matching PR in retrieved records | 3 | Inspect provenance and purpose; do not infer abandonment. |
+
+The first six recent maintenance candidates have individually verified containment:
+
+| Branch | Accepted PR | Intended target | Exact branch tip |
+| --- | --- | --- | --- |
+| `docs/symbolic-dynamics-source-review` | #128 | main | `9c8333a7980f00c20f13934f1195d244eecfef3a` |
+| `docs/project-maintenance-plan` | #125 | main | `503c35e74164135670d8ea89e0135017b81aae3c` |
+| `fix/research-replay-ci-scope` | #121 | main | `11509cc9a34e40079587c7fac6b801cb36850cf7` |
+| `site/refresh-literature-pinned-links` | #129 | gh-pages | `e5f023ebe8a03519b291f3668084f9594d6938a5` |
+| `site/review-first-agent-briefs` | #126 | gh-pages | `0ae81ef7970273d36dfa4c0d54ad6c3f1972ddd7` |
+| `site/first-contribution-discovery` | #124 | gh-pages | `bde3f5598b274749248fccde7fe354ed37abdec5` |
+
+Each comparison of the exact tip to its target returned behind=0 and the tip as merge base. A broader per-branch comparison exceeded the available tool-call budget; do not interpret the 48 matches as a complete ancestry audit. No inbound-reference or owner-clearance audit is claimed yet. The six are the first small retirement review batch, not deletion approvals.
+
+Closed #92 and #94 (inverse-rank and uniform-partner migration branches) are also individually contained in main through the integrated release despite unmerged status on their own PRs. Keep their stacked source links until reconciled. Closed #50, #85–87 and #90 remain historical/parked work; do not delete their references because they are closed. Of the unmatched branches, `codex/phase-two-shrink-lap` is contained in main; `ci/integration-preview` and `contribution/ollama-validation-20261129` each diverge from main (two and three unique commits respectively at the inspected tips). Inspect their workflow/validation evidence before disposition. Preserve them meanwhile.
+
+Next: complete a branch-name inbound-link/workflow audit for the six verified maintenance candidates, replace any live links with durable accepted source pins where appropriate, recheck exact tips and owner intent, then consider retiring that small batch. Reuse native GitHub PR/branch views and this policy; do not create a parallel branch database or automated janitor. The four permanent refs and contributor forks are outside cleanup. No deletion, force-push, automatic deletion setting, or ruleset change was performed.
