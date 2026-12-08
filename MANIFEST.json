@@ -964,13 +964,13 @@
     },
     {
       "path": "community/review.md",
-      "bytes": 9058,
-      "sha256": "b6b6d71fc34bdc669f83b5906f45c874b4097d062db6510ee5d76a559a71b662"
+      "bytes": 10953,
+      "sha256": "6c1ce729c1c14fcfc0aabf4b6e25a9c364094feb105c9c702109ccee3388f164"
     },
     {
       "path": "community/submissions.md",
-      "bytes": 8012,
-      "sha256": "ab79dd5979243319b3af518d765de745c69aa457e8bbbc5540d99448776cd9a5"
+      "bytes": 8893,
+      "sha256": "3d6efb6de297dd570ec0df39893efb1f2b080d25772714d091cf8b08c75c5d19"
     },
     {
       "path": "community/synthesis.md",

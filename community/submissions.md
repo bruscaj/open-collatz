@@ -1,6 +1,6 @@
 # Submit an independent result
 
-This is a proposed pilot intake using existing GitHub issues and PRs. It does not establish a journal, promise a specialist review, or authorize automatic execution of external projects.
+This is the initial public intake using existing GitHub issues and PRs. It does not establish a journal, promise a specialist review, or authorize automatic execution of external projects.
 
 ## Pick a route
 
@@ -21,6 +21,15 @@ Use the [formalized-result issue form](https://github.com/bruscaj/open-collatz/i
 
 A written result may first appear in an issue. Say that it has no prior publication and include the complete argument or a reviewable attachment. A preprint, repository, DOI and Lean proof are not required for initial discussion. If the result is selected for curated inclusion, agree on its byline and inclusion scope and preserve an exact reviewable revision in the repository or at a stable, versioned original source. An editable issue URL alone is not a proof-version pin. If permission to preserve the needed material is unavailable, retain discussion or a citation-only reference with its limitations; do not silently copy it.
 
+The forms help organize reviewable evidence but are not a prerequisite for
+discussion. If you already have a public issue with the relevant information,
+keep using that thread rather than resubmitting it in a prescribed form.
+For initial discussion, a missing pin, build receipt or licence may be
+recorded as unknown; a claim cannot be marked independently verified or
+integrated until the relevant evidence and permission are established.
+The [review guide](review.md#triage-an-independent-submission) describes how
+maintainers handle incomplete evidence and clarify the next useful step.
+
 ## Original formal research and reusable libraries
 
 A result does not need to originate in a written paper or our existing programs. Independently developed definitions, reusable lemmas, formal proof techniques and libraries relevant to Collatz-type dynamics are welcome. Submit one precise proved theorem or useful interface as the starting point, with its dependencies and downstream use. A proposed formal statement or a partial proof with holes belongs in the research-question route with its unresolved obligations explicitly stated. See the [formal mathematics map](../library/formal-mathematics.md) before proposing integration, especially where models or Lean toolchains differ.
@@ -37,7 +46,7 @@ Use the original public byline or agreed author byline for new work. Submitters,
 
 ## Choose your level of involvement
 
-An author may request source-linked registration, independent verification or statement correspondence review, integration with the shared library, or collaboration on a follow-on result. These are separate, optional requests; none implies the others. If no route is selected, treat the issue as an initial inquiry. Obtain agreement before undertaking integration or coordinated follow-on work. An issue is public on submission, not automatically a curated record or a commitment to review. Existing licences and author credit remain in force.
+An author may request source-linked registration, independent verification or statement correspondence review, integration with the shared library, or collaboration on a follow-on result. These are separate, optional requests; none implies the others. If no route is requested in the form or the accompanying text, treat the issue as an initial inquiry. If the selections and written request differ, clarify the intended action rather than infer consent. Obtain agreement before undertaking integration or coordinated follow-on work. An issue is public on submission, not automatically a curated record or a commitment to review. Existing licences and author credit remain in force.
 
 Independent authors can keep their repositories. Do not copy or execute third-party material without checking its licence, provenance and trust boundary. External code is untrusted; do not run arbitrary build scripts with project secrets, privileged CI credentials or access to a volunteer's home directory.
 
@@ -49,4 +58,4 @@ For a claimed checked formal result or upgrade in verification status, inspect t
 
 Record accepted results through the existing claim catalogue or a linked external reference in the relevant maintained library topic or result page; use the [triage and curation workflow](review.md#triage-an-independent-submission). No second claim registry is needed. An external listing can link to its original source without copying its theorem text, code or data. Complete the [attribution checklist](attribution-record.md#curation-checklist) before curated inclusion, and display the original byline, citation and scoped credits in the maintained result view. Avoid copying an entire project. Defer bulk ingestion and automatic external CI until a real intake pilot demonstrates a safe, sustainable workflow.
 
-The [first contributor pilot](pilot.md#intake-dry-run-an-existing-result) contains a mock intake using an existing public result. No actual external submission or fresh build was performed in that dry run.
+The [first contributor pilot](pilot.md#intake-dry-run-an-existing-result) preserves the earlier mock intake using an existing public result. Actual submissions and their preliminary reviews now appear in the live GitHub threads; the dry run itself remains a historical simulation. Submission, triage, review and curated inclusion are separate milestones.
