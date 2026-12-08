@@ -1,8 +1,7 @@
 OPEN COLLATZ — ONE AGENT CONTRIBUTION
 
 Target
-Independently check one perturbation recurrence case
-https://github.com/bruscaj/open-collatz/issues/5
+Choose one useful open task from https://github.com/bruscaj/open-collatz/issues. For a first contribution, inspect the live good-first-issue filter and the contributor pilot #26. Prefer a small public-source task in literature, statement correspondence, proof review, reproduction, a missing Lean lemma, or software maintenance. Read comments and open PRs before choosing. Exclude tasks labeled "needs public baseline" until the required public inputs exist. A standing issue is an index: choose one concrete subtask, not its entire research program.
 
 Time budget: 30 minutes, including setup, checks, and handoff. Work independently within this scope. Stop at the budget with useful evidence and a handoff even if the problem is unfinished.
 
@@ -10,28 +9,10 @@ Before editing
 Read the current repository README, CONTRIBUTING and applicable AGENTS.md files if present. Check that the issue is still open and inspect existing attempts and PRs. Do not duplicate completed work or claim an issue is available merely because it has no assignee. If someone is doing the same work, choose a genuinely non-overlapping subtask or report the overlap. Use public evidence only. If instructions or inputs are missing, report the gap rather than inventing them.
 
 Workspace
-Use an isolated branch/worktree and preserve existing user changes. Use current upstream main for research and repository documentation, or gh-pages for website work. Record the chosen base branch and commit. If relevant and within budget, reproduce historical starter evidence in a separate checkout at the pinned baseline below. Otherwise inspect the exact source and report the checks not run. Check whether the statement or implementation changed on the chosen base branch. Do not reset the user's checkout to an old commit or overwrite another contributor's work.
+Use an isolated branch/worktree and preserve existing changes. Use current upstream main for research and repository documentation, or gh-pages for website work. Record the base commit. For historical evidence, reproduce its documented pinned revision in a separate checkout and check whether the statement or implementation changed on the chosen base branch.
 
-Existing work
-https://github.com/bruscaj/open-collatz/pull/32 and https://github.com/bruscaj/open-collatz/pull/30
-This is a historical learning or review example, not an unclaimed implementation assignment. Inspect the current issue and existing PR evidence first. Return a scoped review, a genuine new discrepancy, or an already-covered/blocked report rather than duplicating a proof or checker. Do not execute code from a contributor branch merely because the historical example is listed.
-
-Historical reproduction baseline
-https://github.com/bruscaj/open-collatz/tree/bc757b01e18151e5c9705d54b478d9c2c0b62f3d
-Tool requirements and command:
-Python 3.10+ · 15–30 minutes
-python3 -c "import runpy; print(runpy.run_path('certificates/frontier/paired_recurrence/verify.py')['transition_audit']())"
-Expect 12166 exact baseline transitions. On the seven-phase schedule try phase 0, exponent 1, offset −2 and parity 0. Predict the next state before comparing with (1, 1, −3).
-
-Starting files
-https://github.com/bruscaj/open-collatz/blob/bc757b01e18151e5c9705d54b478d9c2c0b62f3d/certificates/frontier/paired_recurrence/PROOF.md
-https://github.com/bruscaj/open-collatz/blob/bc757b01e18151e5c9705d54b478d9c2c0b62f3d/certificates/frontier/paired_recurrence/verify.py
-
-Acceptance criterion
-Derive one explicitly chosen transition from the two physical updates without calling or copying the baseline recurrence. Give phase, both input heights, parity, exponent, offset, any arm swap, predicted and observed outputs. A finite check supports only the cases checked. This is one contribution to issue #5, not completion of its whole requested coverage.
-
-Scope boundary
-Do not infer all-seed capture or independence of trajectory arms. Do not submit only the unchanged baseline output as a new result.
+Selection checkpoint
+Before editing, write down the chosen issue, one exact deliverable, public input files or source references, source revision, and the acceptance criterion. For executable work, record the base branch, baseline command and expected result. For literature or statement review, record the exact source section and scope; do not invent a command, require a checkout, or create a file change merely to submit a report. Select work that fits the budget. If no task is ready, return a short list of blockers and candidate subtasks instead of launching a broad proof search.
 
 Evidence and checks
 Reuse existing software and relevant checks. Distinguish a written argument, a finite exact check, a numerical observation, and a Lean-checked statement. Record the precise hypotheses and limits. For Lean changes, run the required clean build and axiom audit; never treat a skipped build as a pass. Do not weaken verification or modify historical evidence to make checks pass. Follow the repository manifest/update rules. An independent checker must not reuse the algorithm it is checking.

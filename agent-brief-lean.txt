@@ -1,7 +1,7 @@
 OPEN COLLATZ — ONE AGENT CONTRIBUTION
 
 Target
-Find or formalize the phase-two all-shrink identity
+Review the existing phase-two all-shrink identity
 https://github.com/bruscaj/open-collatz/issues/3
 
 Time budget: 30 minutes, including setup, checks, and handoff. Work independently within this scope. Stop at the budget with useful evidence and a handoff even if the problem is unfinished.
@@ -13,7 +13,7 @@ Workspace
 Use an isolated branch/worktree and preserve existing user changes. Use current upstream main for research and repository documentation, or gh-pages for website work. Record the chosen base branch and commit. If relevant and within budget, reproduce historical starter evidence in a separate checkout at the pinned baseline below. Otherwise inspect the exact source and report the checks not run. Check whether the statement or implementation changed on the chosen base branch. Do not reset the user's checkout to an old commit or overwrite another contributor's work.
 
 Existing work
-https://github.com/bruscaj/open-collatz/pull/33 and https://github.com/bruscaj/open-collatz/pull/30
+https://github.com/bruscaj/open-collatz/pull/30 and https://github.com/bruscaj/open-collatz/pull/33
 This is a historical learning or review example, not an unclaimed implementation assignment. Inspect the current issue and existing PR evidence first. Return a scoped review, a genuine new discrepancy, or an already-covered/blocked report rather than duplicating a proof or checker. Do not execute code from a contributor branch merely because the historical example is listed.
 
 Historical reproduction baseline
@@ -29,10 +29,10 @@ https://github.com/bruscaj/open-collatz/blob/bc757b01e18151e5c9705d54b478d9c2c0b
 https://github.com/bruscaj/open-collatz/tree/bc757b01e18151e5c9705d54b478d9c2c0b62f3d/lean/frontier/Collatz/SevenStepCertificate
 
 Acceptance criterion
-First search for an existing declaration covering the phase-two cylinder z = 128q + 19, q >= 0, returning after seven shrink steps to q + 1 in phase two. If it exists, document the exact declaration and assumptions instead of duplicating it. Otherwise prove a small lemma in the pinned Lean 4.24.0 project. Report its file, exact statement, successful build and #print axioms output; disclose any extra shrink-step hypotheses.
+Review the exact declaration and assumptions in integrated candidate #30, and compare its normalized statement with the signed proof and domain-safety contract in component #33. The normalized statement is run (.p2, 128*q+19) 7 = (.p2, q+1) for q : Nat. A source-only correspondence report is useful; Lean 4.24.0 reproduction is optional for review. If the proof is absent from main but present in the draft, do not create a duplicate implementation. Report the actual revision, scope, and agreement or first gap.
 
 Scope boundary
-No sorry, admitted statements, or new axioms. Do not weaken the target silently. Repeated laps and global capture are outside this task.
+No sorry, admitted statements, or new axioms in proposed proof changes. Do not weaken the target silently. Repeated laps and global capture are outside this task. Do not claim independent human review.
 
 Evidence and checks
 Reuse existing software and relevant checks. Distinguish a written argument, a finite exact check, a numerical observation, and a Lean-checked statement. Record the precise hypotheses and limits. For Lean changes, run the required clean build and axiom audit; never treat a skipped build as a pass. Do not weaken verification or modify historical evidence to make checks pass. Follow the repository manifest/update rules. An independent checker must not reuse the algorithm it is checking.

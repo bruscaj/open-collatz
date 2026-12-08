@@ -139,6 +139,10 @@ test('agent briefs preserve the selected task, budget, and publication boundary'
   await page.goto('contribute.html#agent-briefs');
   const preview = page.locator('#agent-preview');
   await expect(preview).toHaveValue(/Keep the work local/);
+  await expect(page.locator('#agent-task')).toHaveValue('choose');
+  await expect(preview).toHaveValue(/Selection checkpoint/);
+  await expect(preview).not.toHaveValue(/Historical reproduction baseline/);
+  await page.selectOption('#agent-task', '5');
   await expect(preview).toHaveValue(/issues\/5/);
   await expect(preview).toHaveValue(/pull\/32/);
   await expect(preview).toHaveValue(/not an unclaimed implementation assignment/);
@@ -148,6 +152,8 @@ test('agent briefs preserve the selected task, budget, and publication boundary'
   await expect(preview).toHaveValue(/Time budget: 30 minutes/);
   await expect(preview).toHaveValue(/Lean 4.24.0/);
   await expect(preview).toHaveValue(/No sorry/);
+  await expect(preview).toHaveValue(/source-only correspondence report/);
+  await expect(preview).toHaveValue(/do not create a duplicate implementation/);
   await expect(preview).toHaveValue(/pull\/33/);
   await expect(preview).toHaveValue(/A file change is optional/);
   await page.selectOption('#agent-submission', 'draft');
@@ -173,6 +179,21 @@ test('agent briefs preserve the selected task, budget, and publication boundary'
   await expect(preview).toHaveValue(/one DRAFT pull request/);
   await page.selectOption('#agent-submission', 'local');
   await expect(preview).toHaveValue(/Do not push, open a PR, comment, or close an issue/);
+});
+
+test('historical issue links are explicitly review examples', async ({page}) => {
+  await page.goto('issues.html');
+  await page.evaluate(() => showRecord({
+    id:'#3', title:'Existing shrink-lap review', href:'https://github.com/bruscaj/open-collatz/issues/3', searchText:'Review the existing proof.'
+  }));
+  const body = page.locator('#record-body');
+  await expect(body.getByText(/Not an available implementation assignment/)).toBeVisible();
+  const link = body.getByRole('link',{name:'Prepare a historical review brief'});
+  await expect(link).toHaveAttribute('href','contribute.html?task=3#agent-briefs');
+  await link.click();
+  await expect(page.locator('#agent-task')).toHaveValue('3');
+  await expect(page.locator('#agent-submission')).toHaveValue('local');
+  await expect(page.locator('#agent-preview')).toHaveValue(/do not create a duplicate implementation/);
 });
 
 test('agent brief remains copyable when clipboard access fails', async ({page}) => {
@@ -205,7 +226,7 @@ test('task links select the brief without granting publication permission', asyn
   await expect(page.locator('#agent-preview')).toHaveValue(/not an unclaimed implementation assignment/);
   await expect(page.locator('#agent-preview')).toHaveValue(/not evidence for a three-arm extension/);
   await page.goto('contribute.html?task=not-a-task#agent-briefs');
-  await expect(page.locator('#agent-task')).toHaveValue('5');
+  await expect(page.locator('#agent-task')).toHaveValue('choose');
 });
 
 
@@ -257,9 +278,9 @@ test('quickstarts and the plain brief remain usable without JavaScript', async (
   await expect(page.getByRole('link', {name:/OpenRouter quickstart/})).toBeVisible();
   await expect(page.getByRole('link', {name:/Ollama quickstart/})).toBeVisible();
   await page.locator('#agent-briefs > summary').click();
-  await expect(page.getByRole('link', {name:'read the 30-minute example brief'})).toBeVisible();
+  await expect(page.getByRole('link', {name:'read the 30-minute task-discovery brief'})).toBeVisible();
   await expect(page.locator('#copy-brief')).toBeDisabled();
-  await page.getByRole('link', {name:'read the 30-minute example brief'}).click();
+  await page.getByRole('link', {name:'read the 30-minute task-discovery brief'}).click();
   await expect(page.locator('body')).toContainText('Time budget: 30 minutes');
   await expect(page.locator('body')).toContainText('Keep the work local');
   await context.close();
