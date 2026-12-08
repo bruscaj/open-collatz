@@ -14,6 +14,77 @@ uncertain diff, use the full suite. Pushes to `main` and manual dispatches also
 run the full suite. The required `evidence` check reports the selected scope
 and confirms that every selected job passed.
 
+### Choose the smallest useful check for your contribution
+
+A first contribution does not require a full research-suite installation. Reading,
+discussion, a source-linked review, or reporting a precise obstruction may need
+no code or PR. Use the [contribution routes](../community/README.md#find-a-first-contribution)
+and [independent activities](https://opencollatz.com/literature.html#activities)
+to find a task that fits your interests and available tools.
+
+| Contribution | Useful local preflight |
+| --- | --- |
+| A Markdown explanation or citation | Inspect the source and scope. If making a PR, stage the intended files, refresh the manifest, and run the documentation check below. |
+| An exact arithmetic checker | Run the task's named command on its recorded source revision. Report bounds, assumptions, exact output, and a failing-case control where applicable. |
+| A Lean lemma | Use the affected project's pinned toolchain and a targeted build; identify the exact declaration, its statement and axiom output. See the [Lean guide](../lean/README.md#reproduce-the-checks). |
+| A website change | Work on a branch based on `gh-pages`; use its [browser regression instructions](https://github.com/bruscaj/open-collatz/blob/gh-pages/README.md#browser-regression-checks). |
+
+For a documentation-only source PR in a clean, scoped working tree, stage the
+intended additions/edits (including new Markdown files), then run:
+
+```sh
+python3 scripts/refresh_manifest.py
+python3 scripts/scoped_ci.py docs
+```
+
+The documentation checker inspects tracked Markdown paths and the exact payload
+manifest. Inspect the staged diff and include the refreshed manifest in the
+commit; do not include unrelated generated files or private material. For a
+new checker or changed mathematical file, run its specific command first; use
+`make check` as a wider local smoke check when feasible. Do not use Python's
+`-O` mode unless that particular check explicitly supports it.
+
+### What a hosted check means
+
+- The complete PR diff, not just its title or newest commit, selects the hosted
+  scope. A stale or uncertain base can conservatively trigger the full suite.
+  Start on current main and reconcile your own branch when necessary; do not
+  overwrite other contributors' history.
+- A first-time fork contributor may see a workflow awaiting maintainer approval.
+  This is a normal security boundary, not a judgment about the mathematics.
+  Maintainers inspect untrusted changes before permitting execution; never
+  share credentials or private data to get a workflow running.
+- A green release gate means its selected jobs passed. It does **not** imply
+  that every newly added checker was executed. If a checker should become
+  maintained evidence, identify its exact command, a deterministic result
+  or receipt, negative controls as appropriate, and where it will be invoked
+  by the relevant verification entry point. Keep the change in scope and
+  agree on integration with the reviewer.
+- For a draft PR, record which checks ran, which did not, and what remains
+  unresolved. Do not promise an independent human review or treat a finite
+  computation or Lean build as verification of a broader mathematical claim.
+
+### CI efficiency baseline (7 December 2026)
+
+The [independent affine-root checker PR's full run](https://github.com/bruscaj/open-collatz/actions/runs/47961192759)
+used about 131 summed job-minutes (12 successful executed jobs), while the
+[governance documentation run](https://github.com/bruscaj/open-collatz/actions/runs/47966802928)
+used about 0.33 summed job-minutes (three successful executed jobs). These are
+observed execution durations from GitHub job timestamps, excluding skipped jobs;
+they are not billing estimates. The original release verifier did not explicitly
+invoke the three new affine-root review scripts at that PR revision. The
+[starter-proof full run](https://github.com/bruscaj/open-collatz/actions/runs/47033996856)
+used about 124.5 summed job-minutes.
+
+This motivates a future scoped-check design audit: enumerate each evidence
+package's complete inputs, shared scripts and dependency closure; make the
+appropriate new checker invocation explicit; test changed paths, unknown
+inputs, stale bases, failed checks and hostile scope-selection cases. Measure
+the resulting runner work against full reproduction before proposing changes
+to required gates. Until those checks and review are complete, keep the existing
+conservative full-suite behavior and all required assurance gates. No new CI
+scope is introduced by this guide.
+
 ### Draft research replay — batch 1A
 
 Full/all verification compares the exact scoped Node.js checkers (Node.js 18+, no external packages) with committed JSON receipts. These checks do not replace mathematical and attribution review.
