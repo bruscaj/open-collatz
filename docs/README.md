@@ -2,7 +2,7 @@
 
 Start with [Library](../library/README.md), [Research](../research/README.md), or [Community](../community/README.md). This hub preserves the existing public documentation paths during the staged transition.
 
-The [roadmap](roadmap.md) describes the current priorities. The [open research catalogue](open-questions.md) gives scoped questions and first tasks. The [contributor guide](../.github/CONTRIBUTING.md) explains how to coordinate work and submit it for review.
+Use the [community development roadmap](../community/ROADMAP.md) for long-term project and collaboration decisions, the [mathematical research roadmap](roadmap.md) for research priorities, and the [maintenance ledger](project-admin-progress.md) for dated operational checkpoints. GitHub issues and PRs own live tasks and dispositions. The [contributor guide](../.github/CONTRIBUTING.md) explains how to coordinate work and submit it for review.
 
 | What you want to do | Where to begin |
 | --- | --- |
@@ -15,6 +15,7 @@ The [roadmap](roadmap.md) describes the current priorities. The [open research c
 | Develop reusable mathematical tools | [Theory and studies](theory/README.md) |
 | Find related repositories and collaboration ideas | [Related projects](related-projects.md) |
 | Reproduce a paper, certificate or release check | [Reproduction and verification](reproduce.md) |
+| Find the plan, current maintenance decisions or branch policy | [Development roadmap](../community/ROADMAP.md) · [Maintenance ledger](project-admin-progress.md) · [Branch policy](branch-policy.md) |
 | Check Lean coverage or take on a formalization task | [Formalization progress](formalization/README.md) |
 | Set up hosted or local AI | [OpenRouter](quickstarts/openrouter.md) · [Ollama](quickstarts/ollama.md) |
 | Use an AI assistant to navigate or contribute | [AI contributor guide](ai-contributors.md) and [handoff template](agent-handoff.md) |

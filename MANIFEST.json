@@ -919,8 +919,8 @@
     },
     {
       "path": "community/ROADMAP.md",
-      "bytes": 37731,
-      "sha256": "266cc5120cfa562f60288f60e2295dd46e566d5ebe3934c1b5f84cc9b34ec08e"
+      "bytes": 37170,
+      "sha256": "f0b25192d613cae0614dac8d66005f88c65d4194d3a58a46eb1ecb6a8967fadc"
     },
     {
       "path": "community/architecture.md",
@@ -979,8 +979,8 @@
     },
     {
       "path": "docs/README.md",
-      "bytes": 4384,
-      "sha256": "5a4588fa99a0a59d8a21dee96aadc556ed785871c5d909ca2f6f8d5c17b00d62"
+      "bytes": 4773,
+      "sha256": "186faac258fa9f0f4ed2a971ff792be6bcf29898d89f2b0e57025b3d9f1c0a61"
     },
     {
       "path": "docs/agent-coordination.md",
@@ -1014,8 +1014,8 @@
     },
     {
       "path": "docs/branch-policy.md",
-      "bytes": 18033,
-      "sha256": "e811dc8e62e5bd525bb7bf55eab2b425197677535c52e4c5af04da7f8b28c5ad"
+      "bytes": 21469,
+      "sha256": "50f630c9f9e860d13ab2c8791de1886af73fbe26344548f9c66338b22e25b6bc"
     },
     {
       "path": "docs/formalization/README.md",
@@ -1089,8 +1089,8 @@
     },
     {
       "path": "docs/project-admin-progress.md",
-      "bytes": 35445,
-      "sha256": "98c40a6aceffa59b76ab4b671855b20b9bf5d7c0806aec33ffec163a5321853d"
+      "bytes": 36196,
+      "sha256": "2e7a3b962aa48ddb9823f64169464701649e3a4285cfdf0a133a0f777f466b00"
     },
     {
       "path": "docs/propose-program.md",
