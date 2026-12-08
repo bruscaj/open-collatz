@@ -762,3 +762,28 @@ test('library and community pathways: exploration is one peer entry and its link
     } finally { await context.close(); }
   }
 });
+
+test('library and community pathways: current first contributions are distinct from worked examples', async ({browser,baseURL}) => {
+  const context=await browser.newContext({javaScriptEnabled:false,viewport:{width:320,height:800}});
+  try {
+    const page=await context.newPage();
+    await page.goto(new URL('index.html',baseURL).href);
+    await page.getByRole('link',{name:'Find a first contribution ↗',exact:true}).click();
+    const first=page.locator('#first-contribution');
+    await expect(first.getByRole('heading',{name:'Find a first contribution'})).toBeVisible();
+    const starter=first.getByRole('link',{name:'Browse current starter issues on GitHub ↗'});
+    await expect(starter).toBeVisible();
+    const dest=new URL(await starter.getAttribute('href'));
+    expect(dest.origin).toBe('https://github.com');
+    expect(dest.pathname).toBe('/bruscaj/open-collatz/issues');
+    expect(dest.searchParams.get('q')).toBe('is:issue is:open label:"good first issue"');
+    await expect(first.getByRole('link',{name:'Ask for a smaller task or share feedback ↗'})).toHaveAttribute('href','https://github.com/bruscaj/open-collatz/issues/26');
+    await expect(first.getByRole('link',{name:'Choose the relevant local checks ↗'})).toHaveAttribute('href','https://github.com/bruscaj/open-collatz/blob/main/docs/reproduce.md#choose-the-smallest-useful-check-for-your-contribution');
+    await expect(first).toContainText('not an assignment');
+    await expect(page.getByRole('heading',{name:'Worked examples and existing review candidates'})).toBeVisible();
+    await expect(page.getByRole('link',{name:'starter batch #30'})).toHaveAttribute('href','https://github.com/bruscaj/open-collatz/pull/30');
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+    await first.getByRole('link',{name:'mathematical activities',exact:true}).click();
+    await expect(page.locator('#activities')).toBeVisible();
+  } finally { await context.close(); }
+});
