@@ -1,0 +1,10 @@
+{
+  "affine_prefixes": 8192,
+  "matched_CRT": 78751,
+  "offset_progressions": 1200,
+  "finite_equal_clock_pairs": 4994,
+  "finite_local_budget": 4994,
+  "proxy_first_hit_partitions": 112,
+  "marginal_countermodel_checks": 223
+}
+PASS. Integer/BigInt identities and finite controls only; no asymptotic proof certification.

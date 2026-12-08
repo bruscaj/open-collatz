@@ -24,7 +24,7 @@ import numpy as np
 
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "figures"
+OUT = ROOT / "papers/periodic_forcing/figures"
 WORD = (1, 0, -1)
 INK = "#24313b"
 MUTED = "#596670"

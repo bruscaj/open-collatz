@@ -5,6 +5,8 @@ It might reproduce a calculation, find an existing Lean lemma, try to formalize 
 missing step, or document where an argument breaks. You do not need to promise a
 finished proof before starting.
 
+An agent can also locate and check sources or help frame a [new research program](propose-program.md). Ask it to identify exact sources, distinguish inspected material from search results, and hand off one checkable question or task. Existing tracks are starting points, not a limit on the project's scope.
+
 The [website brief builder](https://opencollatz.com/contribute.html#agent-briefs)
 lets you choose a task, a time budget, and whether to keep the result local or submit
 a draft PR through your fork. Copy the brief into your own agent. The site does not
@@ -35,8 +37,8 @@ Maintainers can try the optional [OpenHands worker](../scripts/agent-pilot/READM
    Setup counts toward the budget. Local mode leaves a diff or commit for you to
    review. Draft PR mode authorizes one draft from your fork, not an upstream push,
    merge, issue closure, or unrelated comments.
-3. **Let the agent reproduce before changing things.** Record the current main
-   commit and the baseline commit. Use a separate checkout for historical examples;
+3. **Let the agent check its starting point.** Record the current main
+   commit and the baseline commit or source, as applicable. Use a separate checkout for historical examples;
    base research contributions on current main. Website work belongs on gh-pages. An old passing check does
    not certify a new revision.
 4. **Read the handoff.** It should name the exact result, changed files, commands,
@@ -57,6 +59,9 @@ Maintainers can try the optional [OpenHands worker](../scripts/agent-pilot/READM
 | [Three-arm recurrence #17](https://github.com/bruscaj/open-collatz/issues/17) | Both vector children for one specified common binary cylinder, with parity conditions and a worked example of dependence | The pair baseline is not a verifier for a three-arm extension. Keep a one-cylinder derivation scoped to that cylinder. |
 | [Formalization #23](https://github.com/bruscaj/open-collatz/issues/23) | One named public statement mapped to an existing declaration, or a precisely stated missing lemma | The standing issue is an index, not a task to formalize every paper in one session. |
 | [Lean organization #24](https://github.com/bruscaj/open-collatz/issues/24) | One proposed module split with unchanged statements and passing relevant checks | Preserve imports, declaration names, proof coverage, and audit requirements. |
+| [Broader research directions](research-directions.md) | One checked source, precisely scoped question, or small [program proposal](propose-program.md) | Record the source and what was actually checked; a proposal is not a proof or an automatically accepted program. |
+
+**Overlap warning.** Existing PRs #30 and #33 address the shrink-lap starter, #32 the recurrence check, and #31 the two-clock rays. They were open at the architecture pilot baseline; inspect current activity instead of assuming these are free tasks. For a new scoped formalization candidate, see [REL-03](../library/results/REL-03.md), or use the [contribution routes](../community/README.md#find-a-first-contribution). Do not create duplicate research submissions for exercises.
 
 The starter commands and the pair baseline for the three-arm task refer to the historical baseline
 `bc757b01e18151e5c9705d54b478d9c2c0b62f3d`. Check current issue status and source
@@ -71,8 +76,9 @@ Copy this and adjust the budget or submission permission:
 > up to 60 minutes, including setup and handoff. Read the README, contributor guide
 > and applicable AGENTS.md files. Inspect open issues, comments, and PRs. Choose one
 > small task with public inputs and a checkable acceptance criterion; avoid work
-> already done or underway. Write down the chosen issue, deliverable, baseline
-> command, and expected result before editing. Use a separate branch based on
+> already done or underway. If asked to explore a new direction, check the relevant
+> literature and frame one reviewable question or program. Write down the chosen
+> issue or question, deliverable, source or baseline, and acceptance check before editing. Use a separate branch based on
 > current main for research, or gh-pages for website work, and preserve my existing changes. Reproduce historical evidence in
 > a separate checkout if needed. Use established tools, run the relevant checks,
 > and report failures and gaps. Keep written arguments, exact finite checks,

@@ -14,6 +14,64 @@ uncertain diff, use the full suite. Pushes to `main` and manual dispatches also
 run the full suite. The required `evidence` check reports the selected scope
 and confirms that every selected job passed.
 
+### Draft research replay — batch 1A
+
+Full/all verification compares the exact scoped Node.js checkers (Node.js 18+, no external packages) with committed JSON receipts. These checks do not replace mathematical and attribution review.
+
+- [First coefficient crossing and actual first descent](../certificates/research_migration/classical_first_descent/README.md): `node certificates/research_migration/classical_first_descent/verify.mjs`.
+- [Inverse words and certificate algebra](../certificates/research_migration/inverse_word_algebra/README.md): `node certificates/research_migration/inverse_word_algebra/verify.mjs`.
+- [Finite union certificate dynamics](../certificates/research_migration/finite_union_mortality/README.md): `node certificates/research_migration/finite_union_mortality/verify.mjs`.
+
+### Draft research replay — batch 1B
+
+Additional exact scoped checkers, included in full/all verification (Node.js 18+, no external packages):
+
+- [Exact positive inverse fibers and forcing-word recovery](../certificates/research_migration/inverse_fiber_theory/README.md): `node certificates/research_migration/inverse_fiber_theory/verify.mjs`.
+- [Finite affine-menu rank criterion](../certificates/research_migration/affine_rank_criterion/README.md): `node certificates/research_migration/affine_rank_criterion/verify.mjs`.
+- [One-step robust inverse-potential ceiling](../certificates/research_migration/robust_inverse_potential_ceiling/README.md): `node certificates/research_migration/robust_inverse_potential_ceiling/verify.mjs`.
+
+### Draft research replay — batch 2
+
+Additional exact scoped checkers, included in full/all verification (Node.js 18+, no external packages):
+
+- [Whole-ray uniform mergers, finite compiler and precision limits](../certificates/research_migration/whole_ray_partner_compiler/README.md): `node certificates/research_migration/whole_ray_partner_compiler/verify.mjs`.
+- [Limits on predicting the two known forced basins from low bits](../certificates/research_migration/low_bit_basin_prediction/README.md): `node certificates/research_migration/low_bit_basin_prediction/verify.mjs`.
+
+### Inverse-depth rate CI: cold dependency caches
+
+The required `external-rate` job retains the full eleven-target verifier and
+the unmodified full hostile-control harness. A successful cache download is
+not guaranteed. The earlier successful run
+[46551843875](https://github.com/bruscaj/open-collatz/actions/runs/46551843875)
+downloaded 2,071 Mathlib cache files and built the clean project in about 30
+seconds. In the cancelled attempt of
+[46554982546](https://github.com/bruscaj/open-collatz/actions/runs/46554982546),
+no cache files were downloaded, the clean build took about 1,405 seconds,
+the positive full assurance gates passed, and the 60-minute job budget expired
+during hostile fixtures. The required aggregate gate did not accept the
+incomplete run.
+
+The workflow now budgets 120 minutes and prepares the locked Mathlib module
+targets listed in `lean/external_rate/cache-imports.txt` in the job's dependency
+checkout. This uses Lake's standard explicit module targets. The existing
+verifier and mutation harness copy the pinned dependencies into separate
+temporary trees; they continue to compile all owned proof sources afresh.
+There is no new persistent or cross-PR cache, no changed compiler or dependency
+pin, and no reused owned proof output. The dependency preparation step fails
+if it produces root-project proof artifacts. Full source checks, proof-closure
+replay, frozen-statement comparison, axiom audits, and negative controls remain
+mandatory. An absent or failed dependency preparation still fails the job.
+
+The hostile-control step reports elapsed time and the latest command-log
+filename/size every 60 seconds while preserving the subprocess exit status.
+Artifacts include the workflow attempt number so a rerun does not overwrite a
+previous partial receipt. The checked source/tree receipt remains authoritative.
+Do not treat a progress message, a prepared dependency cache, or a partial
+artifact as a passed verification gate. Measure a real cold-cache CI run before
+applying the optimization to other packages; several other full jobs have a
+60-minute budget, while the pressure job already allows 120 minutes.
+
+
 
 Run commands from this repository's root. Requirements are Python 3.10 or later, Node.js 18 or later for the rational-shadow checker, a C++17 compiler for the exhaustive impulse censuses, Lean via elan with both pinned versions for formal checks, and a working TeX installation with `latexmk`, Latin Modern, AMS, geometry, microtype, graphicx, placeins, hyperref, cleveref, booktabs, and enumitem for the paper. Mathematical verification uses the Python standard library and does not download mathematical data. Building the paper uses the committed figure PDFs.
 
@@ -51,11 +109,11 @@ The paper contains eight reproducible figures: phase-indexed integer cycles, the
 
 Integer samples are labeled by exact finite replay. Complex raster colors are floating-point observations with an explicit magnitude guard and iteration limit; guard hits and budget exhaustion stay separately unresolved. The five attractors and the highlighted phase-dependent launch have independent rational certificates. The figure generator is not used to accept a mathematical proof.
 
-`figures/figure_inputs.json` records domains, budgets, exact input summaries, numerical class counts, and raster digests. The optional plotting versions are pinned in `requirements-figures.txt` and require Python 3.11 or later (tested with Python 3.12.14). Repeated rendering in that environment produced identical bytes for all eight PDFs and the input JSON. Different plotting libraries, fonts, or platform math libraries may produce different bytes or boundary pixels without changing the exact certificates.
+`papers/periodic_forcing/figures/figure_inputs.json` records domains, budgets, exact input summaries, numerical class counts, and raster digests. The optional plotting versions are pinned in `requirements-figures.txt` and require Python 3.11 or later (tested with Python 3.12.14). Repeated rendering in that environment produced identical bytes for all eight PDFs and the input JSON. Different plotting libraries, fonts, or platform math libraries may produce different bytes or boundary pixels without changing the exact certificates.
 
 ## Layout and integrity
 
-`paper.tex` and `tex/` form the periodic-forcing manuscript. `paper.pdf` is compiled from those sources. `lean/` contains pinned projects and the theorem inventory. `certificates/` contains exact data, checkers, and independent replays. `scripts/` supplies the unified entry points. `MANIFEST.json` lists every released file except itself with its size and SHA-256 hash. Hashes detect mismatches; they do not establish mathematical correctness. In `--mode all`, the release verifier rebuilds the manuscript with a fixed source timestamp and requires the generated PDF to match the checked-in `paper.pdf` byte for byte; CI preserves the generated PDF artifact for diagnosis.
+The project-wide overview is `paper.pdf`, built from `paper.tex` with `make paper` as described in [its build guide](../papers/overview/README.md). The separate periodic-forcing manuscript and its main source live in `papers/periodic_forcing/`, with program sections and figures alongside it and shared registers in `tex/`; rebuild it with `make periodic-forcing`. `lean/` contains pinned projects and the theorem inventory. `certificates/` contains exact data, checkers, and independent replays. `scripts/` supplies the unified entry points. `MANIFEST.json` lists every released file except itself with its size and SHA-256 hash. Hashes detect mismatches; they do not establish mathematical correctness. In `--mode all`, the release verifier rebuilds the periodic-forcing manuscript with a fixed source timestamp and requires it to match `papers/periodic_forcing/paper.pdf` byte for byte. The overview has its own clean-build and source-marker check and is not covered by that byte comparison.
 
 The workflow in `.github/workflows/verify.yml` runs the all-mode command when this payload is placed at a GitHub repository root. The quick/all gates also run85 assurance metadata/hash/coverage mutations in normal and optimized Python, preserving the earlier regression checks; these are separate from the Lean proof hostile controls. Each result is traceable through [claims.json](../claims.json), and material release changes belong in [CHANGELOG.md](../CHANGELOG.md). The README and manuscript identify the author and describe ChatGPT’s assistance.
 

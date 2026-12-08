@@ -2,7 +2,17 @@
 
 This catalogue expands the [research roadmap](roadmap.md) into specific proof targets and review tasks. Choose one row and use its linked issue to coordinate. A complete proof, a scoped partial result, a reproducible audit, or an explicit obstruction can all move a question forward. See the [contributor guide](../.github/CONTRIBUTING.md) for evidence and PR requirements.
 
+These are mainly tasks from the current programs, not a complete list of Collatz questions. Explore [broader directions](research-directions.md) or [propose a research program](propose-program.md).
+
 The catalogue draws from several longer planning inventories with overlapping targets. Each row states a distinct public question or review task at a useful level of detail. The supporting claim summaries for newer work are in the [published manuscript update](../tex/research_updates.tex) and the [perturbation and basin register](../tex/perturbation_basin_register.tex).
+
+## Independent classical and public-value entry points
+
+Start with the [priority portfolio](research-priorities.md) and [independent literature](../library/literature/README.md) before selecting an existing local task. Candidate contributions include a source-pinned density theorem review, a corrected cycle-bound audit, an exact modular sufficient-set example, an inverse inequality replay, a rewriting weakening or a polynomial stopping-time explanation. These are proposed first tasks, not reserved assignments or assertions of novelty. Coordinate through the existing review, formalization and research-question routes; do not assume a new issue is necessary. The remaining detailed rows describe the existing programs and do not exhaust the classical frontier.
+
+### Current independent frontier target
+
+[Issue #102: first-level mixing rate](https://github.com/bruscaj/open-collatz/issues/102) — the source's [Problem 14.1](https://arxiv.org/html/2611.39424v1), with [exact independent benchmark replay and a bounded analytic target](../research/investigations/classical-first-level-mixing.md). This is a classical question, not a local forcing result. See [the frontier-first selection trial](research-priorities.md#frontier-first-selection-trial-and-measurable-bias-audit) for how it was selected and alternative candidates. Do not assume staffing or review capacity.
 
 ## How to read the catalogue
 
@@ -80,7 +90,7 @@ Coordinate in [#14](https://github.com/bruscaj/open-collatz/issues/14). See PPG-
 
 ## Synchronization and protected control
 
-Coordinate in [#16](https://github.com/bruscaj/open-collatz/issues/16) and use the [synchronization proof](../tex/synchronization.tex).
+Coordinate in [#16](https://github.com/bruscaj/open-collatz/issues/16) and use the [synchronization proof](../papers/periodic_forcing/tex/synchronization.tex).
 
 | Question | A concrete first result |
 | --- | --- |
@@ -103,7 +113,7 @@ Coordinate proof grammar work in [#15](https://github.com/bruscaj/open-collatz/i
 
 ## Inverse progressions, basin prediction, and broader dynamics
 
-Coordinate inverse and prediction work in [#18](https://github.com/bruscaj/open-collatz/issues/18). The [inverse proof](../tex/inverse.tex), [support bounds](../tex/impulses.tex), and [basin geometry](../tex/geometry.tex) give public starting points.
+Coordinate inverse and prediction work in [#18](https://github.com/bruscaj/open-collatz/issues/18). The [inverse proof](../papers/periodic_forcing/tex/inverse.tex), [support bounds](../papers/periodic_forcing/tex/impulses.tex), and [basin geometry](../papers/periodic_forcing/tex/geometry.tex) give public starting points.
 
 | Question | A concrete first result |
 | --- | --- |

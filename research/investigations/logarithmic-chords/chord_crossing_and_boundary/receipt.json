@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "schedules": 5,
+  "phases": 13,
+  "horizons": [
+    4,
+    8,
+    16,
+    32,
+    64,
+    96
+  ],
+  "ideal_formula_checks": 7012,
+  "actual_windows": 546,
+  "cyclic_order_checks": 546,
+  "actual_crossing_pairs": 638092,
+  "all_grow_shrink_windows": 156,
+  "actual_height_checks": 20566,
+  "largest_test_height_bitlength": 256,
+  "word_cylinders": 13299,
+  "central_lift_controls": 359463,
+  "interval_count_controls": 359463,
+  "constructive_center_witnesses": 119821,
+  "scope": "CT-02 crossing rigidity with elementary exponential sufficient threshold; CT-03 exact central rays. Conditional escape asymptotics and unbounded-horizon bounded-correction obstruction use written proofs, not simulated escaping trajectories."
+}

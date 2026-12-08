@@ -1,12 +1,33 @@
 # Research roadmap
 
-Open Collatz welcomes work on the original Collatz conjecture and other open Collatz-type problems. Our first research program studies how fixed periodic impulses change the shortcut Collatz map. Its concrete proof target is capture for the fixed seven-step word `(0,0,1,-1,0,1,-1)`. Perturbation distance and basin algebra are also research goals in their own right. They ask how nearby trajectories separate or meet, and what exact arithmetic can establish about the basins of a forced map.
+Open Collatz welcomes work on the original conjecture, related maps and mathematical tools. Prioritize [public usefulness, frontier contribution, and collaboration](research-priorities.md), rather than the amount of earlier local work. Our independent [literature library](../library/literature/README.md) is a shared starting point for classical and generalized mathematics. The first proposed community research cycle should offer accessible independent classical and computational tasks alongside specialist options; select an active pilot with consenting participants and review capacity.
 
 The [research track index](README.md) brings together the papers, certificates, and contribution issues for each area. The [open research catalogue](open-questions.md) lists individual proof targets and reviews within each track, with links to the issues where contributors can coordinate.
 
+For other classical and generalized questions, see [research directions](research-directions.md). New [program proposals](propose-program.md) are welcome and do not have to use the existing forcing or basin approaches.
+
+## Public-first initial priorities
+
+1. Make established independent mathematics discoverable and source-linked: fill gaps in the literature, exact statements and proof maps.
+2. Choose bounded frontier-oriented tasks in classical descent, inverse-tree counts and sufficient sets, cycles and termination methods. Review existing recent manuscripts and formalizations before duplicating them.
+3. Offer reproducible learning/experiment routes across symbolic, polynomial and generalized models; make negative results and model distinctions accessible.
+4. Maintain existing specialized research as optional investigations. Promote a local result or program based on a specific mathematical contribution, not its origin or archival backlog.
+
+See the [proposed portfolio and selection rubric](research-priorities.md). These are provisional priorities, not a claim of a ranked probability of proving Collatz or active staffing.
+
+## Collatz Counterexample Structure
+
+The [ordinary-component program](../research/programs/ordinary-components/README.md) is a principal research direction on the original conjecture. Its [target catalogue](../research/programs/ordinary-components/LEADERBOARD.md) connects concrete questions about sparsity, gaps, type patterns, dynamics, capacities and cardinality to exact statements and existing evidence. The intermediate target K02 excludes simultaneous infinity of nontrivial cyclic and divergent full components. It remains open, and would not by itself prove Collatz.
+
+The [program proposal #115](https://github.com/bruscaj/open-collatz/issues/115) records a bounded initial DY08 review, then candidate gap, word and shared-capacity targets. Each investigation must distinguish physical orbit parity, virtual phase words and ordered full-component types. Independent mathematical review and result-specific attribution remain separate from code checks. Promote the program as an entry point, not a staffed pilot or a promise of a proof; the public-value selection process and independent research remain available.
+
+## Existing specialized research programs (optional)
+
+The following sections preserve the previously developed periodic-forcing and related tasks. Their mathematical targets and evidence are unchanged.
+
 ## Capture for the seven-step word
 
-The public Lean reduction leaves one explicit obligation on the B1 parameters outside five sufficient guards. Work on this direction can establish a new guard, show precisely what the guard adds to a named existing cover, or prove a limitation of a proposed rule. Start with one residual family and look for a phase-correct common future with a smaller original B1 parameter. The long-term milestone is a proof that covers every parameter in the exact complement. [Manuscript](../tex/frontier.tex) · [Lean obligation](../lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean) · [B1 proof task #7](https://github.com/bruscaj/open-collatz/issues/7)
+The public Lean reduction leaves one explicit obligation on the B1 parameters outside five sufficient guards. Work on this direction can establish a new guard, show precisely what the guard adds to a named existing cover, or prove a limitation of a proposed rule. Start with one residual family and look for a phase-correct common future with a smaller original B1 parameter. The long-term milestone is a proof that covers every parameter in the exact complement. [Manuscript](../papers/periodic_forcing/tex/frontier.tex) · [Lean obligation](../lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean) · [B1 proof task #7](https://github.com/bruscaj/open-collatz/issues/7)
 
 The manuscript gives several ways to approach the same capture question. Each issue records the implication to check and a bounded first task. [Phase-two affine criterion #13](https://github.com/bruscaj/open-collatz/issues/13) · [Interval, digit-language, and restricted-sign criteria #8](https://github.com/bruscaj/open-collatz/issues/8)
 
@@ -20,7 +41,7 @@ Build reusable rules for composing affine branches, finding common futures at un
 
 ## Other established directions
 
-The manuscript also develops inverse counts in arithmetic progressions, synchronization of finite seed sets, and sharp bounds at small impulse support. Contributors can independently replay a certificate or test which hypotheses carry over to a new forcing word. [Manuscript](../paper.pdf) · [Claim and evidence map](../claims.json)
+The manuscript also develops inverse counts in arithmetic progressions, synchronization of finite seed sets, and sharp bounds at small impulse support. Contributors can independently replay a certificate or test which hypotheses carry over to a new forcing word. [Manuscript](../papers/periodic_forcing/paper.pdf) · [Claim and evidence map](../claims.json)
 
 ## Independent review of public open-problem work
 

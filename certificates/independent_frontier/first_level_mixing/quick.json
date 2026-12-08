@@ -1,0 +1,136 @@
+{
+  "status": "PASS",
+  "source": "arXiv:2611.39424v1, Section 9 and Appendix A.1; Problem 14.1",
+  "smallIndependentSliceControls": 45,
+  "publishedBenchmarkHorizons": [
+    12
+  ],
+  "extensionHorizons": [],
+  "results": [
+    {
+      "n": 12,
+      "numerator": 1383,
+      "denominator": 4096,
+      "slices": [
+        {
+          "q": 0,
+          "C": 1,
+          "spread": 1,
+          "topSq": 1,
+          "parSq": 1,
+          "energyNumerator": "2",
+          "energyDenominator": "1"
+        },
+        {
+          "q": 1,
+          "C": 12,
+          "spread": 0,
+          "topSq": 24,
+          "parSq": 72,
+          "energyNumerator": "0",
+          "energyDenominator": "144"
+        },
+        {
+          "q": 2,
+          "C": 66,
+          "spread": 4,
+          "topSq": 252,
+          "parSq": 748,
+          "energyNumerator": "72",
+          "energyDenominator": "4356"
+        },
+        {
+          "q": 3,
+          "C": 220,
+          "spread": 20,
+          "topSq": 984,
+          "parSq": 2902,
+          "energyNumerator": "1350",
+          "energyDenominator": "48400"
+        },
+        {
+          "q": 4,
+          "C": 495,
+          "spread": 64,
+          "topSq": 1823,
+          "parSq": 5293,
+          "energyNumerator": "14256",
+          "energyDenominator": "245025"
+        },
+        {
+          "q": 5,
+          "C": 792,
+          "spread": 148,
+          "topSq": 1926,
+          "parSq": 5396,
+          "energyNumerator": "92826",
+          "energyDenominator": "627264"
+        },
+        {
+          "q": 6,
+          "C": 924,
+          "spread": 278,
+          "topSq": 1426,
+          "parSq": 3660,
+          "energyNumerator": "450522",
+          "energyDenominator": "853776"
+        },
+        {
+          "q": 7,
+          "C": 792,
+          "spread": 351,
+          "topSq": 908,
+          "parSq": 2014,
+          "energyNumerator": "1552770",
+          "energyDenominator": "627264"
+        },
+        {
+          "q": 8,
+          "C": 495,
+          "spread": 290,
+          "topSq": 509,
+          "parSq": 947,
+          "energyNumerator": "3805380",
+          "energyDenominator": "245025"
+        },
+        {
+          "q": 9,
+          "C": 220,
+          "spread": 158,
+          "topSq": 220,
+          "parSq": 344,
+          "energyNumerator": "6219828",
+          "energyDenominator": "48400"
+        },
+        {
+          "q": 10,
+          "C": 66,
+          "spread": 56,
+          "topSq": 66,
+          "parSq": 86,
+          "energyNumerator": "6613488",
+          "energyDenominator": "4356"
+        },
+        {
+          "q": 11,
+          "C": 12,
+          "spread": 12,
+          "topSq": 12,
+          "parSq": 12,
+          "energyNumerator": "4251528",
+          "energyDenominator": "144"
+        },
+        {
+          "q": 12,
+          "C": 1,
+          "spread": 1,
+          "topSq": 1,
+          "parSq": 1,
+          "energyNumerator": "1062882",
+          "energyDenominator": "1"
+        }
+      ]
+    }
+  ],
+  "scope": "Exact finite parity-subset histograms only; no asymptotic rate, novelty, or pointwise Collatz conclusion."
+}

@@ -1,139 +1,67 @@
 \documentclass[11pt]{article}
 \usepackage[a4paper,margin=27mm]{geometry}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern}
-\usepackage{mathtools,amssymb,amsthm}
-\usepackage{booktabs,longtable,array,enumitem}
-\usepackage{microtype}
-\usepackage{graphicx}
-\usepackage[section]{placeins}
+\usepackage{lmodern,microtype,enumitem}
+\usepackage{amsmath,amssymb}
 \usepackage{xcolor}
-\usepackage[breaklinks=true,colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
-\usepackage[nameinlink,noabbrev]{cleveref}
-\newcommand{\N}{\mathbb N}
-\newcommand{\Z}{\mathbb Z}
-\newtheorem{theorem}{Theorem}[section]
-\newtheorem{lemma}[theorem]{Lemma}
-\newtheorem{proposition}[theorem]{Proposition}
-\newtheorem{corollary}[theorem]{Corollary}
-\theoremstyle{definition}
-\newtheorem{definition}[theorem]{Definition}
-\newtheorem{problem}[theorem]{Problem}
-\theoremstyle{remark}
-\newtheorem{remark}[theorem]{Remark}
-\setlist{topsep=5pt,itemsep=3pt}
-\setlength{\emergencystretch}{2em}
-% Stable producer metadata for clean PDF comparison across pdfTeX patch versions.
-\pdfinfo{/Producer (Open Collatz manuscript build)}
-\pdfsuppressptexinfo=1 % Omit the platform-specific pdfTeX banner.
-\hypersetup{pdftitle={Periodic forcing of the shortcut Collatz map},pdfauthor={Open-Collatz contributors}}
-\setcounter{tocdepth}{1}
-\hypersetup{bookmarksdepth=2}
-\makeatletter
-\renewcommand{\@maketitle}{%
-  \begin{center}
-    {\LARGE \@title\par}\vspace{.6em}
-    {\large \@author\par}\vspace{.2em}
-    \@date
-  \end{center}}
-\makeatother
-\title{Periodic forcing of the shortcut Collatz map}
+\usepackage[breaklinks=true,colorlinks=true,linkcolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\setlength{\emergencystretch}{3em}
+\setlist{topsep=4pt,itemsep=3pt}
+\pdfinfo{/Producer (Open Collatz overview build)}
+\pdfsuppressptexinfo=1
+\hypersetup{pdftitle={Open Collatz: Research overview},pdfauthor={Open-Collatz contributors},pdfsubject={Source SHA256: OVERVIEW_SOURCE_SHA256}}
+\newcommand{\repolink}[2]{\href{https://github.com/bruscaj/open-collatz/blob/main/#1}{#2}}
+\title{Open Collatz\\\large Research overview and guide}
 \author{Open-Collatz contributors}
-\date{26 November 2026; research update 29 November 2026}
+\date{30 November 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
-We apply the shortcut Collatz map, then add the next impulse in a
-fixed periodic sequence. For the word $(0,0,1,-1,0,1,-1)$, every safe phased state
-reaches the target cycle if and only if every launch $(6t-1,1)$ with
-$t\ge1$ outside five explicit conditions reaches it.
-Lean verifies this reduction. Capture on the remaining parameters is open.
-In every fixed progression of $t\ge2$, the phase-one launches at $6t-1$
-and $6t-7$ merge after the same number of steps for a set of relative
-natural density one. For each safe target and each fixed $\eta>0$, all sufficiently large
-intervals $(X,(1+\eta)X)$ contain a parameter $t$ whose launch reaches
-the target.
-
-For $(1,0,-1)$, fix a safe target, a progression, and a launch phase.
-For all sufficiently large $X$, at least $cX^\delta$ positive seeds up
-to $X$ in that progression reach the target from that phase, for some
-$c>0$. The common exponent satisfies $0.535<\delta<0.536$. For the cosine continuation we
-certify five attracting cycles and a real separator between two basins.
-
-We classify the words that keep all positive launches nonnegative. For
-conservative admissible words of period $p$, safe starts in
-$\{0,1,2\}$ reach cycles of period at most $7p$, $7p$, $12p$, and
-$13p$ for two, four, six, and eight nonzero impulses, respectively.
-Each bound is sharp. For every $N\ge1$, a word of period $O(\log(N+2))$
-synchronizes $1,\ldots,N$ in one period from every launch phase.
-
+Open Collatz is a collaborative project on the classical Collatz conjecture, related maps, and methods for studying their dynamics. This overview organizes the existing public programs, selected results, open questions, and sources. It is an index and research draft, not an independently refereed survey or a proof of the Collatz conjecture. The periodic-forcing manuscript is one program-specific paper; its research registers are also reproduced in the appendices.
 \end{abstract}
-
-\noindent\textit{Acknowledgments.} The contributors welcome corrections,
-counterexamples, and suggestions.
-OpenAI's ChatGPT assisted with proof ideas, writing and revision, code,
-Lean proofs, and review.
-
+\noindent\textbf{Reading note.} Claims below summarize source records, not new proofs. Evidence and Lean coverage are specific to the named statement and source version. No independent human review of these overview summaries is recorded. Contributions and corrections are welcome.
 \tableofcontents
-\newpage
+\section{Scope and how to contribute}
+For a positive integer $n$, the ordinary Collatz map sends even $n$ to $n/2$ and odd $n$ to $3n+1$. Whether every positive starting value reaches $1$ remains open. The project also welcomes specified variants, literature work, reproducible computations, proofs, proof review, formalization, and new research programs. A result for a variant does not automatically transfer to the ordinary map.
 
-\section{The forced map}
+Start with the \repolink{README.md}{project README}, \repolink{docs/research-directions.md}{broader questions}, \repolink{docs/propose-program.md}{program proposal guide}, and \repolink{.github/CONTRIBUTING.md}{contributor guide}. The \repolink{docs/README.md}{documentation hub} connects problems, theory, experiments, and Lean work. See \href{https://arxiv.org/abs/2111.02635}{Lagarias's overview} for background and prior literature.
+\section{Reading the evidence}
+A conjecture or proposed program is an open question. A written argument, a conditional result, a finite exact check, a numerical observation, and a Lean-checked statement have different scopes. An exact check of finitely many inputs is not a universal proof. A Lean proof of a supporting lemma does not prove the whole claim. Independent human review is recorded separately from CI, machine checking, and AI assistance. Source-pinned machine receipts apply to the versions they identify; later versions require their own verification.
 
-We use the shortcut Collatz map on the signed integers,
-\begin{equation}\label{eq:shortcut}
- T(n)=\begin{cases}n/2,&n\equiv0\pmod2,\\
- (3n+1)/2,&n\equiv1\pmod2.
- \end{cases}
-\end{equation}
-A forcing word is a nonempty
-finite list $d=(d_0,\ldots,d_{p-1})$ of integers, repeated periodically.
-The augmented state and its update are
-\begin{equation}\label{eq:physical-forcing}
- (n,i)\in\Z\times(\Z/p\Z),\qquad
- F_d(n,i)=\bigl(T(n)+d_i,i+1\bmod p\bigr).
-\end{equation}
-Write $F_{d,i}^{(k)}(n)$ for the scalar value after $k$ updates from
-phase $i$. At zero the same rule gives $n'=d_i$. The displayed period
-$p$ may be a multiple of the least (primitive) forcing period.
+The \repolink{claims.json}{claim catalogue} records result-specific evidence, assumptions, limitations, declarations, and review when available. The \repolink{lean/inventory.json}{Lean inventory} and \repolink{docs/reproduce.md}{reproduction guide} identify declarations, builds, and toolchains. A short summary here cannot replace the primary source.
+\section{Classical and related questions}
+The \repolink{docs/research-directions.md}{questions guide} presents the classical conjecture, cycles and first-descent questions, Terras's coefficient stopping-time conjecture, and a specified $5n+1$ map. It gives the maps and references; these are not claims of solutions. Contributors can start by checking a source or an example and proposing a precise next task.
 
-\paragraph{Example.} Take
-\begin{equation}\label{eq:three-example-word}
- d=(1,0,-1).
-\end{equation}
-The table follows seed $5$ from each launch phase. At time $k$ the
-phase is the launch phase plus $k$ modulo three.
-\begin{center}
-\begin{tabular}{rrrrr}\toprule
-$k$ & Ordinary $T^k(5)$ & Launch at $0$ & Launch at $1$ & Launch at $2$\\\midrule
-0&5&5&5&5\\
-1&8&9&8&7\\
-2&4&14&3&12\\
-3&2&6&6&6\\
-4&1&4&3&2\\
-5&2&2&4&2\\
-6&1&0&3&1\\\bottomrule
-\end{tabular}
-\end{center}
-After three updates the scalar values all equal $6$, but the next
-values are $4$, $3$, and $2$. A merger requires equality of both value
-and phase. The phase-zero launch eventually reaches
-\[
- (0,0)\longmapsto(1,1)\longmapsto(2,2)\longmapsto(0,0).
-\]
-Starting at $(0,1)$ instead gives $(0,1)\mapsto(0,2)\mapsto(-1,0)$.
+\subsection{Finite-information Syracuse potentials}
+For the precise run-length-only O3$'$ problem, the public depth-one package records density, an infimum and nonattainment. The \repolink{lean/external_analysis/README.md}{depth-one Lean package} reports 14 frozen targets and full machine assurance at its historical source pin; that does not certify every later revision or the whole broader problem. The \repolink{papers/finite_information_lyapunov/paper.pdf}{subject paper} and \repolink{claims.json}{REL-O3-H1} give the model, exact scope, and remaining limits. General-depth density, inverse-depth rates, and certified finite-depth brackets have separate packages and source-pinned receipts. General-depth closed formulas and sharp constants remain separate questions. No independent expert review is recorded in this catalogue entry.
 
-\input{tex/foundations}
-\input{tex/impulses}
-\input{tex/synchronization}
-\input{tex/inverse}
-\input{tex/geometry}
-\input{tex/seven_step}
-\input{tex/frontier}
-\input{tex/related_work}
-\input{tex/scope}
-\input{tex/research_updates}
-\input{tex/perturbation_basin_register}
-\input{tex/research_ledger_digest}
+\subsection{Admissible words and pressure}
+M4, R8, and R9 are treated as draft analytical candidates with finite formal foundations, not as solved headline problems. Their precise interpretations, assumptions, and unresolved limits are in the \repolink{papers/external_problems/README.md}{source and status register} and catalogue entries REL-EXT-M4, REL-EXT-R8, and REL-EXT-R9. The \repolink{papers/arithmetic_bridge_pressure/paper.pdf}{near-extremal entropy draft} has no end-to-end formalization of its main asymptotic argument. No human expert refereeing is recorded for those candidates; partial formal packages must not be substituted for the headline claims.
+\section{Periodic forcing and basin structure}
+This is one program, with its own fixed forcing conventions, phases, and safety conditions. Its \repolink{papers/periodic_forcing/paper.pdf}{full manuscript} and \repolink{papers/periodic_forcing/paper.tex}{editable source} have a separate home. The \repolink{docs/general/periodic-forcing.md}{program guide} explains the model, evidence and limits. No transfer of these results to ordinary Collatz convergence is established.
 
-\input{tex/references}
+\subsection{Seven-step capture}
+\label{sec:b1-complement}
+For the word $(0,0,1,-1,0,1,-1)$, REL-21 reduces capture of all safe phased states to positive B1 launches of height $6t-1$ in phase one outside five guards. The \repolink{lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean}{Lean equivalence and guard definitions} and \repolink{lean/frontier/Collatz/SevenStepCertificate/B1ComplementWitness.lean}{infinite-complement witness} are separate declarations. Capture on that complement remains open; the reduction is not a proof of capture.
+
+\subsection{Perturbation distance and basin algebra}
+The \repolink{docs/tracks/perturbation-distance.md}{perturbation-distance track} studies nearby trajectories under a prescribed schedule. REL-23 records a written argument and exact checks for a density-one equal-clock neighbor merger in each fixed progression, together with further two-clock reductions. Its catalogue entry lists no Lean declarations and does not claim a formal proof of the full record. Density one does not settle the exceptional parameters.
+
+The \repolink{docs/tracks/basin-algebra.md}{basin-algebra track} studies guarded affine branches, common futures at unequal times, and their composition. The \repolink{tex/perturbation_basin_register.tex}{perturbation and basin register} preserves the source ledger's individual evidence and limits, including some separately reported Lean statements. Full private derivations and checkers for every register entry are not bundled in this public release. In particular, symbolic, finite-family, or typical-target results do not classify all integer basins or establish global capture.
+
+\subsection{Inverse dynamics and synchronization}
+REL-07 records an analytical inverse-counting and steering argument for the specified three-step forcing and supporting exact certificates. Its named Lean lemmas support components; they do not formalize the full inverse-growth theorem. It does not establish forward convergence. REL-05 gives a written all-phase synchronization argument for each fixed finite interval, with a word depending on that interval; the full theorem is not claimed to be Lean-formalized, and it does not provide one word for every positive seed. See the \repolink{docs/tracks/inverse-dynamics.md}{inverse-dynamics guide}, \repolink{docs/tracks/forcing-words.md}{forcing and synchronization guide}, and \repolink{claims.json}{claim catalogue}.
+\section{Where the complete records live}
+The project has more results and candidates than the selected examples above. The \repolink{claims.json}{claim catalogue} is the navigable public index. The periodic-forcing manuscript includes a focused perturbation/basin register and a further research-ledger digest. Those registers reproduce source evidence descriptions and limits, including entries with no Lean proof and entries whose complete source is not public; they are not independent audits. Consult the \repolink{tex/perturbation_basin_register.tex}{focused register}, \repolink{tex/research_ledger_digest.tex}{ledger digest}, and \repolink{tex/research_updates.tex}{draft research updates}. Some administrative or separate external-question records are explicitly excluded from the digest.
+
+The \repolink{papers/README.md}{papers index} lists program-specific manuscripts. The \repolink{docs/open-questions.md}{open-question catalogue}, \repolink{docs/research-directions.md}{broader directions}, and \repolink{docs/review.md}{review guide} are entry points for independent work. New program proposals begin as public discussion, not an automatic project endorsement or proof.
+\section{Maintenance and attribution}
+This overview is an editorial guide to the cited public sources as of its date. Check the linked revision and claim entry before relying on a result; review status can change. Please report errors with the claim, source version, and scope checked. The project seeks independent human review and Lean formalization, but neither is implied where no record is cited. OpenAI's ChatGPT assisted with writing and organization of this overview. Individual papers describe their own authorship and assistance.
+\clearpage
+\appendix
+\input{tex/research_updates.tex}
+\clearpage
+\input{tex/perturbation_basin_register.tex}
+\clearpage
+\input{tex/research_ledger_digest.tex}
 \end{document}

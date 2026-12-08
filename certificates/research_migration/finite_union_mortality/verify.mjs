@@ -1,0 +1,22 @@
+// Finite union graph test and population controls
+// Run: node verify.mjs (Node.js 18+)
+const replay = function mortalityReplay(){
+ function members(mask,n){const a=[];for(let i=0;i<n;i++)if(mask&(1<<i))a.push(i);return a;}
+ function step(rows,s,u){let t=0;for(let i=0;i<rows.length;i++)if(s&(1<<i))t|=rows[i][u];return t;}
+ function shortest(rows){let n=rows.length,m=rows[0].length,k=(1<<n)-1,seen=new Set([k]),queue=[[k,0]];for(let j=0;j<queue.length;j++){let [s,d]=queue[j];if(!s)return d;for(let u=0;u<m;u++){let t=step(rows,s,u);if(!seen.has(t)){seen.add(t);queue.push([t,d+1]);}}}return null;}
+ function graph(rows,f=Array(rows.length).fill(1),weights=Array(rows[0].length).fill(1)){let n=rows.length,m=rows[0].length,P=weights.reduce((a,b)=>a+b,0);let mass=(s)=>members(s,n).reduce((a,j)=>a+f[j],0);let sums=rows.map(r=>r.reduce((a,s,u)=>a+weights[u]*mass(s),0));if(sums.some((v,i)=>v>P*f[i]))throw Error("row premise");
+ let live=Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>i===j));let changed=true;while(changed){changed=false;for(let i=0;i<n;i++)for(let j=i+1;j<n;j++){if(live[i][j])continue;outer:for(let u=0;u<m;u++)for(let a of members(rows[i][u],n))for(let b of members(rows[j][u],n))if(live[a][b]){live[i][j]=live[j][i]=true;changed=true;break outer;}}}
+ let strict=sums.map((v,i)=>v<P*f[i]);let diamonds=rows.map(r=>r.some(s=>{let a=members(s,n);return a.some((i,k)=>a.slice(k+1).some(j=>live[i][j]));}));let lost=strict.map((s,i)=>s||diamonds[i]);changed=true;while(changed){changed=false;for(let i=0;i<n;i++)if(!lost[i]&&rows[i].some(s=>members(s,n).some(j=>lost[j]))){lost[i]=true;changed=true;}}
+ return {yes:lost.every(Boolean),safe:lost.flatMap((v,i)=>v?[]:[i]),strict,diamonds,live};
+ }
+ function tuples(opts,n,fn,pre=[]){if(n===0){fn(pre);return;}for(const x of opts)tuples(opts,n-1,fn,[...pre,x]);}
+ const census=[];for(const [n,m] of [[2,3],[3,2]]){let opts=[];tuples(Array.from({length:1<<n},(_,i)=>i),m,r=>{if(r.reduce((s,v)=>s+members(v,n).length,0)<=m)opts.push(r)});let banks=0,mortal=0,max=0;tuples(opts,n,rows=>{const g=graph(rows),d=shortest(rows);if(g.yes!==(d!==null))throw Error("graph disagreement");if(d!==null){if(d>n*(n+n*(n-1)/2))throw Error("bound");mortal++;max=Math.max(max,d);}banks++;});census.push({types:n,modules:m,banks,mortal,max_shortest_word:max});}
+ let copy=[[3,0,1],[0,3,1]],control=Array.from({length:4},(_,i)=>Array.from({length:6},(_,u)=>Math.floor(i/2)===Math.floor(u/3)?copy[i%2][u%3]<<(2*Math.floor(i/2)):1<<i));let g=graph(control);if(!g.yes||g.strict.some(Boolean)||!g.diamonds.every(Boolean)||g.live[0][2]||shortest(control)!==4)throw Error("disjoint-copy test");let neg=[[7,0,0],[0,7,0],[0,0,7]];if(graph(neg).yes||shortest(neg)!==null)throw Error("singleton/full confusion");
+ let weighted=0;for(const [f,r] of [[[1,2],[[0,2],[3,0]]],[[2,1],[[0,3],[1,0]]]]){let q=graph(r,f),d=shortest(r);if(q.yes!==(d!==null))throw Error("weighted test");weighted++;}
+ const example=[[3,0,1,3],[0,3,1,1]],potential=[0,12,11,16];for(let s=1;s<4;s++){let v=0;for(let u=0;u<4;u++)v+=potential[step(example,s,u)];if(v!==4*(potential[s]-1))throw Error("Bellman mismatch");}
+ let M=example.map(r=>[0,1].map(j=>r.filter(s=>s&(1<<j)).length));if(2*M[0][0]+M[1][0]-8!==1||2*M[0][1]+M[1][1]-4!==1||shortest(example)!==2)throw Error("dual control");
+ let all=0,mortal=0,linear=0,individuallyNonmortal=0;tuples([0,1,2,3],6,a=>{all++;let r=[a.slice(0,3),a.slice(3)],d=shortest(r);if(d===null)return;mortal++;let m=r.map(row=>[0,1].map(j=>row.filter(s=>s&(1<<j)).length));let A=3-m[0][0],D=3-m[1][1];if(A>0&&D>0&&A*D>m[0][1]*m[1][0])linear++;if([0,1,2].every(u=>shortest(r.map(row=>[row[u]]))===null))individuallyNonmortal++;});
+ if(all!==4096||mortal!==2571||linear!==1656)throw Error("population census mismatch");
+ return {status:"PASS",census,total_subcritical_banks:census.reduce((s,r)=>s+r.banks,0),weighted_controls:weighted,disjoint_critical_control_shortest_word:4,global_vs_singleton_control:true,population_example:{potential,mean_matrix_numerator:M,denominator:4,dual_excess_numerator:[1,1],shortest_word:2},population_census:{banks:all,mortal,strict_linear_possible:linear,mortal_without_strict_linear:mortal-linear,all_generators_individually_nonmortal:individuallyNonmortal},scope:"Abstract finite union systems; graph theorem needs a supplied row-subcritical law. No physical universal certificate interface or Collatz convergence."};
+};
+console.log(JSON.stringify(replay(),null,2));

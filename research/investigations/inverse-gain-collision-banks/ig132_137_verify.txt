@@ -1,0 +1,23 @@
+{
+  "affine_pair_traces": 43350,
+  "affine_lift_identities": 348160,
+  "deterministic_match_branches": 304810,
+  "forced_shadow_bits": 34916,
+  "zero_grade_matching_blocks": 9632,
+  "exact_weight_identities": 43350,
+  "reset_identities": 3262,
+  "order_checks": 16382,
+  "matched_CRT": 30991,
+  "paired_AP_parity_checks": 251517,
+  "finite_forests": 540,
+  "finite_sheets": 3240,
+  "inverse_horizon_checks": 3795,
+  "nonzero_grade_switch_checks": 774,
+  "conditional_finite_reconstructions": 10110,
+  "protected_word_lifts": 8217,
+  "locally_optimal_collision_gadgets": 2351,
+  "two_wing_finite_examples": 8,
+  "bounded_correction_terminal_targets": 8217,
+  "terminal_correction_identities": 8217
+}
+PASS. Exact integer/BigInt checks. Small finite protected words and terminal forests are not true infinite component samples; asymptotic proofs not computer certified.

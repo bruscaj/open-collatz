@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "words": 83,
+  "rays": 1509,
+  "ray_lifts": 4527,
+  "inverse_targets": 12031,
+  "period_tests": 102,
+  "correlation_pairs": 38537,
+  "identification_words": 84,
+  "weighted_law_cases": 140,
+  "coalescence_cases": 2044,
+  "scope": "GT-06–08 core finite identities. No maximum-fiber census, physical all-seed capture, stationary real tail, Lean or human review."
+}

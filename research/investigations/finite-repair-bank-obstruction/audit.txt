@@ -1,0 +1,4 @@
+Independent admission witnesses verified: 1360
+Exact legal-path carry XOR checks: 1836 max carry children: 6
+Independent negative trajectory classifications: 3331 sum: 277753851/1073741824
+Independent inverse cylinder union at depth 8 = 852 / 2187

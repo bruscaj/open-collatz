@@ -1,0 +1,31 @@
+{
+  "forestLayers": 1680,
+  "deadCompanions": 9043,
+  "liveRescues": 4781,
+  "triggerTests": 2296,
+  "deficitOne": 329,
+  "depthClock": 646,
+  "phaseTransitions": 1560,
+  "prunedFour": 1200,
+  "deadRun": 1440,
+  "finiteIsolation": 8379,
+  "unitIsolation": 321,
+  "bellman": 8379,
+  "actualUnitDeficit": 38700,
+  "blockChecks": 79369,
+  "rankBanks": 18,
+  "rankCodes": 4088,
+  "earlyRankCodes": 18,
+  "linearExamples": 20,
+  "linearTicks": 370,
+  "weightCounts": 36,
+  "weightRoots": 6560
+}
+PASS. Exact BigInt finite checks only. Finite terminal forests are not actual infinite D; analytic population estimates and inherited asymptotic inputs require independent audit.
+
+Additional executed exact controls for compulsory pair relation y1=3y0+4:
+{
+  "compulsoryFormPairs": 24,
+  "compulsoryFormTicks": 444
+}
+PASS.

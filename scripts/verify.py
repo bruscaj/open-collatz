@@ -49,7 +49,7 @@ def main():
     parser.add_argument("--workers", type=int, default=4)
     parser.add_argument("--report", type=Path)
     parser.add_argument("--paper-build-output", type=Path,
-                        help="preserve the all-mode PDF build and compare it with paper.pdf")
+                        help="preserve the all-mode periodic-forcing PDF build for comparison")
     parser.add_argument("--toolchain-419", type=Path)
     parser.add_argument("--toolchain-424", type=Path)
     args = parser.parse_args()
@@ -106,6 +106,9 @@ def main():
             run("inverse finite steering kernel", [py, inv / "certify_ap.py"], inv / "certificate.json")
             run("inverse translation word examples", [py, inv / "certify_translation.py"], inv / "translation_examples.json")
             run("exact worked exposition examples", [py, "certificates/exposition/verify.py"])
+            run("independent classical first-level mixing quick replay",
+                ["node", "certificates/independent_frontier/first_level_mixing/verify.mjs", "--quick"],
+                "certificates/independent_frontier/first_level_mixing/quick.json")
             run("exact inverse worked examples", [py, inv / "worked_examples.py"])
             run("geometry rational certificates and hostile checks", [py, "certificates/geometry/verify.py"])
             run("seven-step independent exact reconstruction", [py, "certificates/seven_step/verify.py"])
@@ -113,6 +116,35 @@ def main():
             run("three-family complete affine reconstruction", [py, "certificates/seven_step/three_family.py"])
             run("three-family hostile mutations", [py, "certificates/seven_step/test_three_family.py"])
             if args.mode in ("full", "all"):
+                run("independent classical first-level mixing full finite replay",
+                    ["node", "certificates/independent_frontier/first_level_mixing/verify.mjs", "--full"],
+                    "certificates/independent_frontier/first_level_mixing/receipt.json")
+                run("integrated research draft exact replays", [py, "scripts/verify_research_drafts.py"])
+                run("draft research replay: whole_ray_partner_compiler",
+                    ["node", "certificates/research_migration/whole_ray_partner_compiler/verify.mjs"],
+                    "certificates/research_migration/whole_ray_partner_compiler/receipt.json")
+                run("draft research replay: low_bit_basin_prediction",
+                    ["node", "certificates/research_migration/low_bit_basin_prediction/verify.mjs"],
+                    "certificates/research_migration/low_bit_basin_prediction/receipt.json")
+                run("draft research replay: inverse_fiber_theory",
+                    ["node", "certificates/research_migration/inverse_fiber_theory/verify.mjs"],
+                    "certificates/research_migration/inverse_fiber_theory/receipt.json")
+                run("draft research replay: affine_rank_criterion",
+                    ["node", "certificates/research_migration/affine_rank_criterion/verify.mjs"],
+                    "certificates/research_migration/affine_rank_criterion/receipt.json")
+                run("draft research replay: robust_inverse_potential_ceiling",
+                    ["node", "certificates/research_migration/robust_inverse_potential_ceiling/verify.mjs"],
+                    "certificates/research_migration/robust_inverse_potential_ceiling/receipt.json")
+                run("documentation links and manifest", [py, "scripts/scoped_ci.py", "docs"])
+                run("draft research replay: classical_first_descent",
+                    ["node", "certificates/research_migration/classical_first_descent/verify.mjs"],
+                    "certificates/research_migration/classical_first_descent/receipt.json")
+                run("draft research replay: inverse_word_algebra",
+                    ["node", "certificates/research_migration/inverse_word_algebra/verify.mjs"],
+                    "certificates/research_migration/inverse_word_algebra/receipt.json")
+                run("draft research replay: finite_union_mortality",
+                    ["node", "certificates/research_migration/finite_union_mortality/verify.mjs"],
+                    "certificates/research_migration/finite_union_mortality/receipt.json")
                 run("rational shadow certificates for the pinned error recursion",
                     ["node", "certificates/frontier/error_shadows/rational_shadows.mjs"],
                     "certificates/frontier/error_shadows/rational_shadows.json")
@@ -194,11 +226,11 @@ def main():
                         cmd.extend((option,value.resolve()))
                 run("all pinned Lean projects and full theorem axiom inventory", cmd)
                 paper_output = args.paper_build_output.resolve() if args.paper_build_output else tmp / "paper.pdf"
-                if paper_output == (ROOT / "paper.pdf").resolve():
+                if paper_output in {(ROOT / "paper.pdf").resolve(), (ROOT / "papers/periodic_forcing/paper.pdf").resolve()}:
                     raise ValueError("paper build output must not overwrite the checked-in PDF")
                 run("clean manuscript compilation", [py, "scripts/build_paper.py", "--output", paper_output])
                 generated_pdf_sha = hashlib.sha256(paper_output.read_bytes()).hexdigest()
-                committed_pdf_sha = hashlib.sha256((ROOT / "paper.pdf").read_bytes()).hexdigest()
+                committed_pdf_sha = hashlib.sha256((ROOT / "papers/periodic_forcing/paper.pdf").read_bytes()).hexdigest()
                 report["paper_pdf_comparison"] = {
                     "generated_sha256": generated_pdf_sha,
                     "committed_sha256": committed_pdf_sha,
@@ -206,10 +238,10 @@ def main():
                 }
                 if generated_pdf_sha != committed_pdf_sha:
                     raise ValueError(
-                        "Clean TeX build does not match checked-in paper.pdf; "
-                        "download the preserved build artifact and update paper.pdf/MANIFEST.json"
+                        "Clean TeX build does not match the checked-in periodic-forcing PDF; "
+                        "download the preserved build artifact and update it and MANIFEST.json"
                     )
-                print("PASS checked-in paper.pdf matches the clean TeX build", flush=True)
+                print("PASS checked-in periodic-forcing PDF matches the clean TeX build", flush=True)
                 run("clean external draft compilations", [py, "papers/build.py", "--output-dir", tmp / "external-papers"])
             report["status"] = "passed"
         except Exception as error:
