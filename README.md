@@ -37,6 +37,10 @@ Markdown rendering uses a pinned local markdown-it bundle. See the [vendor recor
 The contribution page builds a task-specific prompt from `agent-brief.js` and the
 public baseline commands in `tasks.js`. No agent service or credentials run on the
 site. Local work is the default; draft-PR permission must be selected explicitly.
+Historical examples identify related PRs and ask for non-duplicative review or learning.
+The choose-task route permits source-only review without a fabricated command or diff.
+Even explicit draft-PR permission is limited to a substantive change; report an
+already-covered or no-change outcome locally.
 After changing the builder, run `node tools/update-agent-brief.mjs` to refresh the
 static example used without JavaScript, then `npm test`. Tests cover selection,
 publication boundaries, clipboard failure, and consistency of the example.
