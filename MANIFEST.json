@@ -203,6 +203,16 @@
       "sha256": "40677aac594c57f04ac4d58f218fbb1f9a53919f1a440288fa771cc0438b6af4"
     },
     {
+      "path": "certificates/frontier/affine_root/block_partition.py",
+      "bytes": 7003,
+      "sha256": "678ffff0b9577ac50a52b866b47dff97718633fb2a8bb8ab2107c438a7add1e1"
+    },
+    {
+      "path": "certificates/frontier/affine_root/independent_review.py",
+      "bytes": 7677,
+      "sha256": "f37181ca9decf836eaf4422e86bc4f2f121eca61e672547053bed7663ac4da41"
+    },
+    {
       "path": "certificates/frontier/affine_root/verification.json",
       "bytes": 1794,
       "sha256": "821ea9f4bef33ee99182185e587f3aa271684d9b8fac83e8c29b579945ec0de7"
@@ -3378,11 +3388,6 @@
       "sha256": "9748f615fcd4569024db32687d641c0f8feceacbc1e5eee6e07550f7755047e3"
     },
     {
-      "path": "lean/frontier/Collatz/SevenStepCertificate.lean",
-      "bytes": 6403,
-      "sha256": "cbbb245ae5fb4925ddaf94a072521d66ecc64163d504fedde6189ff13f5e4c38"
-    },
-    {
       "path": "lean/frontier/Collatz/SevenStepCertificate/A3Recursive.lean",
       "bytes": 5305,
       "sha256": "8f522f185244fd5c1589476e05ddd2e3b93903df729724a3f5f2f36dd8934904"
@@ -3488,6 +3493,11 @@
       "sha256": "55b3b72a71b3ad61bb7f5498b5561aac061559ecf2b66ff38ee4bad00876b157"
     },
     {
+      "path": "lean/frontier/Collatz/SevenStepCertificate.lean",
+      "bytes": 6403,
+      "sha256": "cbbb245ae5fb4925ddaf94a072521d66ecc64163d504fedde6189ff13f5e4c38"
+    },
+    {
       "path": "lean/frontier/CoverAlgebra.lean",
       "bytes": 12968,
       "sha256": "590a1ab178d2de703dbf9753db50da5f55fb4aa72774c785f60b2ab6d50fe3cd"
@@ -3553,11 +3563,6 @@
       "sha256": "7d268d3566ee27e86529f20aad3274bb9570bea82fc6a90dd8d3970cd6683846"
     },
     {
-      "path": "lean/inverse/Collatz.lean",
-      "bytes": 150,
-      "sha256": "2a0155d23de4e4c6f949e1fac3e9ae479b3e9095acfc43a58e5935eecf8cb7fb"
-    },
-    {
       "path": "lean/inverse/Collatz/Admissibility.lean",
       "bytes": 16313,
       "sha256": "3a57cdf6e16952443788413c15a86c9c7652baeb160f0cf8d32b1adee8583de5"
@@ -3611,6 +3616,11 @@
       "path": "lean/inverse/Collatz/Tree.lean",
       "bytes": 7448,
       "sha256": "bdf7416235e7ba3171189876caffc74f6736a8145bc6ed0340f6eaf84ec275e4"
+    },
+    {
+      "path": "lean/inverse/Collatz.lean",
+      "bytes": 150,
+      "sha256": "2a0155d23de4e4c6f949e1fac3e9ae479b3e9095acfc43a58e5935eecf8cb7fb"
     },
     {
       "path": "lean/inverse/Inventory.lean",
