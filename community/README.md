@@ -2,6 +2,8 @@
 
 Open Collatz welcomes mathematicians, students, hobbyists, programmers and people using AI agents. Reading and exploring require no account; the initial contribution routes use GitHub.
 
+Read the [code of conduct](../docs/CODE_OF_CONDUCT.md) and [security policy](../docs/SECURITY.md). Share non-sensitive project feedback in [the contributor pilot discussion](https://github.com/bruscaj/open-collatz/issues/26).
+
 | I want to... | Start here |
 | --- | --- |
 | Explore the mathematics | [Interactive starter exercise](https://opencollatz.com/contribute.html#first-orbit), [library](../library/README.md) |

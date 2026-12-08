@@ -1,5 +1,35 @@
 # Project administration: work tracker
 
+## Project stabilization — 7 December 2026
+
+Maintainer priority: make the public project useful, welcoming, navigable, and reproducible for independent researchers. Broad migration of the founding team's private research is deferred; missing public dependencies may be addressed selectively. Prefer existing issues, PRs, and native GitHub mechanisms over new infrastructure. Apply the same evidence and review standards to internal and external mathematics.
+
+This checkpoint is an AI-assisted maintenance assessment, not a mathematical review. Baseline: main `6d1e2554bc7b172d0342ccfd93704b8997675ad0`; Pages before stabilization `49cdbe92e6479f6ad746fb41ba5c166c9c42f581`. Fifteen PRs were open (fourteen internal, one external) at inspection. Live PR records supersede this dated snapshot.
+
+| Work | Disposition at this checkpoint | Next acceptance gate |
+| --- | --- | --- |
+| [#116](https://github.com/bruscaj/open-collatz/pull/116) research catalogue | Merged to Pages at `b902c36e0d8ff04ed2f339674d2bbfe5437a252f`. Exact-head browser [run](https://github.com/bruscaj/open-collatz/actions/runs/47917941490) passed; 139 target IDs, 695 field values, and 173 unique HTML IDs independently compared with public source. | Confirm deployment; no proof-status promotion. |
+| [#107](https://github.com/bruscaj/open-collatz/pull/107) / [#108](https://github.com/bruscaj/open-collatz/pull/108) saved-data fallback | Consolidated on #108 head `7c831c6910e1ea5fc384bffd5fb317033308ad4b`. Preserved both original histories and all five changed blobs; original implementation blobs on the new Pages base were unchanged. | Fresh [integrated browser run](https://github.com/bruscaj/open-collatz/actions/runs/47965789597); retain #107 until acceptance. |
+| [#101](https://github.com/bruscaj/open-collatz/pull/101) independent literature and starter activities | High-priority navigation improvement; prior browser run passed, but the branch overlaps new catalogue navigation and contains an older bundled snapshot. | Reconcile navigation and preserve newer snapshot; check exact combined head. |
+| [#68](https://github.com/bruscaj/open-collatz/pull/68) security reporting | Reconcile on current main; preserve the previously drafted private-reporting guide and link it from the current contributor guide. | Fresh manifest, documentation, and required CI checks; confirm reporting remains enabled before publication. |
+| [#30](https://github.com/bruscaj/open-collatz/pull/30), [#31](https://github.com/bruscaj/open-collatz/pull/31), [#32](https://github.com/bruscaj/open-collatz/pull/32), [#33](https://github.com/bruscaj/open-collatz/pull/33) starter proof batch | #30 is the integration candidate; stale base, separate source contributions preserved. | Reconcile current main and run final integrated proof verification; do not merge components separately or retire branches prematurely. |
+| [#50](https://github.com/bruscaj/open-collatz/pull/50) overview | Retain draft; use current navigation and contributor feedback to determine the useful scope. | Check overlap with current public documentation before integration. |
+| [#90](https://github.com/bruscaj/open-collatz/pull/90) multi-arm dynamics | Defer new internal research integration during stabilization. | Revisit after scope and dependencies are reviewed. |
+| [#85](https://github.com/bruscaj/open-collatz/pull/85), [#86](https://github.com/bruscaj/open-collatz/pull/86), [#87](https://github.com/bruscaj/open-collatz/pull/87) infrastructure experiments | Park rather than activate; #86 is stacked on #85, and unique experimental history remains. | Confirm ownership, dependencies and archival retention before retirement; no branch deletion. |
+| [#119](https://github.com/bruscaj/open-collatz/pull/119) external review | Separate contributor-owned PR, not a backlog-cleanup target. | Preserve its existing review and await contributor revisions; verify revised scripts explicitly. |
+
+Contributor feedback stays in [#26](https://github.com/bruscaj/open-collatz/issues/26) and individual submission threads. No new external reply was observed on #26 at this checkpoint. Continue the onboarding, review-policy, verification-cost, and information-architecture audits after stabilization. Do not treat issue activity or a successful CI run as independent human proof review.
+
+### Follow-up: governance and stabilization
+
+- The catalogue [Pages deployment](https://github.com/bruscaj/open-collatz/actions/runs/47965641180) succeeded.
+- The exact integrated [browser run](https://github.com/bruscaj/open-collatz/actions/runs/47965789597) passed for #108; #108 merged at `4602bf514eef95def8e3250339661c5cf0aa0e1a`. GitHub also marked #107 merged, and its original head was confirmed as an ancestor of the merged Pages revision. No branches were deleted. Post-merge deployment confirmation for this revision is outstanding at this checkpoint.
+- #68's preceding exact-head documentation run [47966119273](https://github.com/bruscaj/open-collatz/actions/runs/47966119273) passed. The maintainer requested a Code of Conduct and expanded Security Policy. The candidate now contains `docs/CODE_OF_CONDUCT.md` and `docs/SECURITY.md` with links from the contributor guide and Community entry point. The policy wording is original and tailored to this project; no copied template or unsupported staffing commitment.
+- Adoption gate: confirm a monitored confidential conduct contact, a conflict-of-interest escalation route, and the current private vulnerability-reporting setting. The connector could not read the private-reporting setting or GitHub community-profile endpoint; historical enablement does not prove current enablement. Do not publish personal contact details without consent. The proposed conduct policy remains explicitly unadopted until the reporting process is workable. No settings were changed.
+- Fresh checks are required on the revised governance candidate. No external submission status or mathematical claim was changed.
+
+### Historical maintenance pass
+
 Started 30 November 2026. This tracks a five-hour maintenance pass, not mathematical proof progress. Statuses describe checks actually completed, not assumptions that a feature is live.
 
 | Priority | Work | Status | Next evidence or action |

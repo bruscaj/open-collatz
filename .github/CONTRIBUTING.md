@@ -2,6 +2,8 @@
 
 We welcome contributions to the original Collatz conjecture and any open Collatz-type problem, including variants and related dynamics. Contributions can include proofs, proof reviews, counterexamples, reproducible experiments, Lean formalizations, finding and checking citations, and documentation corrections. Start with the [open research tasks](https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20is%3Aopen) or open an issue describing the question you want to investigate. Small, well-scoped contributions are welcome.
 
+See the [code of conduct](../docs/CODE_OF_CONDUCT.md) and [security policy](../docs/SECURITY.md) for community expectations and reporting routes.
+
 See the [documentation hub](../docs/README.md) for problem attempts, theory studies, and Lean progress. The [AI contributor guide](../docs/ai-contributors.md) has starter prompts for navigation and autonomous contribution.
 
 The [broader questions guide](../docs/research-directions.md) introduces directions beyond the existing tracks. To organize a new direction, [propose a research program](../docs/propose-program.md); a finished proof is not required.
@@ -61,3 +63,4 @@ Maintainers review whether the claim matches the evidence and whether the result
 GitHub enforces the required checks and resolution of review threads, but does not currently require an approving review count. A passing check is not an independent mathematical review. Record human review separately, including its scope and the revision examined, as described in the [review guide](../docs/review.md).
 
 See [reuse and credit](../docs/reuse-and-credit.md) for contribution terms and citation guidance. Follow the [review guide](../docs/review.md) when submitting a human review. Use public sources in issues and PRs, and discuss proposed third-party material with a maintainer before adding it.
+
