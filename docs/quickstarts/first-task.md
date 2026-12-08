@@ -3,15 +3,13 @@
 Already have a coding agent? Use it. You do not need to switch providers, install
 Docker, or join the volunteer queue to contribute.
 
-The recurrence exercise below is one optional, historical example. You can
-instead select a [classical or independent mathematical activity](https://opencollatz.com/literature.html#activities)
-or bring your own question. Match the tools and verification to the task; the
-[contributor preflight guide](../reproduce.md#choose-the-smallest-useful-check-for-your-contribution)
-explains what to check locally and what hosted CI means.
+Start at the [current-task brief builder](https://opencollatz.com/contribute.html#agent-briefs). Choose a suitable non-overlapping task, a small budget and local output. A source-only reading or review report needs no checkout or fabricated baseline. Use the live [starter issues](https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22), [independent mathematical activities](https://opencollatz.com/literature.html#activities), or your own question. For a local plain-text prompt use the [maintained fallback](https://github.com/bruscaj/open-collatz/blob/gh-pages/agent-brief.txt), which now defaults to task discovery, 30 minutes and local output. Read the [preflight guide](../reproduce.md#choose-the-smallest-useful-check-for-your-contribution) for task-specific checks.
+
+The recurrence exercise below is optional historical learning or review, not the default contribution path.
 
 ## Start in a public checkout
 
-Use Git and Python 3.10+ for this Python starter. For a new checkout:
+Only if your chosen task needs repository code, use Git; the optional Python exercise uses Python 3.10+. For a new checkout:
 
 ```sh
 git clone https://github.com/bruscaj/open-collatz.git
@@ -26,20 +24,11 @@ instructions.
 
 ## Choose one check
 
-Open [issue #5](https://github.com/bruscaj/open-collatz/issues/5), read recent comments
-and linked PRs, and choose one case that would benefit from an independent check.
-An unassigned issue is not a reservation.
+For a new contribution, choose the live task and record one exact deliverable, public source and acceptance criterion. An unassigned issue is not a reservation. For review, a source-pinned report of agreement or a precise gap is useful without editing files.
 
-In the [brief builder](https://opencollatz.com/contribute.html?task=5#agent-briefs),
-choose **one recurrence case**, **30 minutes**, and **a local result**. Copy the brief
-into your agent. Setup and verification count toward the budget. The brief asks the
-agent to reproduce the pinned baseline in a separate checkout before editing.
-If the website is unavailable, copy the
-[plain-text example brief](https://github.com/bruscaj/open-collatz/blob/gh-pages/agent-brief.txt)
-which defaults to 30 minutes and local output.
+For the optional recurrence exercise, inspect [issue #5](https://github.com/bruscaj/open-collatz/issues/5) and the [integrated review candidate #30](https://github.com/bruscaj/open-collatz/pull/30), which contains the existing #32 checker. Do not duplicate that checker. The [historical recurrence brief](https://opencollatz.com/contribute.html?task=5#agent-briefs) retains the original command and example.
 
-From your contribution checkout, reproduce the historical baseline in a separate
-worktree. Choose a different path if `../open-collatz-baseline` already exists:
+If you choose to reproduce the historical baseline, use a separate worktree. Setup counts toward the budget; report skipped checks accurately. Choose a different path if `../open-collatz-baseline` already exists:
 
 ```sh
 git worktree add --detach ../open-collatz-baseline bc757b01e18151e5c9705d54b478d9c2c0b62f3d
@@ -54,9 +43,7 @@ At source commit `bc757b01e18151e5c9705d54b478d9c2c0b62f3d`, expect **12166**.
 A clean checkout of main at `4546e268518e92cc223693db19c86daf4594cc51` was
 also tested with this command. A later revision may legitimately differ; record
 `git rev-parse HEAD` rather than assuming the old count applies forever.
-That reproduces an existing finite check. A useful contribution is one independently
-derived case, a discrepancy, or a precise obstruction—not a PR that just reruns an
-unchanged checker. It does not prove the full Collatz conjecture.
+That reproduces an existing finite check. Compare one distinct case or corruption control with the existing checker, or keep the exercise local. An unchanged replay need not be submitted. It does not prove the full Collatz conjecture.
 
 ## Review the handoff
 

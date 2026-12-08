@@ -944,13 +944,13 @@
     },
     {
       "path": "community/pilot-release.md",
-      "bytes": 11301,
-      "sha256": "106c6d97c481a5d352e10a686ae22716463c018b6fef3d768726f179ef3b94f1"
+      "bytes": 12009,
+      "sha256": "9249d6ae8ec04dd62d3820d77f691b803d4e987a8e41414db30cd00737d20eef"
     },
     {
       "path": "community/pilot.md",
-      "bytes": 13725,
-      "sha256": "0ce9d7e5ac5034cb4da8dfbf1e541906e649dc2dd9aa57a6f15cee3892345233"
+      "bytes": 13925,
+      "sha256": "e7643601bb6405389cf29abc6210f945f16946d82e4eec08a5a41d7d4ced3691"
     },
     {
       "path": "community/propose-program.md",
@@ -984,8 +984,8 @@
     },
     {
       "path": "docs/agent-coordination.md",
-      "bytes": 4175,
-      "sha256": "e7a671f1859cb953886bce79fcf0760315867fd65405f8b583a82f4fd1fe5507"
+      "bytes": 4286,
+      "sha256": "20ce08a746739383f2079f1b365da7c9a454164a5627c4efed3a405138410c82"
     },
     {
       "path": "docs/agent-handoff.md",
@@ -1004,8 +1004,8 @@
     },
     {
       "path": "docs/ai-contributors.md",
-      "bytes": 9046,
-      "sha256": "b2dfe19d4aed79cbe028afda08c5a464e113ac944fd839412f81fdf1266a214b"
+      "bytes": 6208,
+      "sha256": "e6c164beace335e6b5eb02392c0091582fdef6cafe1d165b5e482256c960dd26"
     },
     {
       "path": "docs/blueprints/seven-step-capture.md",
@@ -1044,8 +1044,8 @@
     },
     {
       "path": "docs/open-questions.md",
-      "bytes": 13809,
-      "sha256": "0317abb596b4db0ba114492c5fe460ea1932fcb1ac88b222e677f80165f1b2e0"
+      "bytes": 14731,
+      "sha256": "2e880797c241f0dbc91d40712eb198d56f169ecb69b98ee5a4875d143da1545b"
     },
     {
       "path": "docs/problems/README.md",
@@ -1089,8 +1089,8 @@
     },
     {
       "path": "docs/project-admin-progress.md",
-      "bytes": 36196,
-      "sha256": "2e7a3b962aa48ddb9823f64169464701649e3a4285cfdf0a133a0f777f466b00"
+      "bytes": 37012,
+      "sha256": "4f00c739ff39416f3e578e049274a6ab609303fc5003bc524bbce653de610667"
     },
     {
       "path": "docs/propose-program.md",
@@ -1109,13 +1109,13 @@
     },
     {
       "path": "docs/quickstarts/first-task.md",
-      "bytes": 4102,
-      "sha256": "0cfdf1565fb377159aa997e38c07915d011d493912c0b6a5ef19c8c2ee6edd71"
+      "bytes": 4652,
+      "sha256": "36833c8eb4dc6a9991e41089164712f263cce092a42b96c85031a564c1b1e9f0"
     },
     {
       "path": "docs/quickstarts/ollama.md",
-      "bytes": 4877,
-      "sha256": "ef5cc8a00359f48321d2401463325bcac50b357f8e5f4566202c01da3269371e"
+      "bytes": 4878,
+      "sha256": "0d4f46d99582b761ee20081b4478b8bddc0f8c8ce3933c273a7820cfef985e74"
     },
     {
       "path": "docs/quickstarts/openrouter.md",
@@ -1169,8 +1169,8 @@
     },
     {
       "path": "docs/start.md",
-      "bytes": 6751,
-      "sha256": "6149a342d4f46a6fea579884ce7babcf36b73709bb91c02212cae76e99ed9b50"
+      "bytes": 7444,
+      "sha256": "b5da0946e15bf93b2ddee52e601d2026da95e2fdd14a76da5036bf8081a58bf8"
     },
     {
       "path": "docs/theory/README.md",

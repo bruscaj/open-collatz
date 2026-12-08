@@ -89,7 +89,7 @@ attempt failed: it proposed incorrect arithmetic and invalid edit calls. No
 research source changed. The run used CPU inference with 4k, then 8k context;
 it was slow and below the recommended setup above.
 
-The [trial log and receipts](https://github.com/bruscaj/open-collatz/blob/contribution/ollama-validation-20261129/verification/agent_trials/ollama-20261129/PROGRESS.md)
+The [trial log and receipts](https://github.com/bruscaj/open-collatz/blob/1d935fa2a45b425b634691490f08a354900a70ce/verification/agent_trials/ollama-20261129/PROGRESS.md)
 separate connection success from contribution quality. The larger `qwen3.5:9b`
 example in this guide has **not** been tested end to end here. Start with the
 file-reading check, then verify one small result before giving an agent a larger
