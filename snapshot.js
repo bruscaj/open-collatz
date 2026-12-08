@@ -3,7 +3,8 @@
 // The scheduled public copy is independent of Pages deployment. Keep the
 // bundled copy as a fallback, and never prefer an older scheduled snapshot.
 let publicSnapshotRequest;
-function getPublicSnapshot() {
+// A consumer may select a record view; a malformed newer view must not hide a usable older one.
+async function getPublicSnapshot(select = data => data) {
   publicSnapshotRequest ??= Promise.allSettled([
     "https://raw.githubusercontent.com/bruscaj/open-collatz/site-data/site-data.json",
     "site-data.json",
@@ -22,10 +23,16 @@ function getPublicSnapshot() {
   })).then(results => {
     const valid = results.filter(result => result.status === "fulfilled").map(result => result.value);
     if (!valid.length) throw new Error("Saved data unavailable");
-    return valid.sort((a, b) => Date.parse(b.capturedAt) - Date.parse(a.capturedAt))[0];
+    return valid.sort((a, b) => Date.parse(b.capturedAt) - Date.parse(a.capturedAt));
   }).catch(error => {
     publicSnapshotRequest = undefined;
     throw error;
   });
-  return publicSnapshotRequest;
+  const request = publicSnapshotRequest;
+  for (const data of await request) {
+    try { return select(data); }
+    catch { /* This consumer cannot use this copy; try the next one. */ }
+  }
+  if (publicSnapshotRequest === request) publicSnapshotRequest = undefined;
+  throw new Error("No usable saved data for this view");
 }
