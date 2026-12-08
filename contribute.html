@@ -10,8 +10,8 @@
 <title>Community and contributions · Open Collatz</title>
 <link rel="icon" href="favicon-v3.png" type="image/png">
 <link rel="stylesheet" href="style.css?v=library-community-3">
-<script src="tasks.js?v=agent-1" defer></script>
-<script src="agent-brief.js?v=programs-1" defer></script>
+<script src="tasks.js?v=shared-review-1" defer></script>
+<script src="agent-brief.js?v=shared-review-1" defer></script>
 <script src="contribute.js?v=consolidate-orbit-1" defer></script>
 <script src="navigation.js?v=keyboard-1" defer></script>
 </head>
@@ -102,17 +102,17 @@ Reviewer and AI assistance: what a person actually checked</textarea>
 <p><a href="https://github.com/bruscaj/open-collatz/issues/new?template=research-question.yml">Suggest another problem or contribution ↗</a></p>
 </div>
 <details class="disclosure" id="agent-briefs"><summary>Make a task brief for your agent</summary>
-<p>Already set up? Choose a historical example or ask your agent to find a non-overlapping task. Copy the brief into your agent; nothing starts automatically.</p>
+<p>Already set up? Start by finding a suitable current task, or choose a historical example for learning or review. Copy the brief into your agent; nothing starts automatically.</p>
 <p>Need setup first? <a href="https://github.com/bruscaj/open-collatz/blob/main/docs/quickstarts/openrouter.md">OpenRouter guide ↗</a> · <a href="https://github.com/bruscaj/open-collatz/blob/main/docs/quickstarts/ollama.md">Ollama guide ↗</a></p>
-<noscript><p>To customize a brief, enable JavaScript. You can still <a href="agent-brief.txt">read the 30-minute example brief</a> or use a quickstart guide.</p></noscript>
+<noscript><p>To customize a brief, enable JavaScript. You can still <a href="agent-brief.txt">read the 30-minute task-discovery brief</a> or use a quickstart guide.</p></noscript>
 <label for="agent-task">Choose a task</label>
 <select id="agent-task">
+<option value="choose" selected>Find a suitable current task · recommended</option>
 <option value="5">Check one recurrence case · Python example</option>
 <option value="4">Check one basin merger · review example</option>
 <option value="3">Inspect a shrink-lap identity · Lean example</option>
 <option value="17">Inspect a three-arm recurrence · existing draft</option>
 <option value="program">Explore a new research program · literature</option>
-<option value="choose">Let the agent find a suitable task</option>
 </select>
 <div class="brief-options">
 <label for="agent-budget">Time budget<select id="agent-budget"><option value="30" selected>30 minutes</option><option value="60">1 hour</option><option value="120">2 hours</option></select></label>

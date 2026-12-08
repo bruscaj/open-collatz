@@ -1,34 +1,7 @@
 "use strict";
 
-const agentTaskDetails = {
-  "17": {
-    title: "Derive one three-arm recurrence on a common cylinder",
-    sources: ["certificates/frontier/paired_recurrence/PROOF.md", "certificates/frontier/paired_recurrence/verify.py"],
-    acceptance: "Choose and state one three-arm common binary cylinder for the fixed seven-step map. Derive BOTH vector children directly from the physical updates, state their legal parity and positivity conditions, and give a worked example showing why the arms cannot be treated independently. Label a derivation for one specified cylinder as such. Compare the two-arm restriction with the public pair baseline; do not present the pair checker as verification of three arms.",
-    limit: "Do not claim a general multi-arm theorem, statistical independence, or global capture. A useful partial result can be one correct child formula plus the precise obstruction to the other."
-  },
-  "5": {
-    title: "Independently check one perturbation recurrence case",
-    sources: ["certificates/frontier/paired_recurrence/PROOF.md", "certificates/frontier/paired_recurrence/verify.py"],
-    acceptance: "Derive one explicitly chosen transition from the two physical updates without calling or copying the baseline recurrence. Give phase, both input heights, parity, exponent, offset, any arm swap, predicted and observed outputs. A finite check supports only the cases checked. This is one contribution to issue #5, not completion of its whole requested coverage.",
-    limit: "Do not infer all-seed capture or independence of trajectory arms. Do not submit only the unchanged baseline output as a new result."
-  },
-  "4": {
-    title: "Check one two-clock basin reduction",
-    sources: ["certificates/frontier/basin_frontier/PROOF.md", "certificates/frontier/basin_frontier/two_clock.py"],
-    acceptance: "For t = 268435456v + 19 and u = 204073344v + 16, derive the 28-step and 7-step affine paths for integers v >= 0. Check every parity guard, positivity, common endpoint and phase, signed/normalized conversion, and u < t at the original launches. Either supply the whole-family derivation or identify the exact unresolved step. Checking v = 0 alone is only an example.",
-    limit: "Label this an agent-assisted derivation or review. It does not satisfy the standing independent HUMAN review request, and does not settle global capture."
-  },
-  "3": {
-    title: "Find or formalize the phase-two all-shrink identity",
-    sources: ["certificates/frontier/basin_frontier/PROOF.md", "lean/frontier/lean-toolchain", "lean/frontier/Collatz/SevenStepCertificate"],
-    acceptance: "First search for an existing declaration covering the phase-two cylinder z = 128q + 19, q >= 0, returning after seven shrink steps to q + 1 in phase two. If it exists, document the exact declaration and assumptions instead of duplicating it. Otherwise prove a small lemma in the pinned Lean 4.24.0 project. Report its file, exact statement, successful build and #print axioms output; disclose any extra shrink-step hypotheses.",
-    limit: "No sorry, admitted statements, or new axioms. Do not weaken the target silently. Repeated laps and global capture are outside this task."
-  }
-};
-
 function buildAgentBrief(task, minutes, submission) {
-  const selected = agentTaskDetails[task];
+  const selected = starterTasks[task];
   const program = task === "program";
   const target = program ? `Explore one Collatz-type question and prepare a small research-program proposal. Start with ${repo}/blob/main/docs/research-directions.md and ${repo}/blob/main/docs/propose-program.md. A new direction does not need to use the existing forcing or basin approaches.` : selected ? `${selected.title}\n${repo}/issues/${task}` :
     `Choose one useful open task from ${repo}/issues. For a first contribution, inspect the live good-first-issue filter and the contributor pilot #26. Prefer a small public-source task in literature, statement correspondence, proof review, reproduction, a missing Lean lemma, or software maintenance. Read comments and open PRs before choosing. Exclude tasks labeled "needs public baseline" until the required public inputs exist. A standing issue is an index: choose one concrete subtask, not its entire research program.`;
@@ -40,10 +13,10 @@ function buildAgentBrief(task, minutes, submission) {
     program ? "Workspace\nUse an isolated branch/worktree based on current upstream main and preserve existing user changes. Record the base commit and sources. A literature task does not need a fabricated executable baseline." : !selected ? "Workspace\nUse an isolated branch/worktree and preserve existing changes. Use current upstream main for research and repository documentation, or gh-pages for website work. Record the base commit. For historical evidence, reproduce its documented pinned revision in a separate checkout and check whether the statement or implementation changed on the chosen base branch." : "Workspace\nUse an isolated branch/worktree and preserve existing user changes. Use current upstream main for research and repository documentation, or gh-pages for website work. Record the chosen base branch and commit. If relevant and within budget, reproduce historical starter evidence in a separate checkout at the pinned baseline below. Otherwise inspect the exact source and report the checks not run. Check whether the statement or implementation changed on the chosen base branch. Do not reset the user's checkout to an old commit or overwrite another contributor's work.",
   ];
   if (selected) {
-    const existing = {"3":"https://github.com/bruscaj/open-collatz/pull/33 and https://github.com/bruscaj/open-collatz/pull/30","4":"https://github.com/bruscaj/open-collatz/pull/31 and https://github.com/bruscaj/open-collatz/pull/30","5":"https://github.com/bruscaj/open-collatz/pull/32 and https://github.com/bruscaj/open-collatz/pull/30","17":"https://github.com/bruscaj/open-collatz/pull/90"};
-    parts.push("Existing work\n" + existing[task] + "\n" + "This is a historical learning or review example, not an unclaimed implementation assignment. Inspect the current issue and existing PR evidence first. Return a scoped review, a genuine new discrepancy, or an already-covered/blocked report rather than duplicating a proof or checker. Do not execute code from a contributor branch merely because the historical example is listed.");
+    const existing = selected.relatedPulls.map(number => repo + "/pull/" + number).join(" and ");
+    parts.push("Existing work\n" + existing + "\n" + "This is a historical learning or review example, not an unclaimed implementation assignment. Inspect the current issue and existing PR evidence first. Return a scoped review, a genuine new discrepancy, or an already-covered/blocked report rather than duplicating a proof or checker. Do not execute code from a contributor branch merely because the historical example is listed.");
     parts.push("Historical reproduction baseline\n" + repo + "/tree/" + baselineRevision +
-      "\nTool requirements and command:\n" + starterTasks[task].slice(0,3).join("\n"));
+      "\nTool requirements and command:\n" + [selected.requirements, selected.command, selected.expected].join("\n"));
     parts.push("Starting files\n" + selected.sources.map(path => repo + (path === "lean/frontier/Collatz/SevenStepCertificate" ? "/tree/" : "/blob/") + baselineRevision + "/" + path).join("\n"));
     parts.push("Acceptance criterion\n" + selected.acceptance, "Scope boundary\n" + selected.limit);
   } else if (program) {
