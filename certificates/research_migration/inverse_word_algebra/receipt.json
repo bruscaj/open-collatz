@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "words": 511,
+  "guard_and_affine_checks": 65408,
+  "legal_pairs": 4757,
+  "unique_residue_checks": 511,
+  "shifted_product_checks": 4096,
+  "same_successor_family_checks": 2048,
+  "partial_associativity_counterexample": {
+    "left": "(2*2)*5=21",
+    "right": "2*(2*5) undefined"
+  },
+  "scope": "Finite regression controls for inverse-word algebra, not a proof of universal basin closure or gcd synthesis."
+}

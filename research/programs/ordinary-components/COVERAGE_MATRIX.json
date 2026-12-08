@@ -1,0 +1,849 @@
+{
+  "date": "2026-12-06",
+  "original_source_index_blob": "0a0f37a1153f91e3d2204a62141bbae22810ba98",
+  "original_coverage_blob_sha": "b94bf2d0a7e5e6a6be10075be57f224d5fb8b934",
+  "source_index": "TARGET_INDEX.json",
+  "scope": "Disposition of target families, not a count of completed theorems. Variants and proof confidence retained in source and CCA07. Historical dispositions preserved verbatim; not independent public proof certification.",
+  "targets": [
+    {
+      "id": "SP01",
+      "disposition": "baseline-proved",
+      "source": "X01/02; E01/02; CCA01",
+      "remaining_capability": "Stronger numeric record and selected/translated variants remain separate; classical power and Banach sparsity do not give subpower or type information."
+    },
+    {
+      "id": "SP02",
+      "disposition": "baseline-proved",
+      "source": "X01/02; E01/02; CCA01",
+      "remaining_capability": "Stronger numeric record and selected/translated variants remain separate; classical power and Banach sparsity do not give subpower or type information."
+    },
+    {
+      "id": "SP03",
+      "disposition": "baseline-proved",
+      "source": "X01/02; E01/02; CCA01",
+      "remaining_capability": "Stronger numeric record and selected/translated variants remain separate; classical power and Banach sparsity do not give subpower or type information."
+    },
+    {
+      "id": "SP04",
+      "disposition": "partial-written-reported",
+      "source": "CC56/57; R01/02; CCA07",
+      "remaining_capability": "Critical reported/written upper-exponent log moment; actual abscissa and endpoint unknown."
+    },
+    {
+      "id": "SP05",
+      "disposition": "restricted-only",
+      "source": "E06/07; OCM30/31",
+      "remaining_capability": "Unrestricted population subpower/polylog/subpolylog upper."
+    },
+    {
+      "id": "SP06",
+      "disposition": "restricted-only",
+      "source": "E06/07; OCM30/31",
+      "remaining_capability": "Unrestricted population subpower/polylog/subpolylog upper."
+    },
+    {
+      "id": "SP07",
+      "disposition": "restricted-only",
+      "source": "E06/07; OCM30/31",
+      "remaining_capability": "Unrestricted population subpower/polylog/subpolylog upper."
+    },
+    {
+      "id": "SP08",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA07 count/moment map",
+      "remaining_capability": "All-scale or explicitly subsequential rate; bounded endpoint only is automatic by monotonicity."
+    },
+    {
+      "id": "SP09",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA07 count/moment map",
+      "remaining_capability": "All-scale or explicitly subsequential rate; bounded endpoint only is automatic by monotonicity."
+    },
+    {
+      "id": "SP10",
+      "disposition": "open-endpoint-equivalent",
+      "source": "LOGIC §1; CCA07",
+      "remaining_capability": "Actual bounded count/moment, not equivalence."
+    },
+    {
+      "id": "GP01",
+      "disposition": "baseline-proved-plus-new-guards",
+      "source": "CCA04",
+      "remaining_capability": "Additional type-sensitive or universal true gap exclusion; inverse one-run guard does not characterize minima."
+    },
+    {
+      "id": "GP02",
+      "disposition": "baseline-proved",
+      "source": "CCA01; Garcia–Tal",
+      "remaining_capability": "Uniform big-gap rank recurrence proved; all gaps growing not shown."
+    },
+    {
+      "id": "GP03",
+      "disposition": "baseline-proved",
+      "source": "CCA01; Garcia–Tal",
+      "remaining_capability": "Uniform big-gap rank recurrence proved; all gaps growing not shown."
+    },
+    {
+      "id": "GP04",
+      "disposition": "partial-external-restricted-new-obstruction",
+      "source": "R12 Paper179; CCA08–11",
+      "remaining_capability": "Actual universal fixed gap exclusion or a type-sensitive restriction; early roots and endpoints can survive all incoming times on logarithmic segment."
+    },
+    {
+      "id": "GP05",
+      "disposition": "open",
+      "source": "CCA01–03",
+      "remaining_capability": "Sparsity allows fixed close pairs; establish actual tail separation or rank rarity."
+    },
+    {
+      "id": "GP06",
+      "disposition": "open",
+      "source": "CCA01–03",
+      "remaining_capability": "Sparsity allows fixed close pairs; establish actual tail separation or rank rarity."
+    },
+    {
+      "id": "GP07",
+      "disposition": "open",
+      "source": "CCA01–03",
+      "remaining_capability": "Sparsity allows fixed close pairs; establish actual tail separation or rank rarity."
+    },
+    {
+      "id": "GP08",
+      "disposition": "open",
+      "source": "CCA01–03",
+      "remaining_capability": "Sparsity allows fixed close pairs; establish actual tail separation or rank rarity."
+    },
+    {
+      "id": "GP09",
+      "disposition": "restricted-only",
+      "source": "E06 OCM30",
+      "remaining_capability": "Clock direction anchor spacing is not consecutive full-minimum spacing."
+    },
+    {
+      "id": "GP10",
+      "disposition": "partial-structural",
+      "source": "CCA01",
+      "remaining_capability": "Syndetic big gaps baseline; gap distribution beyond this and rarity open."
+    },
+    {
+      "id": "GP11",
+      "disposition": "conditional-negative-additive-open-relative",
+      "source": "CCA01–02",
+      "remaining_capability": "Bounded additive gaps inconsistent with infinite sparse family; multiplicative/power recurrence open."
+    },
+    {
+      "id": "MX01",
+      "disposition": "open",
+      "source": "CCA02–04",
+      "remaining_capability": "Actual type-sensitive distance/ratio condition beyond type-blind guards; numerical abstraction allows arbitrary words and superpower gaps."
+    },
+    {
+      "id": "MX02",
+      "disposition": "open",
+      "source": "CCA02–04",
+      "remaining_capability": "Actual type-sensitive distance/ratio condition beyond type-blind guards; numerical abstraction allows arbitrary words and superpower gaps."
+    },
+    {
+      "id": "MX03",
+      "disposition": "open-with-type-blind-precedent",
+      "source": "CCA11 Paper179; CCA08–10",
+      "remaining_capability": "A type-sensitive relation or unconditional fixed cross-type gap exclusion."
+    },
+    {
+      "id": "MX04",
+      "disposition": "open",
+      "source": "CCA02–04",
+      "remaining_capability": "Actual type-sensitive distance/ratio condition beyond type-blind guards; numerical abstraction allows arbitrary words and superpower gaps."
+    },
+    {
+      "id": "MX05",
+      "disposition": "open",
+      "source": "CCA02–04",
+      "remaining_capability": "Actual type-sensitive distance/ratio condition beyond type-blind guards; numerical abstraction allows arbitrary words and superpower gaps."
+    },
+    {
+      "id": "MX06",
+      "disposition": "open",
+      "source": "CCA02–04",
+      "remaining_capability": "Actual type-sensitive distance/ratio condition beyond type-blind guards; numerical abstraction allows arbitrary words and superpower gaps."
+    },
+    {
+      "id": "MX07",
+      "disposition": "open",
+      "source": "CCA02–04",
+      "remaining_capability": "Actual type-sensitive distance/ratio condition beyond type-blind guards; numerical abstraction allows arbitrary words and superpower gaps."
+    },
+    {
+      "id": "MX08",
+      "disposition": "open",
+      "source": "CCA02–04",
+      "remaining_capability": "Actual type-sensitive distance/ratio condition beyond type-blind guards; numerical abstraction allows arbitrary words and superpower gaps."
+    },
+    {
+      "id": "MX09",
+      "disposition": "open",
+      "source": "CCA02–04",
+      "remaining_capability": "Actual type-sensitive distance/ratio condition beyond type-blind guards; numerical abstraction allows arbitrary words and superpower gaps."
+    },
+    {
+      "id": "MX10",
+      "disposition": "open",
+      "source": "CCA02–04",
+      "remaining_capability": "Actual type-sensitive distance/ratio condition beyond type-blind guards; numerical abstraction allows arbitrary words and superpower gaps."
+    },
+    {
+      "id": "MX11",
+      "disposition": "open-endpoint-equivalent",
+      "source": "CCA07",
+      "remaining_capability": "Exactly K02."
+    },
+    {
+      "id": "MX12",
+      "disposition": "restricted-upper-and-lower-gates",
+      "source": "CSP-MP/CRW/ISC/MADC/SCC; CCA29/36; CCA37–40; CCA41–44 (restricted W; no qualitative promotion)",
+      "remaining_capability": "Actual matching selectors/floor and independent mixed-pair upper or compulsory alignment, not just separate D witness lower. Actual mixed calibration/independent upper remains open; same-sheet outgoing control is not mixed contact."
+    },
+    {
+      "id": "LC01",
+      "disposition": "baseline-proved",
+      "source": "CCA01",
+      "remaining_capability": "Type-sensitive cluster upper remains open."
+    },
+    {
+      "id": "LC02",
+      "disposition": "external-restricted-plus-obstruction",
+      "source": "R12 Paper179; CCA08–11",
+      "remaining_capability": "Known admissible binary cylinder merging gap-four pair; true universal motif or triple exclusion outside this cylinder open."
+    },
+    {
+      "id": "LC03",
+      "disposition": "open",
+      "source": "CCA03/04",
+      "remaining_capability": "Actual motif, mixed cluster, or growing-window exclusion beyond individual guards."
+    },
+    {
+      "id": "LC04",
+      "disposition": "open",
+      "source": "CCA03/04",
+      "remaining_capability": "Actual motif, mixed cluster, or growing-window exclusion beyond individual guards."
+    },
+    {
+      "id": "LC05",
+      "disposition": "open",
+      "source": "CCA03/04",
+      "remaining_capability": "Actual motif, mixed cluster, or growing-window exclusion beyond individual guards."
+    },
+    {
+      "id": "LC06",
+      "disposition": "open",
+      "source": "CCA03/04",
+      "remaining_capability": "Actual motif, mixed cluster, or growing-window exclusion beyond individual guards."
+    },
+    {
+      "id": "LC07",
+      "disposition": "open",
+      "source": "CCA03/04",
+      "remaining_capability": "Actual motif, mixed cluster, or growing-window exclusion beyond individual guards."
+    },
+    {
+      "id": "LC08",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA07",
+      "remaining_capability": "Actual fixed-distance/matching tail bound; unrestricted complete graph is K02."
+    },
+    {
+      "id": "LC09",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA07",
+      "remaining_capability": "Actual fixed-distance/matching tail bound; unrestricted complete graph is K02."
+    },
+    {
+      "id": "OS01",
+      "disposition": "baseline-combinatorial",
+      "source": "CCA06/07/12",
+      "remaining_capability": "Ordinary arithmetic pair frequencies; exact graph polytope under hypothetical bans."
+    },
+    {
+      "id": "OS02",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA03/06/07",
+      "remaining_capability": "Ordinary ordered-label arithmetic; finite-ban SCC theorem classifies consequences but proves no bans."
+    },
+    {
+      "id": "OS03",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA06; OCM32; CCA12",
+      "remaining_capability": "Actual recurrent mixed-word prohibition; countable eventual catalogue finite-witness."
+    },
+    {
+      "id": "OS04",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA03/06/07",
+      "remaining_capability": "Ordinary ordered-label arithmetic; finite-ban SCC theorem classifies consequences but proves no bans."
+    },
+    {
+      "id": "OS05",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA03/06/07",
+      "remaining_capability": "Ordinary ordered-label arithmetic; finite-ban SCC theorem classifies consequences but proves no bans."
+    },
+    {
+      "id": "OS06",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA03/06/07",
+      "remaining_capability": "Ordinary ordered-label arithmetic; finite-ban SCC theorem classifies consequences but proves no bans."
+    },
+    {
+      "id": "OS07",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA03/06/07",
+      "remaining_capability": "Ordinary ordered-label arithmetic; finite-ban SCC theorem classifies consequences but proves no bans."
+    },
+    {
+      "id": "OS08",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA12",
+      "remaining_capability": "Actual switch law; finite-bans cycle means give conditional complementary rate."
+    },
+    {
+      "id": "OS09",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA06; OCM32; CCA12",
+      "remaining_capability": "Arithmetic ban; finite witness even with fixed closed local limiting frequencies."
+    },
+    {
+      "id": "OS10",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA03/06/07",
+      "remaining_capability": "Ordinary ordered-label arithmetic; finite-ban SCC theorem classifies consequences but proves no bans."
+    },
+    {
+      "id": "OS11",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA03/06/07",
+      "remaining_capability": "Ordinary ordered-label arithmetic; finite-ban SCC theorem classifies consequences but proves no bans."
+    },
+    {
+      "id": "OS12",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA03/06/07",
+      "remaining_capability": "Ordinary ordered-label arithmetic; finite-ban SCC theorem classifies consequences but proves no bans."
+    },
+    {
+      "id": "OS13",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA12",
+      "remaining_capability": "Exclude eventual nonconstant periodicity or specifically alternation."
+    },
+    {
+      "id": "OS14",
+      "disposition": "open-endpoint-equivalent",
+      "source": "CCA06/07",
+      "remaining_capability": "Exactly K02."
+    },
+    {
+      "id": "FR01",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA12",
+      "remaining_capability": "Actual ordinary limiting frequency restriction; abstract feasible polytope known."
+    },
+    {
+      "id": "FR02",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA03/07",
+      "remaining_capability": "Actual rank or mixed absolute-dimension restriction; arbitrary words survive sparsity."
+    },
+    {
+      "id": "FR03",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA03/07",
+      "remaining_capability": "Actual rank or mixed absolute-dimension restriction; arbitrary words survive sparsity."
+    },
+    {
+      "id": "FR04",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA03/07",
+      "remaining_capability": "Actual rank or mixed absolute-dimension restriction; arbitrary words survive sparsity."
+    },
+    {
+      "id": "FR05",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA03/07",
+      "remaining_capability": "Actual rank or mixed absolute-dimension restriction; arbitrary words survive sparsity."
+    },
+    {
+      "id": "FR06",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA03/07",
+      "remaining_capability": "Actual rank or mixed absolute-dimension restriction; arbitrary words survive sparsity."
+    },
+    {
+      "id": "FR07",
+      "disposition": "open-endpoint-equivalent",
+      "source": "CCA07",
+      "remaining_capability": "Exactly K02."
+    },
+    {
+      "id": "FR08",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA03/07",
+      "remaining_capability": "Actual rank or mixed absolute-dimension restriction; arbitrary words survive sparsity."
+    },
+    {
+      "id": "FR09",
+      "disposition": "baseline-combinatorial",
+      "source": "CCA02/06/07/12",
+      "remaining_capability": "Robust switch count vs forbidden occurrences established; actual arithmetic frequency gain missing."
+    },
+    {
+      "id": "SC01",
+      "disposition": "baseline-proved",
+      "source": "CCA01",
+      "remaining_capability": "Type-dependent shell count beyond packing."
+    },
+    {
+      "id": "SC02",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA02/07",
+      "remaining_capability": "Actual mixed scale law; distinguish all real grid periods, shifted and single fixed grid."
+    },
+    {
+      "id": "SC03",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA02/07",
+      "remaining_capability": "Actual mixed scale law; distinguish all real grid periods, shifted and single fixed grid."
+    },
+    {
+      "id": "SC04",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA02/07",
+      "remaining_capability": "Actual mixed scale law; distinguish all real grid periods, shifted and single fixed grid."
+    },
+    {
+      "id": "SC05",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA02/07",
+      "remaining_capability": "Actual mixed scale law; distinguish all real grid periods, shifted and single fixed grid."
+    },
+    {
+      "id": "SC06",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA02/07",
+      "remaining_capability": "Actual mixed scale law; distinguish all real grid periods, shifted and single fixed grid."
+    },
+    {
+      "id": "SC07",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA02/07",
+      "remaining_capability": "Actual mixed scale law; distinguish all real grid periods, shifted and single fixed grid."
+    },
+    {
+      "id": "SC08",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA02/07",
+      "remaining_capability": "Actual mixed scale law; distinguish all real grid periods, shifted and single fixed grid."
+    },
+    {
+      "id": "SC09",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA02/07",
+      "remaining_capability": "Actual mixed scale law; distinguish all real grid periods, shifted and single fixed grid."
+    },
+    {
+      "id": "SC10",
+      "disposition": "restricted-mixed-progress",
+      "source": "CCA34/35/36; CSP-MP/CRW/ISC/MADC; CCA37–40; CCA41–44 (restricted W; no qualitative promotion)",
+      "remaining_capability": "Compulsory normalized old-record low-rank phase share or bound on mismatched/return complement. Actual mixed calibration/independent upper remains open; same-sheet outgoing control is not mixed contact."
+    },
+    {
+      "id": "BD01",
+      "disposition": "baseline-proved",
+      "source": "X03; LOGIC §5",
+      "remaining_capability": "Uniform positive or root-dependent density lower beyond fixed-target count."
+    },
+    {
+      "id": "BD02",
+      "disposition": "reported-written-conditional",
+      "source": "R03/06/07; E12/13",
+      "remaining_capability": "Audit fixed-root PD and separate log/natural norm existence; no uniform constants or count."
+    },
+    {
+      "id": "BD03",
+      "disposition": "baseline-proved-log-reported-conditional",
+      "source": "X04; E13; CCA13/14",
+      "remaining_capability": "Canonical full basin existence separate; forward divergent phase-tail log-null unconditional Tao consumer; exact fixed quotient allocation conditional BC."
+    },
+    {
+      "id": "BD04",
+      "disposition": "reported-written-conditional",
+      "source": "E13; CCA15",
+      "remaining_capability": "Fixed-p natural phase allocation conditional BC; actual full basin existence/NT separate; moving p polynomial in cycle cap unresolved."
+    },
+    {
+      "id": "BD05",
+      "disposition": "reported-written-conditional",
+      "source": "R03/06/07; E12/13",
+      "remaining_capability": "Audit fixed-root PD and separate log/natural norm existence; no uniform constants or count."
+    },
+    {
+      "id": "BD06",
+      "disposition": "baseline-proved-log-reported-natural",
+      "source": "X04; R04/05",
+      "remaining_capability": "Same-measure natural upper/tail rate audit."
+    },
+    {
+      "id": "BD07",
+      "disposition": "reported-partial",
+      "source": "R04/05; CCA07",
+      "remaining_capability": "Uniform target-dependent lower compatible with tail upper and sharp same-measure rate."
+    },
+    {
+      "id": "BD08",
+      "disposition": "reported-partial-with-phase-variants",
+      "source": "CCA13–15; BTA-J05; CCA36",
+      "remaining_capability": "Conditional backward phase-min rate for fixed positive mass; full-min lower and moving-target relative estimate missing."
+    },
+    {
+      "id": "BD09",
+      "disposition": "baseline-proved",
+      "source": "LOGIC §5; CCA07",
+      "remaining_capability": "Lower density threshold counting; exact/upper density additivity separate."
+    },
+    {
+      "id": "BD10",
+      "disposition": "open",
+      "source": "CCA03/07",
+      "remaining_capability": "Actual type/minimum density constraint, uniform floor or compulsory comparable masses."
+    },
+    {
+      "id": "BD11",
+      "disposition": "partial-conditional-type-signature",
+      "source": "CCA13–15; BTA-J05; CCA36",
+      "remaining_capability": "Fixed-label conditional past odd-density and grade signature; no future-phase supply or type-specific full-min mass theorem."
+    },
+    {
+      "id": "BD12",
+      "disposition": "open",
+      "source": "CCA03/07",
+      "remaining_capability": "Actual type/minimum density constraint, uniform floor or compulsory comparable masses."
+    },
+    {
+      "id": "BD13",
+      "disposition": "partial-conditional-joint-phase-bound",
+      "source": "CCA14/15/16",
+      "remaining_capability": "Actual aggregate phase variation and deficient-residue mass; independent mixed full-basin tradeoff or selected relative bound missing."
+    },
+    {
+      "id": "BD14",
+      "disposition": "open",
+      "source": "CCA03/07",
+      "remaining_capability": "Actual type/minimum density constraint, uniform floor or compulsory comparable masses."
+    },
+    {
+      "id": "BD15",
+      "disposition": "open-conditional-endpoint-equivalent",
+      "source": "PD; CCA07",
+      "remaining_capability": "Under PD equivalent to K02/K08/K13 respective variant; no proof tail zero."
+    },
+    {
+      "id": "BD16",
+      "disposition": "open-conditional-endpoint-equivalent",
+      "source": "PD; CCA07",
+      "remaining_capability": "Under PD equivalent to K02/K08/K13 respective variant; no proof tail zero."
+    },
+    {
+      "id": "BD17",
+      "disposition": "open",
+      "source": "CCA03/07",
+      "remaining_capability": "Actual type/minimum density constraint, uniform floor or compulsory comparable masses."
+    },
+    {
+      "id": "DY01",
+      "disposition": "published-written-baseline",
+      "source": "X05; OCM25",
+      "remaining_capability": "Stronger uniform rate/scope for fixed patterns."
+    },
+    {
+      "id": "DY02",
+      "disposition": "baseline-proved",
+      "source": "LOGIC §5; CCA05",
+      "remaining_capability": "Full seed relative recurrence / actual divergent crossing, not births."
+    },
+    {
+      "id": "DY03",
+      "disposition": "baseline-proved",
+      "source": "LOGIC §5; CCA05",
+      "remaining_capability": "Full seed relative recurrence / actual divergent crossing, not births."
+    },
+    {
+      "id": "DY04",
+      "disposition": "new-written-partial",
+      "source": "CT43; CCA05; CE98; IG99; CCA18/19",
+      "remaining_capability": "Future phase-resolved thin windows and fixed quotient coverage established at stated onset; polynomial-rank growing-period coverage open."
+    },
+    {
+      "id": "DY05",
+      "disposition": "partial-conditional",
+      "source": "CCA05; E09",
+      "remaining_capability": "BC physical boundary upper conditional; actual type-selected pair constraint open."
+    },
+    {
+      "id": "DY06",
+      "disposition": "published-restricted-plus-reported",
+      "source": "X06; reported m<=100 manuscript 2612.00599v1",
+      "remaining_capability": "External conditional Lean report requires independent rebuild; unrestricted cycle complexity and full-min coverage open."
+    },
+    {
+      "id": "DY07",
+      "disposition": "restricted-only",
+      "source": "E05/06/07",
+      "remaining_capability": "General cycle aspect and divergent onset/profile/route complement."
+    },
+    {
+      "id": "DY08",
+      "disposition": "new-written-restricted-exclusions-and-counts",
+      "source": "CCA25/29/33; CE116/117; CCA37–40",
+      "remaining_capability": "Nonuniform width and unrestricted outgoing merger geometry remain open; two-ended lifetime count only restricted actual populations."
+    },
+    {
+      "id": "DY09",
+      "disposition": "open-with-scoped-obstruction",
+      "source": "E05; CCA04",
+      "remaining_capability": "Actual whole-component coverage / complement; finite witnesses not independent components."
+    },
+    {
+      "id": "DY10",
+      "disposition": "restricted-mixed-progress",
+      "source": "CCA34/35; CSP-MP/CRW/ISC; CCA37–40",
+      "remaining_capability": "Independent relative-scale occupation upper and return-sector control; no distinct reduced-phase supply."
+    },
+    {
+      "id": "DY11",
+      "disposition": "open-with-new-restricted-coverage",
+      "source": "CCA29/30/34/35; IG106; CE110; CCA37–40; CCA41–44 (restricted W; no qualitative promotion)",
+      "remaining_capability": "General selected collision-bearing upper beyond short birth-to-exit clocks, sparse exceptions and late onset. Bound short compulsory multi-odd bank and extend outgoing-clock control beyond polylog rank; sparse exceptions unresolved."
+    },
+    {
+      "id": "DY12",
+      "disposition": "new-written-partial",
+      "source": "CT43; CCA05; CCA14/15",
+      "remaining_capability": "Direct arbitrary C/D adjacency without intermediate label remains open; earlier phase-net antecedent credited."
+    },
+    {
+      "id": "CP01",
+      "disposition": "baseline-proved",
+      "source": "X03; E10",
+      "remaining_capability": "Uniform relative cost across growing minima and selected families."
+    },
+    {
+      "id": "CP02",
+      "disposition": "partial-lower-gates",
+      "source": "E08–11; CCA05",
+      "remaining_capability": "Compatible independent label-sensitive upper, not merely lower/encoding."
+    },
+    {
+      "id": "CP03",
+      "disposition": "partial-structural-and-conditional",
+      "source": "CCA29/30/34/35; IG106; CE110; CCA37–40; CCA41–44 (restricted W; no qualitative promotion)",
+      "remaining_capability": "Independent upper on actual collision exit bank, especially multi-odd outgoing merger or actual relative rank capacity. Bound short compulsory multi-odd bank and extend outgoing-clock control beyond polylog rank; sparse exceptions unresolved."
+    },
+    {
+      "id": "CP04",
+      "disposition": "restricted-mixed-upper-missing-lower",
+      "source": "MP/CRW/ISC/MADC/SCC; CCA34–36; CCA37–40; CCA41–44 (restricted W; no qualitative promotion)",
+      "remaining_capability": "Actual compatible reduced-phase coverage or independent mixed complement upper; short D strand clocks not merger clocks. Actual mixed calibration/independent upper remains open; same-sheet outgoing control is not mixed contact."
+    },
+    {
+      "id": "CP05",
+      "disposition": "restricted-upper-and-lower-gates",
+      "source": "MADC2; SCC; CCA24/29/36",
+      "remaining_capability": "Floor-safe inverse certificate improves actual selected mixed count. No compulsory low-loss contact or general mixed coupling."
+    },
+    {
+      "id": "CP06",
+      "disposition": "open-with-scoped-obstruction",
+      "source": "E03/05/10/11; CCA05",
+      "remaining_capability": "Actual conditioned contraction/rank/cost upper; finite-excursion/scalar/finite prefix limits."
+    },
+    {
+      "id": "CP07",
+      "disposition": "open-with-scoped-obstruction",
+      "source": "E03/05/10/11; CCA05",
+      "remaining_capability": "Actual conditioned contraction/rank/cost upper; finite-excursion/scalar/finite prefix limits."
+    },
+    {
+      "id": "CP08",
+      "disposition": "open-with-scoped-obstruction",
+      "source": "E03/05/10/11; CCA05",
+      "remaining_capability": "Actual conditioned contraction/rank/cost upper; finite-excursion/scalar/finite prefix limits."
+    },
+    {
+      "id": "CP09",
+      "disposition": "open-with-scoped-obstruction",
+      "source": "E03/05/10/11; CCA05",
+      "remaining_capability": "Actual conditioned contraction/rank/cost upper; finite-excursion/scalar/finite prefix limits."
+    },
+    {
+      "id": "CP10",
+      "disposition": "open-with-exact-bridges",
+      "source": "LOGIC §1; CCA07",
+      "remaining_capability": "Actual bounded minority moment or old-ray average; no upper from definition."
+    },
+    {
+      "id": "AR01",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA02/03/07",
+      "remaining_capability": "Actual compulsory behavior under joint infinity; no inference from upper sparsity."
+    },
+    {
+      "id": "AR02",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA02/03/07",
+      "remaining_capability": "Actual compulsory behavior under joint infinity; no inference from upper sparsity."
+    },
+    {
+      "id": "AR03",
+      "disposition": "partial-combinatorial",
+      "source": "CCA06; OCM32; CCA12",
+      "remaining_capability": "Ordinary compulsory specified word; pattern-only finite witness and countermodels known."
+    },
+    {
+      "id": "AR04",
+      "disposition": "partial-combinatorial",
+      "source": "CCA12",
+      "remaining_capability": "Genuine arithmetic ban or rank-frequency constraint leading to conditional compulsory positive switches; ordinary hypotheses unproved."
+    },
+    {
+      "id": "AR05",
+      "disposition": "open-with-exact-bridges",
+      "source": "CCA02/03/07",
+      "remaining_capability": "Actual compulsory behavior under joint infinity; no inference from upper sparsity."
+    },
+    {
+      "id": "AR06",
+      "disposition": "partial-structural",
+      "source": "CCA29/34/35/36",
+      "remaining_capability": "All-phase inverse-grade bound using published certificate, divergent reciprocal hazard and near-critical duty cycle. No minimum-birth anti-lacunarity."
+    },
+    {
+      "id": "AR07",
+      "disposition": "open-with-scoped-obstruction",
+      "source": "E16/17; CCA06/07",
+      "remaining_capability": "Proliferation of independent components, not vertices; two-run bound gives conditional implication only."
+    },
+    {
+      "id": "AR08",
+      "disposition": "open-with-scoped-obstruction",
+      "source": "E16/17; CCA06/07",
+      "remaining_capability": "Proliferation of independent components, not vertices; two-run bound gives conditional implication only."
+    },
+    {
+      "id": "AR09",
+      "disposition": "open-with-scoped-obstruction",
+      "source": "E16/17; CCA06/07",
+      "remaining_capability": "Proliferation of independent components, not vertices; two-run bound gives conditional implication only."
+    },
+    {
+      "id": "AR10",
+      "disposition": "open-with-scoped-obstruction",
+      "source": "E16/17; CCA06/07",
+      "remaining_capability": "Proliferation of independent components, not vertices; two-run bound gives conditional implication only."
+    },
+    {
+      "id": "AR11",
+      "disposition": "open-with-scoped-obstruction",
+      "source": "E16/17; CCA06/07",
+      "remaining_capability": "Proliferation of independent components, not vertices; two-run bound gives conditional implication only."
+    },
+    {
+      "id": "AR12",
+      "disposition": "open-with-scoped-obstruction",
+      "source": "E16/17; CCA06/07",
+      "remaining_capability": "Proliferation of independent components, not vertices; two-run bound gives conditional implication only."
+    },
+    {
+      "id": "K01",
+      "disposition": "baseline-proved",
+      "source": "Definition",
+      "remaining_capability": "No additional cardinality control."
+    },
+    {
+      "id": "K02",
+      "disposition": "open",
+      "source": "CCA07 cardinality graph",
+      "remaining_capability": "No ordinary unrestricted qualitative theorem; precise variants and complementary portfolios recorded."
+    },
+    {
+      "id": "K03",
+      "disposition": "open",
+      "source": "CCA07 cardinality graph",
+      "remaining_capability": "No ordinary unrestricted qualitative theorem; precise variants and complementary portfolios recorded."
+    },
+    {
+      "id": "K04",
+      "disposition": "open",
+      "source": "CCA07 cardinality graph",
+      "remaining_capability": "No ordinary unrestricted qualitative theorem; precise variants and complementary portfolios recorded."
+    },
+    {
+      "id": "K05",
+      "disposition": "open",
+      "source": "CCA07 cardinality graph",
+      "remaining_capability": "No ordinary unrestricted qualitative theorem; precise variants and complementary portfolios recorded."
+    },
+    {
+      "id": "K06",
+      "disposition": "open",
+      "source": "CCA07 cardinality graph",
+      "remaining_capability": "No ordinary unrestricted qualitative theorem; precise variants and complementary portfolios recorded."
+    },
+    {
+      "id": "K07",
+      "disposition": "open",
+      "source": "CCA07 cardinality graph",
+      "remaining_capability": "No ordinary unrestricted qualitative theorem; precise variants and complementary portfolios recorded."
+    },
+    {
+      "id": "K08",
+      "disposition": "open",
+      "source": "CCA07 cardinality graph",
+      "remaining_capability": "No ordinary unrestricted qualitative theorem; precise variants and complementary portfolios recorded."
+    },
+    {
+      "id": "K09",
+      "disposition": "open",
+      "source": "CCA07 cardinality graph",
+      "remaining_capability": "No ordinary unrestricted qualitative theorem; precise variants and complementary portfolios recorded."
+    },
+    {
+      "id": "K10",
+      "disposition": "open",
+      "source": "CCA07 cardinality graph",
+      "remaining_capability": "No ordinary unrestricted qualitative theorem; precise variants and complementary portfolios recorded."
+    },
+    {
+      "id": "K11",
+      "disposition": "open",
+      "source": "CCA07 cardinality graph",
+      "remaining_capability": "No ordinary unrestricted qualitative theorem; precise variants and complementary portfolios recorded."
+    },
+    {
+      "id": "K12",
+      "disposition": "open",
+      "source": "CCA07 cardinality graph",
+      "remaining_capability": "No ordinary unrestricted qualitative theorem; precise variants and complementary portfolios recorded."
+    },
+    {
+      "id": "K13",
+      "disposition": "open",
+      "source": "CCA07 cardinality graph",
+      "remaining_capability": "No ordinary unrestricted qualitative theorem; precise variants and complementary portfolios recorded."
+    }
+  ],
+  "source_revision": "26ffcdf2f555db299b0e0e667603a9ea86cffd7a",
+  "previous_source_snapshot": {
+    "source_revision": "bb56fa8e3ab08f53213f6a5a2214703680668f43",
+    "original_source_index_blob": "1dfb11da963e5eebd45ce7b41b164943532c8c62",
+    "original_coverage_blob_sha": "14c3516c416140ad84102d5dc8198cf4d06f5a39"
+  }
+}

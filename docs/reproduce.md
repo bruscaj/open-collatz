@@ -14,6 +14,29 @@ uncertain diff, use the full suite. Pushes to `main` and manual dispatches also
 run the full suite. The required `evidence` check reports the selected scope
 and confirms that every selected job passed.
 
+### Draft research replay — batch 1A
+
+Full/all verification compares the exact scoped Node.js checkers (Node.js 18+, no external packages) with committed JSON receipts. These checks do not replace mathematical and attribution review.
+
+- [First coefficient crossing and actual first descent](../certificates/research_migration/classical_first_descent/README.md): `node certificates/research_migration/classical_first_descent/verify.mjs`.
+- [Inverse words and certificate algebra](../certificates/research_migration/inverse_word_algebra/README.md): `node certificates/research_migration/inverse_word_algebra/verify.mjs`.
+- [Finite union certificate dynamics](../certificates/research_migration/finite_union_mortality/README.md): `node certificates/research_migration/finite_union_mortality/verify.mjs`.
+
+### Draft research replay — batch 1B
+
+Additional exact scoped checkers, included in full/all verification (Node.js 18+, no external packages):
+
+- [Exact positive inverse fibers and forcing-word recovery](../certificates/research_migration/inverse_fiber_theory/README.md): `node certificates/research_migration/inverse_fiber_theory/verify.mjs`.
+- [Finite affine-menu rank criterion](../certificates/research_migration/affine_rank_criterion/README.md): `node certificates/research_migration/affine_rank_criterion/verify.mjs`.
+- [One-step robust inverse-potential ceiling](../certificates/research_migration/robust_inverse_potential_ceiling/README.md): `node certificates/research_migration/robust_inverse_potential_ceiling/verify.mjs`.
+
+### Draft research replay — batch 2
+
+Additional exact scoped checkers, included in full/all verification (Node.js 18+, no external packages):
+
+- [Whole-ray uniform mergers, finite compiler and precision limits](../certificates/research_migration/whole_ray_partner_compiler/README.md): `node certificates/research_migration/whole_ray_partner_compiler/verify.mjs`.
+- [Limits on predicting the two known forced basins from low bits](../certificates/research_migration/low_bit_basin_prediction/README.md): `node certificates/research_migration/low_bit_basin_prediction/verify.mjs`.
+
 ### Inverse-depth rate CI: cold dependency caches
 
 The required `external-rate` job retains the full eleven-target verifier and

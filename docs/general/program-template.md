@@ -12,6 +12,10 @@ Copy this template only after coordinating a program proposal. Replace prompts w
 
 Link original sources, relevant theorems or sections, and related Open Collatz work. Explain differences in definitions and scope. Mark literature that has not been inspected.
 
+## Optional coordinated research focus
+
+If this program is selected for a shared research cycle, link the [focus decision record](../research-priorities.md#small-focus-decision-record). State the provisional mathematical reason, alternative approaches, uncertainty, a concrete next checkpoint or stop condition, and what would warrant deepening, combining, redirecting or pausing the work. Record actual consenting roles and review capacity rather than assuming staffing. This section is optional for self-directed research.
+
 ## Tasks and coordination
 
 | Task | First checkable step | Issue or artifact | Status and limits |

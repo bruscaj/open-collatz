@@ -2,7 +2,7 @@
 
 **A collaborative, open-source research project on the Collatz conjecture and related discrete dynamics.**
 
-Open Collatz brings together mathematicians, hobbyists, programmers, and AI researchers to develop ideas, test them, review arguments, and turn useful results into reusable mathematics. We welcome work on the original conjecture, Collatz-type variants, and the theory connecting them. Periodically perturbed Collatz dynamics are our first research program; the project’s scope extends to any open Collatz-type problem.
+Open Collatz brings together mathematicians, hobbyists, programmers, and AI researchers to develop ideas, test them, review arguments, and turn useful results into reusable mathematics. We welcome work on the original conjecture, Collatz-type variants, and the theory connecting them. Our principal research entry points include the ordinary Collatz counterexample-structure program and the original periodic-forcing program; the project’s scope extends to any open Collatz-type problem.
 
 Our long-term goal is a public body of research that anyone can inspect, reproduce, extend, and help formalize in Lean. Progress includes a new lemma, a counterexample, a carefully documented failed approach, a better experiment, or an independent review. **The Collatz conjecture and the central capture questions in our first program remain open.**
 
@@ -17,6 +17,13 @@ Our long-term goal is a public body of research that anyone can inspect, reprodu
 | [Community](community/README.md) | Formalize in Lean, submit a result, review, synthesize or join research |
 
 See the proposed [development roadmap](community/ROADMAP.md) and [architecture](community/architecture.md). These navigation indexes preserve the existing public sources and evidence paths.
+
+
+Start with the [independent mathematical literature](library/literature/README.md) for the classical results, surveys, other Collatz-type maps and open directions. The project’s own manuscripts are one part of this wider mathematical landscape.
+
+**Study hypothetical counterexamples:** [Collatz Counterexample Structure](research/programs/ordinary-components/README.md) organizes intermediate questions about exceptional components, with a [139-target research catalogue](research/programs/ordinary-components/LEADERBOARD.md) (December 6, 2026 snapshot), evidence boundaries and missing proof obligations. The principal intermediate target K02 is open. The catalogue is a research map, not a count of verified theorems.
+
+**What should we work on?** [Public-value research priorities](docs/research-priorities.md) favor useful mathematics, credible frontier opportunities and enjoyable collaboration. Existing project research is one option, not a prerequisite.
 
 ## Research goals and contributions
 
@@ -44,6 +51,7 @@ The program guide documents the periodic-forcing release and its verification bo
 
 ## Research programs
 
+- **Collatz Counterexample Structure (ordinary components):** [program guide](research/programs/ordinary-components/README.md), [research target catalogue](research/programs/ordinary-components/LEADERBOARD.md), and [program coordination proposal #115](https://github.com/bruscaj/open-collatz/issues/115). Investigate necessary restrictions on the number, distribution, dynamics and interaction of hypothetical exceptional components. The program is a principal research entry point; evidence remains at its recorded review scope and no coordinated team is asserted.
 - **Periodic forcing and basin structure:** the [program guide](docs/general/periodic-forcing.md) explains the current results, open capture questions, and proof status. Read the [periodic-forcing paper](papers/periodic_forcing/paper.pdf) or its [source](papers/periodic_forcing/paper.tex).
 - **Classical Collatz and Syracuse problems:** the [research papers](papers/README.md) include work on finite-information potentials and admissible words, with their own evidence and open questions.
 - **New directions:** propose a Collatz-type question or a useful tool through the [contribution workflow](.github/CONTRIBUTING.md). The [research map](docs/README.md) connects problems, theory, experiments, and formalization.
