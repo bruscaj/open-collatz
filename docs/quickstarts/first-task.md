@@ -3,6 +3,12 @@
 Already have a coding agent? Use it. You do not need to switch providers, install
 Docker, or join the volunteer queue to contribute.
 
+The recurrence exercise below is one optional, historical example. You can
+instead select a [classical or independent mathematical activity](https://opencollatz.com/literature.html#activities)
+or bring your own question. Match the tools and verification to the task; the
+[contributor preflight guide](../reproduce.md#choose-the-smallest-useful-check-for-your-contribution)
+explains what to check locally and what hosted CI means.
+
 ## Start in a public checkout
 
 Use Git and Python 3.10+ for this Python starter. For a new checkout:

@@ -2,6 +2,8 @@
 
 Choose a [contribution route](../community/README.md#find-a-first-contribution) or try an educational example below. For research contributions, pick one non-overlapping task and leave a note on its issue about the part you want to check. Jake S. Brusca is the initial triage contact. Use the [pilot thread](https://github.com/bruscaj/open-collatz/issues/26) for setup questions and feedback. Estimates below assume you already have the relevant tools installed.
 
+For a broader selection, browse the [independent literature and mathematical activities](https://opencollatz.com/literature.html#activities) or the [source library](../library/literature/README.md). The examples below are optional learning and review routes, not a requirement to work on the founding forcing program. Before submitting a change, use the [smallest appropriate preflight check](reproduce.md#choose-the-smallest-useful-check-for-your-contribution); a full release-suite setup is not necessary for reading, discussion or a first bounded investigation.
+
 ## Try the classical map in your browser
 
 Start at 7. For an odd value, multiply by 3 and add 1. For an even value, divide by 2. Predict the next two values, then check your answer in the [interactive exercise](https://opencollatz.com/contribute.html#first-orbit). This example uses the classical map. The paired recurrence below studies a different, periodically forced map.
