@@ -20,6 +20,14 @@ This checkpoint is an AI-assisted maintenance assessment, not a mathematical rev
 
 Contributor feedback stays in [#26](https://github.com/bruscaj/open-collatz/issues/26) and individual submission threads. No new external reply was observed on #26 at this checkpoint. Continue the onboarding, review-policy, verification-cost, and information-architecture audits after stabilization. Do not treat issue activity or a successful CI run as independent human proof review.
 
+### Follow-up: governance and stabilization
+
+- The catalogue [Pages deployment](https://github.com/bruscaj/open-collatz/actions/runs/47965641180) succeeded.
+- The exact integrated [browser run](https://github.com/bruscaj/open-collatz/actions/runs/47965789597) passed for #108; #108 merged at `4602bf514eef95def8e3250339661c5cf0aa0e1a`. GitHub also marked #107 merged, and its original head was confirmed as an ancestor of the merged Pages revision. No branches were deleted. Post-merge deployment confirmation for this revision is outstanding at this checkpoint.
+- #68's preceding exact-head documentation run [47966119273](https://github.com/bruscaj/open-collatz/actions/runs/47966119273) passed. The maintainer requested a Code of Conduct and expanded Security Policy. The candidate now contains `docs/CODE_OF_CONDUCT.md` and `docs/SECURITY.md` with links from the contributor guide and Community entry point. The policy wording is original and tailored to this project; no copied template or unsupported staffing commitment.
+- Adoption gate: confirm a monitored confidential conduct contact, a conflict-of-interest escalation route, and the current private vulnerability-reporting setting. The connector could not read the private-reporting setting or GitHub community-profile endpoint; historical enablement does not prove current enablement. Do not publish personal contact details without consent. The proposed conduct policy remains explicitly unadopted until the reporting process is workable. No settings were changed.
+- Fresh checks are required on the revised governance candidate. No external submission status or mathematical claim was changed.
+
 ### Historical maintenance pass
 
 Started 30 November 2026. This tracks a five-hour maintenance pass, not mathematical proof progress. Statuses describe checks actually completed, not assumptions that a feature is live.

@@ -4,8 +4,8 @@
   "files": [
     {
       "path": ".github/CONTRIBUTING.md",
-      "bytes": 10564,
-      "sha256": "cbcef77af3f6a99d1035fc6a9e32d0eabf74eeec772fdd8c228c89279701ef18"
+      "bytes": 10589,
+      "sha256": "efda68a539e8dfed2bd717202cbd2e86b8d659793acb04e7f57a2858b980a8e6"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/agent-task.yml",
@@ -914,8 +914,8 @@
     },
     {
       "path": "community/README.md",
-      "bytes": 5867,
-      "sha256": "5594a9d44ab797bf646cb6ac791b85c5294f3018c2f2dca73e6be9104477a215"
+      "bytes": 6094,
+      "sha256": "605c303d17eb8250b866566e88f03f34357ee8e882e6022c486335e9dda2ded9"
     },
     {
       "path": "community/ROADMAP.md",
@@ -983,9 +983,14 @@
       "sha256": "5a4588fa99a0a59d8a21dee96aadc556ed785871c5d909ca2f6f8d5c17b00d62"
     },
     {
+      "path": "docs/CODE_OF_CONDUCT.md",
+      "bytes": 4559,
+      "sha256": "d18b594ff300da23eb0378c1be5025faaced32791b6fde523036bc4151cc9f03"
+    },
+    {
       "path": "docs/SECURITY.md",
-      "bytes": 674,
-      "sha256": "a00201397d4ed2db93697013345d02b42c03504df8fe1d2f48627805920239e1"
+      "bytes": 2920,
+      "sha256": "32f5a489a45555a67f5d5d5ec8294b1ee2e020a84b0e969337d21be8bb78c4b1"
     },
     {
       "path": "docs/agent-coordination.md",
@@ -1094,8 +1099,8 @@
     },
     {
       "path": "docs/project-admin-progress.md",
-      "bytes": 32632,
-      "sha256": "723f434af3db9f165bc4297ec647ad3530a6b9819ec267b6f337d565975b8b98"
+      "bytes": 34291,
+      "sha256": "39b33735d55f87be5e66634a8a2636500f034d109969b79dece76bb978b379bf"
     },
     {
       "path": "docs/propose-program.md",
