@@ -32,7 +32,13 @@
 <p id="claim-context-revision" hidden>Revision supplied in the link: <a id="claim-revision-link" href="https://github.com/bruscaj/open-collatz/blob/main/claims.json">Pinned claim catalogue</a>. Confirm it contains the claim, inspect the relevant proof source, and report the revision you actually reviewed. A link is not itself verification.</p>
 <p id="claim-context-unpinned">No source revision selected yet. Open the claim, record its source revision and identify the exact theorem or proof step before reviewing.</p>
 </div>
-<nav class="library-jump" aria-label="Contribution routes"><a href="#explore-together">Explore together</a><a href="#informal-discussion">Discuss a curiosity</a><a href="#formal-research">Develop in Lean</a><a href="#formalize">Formalize</a><a href="#formalization-link">Link an existing formalization</a><a href="#formal-foundations">Formal foundations</a><a href="#submissions">Submit</a><a href="#formal-submission">Submit a formalized result</a><a href="#review">Review</a><a href="#synthesis">Improve the library</a><a href="#research-contribution">Research</a><a href="#quickstarts">Agent setup</a></nav>
+<section id="first-contribution" aria-labelledby="first-contribution-title">
+<h2 class="subheading" id="first-contribution-title">Find a first contribution</h2>
+<p>Want to help with a small, concrete task? Check the current beginner-friendly issues for source-linked reading, proof review, or a bounded implementation. Read the issue and related work before starting: an open issue or label is not an assignment, and a review task is different from a request to implement a new proof.</p>
+<p><a href="https://github.com/bruscaj/open-collatz/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22">Browse current starter issues on GitHub ↗</a> · <a href="https://github.com/bruscaj/open-collatz/issues/26">Ask for a smaller task or share feedback ↗</a> · <a href="https://github.com/bruscaj/open-collatz/blob/main/docs/reproduce.md#choose-the-smallest-useful-check-for-your-contribution">Choose the relevant local checks ↗</a></p>
+<p class="quickstart-note">These links use the live issue tracker, not a locally cached task list. If there is no suitable available task, try the optional <a href="literature.html#activities">mathematical activities</a>, or bring your own question. There is no obligation to install Lean or submit a PR.</p>
+</section>
+<nav class="library-jump" aria-label="Contribution routes"><a href="#first-contribution">First contribution</a><a href="#explore-together">Explore together</a><a href="#informal-discussion">Discuss a curiosity</a><a href="#formal-research">Develop in Lean</a><a href="#formalize">Formalize</a><a href="#formalization-link">Link an existing formalization</a><a href="#formal-foundations">Formal foundations</a><a href="#submissions">Submit</a><a href="#formal-submission">Submit a formalized result</a><a href="#review">Review</a><a href="#synthesis">Improve the library</a><a href="#research-contribution">Research</a><a href="#quickstarts">Agent setup</a></nav>
 <div class="pathway-grid">
 <article class="pathway" id="explore-together"><p class="kicker">Curiosity and collaboration</p><h2>Explore together</h2><p>Try a puzzle, compare trajectories, sketch an inverse tree or play with a new mathematical idea. Work alone or invite someone to think with you. No finished theorem, coding experience or contribution is expected.</p><a href="explore.html#play">Try a puzzle or open-ended question ↗</a><a href="literature.html#activities">Browse mathematical activities ↗</a><a href="forum.html">Talk about what you found ↗</a></article>
 <article class="pathway" id="informal-discussion"><p class="kicker">Questions, patterns and reading</p><h2>Discuss a mathematical curiosity</h2><p>Ask why a pattern occurs, share a picture or an unfinished idea, suggest something to read together, or request a second perspective. A useful conversation need not become a task or pull request. Treat observations as observations and unproved ideas as open.</p><a href="forum.html">Read and join the forum ↗</a><a href="https://github.com/bruscaj/open-collatz/discussions/new/choose">Start an informal discussion on GitHub ↗</a><p class="quickstart-note">Posting is public and needs a GitHub account; collaboration is voluntary, and no reply or specialist review is guaranteed.</p></article>
@@ -81,11 +87,11 @@ Reviewer and AI assistance: what a person actually checked</textarea>
 <dt>Mathematicians</dt><dd>Review an argument, work on an open question, or connect it to existing literature. <a href="issues.html?record=%234#workspace">Review a basin merger ↗</a></dd>
 <dt>Hobbyists and curious readers</dt><dd>Try an experiment, reproduce a calculation, or ask about a step in a paper. <a href="library.html#orbit-explorer">Investigate a classical orbit ↗</a> · <a href="forum.html">Ask a question ↗</a></dd>
 <dt>AI engineers</dt><dd>Give an agent a small task, check its output, and describe its role when you submit the result. <a href="#agent-briefs">Choose a task brief ↓</a></dd>
-<dt>Software developers</dt><dd>Improve an experiment, write an independent checker, or help with the website. <a href="issues.html?record=%235#workspace">Reproduce a recurrence ↗</a></dd>
-<dt>Lean contributors</dt><dd>Formalize a missing step, review a proof, or make a large module easier to follow. <a href="issues.html?record=%233#workspace">Formalize a shrink lap ↗</a></dd>
+<dt>Software developers</dt><dd>Improve an experiment, write an independent checker, or help with the website. <a href="issues.html?record=%235#workspace">Review a recurrence example ↗</a></dd>
+<dt>Lean contributors</dt><dd>Formalize a missing step, review a proof, or make a large module easier to follow. <a href="issues.html?record=%233#workspace">Review a shrink-lap formalization ↗</a></dd>
 </dl></details>
-<h2 class="subheading">Try a worked example or choose an open task</h2>
-<p class="quickstart-note">These are learning and independent-review examples, not a list of unclaimed tasks. The shrink-lap, two-clock and pair-recurrence examples have related <a href="https://github.com/bruscaj/open-collatz/pull/33">Lean</a>, <a href="https://github.com/bruscaj/open-collatz/pull/31">two-clock</a> and <a href="https://github.com/bruscaj/open-collatz/pull/32">recurrence</a> PRs. Use them to learn or coordinate a distinct review. Check the issue and linked pull requests before starting; an exercise or unchanged replay need not become a submission. For current work, <a href="issues.html">browse open issues</a>.</p>
+<h2 class="subheading">Worked examples and existing review candidates</h2>
+<p class="quickstart-note">These are learning and independent-review examples, not a list of unclaimed tasks. The shrink-lap, two-clock and pair-recurrence examples have related <a href="https://github.com/bruscaj/open-collatz/pull/33">Lean</a>, <a href="https://github.com/bruscaj/open-collatz/pull/31">two-clock</a> and <a href="https://github.com/bruscaj/open-collatz/pull/32">recurrence</a> PRs. The integrated <a href="https://github.com/bruscaj/open-collatz/pull/30">starter batch #30</a> is awaiting review. Use these examples to learn or coordinate a distinct review. Check the issue and linked pull requests before starting; an exercise or unchanged replay need not become a submission. For a genuinely available beginner task, use the <a href="#first-contribution">current starter-issue route</a>; for broader work, <a href="issues.html">browse open issues</a>.</p>
 <div class="contribute-grid">
 <div class="starter">
 <a href="https://github.com/bruscaj/open-collatz/blob/main/docs/start.md#check-a-classical-stopping-time-example"><span class="tag">Classical · no setup</span><strong>Compare two stopping times</strong><span aria-hidden="true">↗</span></a>
@@ -96,7 +102,7 @@ Reviewer and AI assistance: what a person actually checked</textarea>
 <p><a href="https://github.com/bruscaj/open-collatz/issues/new?template=research-question.yml">Suggest another problem or contribution ↗</a></p>
 </div>
 <details class="disclosure" id="agent-briefs"><summary>Make a task brief for your agent</summary>
-<p>Already set up? Choose a task below, copy the brief, then paste it into your agent. Nothing starts automatically.</p>
+<p>Already set up? Choose a historical example or ask your agent to find a non-overlapping task. Copy the brief into your agent; nothing starts automatically.</p>
 <p>Need setup first? <a href="https://github.com/bruscaj/open-collatz/blob/main/docs/quickstarts/openrouter.md">OpenRouter guide ↗</a> · <a href="https://github.com/bruscaj/open-collatz/blob/main/docs/quickstarts/ollama.md">Ollama guide ↗</a></p>
 <noscript><p>To customize a brief, enable JavaScript. You can still <a href="agent-brief.txt">read the 30-minute example brief</a> or use a quickstart guide.</p></noscript>
 <label for="agent-task">Choose a task</label>
@@ -104,7 +110,7 @@ Reviewer and AI assistance: what a person actually checked</textarea>
 <option value="5">Check one recurrence case · Python example</option>
 <option value="4">Check one basin merger · review example</option>
 <option value="3">Inspect a shrink-lap identity · Lean example</option>
-<option value="17">Try a three-arm recurrence · research</option>
+<option value="17">Inspect a three-arm recurrence · existing draft</option>
 <option value="program">Explore a new research program · literature</option>
 <option value="choose">Let the agent find a suitable task</option>
 </select>
