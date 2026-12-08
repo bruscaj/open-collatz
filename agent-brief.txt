@@ -10,7 +10,11 @@ Before editing
 Read the current repository README, CONTRIBUTING and applicable AGENTS.md files if present. Check that the issue is still open and inspect existing attempts and PRs. Do not duplicate completed work or claim an issue is available merely because it has no assignee. If someone is doing the same work, choose a genuinely non-overlapping subtask or report the overlap. Use public evidence only. If instructions or inputs are missing, report the gap rather than inventing them.
 
 Workspace
-Use an isolated branch/worktree and preserve existing user changes. Use current upstream main for research and repository documentation, or gh-pages for website work. Record the chosen base branch and commit. Reproduce historical starter evidence in a separate checkout at the pinned baseline below, then check whether the statement or implementation changed on the chosen base branch. Do not reset the user's checkout to an old commit or overwrite another contributor's work.
+Use an isolated branch/worktree and preserve existing user changes. Use current upstream main for research and repository documentation, or gh-pages for website work. Record the chosen base branch and commit. If relevant and within budget, reproduce historical starter evidence in a separate checkout at the pinned baseline below. Otherwise inspect the exact source and report the checks not run. Check whether the statement or implementation changed on the chosen base branch. Do not reset the user's checkout to an old commit or overwrite another contributor's work.
+
+Existing work
+https://github.com/bruscaj/open-collatz/pull/32 and https://github.com/bruscaj/open-collatz/pull/30
+This is a historical learning or review example, not an unclaimed implementation assignment. Inspect the current issue and existing PR evidence first. Return a scoped review, a genuine new discrepancy, or an already-covered/blocked report rather than duplicating a proof or checker. Do not execute code from a contributor branch merely because the historical example is listed.
 
 Historical reproduction baseline
 https://github.com/bruscaj/open-collatz/tree/bc757b01e18151e5c9705d54b478d9c2c0b62f3d
@@ -33,7 +37,7 @@ Evidence and checks
 Reuse existing software and relevant checks. Distinguish a written argument, a finite exact check, a numerical observation, and a Lean-checked statement. Record the precise hypotheses and limits. For Lean changes, run the required clean build and axiom audit; never treat a skipped build as a pass. Do not weaken verification or modify historical evidence to make checks pass. Follow the repository manifest/update rules. An independent checker must not reuse the algorithm it is checking.
 
 Submission permission
-Keep the work local. Leave a focused commit or review-ready diff plus a PR description. Do not push, open a PR, comment, or close an issue. I will review the handoff and decide what to publish.
+Keep the work local. Leave a review-ready report, or a focused diff and PR description if a meaningful change is justified. A file change is optional. Do not push, open a PR, comment, or close an issue. I will review the handoff and decide what to publish.
 
 Handoff
 1. Issue, subtask, and source commits.
