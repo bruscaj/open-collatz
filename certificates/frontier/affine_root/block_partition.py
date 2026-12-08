@@ -57,13 +57,9 @@ def aff_norm(a, b, p, k):
 
 
 def build_bank():
+    """Use only a bank whose links were verified by independent_review."""
     import independent_review as ir
-    known = {17}
-    for r in range(1, 128, 2):
-        if ir.aff_norm(128, r, 2, 7) == ir.aff_norm(128, r + 2, 2, 7):
-            known.add(r)
-    for row in ir.LINKS:
-        known.add(row[0])
+    known, matched = ir.check_links(4)
     if len(known) != 31:
         fail("bank size %d" % len(known))
     return known
@@ -110,11 +106,19 @@ def check_descent(lo, hi, q, depth, row):
         fail("bad representative/clocks")
     if not (A > 0 and A % 2 == 0 and B > 0 and B % 2 == 1):
         fail("bad smaller odd partner")
+    if A % 2:
+        fail("descent partner slope must be even for a whole-ray parity guard")
     if aff_norm(M, 128 * q + s, 2, L) != aff_norm(A, B, 2, K):
         fail("false common future on whole ray")
     if not (A <= M and B < bound + M - A):
         fail("not below original block rank")
-    return 1 if B >= bound else 0
+    if B >= bound:
+        # Boundary case: the affine rank bound alone does not cover v=0, so
+        # the parameter-zero instance must be checked literally.
+        if not literal_capture(128 * q + s):
+            fail("boundary case at v=0 does not capture literally")
+        return 1
+    return 0
 
 
 BRIDGES = {
@@ -143,6 +147,8 @@ def check_bridge(known, key, value):
             fail("phase mismatch")
         if aff_norm(A, B, 2, L) != current:
             fail("bad incoming bridge")
+        if A % 128 or B < 1 or E < 1 or B % 2 != 1 or E % 2 != 1:
+            fail("bridge endpoints/slope violate the odd-chain guards")
         for y in range(min(B, E), max(B, E), 2):
             if y % 128 not in known:
                 fail("bridge crosses unknown class")

@@ -140,34 +140,85 @@ def nstep(z, p):
 def root_attack(capture_bound, laps, search_bound=200000):
     """Bounded attack on the residual root P(n) iff P(27n-22).
 
-    (a) Literal capture equivalence on a range (weak near the cycle: for small
-        n both sides usually capture, so this is a sanity check only).
-    (b) Explicit variable-length search: for every n < search_bound, follow
-        the pair (n, 27n-22) for k laps of 14 normalized ticks and record
-        whether the image pair is again root-shaped with a smaller lower
-        height.  A hit would give a variable-length recursive rule; no hit
-        below the bound proves nothing beyond the bound.
+    (a) Literal capture equivalence on a range, reporting captured /
+        not-captured / unresolved separately.
+    (b) Explicit search over n < search_bound, k <= laps blocks of 14
+        normalized updates.  Both arms start at phase 2 each lap; since
+        14 = 0 (mod 7) this is the same as one shared advancing phase.
+        Definitions, matching an independent reconstruction exactly:
+          same    - n with at least one same-orientation return in k laps
+                    (counted once per n; the search continues past
+                    swapped-only returns);
+          either  - n with at least one return in either orientation;
+          nontrivial - from the first return, parameter m > 1 and m < n;
+          outside - nontrivial reductions whose n is outside the 371-class screen;
+          short   - outside cases found within 28 updates.
+        Finite observations only: no whole-ray coverage and no proof.
     """
+    cap_counts = {ir.CAPTURED: 0, ir.NOT_CAPTURED: 0, ir.UNRESOLVED: 0}
     mismatches = 0
     for n in range(1, capture_bound + 1):
-        if ir.captures(n - 1 + H[2]) != ir.captures(27 * n - 22 - 1 + H[2]):
+        a = ir.captures(n - 1 + H[2])
+        b = ir.captures(27 * n - 22 - 1 + H[2])
+        cap_counts[a] += 1
+        cap_counts[b] += 1
+        if a != b and ir.UNRESOLVED not in (a, b):
             mismatches += 1
-    hits = []
+    same = either_n = nontrivial = short = 0
+    outside = set()
+    _, _, _, screen = root_screen()
     for n in range(1, search_bound + 1):
         lo, up = n, 27 * n - 22
-        if lo < 1 or up < 1:
-            continue
+        found_either = got_same = False
         for lap in range(laps):
-            p = 2
+            p1 = p2 = 2
             for _ in range(14):
-                lo, p = nstep(lo, p)
-                up, p2 = nstep(up, 2)
-                up = up  # both tracks use their own phase, both start at 2
+                lo, p1 = nstep(lo, p1)
+                up, p2 = nstep(up, p2)
+            same_hit = up == 27 * lo - 22 and lo > 0
+            other_hit = lo == 27 * up - 22 and up > 0
+            if same_hit and not got_same:
+                got_same = True
+                same += 1
+            if not found_either and (same_hit or other_hit):
+                found_either = True
+                either_n += 1
+                m = lo if same_hit else up
+                if m > 1 and m < n:
+                    nontrivial += 1
+                    if ((n - 1) % 16384) + 1 not in screen:
+                        outside.add(n)
+                        if (lap + 1) * 14 <= 28:
+                            short += 1
+    return mismatches, cap_counts, same, either_n, nontrivial, len(outside), short
+
+
+def phase_control(laps=8):
+    """Negative control: the original frozen-phase bug must be detectable.
+
+    The first version advanced the lower arm's phase but called
+    nstep(up, 2) for the upper arm on every lap.  Under that bug n=13
+    falsely reduces after five laps; with equal advancing phases it must not.
+    """
+    def reduces(n, buggy):
+        lo, up = n, 27 * n - 22
+        p1 = p2 = 2
+        for lap in range(laps):
+            for _ in range(14):
+                lo, p1 = nstep(lo, p1)
+                if buggy:
+                    up, _ = nstep(up, 2)
+                else:
+                    up, p2 = nstep(up, p2)
             if up == 27 * lo - 22 and lo < n:
-                hits.append((n, lap + 1, lo))
-                break
-    reduced = len({h[0] for h in hits})
-    return mismatches, hits, reduced
+                return lap + 1
+        return None
+    buggy = reduces(13, True)
+    if buggy != 5:
+        fail("phase control did not reproduce the frozen-phase false hit")
+    if reduces(13, False) is not None:
+        fail("phase control: n=13 still reduces with correct phases")
+    return True
 
 
 def main():
@@ -187,17 +238,25 @@ def main():
     loop_properties(loops)
     merge, reduce, union, screen = root_screen()
     steps = verify_bridge_steps(known)
-    mismatches, hits, reduced = root_attack(args.capture_bound, args.laps, args.search_bound)
+    mismatches, cap_counts, same, either, nontrivial, outside, short = root_attack(
+        args.capture_bound, args.laps, args.search_bound)
+    phase_control()
+    if mismatches or cap_counts.get(ir.UNRESOLVED, 0):
+        fail("capture check did not conclusively pass")
     print("PASS thorough affine-root review")
     print("  D2 classifier         : 4 loops, 21 mergers, 1 isolated return (7,2)")
     print("  loop properties       : multiples of nine, factor bounds hold")
     print("  root screen           : %d merges, %d reductions, %d classes covered" % (merge, reduce, union))
     print("  BRIDGES witness steps : %d steps fully verified (identity, chain, rank)" % steps)
-    print("  root capture attack   : %d mismatches for n <= %d" % (mismatches, args.capture_bound))
-    print("  variable-length search: %d rank-decreasing root returns below n=%d in %d laps"
-          % (len(hits), args.search_bound, args.laps))
-    print("  reduced starts         : %d of %d checked (%.1f%%); the rest need other rules"
-          % (reduced, args.search_bound, 100.0 * reduced / args.search_bound))
+    print("  root capture attack   : %d mismatches for n <= %d; outcomes %r"
+          % (mismatches, args.capture_bound, cap_counts))
+    print("  phase negative control: frozen-phase false hit reproduced, correct phases reject it")
+    print("  bounded root search   : n <%d, %d laps, equal advancing phases" % (args.search_bound, args.laps))
+    print("    same-orientation return  : %d" % same)
+    print("    either orientation       : %d" % either)
+    print("    nontrivial (>1, strictly smaller): %d" % nontrivial)
+    print("    outside the 371-class screen   : %d" % outside)
+    print("    found within 28 updates        : %d" % short)
     return 0
 
 

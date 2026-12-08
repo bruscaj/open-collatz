@@ -204,18 +204,18 @@
     },
     {
       "path": "certificates/frontier/affine_root/block_partition.py",
-      "bytes": 7003,
-      "sha256": "678ffff0b9577ac50a52b866b47dff97718633fb2a8bb8ab2107c438a7add1e1"
+      "bytes": 7423,
+      "sha256": "27a6a52e735e1579b82299fed1d69dc559832db9a520fc1370ba55259d34f3f3"
     },
     {
       "path": "certificates/frontier/affine_root/full_review.py",
-      "bytes": 8221,
-      "sha256": "b3e0c6bf91e7251857c0e403520ea76b578cd5e8c6dc2d8764cf04ccbd84d2f7"
+      "bytes": 10769,
+      "sha256": "dcb6ddb5984d2e7465bbca5b733e75949997781e0f82adf7a02fb62836858d97"
     },
     {
       "path": "certificates/frontier/affine_root/independent_review.py",
-      "bytes": 7677,
-      "sha256": "f37181ca9decf836eaf4422e86bc4f2f121eca61e672547053bed7663ac4da41"
+      "bytes": 8406,
+      "sha256": "63b37cf3035c1bf9389fe1ea617fad0169dfd474396c311acb1ea2cb4d26f93a"
     },
     {
       "path": "certificates/frontier/affine_root/verification.json",

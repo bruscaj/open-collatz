@@ -66,13 +66,20 @@ def ray(n, p, k):
     return n, p
 
 
+CAPTURED, NOT_CAPTURED, UNRESOLVED = 'captured', 'not captured', 'unresolved'
+
+
 def captures(n, p=2, cap=CAP):
-    """Literal orbit iteration: does height n at phase p reach the cycle?"""
+    """Literal orbit iteration from PHYSICAL height n at phase p.
+
+    Returns one of CAPTURED, NOT_CAPTURED, or UNRESOLVED when the iteration
+    cap is reached (an unresolved outcome is not evidence of noncapture).
+    """
     for _ in range(cap + 1):
         if n == CYCLE[p]:
-            return True
+            return CAPTURED
         n, p = step(n, p)
-    return False
+    return UNRESOLVED
 
 
 def aff_ray(a, b, p, k):
@@ -147,13 +154,24 @@ def check_links(samples, links=None):
         known.add(r)
     if len(known) != 31:
         fail("expected 31 odd classes, got %d" % len(known))
-    # Literal capture equality (the actual mathematical content of ~).
-    mismatches = []
+    # Literal capture equality (the actual mathematical content of ~), on
+    # PHYSICAL heights: at phase 2 the normalized height z is physical z-1.
+    mismatches, unresolved, matched = [], [], 0
     for r in sorted(known):
         for v in range(samples):
-            if captures(128 * v + r) != captures(128 * v + r + 2):
-                mismatches.append((r, v))
-    return known, mismatches
+            a = captures(128 * v + r - 1 + H[2])
+            b = captures(128 * v + r + 2 - 1 + H[2])
+            if UNRESOLVED in (a, b):
+                unresolved.append((r, v, a, b))
+            elif a != b:
+                mismatches.append((r, v, a, b))
+            else:
+                matched += 1
+    if mismatches:
+        fail("capture mismatch on sampled pairs: %r" % (mismatches[:5],))
+    if unresolved:
+        fail("inconclusive: %d sampled pairs hit the cap (%r...)" % (len(unresolved), unresolved[:3]))
+    return known, matched
 
 
 def check_antecedent():
@@ -195,7 +213,7 @@ def main():
     args = ap.parse_args()
     root = check_root()
     direct = derive_direct()
-    known, mismatches = check_links(args.samples)
+    known, matched = check_links(args.samples)
     check_antecedent()
     controls = hostile_controls()
     print("PASS independent affine-root review")
@@ -204,8 +222,8 @@ def main():
     print("  full odd bank          : %d classes (root 17 + %d direct + %d LINKS)"
           % (len(known), len(direct), len(LINKS)))
     print("  LINKS whole-ray rows   : 11 affine identities replayed")
-    print("  literal capture        : %d mismatches over %d sampled pairs"
-          % (len(mismatches), args.samples * len(known)))
+    print("  literal capture        : %d sampled pairs agree, 0 mismatches, 0 unresolved"
+          % matched)
     print("  odd antecedent r=19    : verified for z = 1..511")
     print("  hostile controls       : %d corrupt tables rejected" % controls)
     print("  NOT re-checked here    : block induction, BRIDGES bank, residual root")
