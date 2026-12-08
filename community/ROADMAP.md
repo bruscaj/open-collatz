@@ -53,7 +53,9 @@ The [maintenance ledger](../docs/project-admin-progress.md#current-project-stabi
 
 No migration quota, automatic claim promotion, or preferential treatment for the founding team's mathematics. The existing readiness levels are still the acceptance framework, not a progress score.
 
-## Historical implementation checkpoint
+## Draft implementation checkpoint
+
+Historical implementation record; current status is in the preceding section. Preserve this heading for existing links.
 
 - Navigation roots, [architecture decision](architecture.md) and [migration inventory](migration-inventory.md) were introduced in the architecture draft. No canonical research artifacts moved in that editorial batch.
 - First concrete prototypes: [classical dynamics topic](../library/topics/classical-dynamics.md), [REL-21 result](../library/results/REL-21.md), and [seven-step capture investigation](../research/investigations/seven-step-capture.md).
