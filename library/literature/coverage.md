@@ -1,6 +1,6 @@
 # Literature coverage and editorial standards
 
-**Purpose:** avoid founder-topic bias. Build an independent-first, cumulative reading and theorem-reference layer, while keeping the existing local claim catalogue and source evidence. A new entrant should be able to learn or research classical Collatz without reading the project's periodic-forcing paper. The current 68 entries and leads cover multiple thematic areas, not 68 locally verified results.
+**Purpose:** avoid founder-topic bias. Build an independent-first, cumulative reading and theorem-reference layer, while keeping the existing local claim catalogue and source evidence. A new entrant should be able to learn or research classical Collatz without reading the project's periodic-forcing paper. The current 76 entries and leads cover multiple thematic areas, not a count of locally verified results.
 
 ## Coverage audit and next batches
 
@@ -38,3 +38,7 @@ Three deeper reading pages are now linked from the literature hub. Primary state
 The [new detailed reading page](polynomial-and-generalized.md) gives precise model definitions and theorems from the inspected Alon–Behajaina–Paran preprint v1, Inselmann v2, Behajaina–Paran v2, and Gonçalves–Greenfeld–Madrid v2 (publication record 2025 confirmed). New links include the earlier polynomial papers and independent generalized-map/ergodic/group theory. The degree-1–15 finite polynomial illustration was newly executed and clock identities checked for 65,534 inputs. No primary proof audit or new independent review is claimed. Five new references; maintain prior identifiers when a preprint gains a published version. Next: primary theorem reading of Matthews–Watts and later RCWA, probability/statistics, rationality/periodicity and independent formalization correspondence.
 
 The [public-value priority policy](../../docs/research-priorities.md) separates editorial coverage from proof-frontier selection and participation. The catalogue and external review routes should serve new contributors as well as current specialists.
+
+## Symbolic dynamics checkpoint — 7 December 2026
+
+The existing [other dynamical systems reading cards](other-systems.md) now identify the primary statement locations for Bernstein–Lagarias (1996, Section 1) and Laarhoven–de Weger (preprint v1, Theorems 2.1 and 3.1), explicitly distinguish inverse conjugacy orientations, and explain why exact finite graph paths do not imply positive-integer convergence. An exact independent BigInt comparison agreed on 8,190 vertices and 16,380 edges through modulus 2^12; the included Python example was subsequently executed and agreed. No new reference ID, research claim, human review or formalization was added. The bibliography has 76 unique reference IDs; its stale count of 68 was corrected. Next: primary theorem reading for the generalized affine and ergodic literature, then reconcile recent leads with their source versions; avoid automatic promotion.
