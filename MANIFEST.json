@@ -919,8 +919,8 @@
     },
     {
       "path": "community/ROADMAP.md",
-      "bytes": 13146,
-      "sha256": "9d8623e25356115163833dcf6ff7206d5f0fd940c7bec3fafa3b6f1857094620"
+      "bytes": 15710,
+      "sha256": "592d51b84686b8ef4d259307d0970f650cb5f169fe671adcd15d8139bf6a9ff9"
     },
     {
       "path": "community/architecture.md",
@@ -934,8 +934,8 @@
     },
     {
       "path": "community/migration-inventory.md",
-      "bytes": 6828,
-      "sha256": "eb8c75ff7bd66f9c127ba2043815fb4b52c12fd3040be71382c41955875b6725"
+      "bytes": 8765,
+      "sha256": "fbcfc41b46e9961852d0bce4f6c9d4f25ebe60d8e094708669d946957b244e77"
     },
     {
       "path": "community/pilot-announcement.md",
@@ -964,13 +964,13 @@
     },
     {
       "path": "community/review.md",
-      "bytes": 9058,
-      "sha256": "b6b6d71fc34bdc669f83b5906f45c874b4097d062db6510ee5d76a559a71b662"
+      "bytes": 11078,
+      "sha256": "28205b30ccea7a9d86b8e386a672af7117ec79f4622b6473f2fb425326ba71a8"
     },
     {
       "path": "community/submissions.md",
-      "bytes": 8012,
-      "sha256": "ab79dd5979243319b3af518d765de745c69aa457e8bbbc5540d99448776cd9a5"
+      "bytes": 8893,
+      "sha256": "3d6efb6de297dd570ec0df39893efb1f2b080d25772714d091cf8b08c75c5d19"
     },
     {
       "path": "community/synthesis.md",
@@ -1089,8 +1089,8 @@
     },
     {
       "path": "docs/project-admin-progress.md",
-      "bytes": 28275,
-      "sha256": "4f5dbfe9b660cbb5a16cd6c95ffb45053f45baf47bf8f9d6ed69917227bb3982"
+      "bytes": 35445,
+      "sha256": "98c40a6aceffa59b76ab4b671855b20b9bf5d7c0806aec33ffec163a5321853d"
     },
     {
       "path": "docs/propose-program.md",
@@ -4074,8 +4074,8 @@
     },
     {
       "path": "research/integration.md",
-      "bytes": 9687,
-      "sha256": "8a6d963a36e0931c64df93ed71541945eb16ffb87826571bdf847fdc8a62520a"
+      "bytes": 10222,
+      "sha256": "cdec9773a9091594ee3ccc3efa5df385f76d4815e0a30e340879620a1e661305"
     },
     {
       "path": "research/investigations/README.md",

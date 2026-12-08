@@ -31,10 +31,39 @@ When a claim changes, attach a review record to its catalogue entry once the rev
 Use the same issue for the initial response and subsequent decisions. The following is a manual maintainer checklist, not labels, a scheduler or a promise of review. Keep requested actions separate from actions actually completed.
 
 1. Identify the exact statement, model, domain, evidence type, original authors and source revision (or a first public statement). Check existing claims, topic pages, issues and PRs for overlap. If unclear, ask for one precise clarification. Link an existing record rather than create a duplicate.
-2. Note the requested route: inquiry, source-linked listing, correspondence/reproduction review, integration or collaboration. If capacity is unavailable, record a deferred outcome with the reason. No selection means inquiry; it does not reserve work. A link-intake form is a proposal to record a reference, not consent to execute code or merge a proof.
+2. Note the requested route: inquiry, source-linked listing, correspondence/reproduction review, integration or collaboration. If capacity is unavailable, record a deferred outcome with the reason. No requested action in either the form or accompanying text means inquiry; it does not reserve work. Clarify inconsistent or ambiguous requests before taking the affected action. A link-intake form is a proposal to record a reference, not consent to execute code or merge a proof.
 3. Decide whether the evidence supports the proposed wording. Label an unassessed link as unassessed; a historical inventory or a source inspection as historical or source-inspected; a fresh build only with an actual pinned receipt. An unresolved proof hole cannot be upgraded to a checked theorem. Separate statement coverage and independent human review from these decisions. Do not infer a mathematical result from a green build.
 4. If a source-linked listing is appropriate, update an existing result page for an already indexed claim, or add a short credited reference to the relevant maintained [library topic](../library/README.md). For a first public statement, preserve the reviewed text under an agreed byline and reuse scope at a stable revision before representing it as a curated result. If that is not possible, leave it in discussion. Do not copy third-party material or run its code without the separate required checks and permissions.
 5. Record the outcome in the issue, link any actual review or accepted PR, and leave remaining requested actions explicitly unresolved. Integration of a new proof uses the existing [branch policy](../docs/branch-policy.md#final-integrated-verification), not a second verification gate.
+
+### Respond constructively and record review boundaries
+
+Free-form issues and form-based submissions follow the same triage standards.
+Read the complete submission, including free-text requests, before recording
+the requested actions. When an optional checkbox is absent or unchecked but
+the text asks for the corresponding action, clarify the intended scope before
+taking that action. A missing form field is not by itself a reason to dismiss
+an otherwise useful mathematical question. Request only the smallest missing
+detail needed for the proposed next step.
+
+For early contributor interactions, prefer one focused response: a concise
+maintainer welcome or question followed, where useful, by a separately headed
+technical assessment. If AI materially prepared the review, identify that fact
+and distinguish what the maintainer or another human actually checked. Do not
+attribute source inspection, builds, mathematical review or conclusions to a
+human who did not perform them. A personal maintainer note is not a human proof
+endorsement. An AI review can establish a reproducible finite result or identify
+a gap, but does not satisfy independent human review. Use precise source links,
+check outcomes and limitations rather than generic approval or criticism.
+
+Keep review follow-up in the existing thread. On a revised contribution, check
+the new exact head or source version, identify which findings are resolved,
+which evidence was rerun and which obligations remain. Do not repeat the whole
+review or post another automated comment when there is no material change.
+Use a formal change request for a concrete acceptance blocker, not as a
+substitute for discussion of an open research question. Ask for contributor
+feedback when useful through the [existing pilot discussion](https://github.com/bruscaj/open-collatz/issues/26);
+participation and continued collaboration are voluntary.
 
 A concise first-response record can be pasted into an issue comment or PR:
 
