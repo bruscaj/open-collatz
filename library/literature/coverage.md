@@ -1,6 +1,6 @@
 # Literature coverage and editorial standards
 
-**Purpose:** avoid founder-topic bias. Build an independent-first, cumulative reading and theorem-reference layer, while keeping the existing local claim catalogue and source evidence. A new entrant should be able to learn or research classical Collatz without reading the project's periodic-forcing paper. The current 76 entries and leads cover multiple thematic areas, not 68 locally verified results.
+**Purpose:** avoid founder-topic bias. Build an independent-first, cumulative reading and theorem-reference layer, while keeping the existing local claim catalogue and source evidence. A new entrant should be able to learn or research classical Collatz without reading the project's periodic-forcing paper. The current 76 entries and leads cover multiple thematic areas, not a count of locally verified results.
 
 ## Coverage audit and next batches
 
@@ -41,4 +41,4 @@ The [public-value priority policy](../../docs/research-priorities.md) separates 
 
 ## Symbolic dynamics checkpoint — 7 December 2026
 
-The existing [other dynamical systems reading cards](other-systems.md) now identify the primary statement locations for Bernstein–Lagarias (1996, Section 1) and Laarhoven–de Weger (preprint v1, Theorems 2.1 and 3.1), explicitly distinguish inverse conjugacy orientations, and explain why exact finite graph paths do not imply positive-integer convergence. An exact independent BigInt comparison agreed on 8,190 vertices and 16,380 edges through modulus 2^12; the included Python example is a reproduction route, not a separately executed test. No new reference ID, research claim, human review or formalization was added. The bibliography has 76 unique reference IDs; its stale count of 68 was corrected. Next: primary theorem reading for the generalized affine and ergodic literature, then reconcile recent leads with their source versions; avoid automatic promotion.
+The existing [other dynamical systems reading cards](other-systems.md) now identify the primary statement locations for Bernstein–Lagarias (1996, Section 1) and Laarhoven–de Weger (preprint v1, Theorems 2.1 and 3.1), explicitly distinguish inverse conjugacy orientations, and explain why exact finite graph paths do not imply positive-integer convergence. An exact independent BigInt comparison agreed on 8,190 vertices and 16,380 edges through modulus 2^12; the included Python example was subsequently executed and agreed. No new reference ID, research claim, human review or formalization was added. The bibliography has 76 unique reference IDs; its stale count of 68 was corrected. Next: primary theorem reading for the generalized affine and ergodic literature, then reconcile recent leads with their source versions; avoid automatic promotion.

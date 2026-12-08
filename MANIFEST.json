@@ -3774,8 +3774,8 @@
     },
     {
       "path": "library/literature/coverage.md",
-      "bytes": 7901,
-      "sha256": "695669c6d13e2dd5753db40132a266937a88962c6ccbbb62760008d2f59788be"
+      "bytes": 7890,
+      "sha256": "802a4a328c561a405e2afa802f7d06f4e2c7b9032c0a7355be25419c28369472"
     },
     {
       "path": "library/literature/current-work.md",
@@ -3809,8 +3809,8 @@
     },
     {
       "path": "library/literature/other-systems.md",
-      "bytes": 10390,
-      "sha256": "0aeea1db6408d610525982ceda7ad3193f8383559337aee72de798787a0d1da5"
+      "bytes": 10398,
+      "sha256": "0a54704a9e70e7d99331a55c0664caa14024b9913014eced7e52d3a367b10d90"
     },
     {
       "path": "library/literature/polynomial-and-generalized.md",

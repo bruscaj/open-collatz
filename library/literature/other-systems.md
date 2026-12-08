@@ -61,7 +61,7 @@ if T(0) % 8 == T(8) % 8:
 print(vertices, edges)  # 8190 16380
 ```
 
-Evidence: equivalent exact-integer BigInt arithmetic was executed in an independent review session for k=1 through 12: 8,190 vertices and 16,380 edges agreed, including both controls. The Python example is supplied for reproduction; it was not separately executed in that session. This is an AI-assisted finite replay and source-statement reading, not a new theorem, human review, Lean verification or a bound on integer trajectories.
+Evidence: equivalent exact-integer BigInt arithmetic was executed in an independent review session for k=1 through 12: 8,190 vertices and 16,380 edges agreed, including both controls. The included Python example was subsequently executed and printed 8190 16380, agreeing with that replay. This is an AI-assisted finite replay and source-statement reading, not a new theorem, human review, Lean verification or a bound on integer trajectories.
 
 Optional first contribution: derive the two-successor formula, explain the 2-adic versus positive integer distinction in your own words, or locate an existing formal proof of the finite statement before proposing new Lean work. No submission or tool installation is required to try the example.
 
