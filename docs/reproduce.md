@@ -82,8 +82,20 @@ appropriate new checker invocation explicit; test changed paths, unknown
 inputs, stale bases, failed checks and hostile scope-selection cases. Measure
 the resulting runner work against full reproduction before proposing changes
 to required gates. Until those checks and review are complete, keep the existing
-conservative full-suite behavior and all required assurance gates. No new CI
-scope is introduced by this guide.
+conservative full-suite behavior and all required assurance gates.
+
+**Scope correctness guard.** The ordinary-components catalogue checker reads
+`LEADERBOARD.md` and other Markdown within its replay directory. A Markdown
+change there is not purely editorial for verification purposes. The research
+replay runner declares its complete copied input directories and rejects an
+unregistered directory; scope selection conservatively sends every change in
+those registered directories through the existing full suite. The documentation
+link check still includes those files. Run `python3 scripts/test_scoped_ci.py`
+for the scope/gate regression controls, also executed before the hosted plan.
+This is a correction to a known input-boundary gap, not a new cheaper scope or
+an exhaustive dependency audit. CI executes PR-head code; these controls catch
+accidental scope regressions, not a malicious rewrite of the workflow or checker.
+Maintain source inspection and the existing first-time contributor approval.
 
 ### Draft research replay — batch 1A
 
