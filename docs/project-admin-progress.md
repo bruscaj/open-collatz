@@ -1,5 +1,38 @@
 # Project administration: work tracker
 
+## Current project stabilization checkpoint — 7 December 2026
+
+The maintainer prioritizes public usefulness, contributor experience, evidence quality, and maintainable workflows over further migration of the founding team's private research. This is a dated operational checkpoint, not a new task database, staffing commitment, or proof-progress score. The [community roadmap](../community/ROADMAP.md) defines the readiness goals; GitHub issues and PRs are the live work records. Retain the historical log below.
+
+Source baseline: main `4e6139c4108e46ba93cac0861828fa1b8d6ac73a`. Website #124 merged at `aadad16aa701b25f4f540fe77822323ea7083d01`; deployment was not yet confirmed at preparation. Initial stabilization inventory: 15 open PRs. After #124: seven existing open PRs (six merged, five parked/superseded, three new maintenance PRs over the program). This count is administrative only; do not optimize it at the expense of useful work.
+
+| Area | Current evidence and disposition | Next gate |
+| --- | --- | --- |
+| OC01 — Integration | #116 catalogue, #107/#108 resilience, #101 literature, #120 preflight and #124 contributor navigation merged. #85–87 and #90 parked, #50 superseded; original branches and histories retained. | Keep a small reviewable queue; confirm #124 deployment. Do not delete historical refs. |
+| OC02 — Organization | Library, Research, Community and existing compatibility guides are canonical entry points. This update reconciles the public roadmap and migration inventory with the merged baseline. | Reuse existing documents and issue indexes; audit inbound links before any move. |
+| OC03/07 — Onboarding and tasks | #3–5 now explicitly seek review rather than duplicate implementation; [#122](https://github.com/bruscaj/open-collatz/issues/122) and [#123](https://github.com/bruscaj/open-collatz/issues/123) offer bounded classical reviews. #124 routes to live starter labels, #26 and local preflight. | Run actual consenting first-visit trials; adjust from feedback, not assumptions. |
+| OC04 — Mathematical review | [#30](https://github.com/bruscaj/open-collatz/pull/30) exact candidate `d6aaf256994f06faecfe357368b35f71d51f0f98` passed [47968913354](https://github.com/bruscaj/open-collatz/actions/runs/47968913354); #31–33 preserved pending acceptance. [#22](https://github.com/bruscaj/open-collatz/issues/22) offers a scoped human review. External [#119](https://github.com/bruscaj/open-collatz/pull/119) is independently owned and awaiting revisions. | Independent human scope review and current-base integrated verification for #30; respond to external revisions when submitted. Avoid redundant rebuilds before review. |
+| OC05/11 — Verification | #120 documented relevant preflight and measured baseline (~131 summed job-minutes for the external checker PR). [#121](https://github.com/bruscaj/open-collatz/pull/121) protects research replay input directories; its plan/regression step passed, full verification pending at this checkpoint. Preliminary nine-package dependency inspection found shared historical assurance inputs. | Finish exact-head CI. Audit one complete dependency closure and compare advisory predictions with full verification before changing any required checks. |
+| OC06 — Website | #116, #107/#108 and #101 deployment receipts succeeded; #124 browser CI passed and merged. | Deployment and actual mobile/keyboard/assistive-technology experience remain separate checks. |
+| OC08 — Community | Personal maintainer notes and explicitly AI-assisted reviews were posted to #113, #118, #119; feedback invited at [#26](https://github.com/bruscaj/open-collatz/issues/26). No external feedback reply was observed there at the latest inspection. | Respond constructively to actual contributor input; don't manufacture activity or demand submissions. |
+| OC09 — Governance | [#68](https://github.com/bruscaj/open-collatz/pull/68) holds draft conduct and security policies. Its earlier maintenance notes are historical. Policy adoption is deferred by the maintainer. | Confirm a monitored confidential reporting channel, escalation for maintainer conflicts, and current private vulnerability reporting before adopting the appropriate policy. Reconcile this current ledger rather than replacing it from the old draft. |
+| OC10 — Agent workflows | Local-first contribution, explicit publication permission and handoffs already exist. Native framework trials are parked. | Test existing workflows with consenting users; no new service or autonomous scheduler. |
+| OC12/13 — Library and project health | Independent literature page (#101) and public research catalogue (#116) published; overview outline #50 superseded by the existing manuscript, with remaining review in [#36](https://github.com/bruscaj/open-collatz/issues/36). | Curate exact source coverage; review the six newer bibliography leads before website regeneration. Track onboarding friction, reviews and maintenance burden rather than quotas. |
+| OC14 — Private migration | Paused, except selective public dependency closure after review. | Same usefulness, rigor, accessibility, credit and maintenance gates for internal and external work. |
+| OC15 — Upstream formalization | Future Mathlib/Tau Ceti contribution path recorded in [#23](https://github.com/bruscaj/open-collatz/issues/23). | Mature reusable Lean content, upstream fit, human owner and review; no current outreach. |
+
+### Immediate work order
+
+1. Finish #121 and #124 verification/publication receipts; keep current branch protections.
+2. Make the existing contributor journey easy to test: reading, review, external result submission, one scoped formalization, and feedback. Keep simulated browser tests distinct from actual participant evidence.
+3. Make verification cheaper only when exact inputs, toolchains, shared dependencies and trustworthy baseline receipts justify it; unknown inputs or stale bases retain full checks. Current plan executes PR-head code, not a security boundary against a deliberately rewritten workflow.
+4. Reconcile the starter batch only after the outstanding human scope review. Preserve original contributions and the open mathematical parent issues.
+5. Continue editorial consolidation and source-credit review based on concrete demand. Do not restart closed experimental PRs without a demonstrated need.
+
+No independent human proof review, actual usability trial, new mathematical acceptance, outreach to upstream projects or security setting change is asserted by this checkpoint. No mailbox has been created. AI-assisted maintenance record.
+
+## Historical maintenance pass — 30 November 2026
+
 Started 30 November 2026. This tracks a five-hour maintenance pass, not mathematical proof progress. Statuses describe checks actually completed, not assumptions that a feature is live.
 
 | Priority | Work | Status | Next evidence or action |

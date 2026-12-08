@@ -35,11 +35,29 @@ The four entry intentions are **understand**, **investigate**, **strengthen**, a
 
 The readiness tests are proposed, not claims that they have passed.
 
-## Draft implementation checkpoint
+## Current direction — 7 December 2026
 
-- Navigation roots, [architecture decision](architecture.md) and [migration inventory](migration-inventory.md) are in the draft. No canonical research artifacts have moved.
+The initial navigation and intake releases are now merged. The current project-first priority is to make the existing public project useful, navigable, reviewable and sustainable. External submissions #113, #118 and #119 establish that independent participants have arrived; they do not establish independent acceptance, staffed programs or completion of the Level 2 pilot gates. Level 1 capabilities are implemented in substantial part, but its user-journey acceptance test remains outstanding.
+
+The [maintenance ledger](../docs/project-admin-progress.md#current-project-stabilization-checkpoint--7-december-2026) records the dated baseline, workstream dispositions and next gates. Prefer finishing existing reviewable changes, making contribution routes clear, reducing duplicate work, and verifying the actual contributor journey. GitHub issues remain the live coordination record; no separate queue or administrative issue per small edit.
+
+| Sequence | Focus | Evidence of completion |
+| --- | --- | --- |
+| 1 | Stabilization and organization | Internal PRs have a justified disposition; canonical records and navigation agree; no lost provenance. |
+| 2 | Contributor journey and review | A newcomer can choose an available bounded task, understand its scope and obtain appropriate review without maintainer translation. Observe consenting participants rather than infer success from automated tests. |
+| 3 | Verification correctness and efficiency | Exact checker invocation, complete dependency closure and negative controls; measured improvements without weaker required assurance. |
+| 4 | Sustained community and library | Accurate source-linked summaries, constructive feedback, clear credit and manageable review effort. |
+| Later | Governance adoption | Operational confidential conduct channel and escalation, verified security-reporting route; #68 remains draft until appropriate adoption gates. |
+| Later | Upstream reusable Lean work | Mature non-duplicative foundations with human ownership and receiving-project fit; see [#23](https://github.com/bruscaj/open-collatz/issues/23). |
+| Deferred | Private migration and custom infrastructure | Only when a public dependency or demonstrated user need justifies it. |
+
+No migration quota, automatic claim promotion, or preferential treatment for the founding team's mathematics. The existing readiness levels are still the acceptance framework, not a progress score.
+
+## Historical implementation checkpoint
+
+- Navigation roots, [architecture decision](architecture.md) and [migration inventory](migration-inventory.md) were introduced in the architecture draft. No canonical research artifacts moved in that editorial batch.
 - First concrete prototypes: [classical dynamics topic](../library/topics/classical-dynamics.md), [REL-21 result](../library/results/REL-21.md), and [seven-step capture investigation](../research/investigations/seven-step-capture.md).
-- The formal-result issue form and [mock intake / user trial plan](pilot.md) are drafted. No external submission, independent review or live user test is claimed.
+- The formal-result issue form and [mock intake / user trial plan](pilot.md) began as draft artifacts. At that earlier checkpoint no external submission, independent review or live user test was claimed.
 - A second result prototype, [REL-03](../library/results/REL-03.md), now illustrates partial formal coverage and a bounded prefix-preservation candidate, with exact multiplier identification as a follow-on. The [contribution routes](README.md#find-a-first-contribution) distinguish local exercises, source mappings, reviews, new proofs and independent submissions. Existing starter guides flag overlapping PRs.
 - The first [editorial migration batch](migration-inventory.md#first-editorial-migration-batch) consolidates review, credit, program proposals and the B1 summary in their intended homes, retaining legacy paths and headings. The root README now directs visitors to the three maintained entry points rather than repeating the contribution catalogue.
 - The [source foundation #80](https://github.com/bruscaj/open-collatz/pull/80) and [website foundation #81](https://github.com/bruscaj/open-collatz/pull/81) have merged. They provide public navigation, exact bounded orbit comparison and claim-aware contribution routes. The current source candidate is [#83](https://github.com/bruscaj/open-collatz/pull/83), with governance from [#89](https://github.com/bruscaj/open-collatz/pull/89); the website candidate is [#84](https://github.com/bruscaj/open-collatz/pull/84), integrating [#88](https://github.com/bruscaj/open-collatz/pull/88). Their current checks and publication are separate from those earlier releases.
@@ -51,7 +69,7 @@ The readiness tests are proposed, not claims that they have passed.
 
 Merge a modest pilot when the current source and website changes pass the required gates, review threads are resolved, contribution routes are accurate, and the founder accepts the limited initial triage capacity. This does not require an existing contributor cohort or a finished library. It is an invitation to use the existing mathematics and contribute independently, not a claim that distributed collaboration is established.
 
-The foundational reorganization (#80) and website (#81) are already merged. For the next pilot round, follow the [release checklist](pilot-release.md): review and merge the minimal source candidate #83 first, verify its maintained paths and live intake forms, then publish the checked website candidate #84 with #88 integrated and refresh its source-pinned data through the existing procedure. Experimental infrastructure in #87 is not a dependency. Keep the volunteer pilot disabled and defer autonomous orchestration, bulk external execution, and additional infrastructure. Use the [unpublished invitation](pilot-announcement.md) only after cutover checks and maintainer approval; record actual user feedback before broader recruitment.
+The foundational and minimal-pilot source and website releases (#80, #81, #83, #84, #88, #89) are merged. The [release checklist](pilot-release.md) preserves the historical cutover requirements; use it as a reference for a future release, not an instruction to merge those PRs again. Experimental infrastructure (#85–87) is parked and not a dependency. Keep the volunteer pilot disabled and defer autonomous orchestration, bulk external execution, and additional infrastructure. Record actual user feedback before broader recruitment; an invitation or external submission does not demonstrate a completed participant trial.
 
 ## Initial implementation backlog
 

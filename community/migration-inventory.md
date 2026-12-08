@@ -2,6 +2,30 @@
 
 Baseline: public main at `06e8d93207411941a134d4dbc3608b48d49e7f8a`, before the architecture draft. The [pinned manifest](https://github.com/bruscaj/open-collatz/blob/06e8d93207411941a134d4dbc3608b48d49e7f8a/MANIFEST.json) lists 857 payload files. Counts describe tracked release material, not the number of proved results.
 
+## Current ownership checkpoint — 7 December 2026
+
+The source architecture and first editorial migration batch are merged (#80/#83/#89); website foundations are merged (#81/#84/#88), with public catalogue, resilience and literature follow-ons. The [current maintenance checkpoint](../docs/project-admin-progress.md#current-project-stabilization-checkpoint--7-december-2026) records operational status. Keep the historical baseline below for provenance.
+
+At public main `4e6139c4108e46ba93cac0861828fa1b8d6ac73a`, the manifest contains 1,036 payload files (excluding itself). Compared with the 857-file baseline, the current counts by root are:
+
+| Root | Baseline | Current |
+| --- | ---: | ---: |
+| lean/ | 505 | 505 |
+| certificates/ | 129 | 156 |
+| verification/ | 86 | 86 |
+| papers/ | 39 | 39 |
+| scripts/ | 23 | 24 |
+| .github/ | 15 | 18 |
+| tex/ | 3 | 3 |
+| Root payload files | 11 | 11 |
+| docs/ | 46 | 48 |
+| library/ | 0 | 23 |
+| research/ | 0 | 110 |
+| community/ | 0 | 13 |
+| **Total** | **857** | **1,036** |
+
+Counts establish layout and inventory only, not proof quality or migration completeness. The maintained [Library](../library/README.md), [Research](../research/README.md) and [Community](README.md) own the entry points; exact source, [claims](../claims.json), [papers](../papers/README.md), Lean inventories and checkers remain authoritative for their own scope. The [integrated research review index](../research/integration.md) records public package dependencies, including missing historical source recovery. Do not duplicate that index here. Broad private research migration is paused; consider only a concrete public dependency or independently useful reviewed contribution. Keep existing compatibility paths and historical links; no bulk movement or branch deletion.
+
 ## Technical and release assets
 
 | Existing root | Baseline files | Decision |
@@ -60,4 +84,4 @@ The review and reuse policies have been transferred without substantive changes.
 
 The sampled gh-pages research and contribute pages and the existing proposal issue form still reference old documentation URLs. Preserve these compatibility paths; do not deploy new draft-only URLs. Other historical links and unknown inbound references are protected by retaining the old files and headings. This is not an exhaustive audit of all external links, script consumers or website assets. Further moves require a separate dependency check.
 
-The first batch is staged in the draft, pending repository checks and review. No mathematical artifact, manuscript, Lean file, certificate or receipt has moved.
+The first batch was merged with the public architecture releases. No mathematical artifact, manuscript, Lean file, certificate or receipt moved in that editorial batch. Later source packages have separate exact records in the integrated research review index; no full inbound-link audit is implied.
