@@ -22,6 +22,8 @@ jobs:
           persist-credentials: false
           fetch-depth: 0
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - name: Check scope selection and aggregate gate regressions
+        run: python3 scripts/test_scoped_ci.py
       - name: Select verification scope
         id: select
         env:

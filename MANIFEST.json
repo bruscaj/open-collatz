@@ -79,8 +79,8 @@
     },
     {
       "path": ".github/workflows/verify.yml",
-      "bytes": 28659,
-      "sha256": "3d56ff53b8093c29e8efd916a5790effaec0383cf0275ef0961c8e542c53481d"
+      "bytes": 28773,
+      "sha256": "c3480d68444f7d49f51ca81755a4a4bc3d7f2c9e252b5dfa4fa50fd481153a8d"
     },
     {
       "path": ".github/workflows/volunteer-queue.yml",
@@ -1129,8 +1129,8 @@
     },
     {
       "path": "docs/reproduce.md",
-      "bytes": 22254,
-      "sha256": "144c3e9970e598c5e34c8fc39e6db012ee8886fb99cd38a843b484dd6c7b3aeb"
+      "bytes": 23147,
+      "sha256": "2f8767aa40d074923466c6d52e26d11702c1b3efcb4f0cd7fe9385a5d0a93a0e"
     },
     {
       "path": "docs/research-directions.md",
@@ -4664,13 +4664,18 @@
     },
     {
       "path": "scripts/scoped_ci.py",
-      "bytes": 5348,
-      "sha256": "aab69c6b59d6665f6797774458955e45a8acc6b4eb93c16c5e08acf1d9cd666e"
+      "bytes": 5930,
+      "sha256": "1cd12e4b2ba7d30f41a1bc9baa94654086cea1be637cb3a1d96a11298bb5b553"
     },
     {
       "path": "scripts/test_refresh_site_snapshot.py",
       "bytes": 2633,
       "sha256": "d258e38a2650847d08553521dca86cfde3c7befaf4ece11d349460433e1d61cb"
+    },
+    {
+      "path": "scripts/test_scoped_ci.py",
+      "bytes": 5762,
+      "sha256": "2764b2af93854c40704927183ad9ea5365b558a53f59789343bd1ce3167a9b66"
     },
     {
       "path": "scripts/verify.py",
@@ -4679,8 +4684,8 @@
     },
     {
       "path": "scripts/verify_research_drafts.py",
-      "bytes": 8996,
-      "sha256": "6c79f3f145897965934ae9daaf8c565c2cd3c839500d88dc86ad8d94952a7117"
+      "bytes": 9428,
+      "sha256": "8d7958cc135a35e2dabcd1a20a133470d5a7380f87cefe088597aeb6d75ed22c"
     },
     {
       "path": "scripts/volunteer/Dockerfile.lean",

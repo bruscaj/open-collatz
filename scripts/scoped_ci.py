@@ -9,6 +9,7 @@ import sys
 from urllib.parse import unquote, urlsplit
 
 from verify import check_manifest
+from verify_research_drafts import REPLAY_INPUT_DIRS
 
 DOC_FILES = {
     "README.md", "AGENTS.md", "CHANGELOG.md", ".github/CONTRIBUTING.md",
@@ -57,6 +58,14 @@ def select_scope(event, base, head):
         changed.add(path)
     changed.discard("MANIFEST.json")
     if not changed:
+        return "full"
+    # Some Markdown is executable evidence input. In particular, the catalogue
+    # checker compares LEADERBOARD.md with the exact JSON target records and
+    # scans the local Markdown documents. Retain the full suite for any change
+    # inside the directories copied by the registered research replay runner.
+    # Keep is_doc unchanged so full verification also checks Markdown links.
+    if any(p.startswith(directory.as_posix() + "/")
+           for p in changed for directory in REPLAY_INPUT_DIRS):
         return "full"
     # The root paper is the overview, with its own build. Do not classify it
     # as the separate periodic-forcing manuscript.
