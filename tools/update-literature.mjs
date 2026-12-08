@@ -17,7 +17,8 @@ function parseBibliography(md){
  if(!groups.length||groups.some(g=>!g.refs.length))throw Error("Empty bibliography group");return groups;
 }
 function escapeHtml(s){return s.replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#39;")}
-function renderInline(s){
+const readingPaths=new Set(["README.md","bibliography.md",...readerRoutes.map(([,path])=>path),...labs.map(([,path])=>path)]);
+function renderInline(s,revision){
  // Only the curated table's text and Markdown links, not arbitrary HTML or Markdown.
  let out="",i=0;
  while(i<s.length){
@@ -28,6 +29,9 @@ function renderInline(s){
   let end=marker+2,depth=1;for(;end<s.length;end++){if(s[end]==="(")depth++;else if(s[end]===")"&&--depth===0)break}
   if(depth!==0)throw Error("Unclosed source link");
   let label=s.slice(start+1,marker),href=s.slice(marker+2,end);
+  // Resolve only known same-directory reading-card links against the pinned source.
+  const local=href.match(/^([a-z0-9-]+\.md)(?:#[a-z0-9-]+)?$/);
+  if(local&&/^[0-9a-f]{40}$/.test(revision||"")&&readingPaths.has(local[1]))href="https://github.com/bruscaj/open-collatz/blob/"+revision+"/library/literature/"+href;
   // Accept only absolute HTTPS URLs with an ASCII hostname and no user info or backslash.
   // Preserve original balanced-parentheses DOI paths instead of truncating at the first ')'.
   if(!/^https:\/\/[a-zA-Z0-9](?:[a-zA-Z0-9.-]*[a-zA-Z0-9])?(?::[0-9]+)?(?:[/?#][^\s<>"\\]*)?$/.test(href)||/[\x00-\x1f\x7f]/.test(href))throw Error("Unsafe source URL: "+href);
@@ -41,7 +45,7 @@ function renderLiterature(md,revision){
  const card=([title,path,desc,kind])=>`<article class="pathway">${kind?`<p class="kicker">${E(kind)}</p>`:""}<h3>${E(title)}</h3><p>${E(desc)}</p><a href="${doc(path)}">${kind?"Open "+E(title.toLowerCase())+" activity":"Read "+E(title.toLowerCase())} ↗</a></article>`;
  const menu=groups.map(g=>`<a href="#${g.id}">${E(g.title)} (${g.refs.length})</a>`).join("");
  const options=groups.map(g=>`<option value="${g.id}">${E(g.title)}</option>`).join("");
- const entries=groups.map(g=>`<section class="lit-topic" id="${g.id}" aria-labelledby="${g.id}-title"><h3 id="${g.id}-title">${E(g.title)} <span class="lit-count">(${g.refs.length})</span></h3><ol class="lit-references" role="list">${g.refs.map(r=>`<li class="lit-ref" id="ref-${r.id}" data-reference="${r.id}"><p class="lit-citation">${renderInline(r.citation)}</p><p class="lit-source"><span class="lit-label">Source and status:</span> ${renderInline(r.source)}</p><p class="lit-scope">${renderInline(r.scope)}</p><a class="lit-id" href="#ref-${r.id}">${E(r.id)}</a></li>`).join("\n")}</ol></section>`).join("\n");
+ const entries=groups.map(g=>`<section class="lit-topic" id="${g.id}" aria-labelledby="${g.id}-title"><h3 id="${g.id}-title">${E(g.title)} <span class="lit-count">(${g.refs.length})</span></h3><ol class="lit-references" role="list">${g.refs.map(r=>`<li class="lit-ref" id="ref-${r.id}" data-reference="${r.id}"><p class="lit-citation">${renderInline(r.citation,revision)}</p><p class="lit-source"><span class="lit-label">Source and status:</span> ${renderInline(r.source,revision)}</p><p class="lit-scope">${renderInline(r.scope,revision)}</p><a class="lit-id" href="#ref-${r.id}">${E(r.id)}</a></li>`).join("\n")}</ol></section>`).join("\n");
  return `<!doctype html>
 <html lang="en">
 <head>
@@ -101,6 +105,6 @@ if(process.argv[1]&&pathToFileURL(resolve(process.argv[1])).href===import.meta.u
  if(!checkout||!revision||!/^[0-9a-f]{40}$/.test(revision))throw Error("Usage: node tools/update-literature.mjs SOURCE_CHECKOUT FULL_COMMIT_SHA");
  const git=(...args)=>execFileSync("git",["-C",checkout,...args],{encoding:"utf8",maxBuffer:2*1024*1024});
  if(git("rev-parse",revision+"^{commit}").trim()!==revision)throw Error("Source commit mismatch");
- for(const [,path] of [...readerRoutes,...labs])git("cat-file","-e",revision+":library/literature/"+path);
+ for(const path of readingPaths)git("cat-file","-e",revision+":library/literature/"+path);
  writeFileSync(fileURLToPath(new URL("../literature.html",import.meta.url)),renderLiterature(git("show",revision+":library/literature/bibliography.md"),revision));
 }
