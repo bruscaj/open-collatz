@@ -404,6 +404,54 @@ private theorem pump_p6 (v : Int) :
     · simp only [step, shortcut, impulse]; split <;> omega
   simp only [run, h0, h1, h2, h3, h4, h5, h6]
 
+/-- On the phase-two normalized cylinder z = 128*q + 19, one all-shrink
+lap returns to phase two at z = q + 1. In signed coordinates this is
+n = 128*q + 18 returning to n = q. The whole forward orbit remains safe. -/
+theorem phase_two_all_shrink_lap (q : Int) (hq : 0 ≤ q) :
+    run (.p2, 128 * q + 18) 7 = (.p2, q) ∧
+      ∀ k, Safe (run (.p2, 128 * q + 18) k) := by
+  have h0 : step (.p2, 128 * q + 18) = (.p3, 64 * q + 10) := by
+    apply Prod.ext
+    · rfl
+    · simp only [step, shortcut, impulse]
+      split <;> omega
+  have h1 : step (.p3, 64 * q + 10) = (.p4, 32 * q + 4) := by
+    apply Prod.ext
+    · rfl
+    · simp only [step, shortcut, impulse]
+      split <;> omega
+  have h2 : step (.p4, 32 * q + 4) = (.p5, 16 * q + 2) := by
+    apply Prod.ext
+    · rfl
+    · simp only [step, shortcut, impulse]
+      split <;> omega
+  have h3 : step (.p5, 16 * q + 2) = (.p6, 8 * q + 2) := by
+    apply Prod.ext
+    · rfl
+    · simp only [step, shortcut, impulse]
+      split <;> omega
+  have h4 : step (.p6, 8 * q + 2) = (.p0, 4 * q) := by
+    apply Prod.ext
+    · rfl
+    · simp only [step, shortcut, impulse]
+      split <;> omega
+  have h5 : step (.p0, 4 * q) = (.p1, 2 * q) := by
+    apply Prod.ext
+    · rfl
+    · simp only [step, shortcut, impulse]
+      split <;> omega
+  have h6 : step (.p1, 2 * q) = (.p2, q) := by
+    apply Prod.ext
+    · rfl
+    · simp only [step, shortcut, impulse]
+      split <;> omega
+  constructor
+  · simp only [run, h0, run, h1, run, h2, run, h3, run, h4, run, h5, run, h6, run]
+  · intro k
+    apply safe_run
+    simp [Safe, height]
+    omega
+
 /-- The exact all-even normalized period, proved directly in signed physical coordinates. -/
 theorem seven_step_pump (p : Phase) (v : Int) :
     run (launch p (128*v)) 7 = launch p (243*v) := by
