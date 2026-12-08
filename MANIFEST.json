@@ -208,6 +208,11 @@
       "sha256": "678ffff0b9577ac50a52b866b47dff97718633fb2a8bb8ab2107c438a7add1e1"
     },
     {
+      "path": "certificates/frontier/affine_root/full_review.py",
+      "bytes": 8221,
+      "sha256": "b3e0c6bf91e7251857c0e403520ea76b578cd5e8c6dc2d8764cf04ccbd84d2f7"
+    },
+    {
       "path": "certificates/frontier/affine_root/independent_review.py",
       "bytes": 7677,
       "sha256": "f37181ca9decf836eaf4422e86bc4f2f121eca61e672547053bed7663ac4da41"
