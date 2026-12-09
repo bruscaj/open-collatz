@@ -3494,8 +3494,8 @@
     },
     {
       "path": "lean/frontier/FamilyCoverTheory.lean",
-      "bytes": 33220,
-      "sha256": "450512e372bd03aff278ca74252fde0f8d1f843c7c0741ca3821d131f1a96d58"
+      "bytes": 34824,
+      "sha256": "ff1343f82a08b6a7ec0a5446d873a80399d538e28c3f3128dfb39d93db6684e5"
     },
     {
       "path": "lean/frontier/FrontierAdversarial.lean",
@@ -3509,8 +3509,8 @@
     },
     {
       "path": "lean/frontier/Inventory.lean",
-      "bytes": 36254,
-      "sha256": "3ab5060fbbd135d0701ecc7b9f5d37347e0332db747af13b47ae9f4132bab07c"
+      "bytes": 36304,
+      "sha256": "ac86d6c7fa91c9f67646cdd9bd8021b2b951e4919860edf763877c4045ad780a"
     },
     {
       "path": "lean/frontier/PeriodComposition.lean",
@@ -3544,8 +3544,8 @@
     },
     {
       "path": "lean/inventory.json",
-      "bytes": 710143,
-      "sha256": "626eed79c45a8d6464fa1c64515a70170c8fa882d938ac7138ac8f9f6096715f"
+      "bytes": 695895,
+      "sha256": "10ddf23c14d4fa45244a32edfa9e908cefa3d02d3e09f6a659e33d1c19b4f6f1"
     },
     {
       "path": "lean/inverse/Audit.lean",
@@ -3739,8 +3739,8 @@
     },
     {
       "path": "lean/verify.py",
-      "bytes": 11356,
-      "sha256": "8fe057c4152744deb153366698234d83176ecb32079e4207df5cbccf29d275fb"
+      "bytes": 12421,
+      "sha256": "3ec08fd9fff02b0e22a110814c290f96ed84ce900d39c84781a0ca8dc8211cb0"
     },
     {
       "path": "library/README.md",
