@@ -4674,8 +4674,8 @@
     },
     {
       "path": "scripts/refresh-site-snapshot.py",
-      "bytes": 2961,
-      "sha256": "e93ff86d5793ee922310a3b895d5819fa7030e0df49defd4e4b5eeca68913e7c"
+      "bytes": 2976,
+      "sha256": "d63dc132445affcf858030a7ad660f1b931ca35a3f9d49dd3fa7a5533d967651"
     },
     {
       "path": "scripts/refresh_manifest.py",
@@ -4694,8 +4694,8 @@
     },
     {
       "path": "scripts/test_refresh_site_snapshot.py",
-      "bytes": 2633,
-      "sha256": "d258e38a2650847d08553521dca86cfde3c7befaf4ece11d349460433e1d61cb"
+      "bytes": 3404,
+      "sha256": "e5617ac57c58a2ce84933e7a387f5245722f1c6aa26b6805beb6157573048956"
     },
     {
       "path": "scripts/test_scoped_ci.py",

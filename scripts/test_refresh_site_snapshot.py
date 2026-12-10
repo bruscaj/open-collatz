@@ -17,6 +17,20 @@ class SnapshotTests(unittest.TestCase):
                 'views': {'issues': [], 'pulls': [], 'releases': [], 'claims': {'claims': []}},
                 'comments': [], 'contributors': []}
 
+    def test_pull_snapshot_requests_most_recent_updates_first(self):
+        def response(endpoint):
+            if endpoint.endswith('/commits/main'):
+                return {'sha': 'a' * 40}
+            if '/contents/claims.json?' in endpoint:
+                return {'content': base64.b64encode(b'{"claims": []}').decode()}
+            if '/pulls?' in endpoint:
+                return [{'number': 119}] if 'direction=desc' in endpoint else [{'number': 1}]
+            return []
+        with patch.object(module, 'api', side_effect=response) as api:
+            result = module.build_snapshot()
+        self.assertEqual(result['views']['pulls'], [{'number': 119}])
+        api.assert_any_call(module.REPO + '/pulls?state=all&sort=updated&direction=desc&per_page=100')
+
     def test_preview_never_writes(self):
         with patch.object(module, 'api', return_value={'sha': 'original'}) as api, \
              patch.object(module, 'build_snapshot', return_value=self.snapshot()):
