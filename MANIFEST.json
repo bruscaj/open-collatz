@@ -203,6 +203,31 @@
       "sha256": "40677aac594c57f04ac4d58f218fbb1f9a53919f1a440288fa771cc0438b6af4"
     },
     {
+      "path": "certificates/frontier/affine_root/REVIEW.md",
+      "bytes": 2004,
+      "sha256": "b126e08d9f50c51c873cffa0f442169e5ffbe1d98ece2600606519e00c004d36"
+    },
+    {
+      "path": "certificates/frontier/affine_root/block_partition.py",
+      "bytes": 7605,
+      "sha256": "7ff16cb207eacc1048ee39af4da12e1d0280eeae3390d16bc5d749a57f47ee13"
+    },
+    {
+      "path": "certificates/frontier/affine_root/full_review.py",
+      "bytes": 10869,
+      "sha256": "c923a63d5702bfe0b902510c084ba0918456c38e80b8a3e6488d05a83d5d3d86"
+    },
+    {
+      "path": "certificates/frontier/affine_root/independent_review.py",
+      "bytes": 8601,
+      "sha256": "f0e2cea4947303de9bff4275dd023341ed7322682e8b95ec001101c591b37b9a"
+    },
+    {
+      "path": "certificates/frontier/affine_root/test_review_controls.py",
+      "bytes": 2330,
+      "sha256": "89b2beaa3acd1c0ef0b45d1b2d4aaf94767e6d0a7c3f4adf74db6a197a60e36b"
+    },
+    {
       "path": "certificates/frontier/affine_root/verification.json",
       "bytes": 1794,
       "sha256": "821ea9f4bef33ee99182185e587f3aa271684d9b8fac83e8c29b579945ec0de7"
@@ -3779,8 +3804,8 @@
     },
     {
       "path": "library/literature/current-work.md",
-      "bytes": 114565,
-      "sha256": "c00eb4993700e319a1d4e88f354caf0839fbbcc433ee539621043938592e39bf"
+      "bytes": 118429,
+      "sha256": "5a52e27769aeff3589215a6ea61647db9dd14b85d6805c8e2e39d520c9ced99c"
     },
     {
       "path": "library/literature/cycle-formalization-review.md",
@@ -4679,8 +4704,8 @@
     },
     {
       "path": "scripts/verify.py",
-      "bytes": 17446,
-      "sha256": "dddb2ee57bc674003016bacde724dcf792cc371d93c72a9a8a14dff9c70463cb"
+      "bytes": 18332,
+      "sha256": "fd775775abc1751859d628ec4ad1aaf76245e993587f616e055bffc3af5c2014"
     },
     {
       "path": "scripts/verify_research_drafts.py",
