@@ -102,3 +102,7 @@ The single Exploration entry on Home includes three optional question cards (ord
 ## First-contribution discovery
 
 The Community page's `#first-contribution` route points directly to the live GitHub `good first issue` filter, the existing feedback/pilot issue and the canonical local preflight guide. The historical starter examples remain learning or review routes, not available assignments. Do not hardcode a list of supposedly unclaimed tasks into the website or require an agent to begin. The live filter is an entry point, not a reservation. These static links deliberately do not depend on the cached issues feed.
+
+## Finite stopping-time explorer
+
+`stopping-time.html` compares exact all-prefix coefficient survival with endpoint-only survival for the classical shortcut map. It counts complete parity blocks using BigInt dynamic programming through 256 ticks; the log plot and percentages are approximate renderings of exact counts. It does not model actual first descent or global convergence. The pinned source laboratory supplies the mathematical definitions and credit. The optional static example remains accessible without JavaScript. Both configured browser projects include its exhaustive-count and user-journey tests.
