@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data: blob:; connect-src 'self' https://api.github.com https://raw.githubusercontent.com; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f7f7f5">
+<meta name="description" content="A source-linked reading guide to classical Collatz stopping times, descent, orbit minima and open questions.">
+<title>Stopping times, descent and orbit minima · Open Collatz</title>
+<link rel="icon" href="favicon-v3.png" type="image/png">
+<link rel="stylesheet" href="style.css?v=parity-atlas-1">
+<link rel="stylesheet" href="topic-reading.css?v=1">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="shell top">
+<a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a>
+<nav aria-label="Main navigation"><a href="./">Home</a><a href="library.html" aria-current="location">Library</a><a href="research.html">Research</a><a href="papers.html">Papers</a><a href="forum.html">Forum</a><a href="contribute.html">Community</a></nav>
+<a class="repo" href="https://github.com/bruscaj/open-collatz">GitHub ↗</a>
+</header>
+<main id="main" class="section shell topic-reading" data-source-revision="817b2d13a170527ebb2b451e9994eb6e2522457b" data-source-blob="7f0038c3ad82d6c1ee0653cc0d0724c92e869498" data-source-path="library/topics/stopping-times-and-descent.md">
+<p class="quickstart-note"><a href="library.html#topics">Mathematical library</a> / Classical dynamics</p>
+<div class="section-title"><h1>Stopping times, descent and orbit minima</h1></div>
+<nav class="library-jump" aria-label="Reading guide sections"><a href="#the-question">The question</a><a href="#four-quantities-that-are-not-interchangeable">Four quantities that are not interchangeable</a><a href="#exact-finite-information-and-its-limit">Exact finite information and its limit</a><a href="#density-and-orbit-minima">Density and orbit minima</a><a href="#what-remains-open-and-where-to-investigate">What remains open and where to investigate</a><a href="#sources-evidence-and-contribution">Sources, evidence and contribution</a></nav>
+<article class="topic-prose" aria-label="Stopping times, descent and orbit minima">
+<p><strong>Library reading pilot, 11 December 2026.</strong> Classical positive-integer Collatz only. Editorial synthesis based on the existing theorem cards, source-linked literature and public research records at main revision afffcb459fb6db6be4065d8844cdac3f3240a8ec. New source checks are stated below. This is not a new theorem, full proof audit, current record claim or independent human review. Material AI assistance used.</p>
+<h2 id="the-question">The question</h2>
+<p>How far down must a Collatz orbit travel, and how long does it take? The conjecture would follow if every integer greater than 1 eventually fell strictly below its starting value. Results about almost all starts are substantial, but they are not that universal statement.</p>
+<p><a href="https://github.com/bruscaj/open-collatz/blob/817b2d13a170527ebb2b451e9994eb6e2522457b/library/topics/classical-dynamics.md">Classical dynamics</a> introduces the ordinary and shortcut maps. Here use the shortcut map T: halve an even integer, and replace an odd integer n by (3n+1)/2. Let M(n) be the minimum over the entire orbit, including time zero. For positive integers this minimum exists. It is also the ordinary orbit minimum, since the extra ordinary odd-step values exceed their inputs.</p>
+<h2 id="four-quantities-that-are-not-interchangeable">Four quantities that are not interchangeable</h2>
+<p>For n &gt; 1, use positive shortcut time k except that the minimum includes time zero. An unattained stopping event has time infinity.</p>
+<div class="topic-table" role="region" aria-label="Four quantities that are not interchangeable table, scroll if needed" tabindex="0"><table aria-label="Four quantities that are not interchangeable">
+<thead>
+<tr>
+<th scope="col">Quantity</th>
+<th scope="col">Definition</th>
+<th scope="col">What it answers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Coefficient stopping time</td>
+<td>First k with 3^g &lt; 2^k, where g counts odd inputs up to k</td>
+<td>When the multiplicative part first contracts</td>
+</tr>
+<tr>
+<td>First descent</td>
+<td>First k with T^k(n) &lt; n</td>
+<td>When the actual orbit first falls below its launch</td>
+</tr>
+<tr>
+<td>Total stopping time</td>
+<td>First visit to 1 (including time zero for n=1)</td>
+<td>How long convergence takes, if it occurs</td>
+</tr>
+<tr>
+<td>Orbit minimum M(n)</td>
+<td>Minimum of all T^k(n), k &gt;= 0</td>
+<td>How low the orbit ever gets</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>For a fixed legal parity word, T^k(n)=(A n+B)/D with A=3^g, D=2^k and B nonnegative. Thus actual descent implies coefficient contraction, but not conversely at an arbitrary endpoint. At the first coefficient crossing the additive offset still needs to be controlled; this is the separate first-crossing question associated with Terras. The conjecture that first crossing coincides with first descent does not by itself force a crossing to exist.</p>
+<p>Example: 7 → 11 → 17 → 26 → 13 → 20 → 10 → 5 → 8. At tick 7 the coefficient is 81/128 and the height is 5; at tick 8 the coefficient is 243/256 and the height is 8. First descent and first coefficient crossing both occur at tick 7, while the next endpoint illustrates why contraction and height are different. This example follows the <a href="https://github.com/bruscaj/open-collatz/blob/817b2d13a170527ebb2b451e9994eb6e2522457b/library/literature/stopping-time-lab.md">existing laboratory</a>, which attributes it to Rozier and Terracol. No interaction is needed to follow the example.</p>
+<p>Universal first descent for all n&gt;1 is equivalent to convergence by strong induction: a smaller positive integer already has a route to 1. Density-one first descent cannot be used in that induction, since the smaller landing value could be exceptional.</p>
+<h2 id="exact-finite-information-and-its-limit">Exact finite information and its limit</h2>
+<p>Every length-k shortcut input-parity word selects one residue class modulo 2^k. To see the lifting mechanism, take a class at precision j. Its two lifts differ by 2^j at launch; at time j their images differ by the odd integer 3^g. The lifts therefore give opposite next parities. This proves the finite bijection inductively, with the empty word as base. See <a href="https://github.com/bruscaj/open-collatz/blob/817b2d13a170527ebb2b451e9994eb6e2522457b/library/literature/classical-theorems.md#finite-first-descent-and-parity-coding--terras-and-everett">Terras and Everett in the theorem cards</a> and Korec's Lemma 1 for the established classical result.</p>
+<p>In a full residue block, word counts are exact. For example, among the 16 words of length 4, three have coefficient at least one at every prefix, five have coefficient at least one at the endpoint, and two crossed earlier but later recovered. These are finite residue counts, not an independence assertion for the infinite orbit of a particular integer. The <a href="https://github.com/bruscaj/open-collatz/blob/817b2d13a170527ebb2b451e9994eb6e2522457b/library/literature/stopping-time-lab.md">laboratory</a> gives the dynamic program and actual-height thresholds on parity rays.</p>
+<p>There is no uniform inference from a very small survivor fraction of a huge complete residue block to absence of surviving small positive starts. A complete residue calculation and a bound on an incomplete prefix of the integers are distinct mathematical tasks.</p>
+<h2 id="density-and-orbit-minima">Density and orbit minima</h2>
+<p>Natural density measures the fraction of integers up to X in a set as X tends to infinity. Logarithmic density weights each integer n by 1/n, normalized by the harmonic sum up to X. A natural-density-one conclusion implies a logarithmic-density-one conclusion, but the converse is not automatic.</p>
+<p>The following are selected landmarks, not an assertion that all later improvements have been verified or covered. The <a href="https://github.com/bruscaj/open-collatz/blob/817b2d13a170527ebb2b451e9994eb6e2522457b/library/literature/classical-theorems.md">theorem cards</a> remain the maintained statement-level source within Open Collatz.</p>
+<div class="topic-table" role="region" aria-label="Density and orbit minima table, scroll if needed" tabindex="0"><table aria-label="Density and orbit minima">
+<thead>
+<tr>
+<th scope="col">Source</th>
+<th scope="col">Mathematical scope</th>
+<th scope="col">Limit to retain</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Terras (1976) and Everett (1977)</td>
+<td>First descent holds on a set of natural density one; exact finite parity coding supports finite counts.</td>
+<td>Does not eliminate individual non-descending starts. The primary Terras/Everett articles were not re-audited in this pass; Korec corroborates the attribution.</td>
+</tr>
+<tr>
+<td><a href="https://dml.cz/handle/10338.dmlcz/133225">Korec, Theorem 1 (1994)</a></td>
+<td>For every fixed c &gt; log(3)/log(4), M(n) &lt; n^c on a natural-density-one set.</td>
+<td>No fixed bounded target, endpoint equality or universal convergence. Theorem page inspected on 11 December 2026; proof not fully audited.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1017/fmp.2022.8">Tao, Theorem 1.3 (2022)</a></td>
+<td>For each function f tending to infinity, M(n) &lt; f(n) on a logarithmic-density-one set.</td>
+<td>The exceptional set can depend on f; no universal or fixed absolute threshold is asserted by this theorem. Published statement inspected on 11 December 2026.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2402.03276">Inselmann, arXiv:2402.03276</a></td>
+<td>Author manuscript reports M(n) &lt;= n^epsilon for every fixed epsilon&gt;0 for natural-density-almost every n, using a logarithmic-time trajectory approximation.</td>
+<td>Manuscript statement inspected on 11 December 2026; version-of-record status and full proof not independently audited here. Do not identify this with arbitrary diverging thresholds in logarithmic density.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/math/0103054">Applegate–Lagarias (2003)</a></td>
+<td>Infinitely many convergent starts have total stopping time greater than 6.14316 log n, in shortcut steps (natural logarithm).</td>
+<td>A lower bound for a family of convergent starts, not an upper bound for all starts. Existing card records abstract-level inspection, not numerical replay.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The fixed-power and arbitrary-diverging-threshold results compare different thresholds and different measures. Neither implies the other merely by ordering their publication dates. See <a href="https://github.com/bruscaj/open-collatz/blob/817b2d13a170527ebb2b451e9994eb6e2522457b/library/literature/current-work.md">current external work</a> for versioned newer reports and assessment tasks; do not treat the table as the latest bound leaderboard.</p>
+<p>A particularly difficult step in proving stronger statements is controlling the distribution after a trajectory segment: a set of typical launches is not automatically a typical set of landing values. Tao's first-passage and transport arguments address this issue in a specific logarithmic measure; an attempted composition must prove the corresponding transport property rather than assume fresh independent samples.</p>
+<h2 id="what-remains-open-and-where-to-investigate">What remains open and where to investigate</h2>
+<div class="topic-table" role="region" aria-label="What remains open and where to investigate table, scroll if needed" tabindex="0"><table aria-label="What remains open and where to investigate">
+<thead>
+<tr>
+<th scope="col">Question or investigation</th>
+<th scope="col">Next useful mathematical check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Universal first descent and total convergence</td>
+<td>Find an argument controlling all remaining starts; distinguish a finite verification range, almost-all estimate and universal proof.</td>
+</tr>
+<tr>
+<td>First coefficient crossing versus actual descent</td>
+<td>Read the scoped <a href="https://github.com/bruscaj/open-collatz/blob/817b2d13a170527ebb2b451e9994eb6e2522457b/certificates/research_migration/classical_first_descent/README.md">local draft and exact checker</a>, which claims equality when a first crossing occurs by tick 4096. Check hypotheses, envelope and finite replay against the original literature. No new acceptance or novelty is claimed here.</td>
+</tr>
+<tr>
+<td>Stronger orbit-minimum estimates</td>
+<td>Compare the measure, thresholds, exceptional sets and proof dependencies of published results and newer reports in <a href="https://github.com/bruscaj/open-collatz/blob/817b2d13a170527ebb2b451e9994eb6e2522457b/library/literature/current-work.md">current work</a>. Check source versions before claiming a frontier improvement.</td>
+</tr>
+<tr>
+<td>Exceptional components</td>
+<td>Read the <a href="https://github.com/bruscaj/open-collatz/blob/817b2d13a170527ebb2b451e9994eb6e2522457b/research/programs/ordinary-components/LOGIC_AND_BASELINES.md">ordinary-component logical baselines</a> and <a href="https://github.com/bruscaj/open-collatz/blob/817b2d13a170527ebb2b451e9994eb6e2522457b/research/programs/ordinary-components/LEADERBOARD.md">target catalogue</a>. Every nontrivial full-component minimum has no first descent, so the exceptional representative set has natural density zero by Terras/Everett. Density zero does not imply a finite number of components: infinitely many sparse representatives of two types are consistent with that bound alone. This is a logical limitation, not a construction of Collatz counterexamples.</td>
+</tr>
+<tr>
+<td>Total stopping-time growth</td>
+<td>Check the exact clock, lower bound and computational evidence in <a href="https://github.com/bruscaj/open-collatz/issues/122">the existing first-contribution review</a>. Check current activity before choosing work; a linked issue is not an assignment.</td>
+</tr>
+</tbody>
+</table>
+</div>
+<h2 id="sources-evidence-and-contribution">Sources, evidence and contribution</h2>
+<ul>
+<li><a href="https://github.com/bruscaj/open-collatz/blob/817b2d13a170527ebb2b451e9994eb6e2522457b/library/literature/results.md">Established result landscape</a> and <a href="https://github.com/bruscaj/open-collatz/blob/817b2d13a170527ebb2b451e9994eb6e2522457b/library/literature/bibliography.md">annotated bibliography</a>: broader historical context and references.</li>
+<li><a href="https://github.com/bruscaj/open-collatz/blob/817b2d13a170527ebb2b451e9994eb6e2522457b/library/literature/classical-theorems.md">Classical theorem cards</a>: statement-level evidence and source boundaries. <a href="https://github.com/bruscaj/open-collatz/blob/817b2d13a170527ebb2b451e9994eb6e2522457b/library/literature/stopping-time-lab.md">Stopping-time laboratory</a>: finite exact computations and additional literature.</li>
+<li><a href="https://github.com/bruscaj/open-collatz/blob/817b2d13a170527ebb2b451e9994eb6e2522457b/library/literature/current-work.md">Current external work</a>: recent reports, corrections and review leads, not accepted local claims.</li>
+<li><a href="https://github.com/bruscaj/open-collatz/blob/817b2d13a170527ebb2b451e9994eb6e2522457b/docs/research-priorities.md">Research priorities</a> and <a href="https://github.com/bruscaj/open-collatz/blob/817b2d13a170527ebb2b451e9994eb6e2522457b/docs/open-questions.md">open questions</a>: select a bounded mathematical review or investigation; <a href="https://github.com/bruscaj/open-collatz/blob/817b2d13a170527ebb2b451e9994eb6e2522457b/community/review.md">community review</a> explains what counts as evidence.</li>
+</ul>
+<p>This guide is an editorial crosswalk, not a second claim registry or proof source. If a source changes or a mathematical statement is corrected, update the authoritative card or record first, then update this guide and its public reading view. Useful contributions include better source correspondence, a proof-step audit, a corrected example, an obstruction to a proposed inference, or a comparison between exact statements. No interactive tool, Lean installation or PR is required simply to read.</p>
+</article>
+<nav class="library-jump" aria-label="Related research and reading"><a href="research.html#open-questions">Open questions</a><a href="counterexamples.html">Counterexample structure</a><a href="literature.html#reading">Independent literature</a><a href="contribute.html#review">Review a result</a><a href="library.html#topics">Return to topics</a></nav>
+<p class="quickstart-note topic-provenance">Generated from the maintained Markdown guide. <a href="https://github.com/bruscaj/open-collatz/blob/817b2d13a170527ebb2b451e9994eb6e2522457b/library/topics/stopping-times-and-descent.md">Exact source revision 817b2d13a170 ↗</a> · <a href="https://github.com/bruscaj/open-collatz/blob/main/library/topics/stopping-times-and-descent.md">Current source on main ↗</a>. A source revision identifies the editorial text, not an independent proof certification.</p>
+</main>
+<footer class="shell footer"><span>Open-Collatz contributors</span><nav aria-label="Project links"><a href="contribute.html#about">About</a><a href="https://github.com/bruscaj/open-collatz/blob/main/.github/CONTRIBUTING.md">Contributor guide ↗</a><a href="https://github.com/bruscaj/open-collatz">GitHub</a></nav></footer>
+</body>
+</html>
