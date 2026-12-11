@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Compare exact finite parity-word first-passage and endpoint counts for the classical shortcut Collatz map.">
+<title>Stopping-time laboratory · Open Collatz</title>
+<link rel="icon" href="favicon-v3.png" type="image/png">
+<link rel="stylesheet" href="style.css?v=exploration-home-1">
+<style>
+#stopping-controls {display:flex;flex-wrap:wrap;align-items:end;gap:.75rem;margin-block:1rem}
+#stopping-controls[hidden],#stopping-result[hidden] {display:none!important}
+#stopping-controls label {display:block}
+#stopping-horizon {display:block;width:8rem;max-width:100%;min-height:44px;padding:.4rem;font:inherit}
+#stopping-controls button {min-height:44px}
+#stopping-summary {overflow-wrap:anywhere;padding-inline-start:1.3rem}
+#stopping-plot {margin:1rem 0;max-width:42rem}
+#stopping-plot svg {display:block;width:100%;height:auto}
+#stopping-table {overflow:auto;max-width:100%;border:1px solid var(--line,#aaa);margin-block:1rem}
+#stopping-table:focus-visible {outline:2px solid currentColor;outline-offset:3px}
+#stopping-table table {border-collapse:collapse;font-variant-numeric:tabular-nums;min-width:max-content}
+#stopping-table th,#stopping-table td {padding:.5rem;text-align:right;border-bottom:1px solid var(--line,#aaa)}
+#stopping-table caption {text-align:left;padding:.5rem}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="shell top">
+<a class="brand" href="./"><span class="brand-mark" aria-hidden="true">↝</span>Open Collatz</a>
+<nav aria-label="Main navigation"><a href="./">Home</a><a href="library.html">Library</a><a href="research.html">Research</a><a href="papers.html">Papers</a><a href="forum.html">Forum</a><a href="contribute.html">Community</a></nav>
+<a class="repo" href="https://github.com/bruscaj/open-collatz">GitHub ↗</a>
+</header>
+<main id="main" class="section shell">
+<p class="quickstart-note"><a href="explore.html">Exploration</a> / Stopping-time laboratory</p>
+<h1>First passage is not endpoint contraction</h1>
+<p>For the classical shortcut map, halve an even input or send an odd input n to (3n + 1)/2. After k ticks with g odd inputs, the affine coefficient is 3<sup>g</sup>/2<sup>k</sup>. A coefficient below one is not by itself a guarantee of actual height descent: the affine offset also matters.</p>
+<p>Count the words whose coefficient has never fallen below one, and compare with those whose coefficient is at least one at the final tick. The difference counts words that crossed earlier and recovered by the endpoint.</p>
+<h2 class="subheading">Exact finite parity counts</h2>
+<p id="stopping-scope">Every length-k parity word represents one residue class modulo 2<sup>k</sup>. These counts describe uniform complete residue blocks, not independent infinite orbit steps, probabilities of global convergence, or actual first-descent times. The calculation uses integer arithmetic and is bounded to 256 ticks.</p>
+<form id="stopping-controls" hidden novalidate>
+<label for="stopping-horizon">Horizon (1–256 ticks)<input id="stopping-horizon" inputmode="numeric" type="text" value="8" aria-describedby="stopping-status"></label>
+<button class="button" type="submit">Calculate</button>
+</form>
+<p id="stopping-status" role="status" aria-live="polite"></p>
+<div id="stopping-result" hidden>
+<h3>At the selected horizon</h3>
+<ul id="stopping-summary"></ul>
+<figure id="stopping-plot"><svg id="stopping-chart" viewBox="0 0 360 200" role="img" aria-label="Logarithmic comparison of all-prefix and endpoint survival fractions"></svg><figcaption>Fraction of length-k words (logarithmic vertical scale). Solid line: never crossed. Dashed line: endpoint at least one. Exact values are in the table.</figcaption></figure>
+<p>Scroll the exact-count table horizontally if needed. Each row has its own denominator 2<sup>k</sup>; first crossing means the coefficient first becomes strictly less than one at that tick.</p>
+<div id="stopping-table" role="region" aria-label="Exact parity-word counts by horizon" tabindex="0"><table><caption>Exact integer counts</caption><thead><tr><th scope="col">Ticks</th><th scope="col">All words</th><th scope="col">Never crossed</th><th scope="col">Endpoint ≥ 1</th><th scope="col">Recovered</th><th scope="col">First crossing now</th></tr></thead><tbody id="stopping-rows"></tbody></table></div>
+</div>
+<h2 class="subheading">Worked example (no JavaScript needed)</h2>
+<p>At four ticks there are 16 words: 3 never cross below one, 5 end at or above one, and 2 crossed earlier but recovered. The other 11 end below one. One recovered word is 0111: the coefficient after the first tick is 1/2, but after four ticks it is 27/16.</p>
+<p>Actual heights can behave differently again. Starting at 7, the shortcut trajectory reaches 5 after seven ticks, then 8 after eight ticks. The eighth coefficient is 243/256, yet the height is above 7. This is not a failure of first descent at the first coefficient crossing.</p>
+<h2 class="subheading">Reproduce the mathematics</h2>
+<p>The count propagates surviving prefixes by their number of odd inputs, rejecting any extension with 3<sup>g</sup> &lt; 2<sup>k</sup>. Endpoint counts use the unrestricted binomial counts. See the <a href="https://github.com/bruscaj/open-collatz/blob/afffcb459fb6db6be4065d8844cdac3f3240a8ec/library/literature/stopping-time-lab.md">pinned stopping-time laboratory and literature credits ↗</a> for the recurrence, actual-descent thresholds, and scope limits. This tool illustrates classical mathematics, not a new theorem.</p>
+<p><a href="library.html#parity-lab">Inspect an individual parity family ↗</a> · <a href="explore.html">Return to Exploration</a></p>
+</main>
+<footer class="shell footer"><span>Open-Collatz contributors</span><nav aria-label="Project links"><a href="contribute.html#about">About</a><a href="https://github.com/bruscaj/open-collatz">GitHub</a></nav></footer>
+<script type="module" src="stopping-time-ui.mjs"></script>
+</body>
+</html>
