@@ -45,6 +45,8 @@ Try another initial value using the [existing browser explorer](https://opencoll
 
 For prior research, see [the existing source guide](../../docs/research-directions.md#classical-3n--1-dynamics). In particular, its discussion of almost-all behavior, stopping-time conjectures, and bounded verification gives examples of useful results that are not universal capture theorems. The [Lagarias survey](https://arxiv.org/abs/2111.02635) is an introduction to the classical problem and variants. Use original sources for exact theorem statements.
 
+For a coherent next reading, see [stopping times, descent and orbit minima](stopping-times-and-descent.md), which separates the known density results from open universal descent and total stopping questions. The browser exercise above is optional.
+
 ## Connections within Open Collatz
 
 - [Periodic forcing](../../docs/general/periodic-forcing.md) uses a prescribed phase and impulse schedule. Do not identify its clock, safe domain or capture target with the ordinary map.
