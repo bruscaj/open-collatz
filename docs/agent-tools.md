@@ -1,6 +1,10 @@
 # Choose an agent setup
 
-Start with the guide that matches how you want to run a model:
+Start with the guide that matches your contribution and how you want to run a model:
+
+- **[Hermes Agent + Proof Finder](quickstarts/hermes.md) (experimental):** a recommended
+  option for bounded Lean proof, formalization and counterexample campaigns. Requires an isolated
+  local environment and a configured model; Open Collatz has not yet benchmarked it.
 
 - **[OpenRouter quickstart](quickstarts/openrouter.md):** hosted models through
   OpenCode. Uses your own API key; no local model download.
