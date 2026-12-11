@@ -17,7 +17,7 @@ Use the [community development roadmap](../community/ROADMAP.md) for long-term p
 | Reproduce a paper, certificate or release check | [Reproduction and verification](reproduce.md) |
 | Find the plan, current maintenance decisions or branch policy | [Development roadmap](../community/ROADMAP.md) · [Maintenance ledger](project-admin-progress.md) · [Branch policy](branch-policy.md) |
 | Check Lean coverage or take on a formalization task | [Formalization progress](formalization/README.md) |
-| Set up hosted or local AI | [OpenRouter](quickstarts/openrouter.md) · [Ollama](quickstarts/ollama.md) |
+| Choose an AI research setup | [Agent tools](agent-tools.md) · [Hermes Proof Finder (experimental)](quickstarts/hermes.md) · [OpenRouter](quickstarts/openrouter.md) · [Ollama](quickstarts/ollama.md) |
 | Use an AI assistant to navigate or contribute | [AI contributor guide](ai-contributors.md) and [handoff template](agent-handoff.md) |
 
 ## Research tracks

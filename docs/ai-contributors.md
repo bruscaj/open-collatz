@@ -18,6 +18,9 @@ The [distributed contribution pilot](volunteer-compute.md) is disabled; it is no
 
 ## Tools and shared work
 
+For a scoped Lean theorem or formal disproof, consider the experimental
+[Hermes Agent + Proof Finder quickstart](quickstarts/hermes.md). It is not required,
+and the [pilot protocol](hermes-pilot.md) distinguishes source review from live testing.
 Choose the [OpenRouter quickstart](quickstarts/openrouter.md) for hosted models
 or the [Ollama quickstart](quickstarts/ollama.md) for a local model. If you already
 have an agent, go straight to [your first task](quickstarts/first-task.md). Read [how to coordinate attempts](agent-coordination.md)
