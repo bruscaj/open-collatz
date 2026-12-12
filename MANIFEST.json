@@ -3784,13 +3784,13 @@
     },
     {
       "path": "library/literature/README.md",
-      "bytes": 5868,
-      "sha256": "f6535f7d8ad43998f09ba17edfdc5700be140bd69b0e0c2a27b905f6454b9037"
+      "bytes": 5924,
+      "sha256": "918f142ffb4f76fa75a86d4d0f870971cfcaca11264f200fee1b6cc814f1391b"
     },
     {
       "path": "library/literature/bibliography.md",
-      "bytes": 31161,
-      "sha256": "8d0c37cf0a29d59835cbf93543edf616e375a2f2a7bdc54648fb97691390e2ea"
+      "bytes": 36142,
+      "sha256": "79cbf37fa59a35158039e1b8903a7f5a747af0f061756299cdf48d31d9760323"
     },
     {
       "path": "library/literature/classical-theorems.md",
@@ -3799,13 +3799,13 @@
     },
     {
       "path": "library/literature/coverage.md",
-      "bytes": 7890,
-      "sha256": "802a4a328c561a405e2afa802f7d06f4e2c7b9032c0a7355be25419c28369472"
+      "bytes": 8503,
+      "sha256": "66b2fb7a1330254924d5f3edf0d6630a00727e787aa68e07bbd7dedb8f43e6ee"
     },
     {
       "path": "library/literature/current-work.md",
-      "bytes": 9295,
-      "sha256": "cb423dd5a98cd027a1aaabd5c979650ab2326476579544d17c452a02abed5a6f"
+      "bytes": 179847,
+      "sha256": "dc5bd6510ccbb893f891585dcd8711ff65d3d2c3c593a92c6991ed2b66b1176c"
     },
     {
       "path": "library/literature/cycle-formalization-review.md",
