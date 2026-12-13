@@ -89,6 +89,20 @@ The earlier exact-head browser run at 3a8d12eb1a5b655ccf3d0c031305a2844cb6e7e6 p
 
 On the deployed #101 source, the Community page still gave the older shrink-lap, merger and recurrence examples disproportionate prominence; their implementation work is now in #30. The latest available scheduled data snapshot at inspection did not contain the two new classical review issues #122 and #123. Rather than maintain another stale task list, the new Home link leads to a static Community section with the live GitHub starter label filter, pilot feedback, and the merged task-specific verification guide (#120). Existing example and agent routes are preserved and their review/learning purpose clarified. A 320px no-JavaScript regression checks the route and destinations in both configured browsers; execution awaits CI. This is source inspection and a proposed simulated test, not a human usability study or live external form test. No source data, generated catalogue, dependency, automation, proof status or agent permission changed.
 
+## Knowledge-first reading pilot — 11 December 2026
+
+The source guide in [#141](https://github.com/bruscaj/open-collatz/pull/141) passed its exact-head research gate at 817b2d13a170527ebb2b451e9994eb6e2522457b. Source inspection and deployed HTML showed that Library gives interactive experiments prominent routes while the Research descent card primarily sends readers to separate sources. This is a discovery improvement, not a broken production route. Add one static, source-generated reading page to both entry points; preserve the existing navigation, experiments and icon. No new dependency, registry, backend or JavaScript. Source Markdown is canonical; regenerate with `node tools/update-stopping-reading.mjs SOURCE_CHECKOUT FULL_COMMIT_SHA` using the reviewed main revision before release, inspect the diff, refresh the existing site-data bundle and run the full website suite. Do not merge this website candidate before the source guide lands on main. The first trial should ask readers to distinguish the four stopping quantities, compare density conclusions, find an original statement and locate a bounded review task. Automated route tests are not human usability evidence.
+
+Accepted source checkpoint (13 December): [#141](https://github.com/bruscaj/open-collatz/pull/141) merged at `9483a668c936c272de693b92537cc3facf38b941`. The source Markdown blob remains byte-identical (`7f0038c3ad82d6c1ee0653cc0d0724c92e869498`); the accepted tree contains all 13 pinned source link targets (including the guide itself). Reconciled the HTML and test provenance by exact revision substitution; the renderer uses the commit solely for link prefixes, the source attribute and displayed short SHA, so the unchanged source and renderer preserve all other bytes. Native generator execution is blocked by local Git DNS access; require fresh hosted website checks and the documented full bundled snapshot refresh before release. No deployment or human usability test claimed.
+
+
+## Native reading-page regeneration and accepted bibliography — 13 December 2026
+
+Local Git access is now available. In the reading-pilot worktree, ran `node tools/update-stopping-reading.mjs ../oc-main-source 9483a668c936c272de693b92537cc3facf38b941` against the accepted source checkout, then `git diff --exit-code -- stopping-descent.html`: the native generator reproduced the current page without changes. This resolves the native-generation limitation recorded above; it does not supply human usability evidence.
+
+Also ran the existing `node tools/update-literature.mjs ../oc-main-source 18740962bd1271908032a4235423c2481181e234` against the accepted #133 bibliography. The static literature page now contains all 85 source entries in 15 groups. The generator and reading routes are unchanged. Updated the existing regression expectations and README to the new immutable source pin and counts. Exact regenerated-output comparison passed; all 85 reference IDs are unique and agree in order with the source, all 15 unique pinned source paths exist, and the inspected inaccessible-primary, AI-authored and finite-census-only entries retain their stated evidence limits. Editorial inclusion does not validate those manuscripts.
+
+Verification at this checkpoint: both generator modules and the changed literature test pass `node --check`; `git diff --check` passes. Using the existing Playwright tests with a temporary local configuration on port 8766 to avoid another worktree's test server, ran the three source-only tests matching `source-pinned topic renderer|literature generator|literature source snapshot` in the Chromium project: all three passed. These tests do not launch a browser. The temporary configuration is not part of the change. Full browser checks, the complete bundled snapshot refresh and reconciliation with the #136 functional repair remain release work for the integration owner. No deployment or actual participant trial is claimed by this checkpoint.
 
 ### Recent pull snapshot release candidate — 13 December 2026
 
@@ -112,3 +126,23 @@ download was unavailable, so no fresh local browser pass is claimed. Require the
 new candidate's hosted Website checks before release; the earlier run
 48083967718 passed on the previous candidate. Human reader feedback and deployed
 site verification are separate from these checks.
+
+
+## Combined reading release candidate — 13 December 2026
+
+Reconciled accepted #136 at `4f85da03bc583a606b7dac818c87e7d0745f068c`,
+whose exact candidate passed full Website checks in run 49150430888. Kept both
+branches' historical QA notes when resolving their append-only log conflict.
+Reran the native stopping and literature generators from their recorded accepted
+source revisions; both generated pages remained byte-identical. Refreshed every
+bundled snapshot view at 2026-12-13T19:08:41.291698+00:00, pinned to source
+`18740962bd1271908032a4235423c2481181e234`. All 67 claims equal the pinned
+source payload, and the bundle records #136 as merged. CNAME is unchanged.
+
+The unchanged snapshot generator again used the public-HTTPS read adapter for
+its gh-api calls. This does not change repository transport code or imply an
+atomic cross-endpoint snapshot. Native generated-brief/vendor consistency,
+source-only renderer/content tests and diff checks passed. The local browser
+download limitation remains; require fresh full hosted Website checks on the
+combined candidate. No participant feedback or deployed reading-page verification
+is claimed at this source checkpoint.
