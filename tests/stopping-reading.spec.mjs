@@ -3,7 +3,7 @@ import {createRequire} from "node:module";
 import {readFileSync} from "node:fs";
 import {renderTopic} from "../tools/update-stopping-reading.mjs";
 const markdownit=createRequire(import.meta.url)("../vendor/markdown-it/markdown-it.min.js");
-const revision="817b2d13a170527ebb2b451e9994eb6e2522457b",blob="7f0038c3ad82d6c1ee0653cc0d0724c92e869498";
+const revision="9483a668c936c272de693b92537cc3facf38b941",blob="7f0038c3ad82d6c1ee0653cc0d0724c92e869498";
 test("library and community pathways: source-pinned topic renderer",()=>{
  const sample="# Topic\n\n## Evidence\n\n| Result | Scope |\n| --- | --- |\n| One | Finite |\n\n[relative](../literature/results.md#descent-density-and-orbit-minima)\n\n[safe](https://doi.org/10.1016/0001-8708(77)90087-1)\n\n<script>alert(1)</script>\n\n[bad](javascript:alert(1))\n\n![image](https://example.org/a.png)";
  const out=renderTopic(sample,revision,blob,markdownit);
