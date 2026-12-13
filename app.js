@@ -71,7 +71,7 @@ const views = {
     })),
   },
   pulls: {
-    url: `${api}/pulls?state=all&sort=updated&per_page=100`,
+    url: `${api}/pulls?state=all&sort=updated&direction=desc&per_page=100`,
     source: `${repo}/pulls`,
     label: "GitHub pull requests",
     all: "All PR states",
