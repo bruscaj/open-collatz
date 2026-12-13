@@ -163,6 +163,18 @@ def main():
                 run("phase-two affine-root equivalence and block certificates",
                     [py, "certificates/frontier/affine_root/verify.py"],
                     "certificates/frontier/affine_root/verification.json")
+                review = Path("certificates/frontier/affine_root")
+                for optimize in ([], ["-O"]):
+                    suffix = " (optimized Python)" if optimize else ""
+                    run("contributed affine-root link replay" + suffix,
+                        [py, *optimize, review / "independent_review.py", "--samples", "64"])
+                    run("contributed affine-root block replay" + suffix,
+                        [py, *optimize, review / "block_partition.py"])
+                    run("contributed affine-root full review" + suffix,
+                        [py, *optimize, review / "full_review.py", "--capture-bound", "300",
+                         "--laps", "8", "--search-bound", "100000"])
+                    run("contributed affine-root regression controls" + suffix,
+                        [py, *optimize, review / "test_review_controls.py"])
                 run("B1 all-phase ancestor cover and hostile inputs",
                     [py, "certificates/frontier/b1_entry/verify_b1_entry.py"],
                     "certificates/frontier/b1_entry/b1_entry_verification.json")

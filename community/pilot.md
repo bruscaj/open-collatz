@@ -46,7 +46,7 @@ These are proposed candidates, not a second issue queue. Inspect current comment
 | [#22](https://github.com/bruscaj/open-collatz/issues/22) | Independently review the guarded-versus-complementary induction interface. | A scoped human review of the actual proof and hypotheses, or a precise concern. Do not count AI review as independent human review. |
 | [#7](https://github.com/bruscaj/open-collatz/issues/7) | Check the completeness and clarity of the new investigation summary against the public blueprint. | A source-linked correction, or a report identifying exactly what remains unproved; no claim of capture. |
 
-The existing shrink-lap starter #3 has overlapping PRs #30 and #33 in the inspected baseline. Do not offer it as unclaimed work. The recurrence and two-clock starters also have related open PRs. Check fresh activity before recruiting.
+The historical #3–5 starters are included in the single [integrated review candidate #30](https://github.com/bruscaj/open-collatz/pull/30), with #31–33 preserved as components. Do not offer duplicate implementation. For a first classical review, inspect current #122–123 and the live starter-issue filter. Check capacity and activity before offering tasks; #26 is the coordination route.
 
 ## Intake dry run: an existing result
 
@@ -78,6 +78,6 @@ Negative controls for the maintainer walkthrough:
 - A build report with sorryAx, a weaker theorem type or no exact source pin cannot establish the advertised checked theorem. Record the narrower supported statement or the missing evidence.
 - Unknown credit or reuse terms can remain an inquiry or accurate citation to public material, not an invented byline or permission to copy; unresolved new bylines block curated inclusion.
 - A contributor selecting no action gets inquiry only. Listing does not request integration, review or collaboration; do not reserve resources.
-- A duplicate of the shrink-lap starter should be linked to the existing #30/#33 work, not turned into a third proof PR.
+- A duplicate shrink-lap submission should be linked to the integrated #30 review, retaining the original #33 scope and credit, not turned into another proof PR.
 
 For a real consenting trial: one ordinary contributor fills one route; a maintainer responds using the triage record; perform only the agreed checks; if accepted, review a small source patch, then record its exact revision and disposition. Capture actual setup/time, missing fields, corrections and reviewer effort. The mock walkthrough does not satisfy the roadmap's actual participant or human-review exit gates.

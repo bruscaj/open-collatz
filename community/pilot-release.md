@@ -1,8 +1,12 @@
 # Pilot release checklist
 
-Prepared 2026-12-02. This is a reviewable release plan and evidence record, not a record of publication, an active task allocation or a completed participant trial. The [pilot scenarios](pilot.md) and [roadmap](ROADMAP.md) define the longer-term goals.
+Prepared 2026-12-02; **historical cutover checklist, not the current merge queue.** The foundation and minimal source/site releases (#80, #81, #83, #84, #88, #89) have merged. The later contribution simplifications are maintained through the existing [community roadmap](ROADMAP.md) and [maintenance ledger](../docs/project-admin-progress.md). #87 remains parked, #30 is optional review work, and #68 governance adoption is deferred. Do not repeat the cutover instructions or historical theorem counts below.
+
+The remaining participant gate is an actual consenting first-visit trial through [#26](https://github.com/bruscaj/open-collatz/issues/26), with a source-only or local result allowed. The [pilot scenarios](pilot.md), first-round stopping points and actual-use record below remain useful. Check deployed navigation and current capacity; no participant or outreach is claimed.
 
 ## The release to review
+
+The following is the original dated plan, preserved for release provenance.
 
 Invite a small first group to explore the mathematics and try one bounded contribution. The recommended first round is 3–5 consenting participants across reading, written mathematics, formalization and review. This is a capacity proposal; no participants or reviewers are booked.
 

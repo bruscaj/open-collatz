@@ -4,18 +4,14 @@ GitHub issues and draft PRs are the shared record. Contributors can use differen
 agents or work without AI. There is no central agent service and no requirement to
 buy a subscription. Our own workers follow the same process.
 
-For coordinated volunteer machines and agents, see the proposed
-[distributed contribution pilot](volunteer-compute.md). It adds temporary task
-reservations; ordinary contributions can still use the process below.
+The [distributed contribution pilot](volunteer-compute.md) remains disabled. Ordinary contributions use the existing GitHub coordination below.
 
 ## Prepare and select work
 
-Use the **Bounded contribution task** issue form and the
-[task checklist](agent-task-checklist.md). A maintainer can mark a task ready in its
+Use an existing issue or review PR with the [task checklist](agent-task-checklist.md). Use the **Bounded contribution task** issue form only for a distinct deliverable that needs its own coordination. A maintainer can mark a task ready in its
 body once its public inputs, dependencies, baseline and acceptance test are present.
 An open issue or an empty assignee field alone does not establish readiness.
-Split broad goals into linked issues, using GitHub sub-issues/dependencies where
-available. Keep a single source of truth in GitHub rather than a second task database.
+Split broad goals into bounded subtasks; link a new issue only when necessary. Use one review candidate for a coherent integration, with source-pinned component evidence. Keep a single source of truth in GitHub rather than a second task database.
 
 Before starting, read the current issue, comments, linked PRs and source declarations.
 Choose one non-overlapping deliverable. Two agents may deliberately check the same

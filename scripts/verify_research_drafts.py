@@ -22,6 +22,14 @@ INV = Path("research/investigations")
 CCA = Path("research/programs/ordinary-components")
 CE = INV / "controlled-inverse-capacity"
 IG = INV / "inverse-gain-collision-banks"
+CHORD_DIRS = tuple(INV / "logarithmic-chords" / name for name in (
+    "chord_observability", "chord_crossing_and_boundary",
+))
+SHIFTED_REPAIR = INV / "shifted-component-repair"
+FINITE_REPAIR = INV / "finite-repair-bank-obstruction"
+# The runner copies each of these complete directories, including Markdown.
+# Keep this input boundary shared with the CI scope selector.
+REPLAY_INPUT_DIRS = (*CHORD_DIRS, SHIFTED_REPAIR, FINITE_REPAIR, CCA, CE, IG)
 
 CCA_FILES = (
     "verify.js", "verify_catalogue.js", "verify_cca08_10.js",
@@ -70,6 +78,7 @@ def main():
 
         def replay(folder, name, args=(), receipt=None, kind=None, generated=()):
             folder = Path(folder)
+            require(folder in REPLAY_INPUT_DIRS, f"Unregistered replay input directory: {folder}")
             # Preserve local imports, source receipts, and sibling dependencies,
             # but never allow generated witnesses to modify the tracked checkout.
             if folder not in copied:
@@ -136,8 +145,8 @@ def main():
             print(f"PASS {folder / name}", flush=True)
             return records
 
-        for directory in ("chord_observability", "chord_crossing_and_boundary"):
-            replay(INV / "logarithmic-chords" / directory, "verify.mjs",
+        for directory in CHORD_DIRS:
+            replay(directory, "verify.mjs",
                    receipt="receipt.json", kind="json")
         for name, receipt in (
             ("audit.py", "stage_transfers.csv"),
@@ -145,8 +154,8 @@ def main():
             ("debt_rank.py", "debt_rank.csv"),
             ("inherited_relaxation_audit.py", "inherited_relaxation.csv"),
         ):
-            replay(INV / "shifted-component-repair", name, receipt=receipt)
-        repair = INV / "finite-repair-bank-obstruction"
+            replay(SHIFTED_REPAIR, name, receipt=receipt)
+        repair = FINITE_REPAIR
         replay(repair, "admission.py", receipt="admission.csv",
                generated=("admission_witnesses.json",))
         replay(repair, "inverse_coverage.py", ("14",), receipt="inverse_coverage.txt")

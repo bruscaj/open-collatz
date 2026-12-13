@@ -14,6 +14,8 @@ Start with the [priority portfolio](research-priorities.md) and [independent lit
 
 [Issue #102: first-level mixing rate](https://github.com/bruscaj/open-collatz/issues/102) — the source's [Problem 14.1](https://arxiv.org/html/2611.39424v1), with [exact independent benchmark replay and a bounded analytic target](../research/investigations/classical-first-level-mixing.md). This is a classical question, not a local forcing result. See [the frontier-first selection trial](research-priorities.md#frontier-first-selection-trial-and-measurable-bias-audit) for how it was selected and alternative candidates. Do not assume staffing or review capacity.
 
+The [ordinary-component programme](../research/programs/ordinary-components/README.md) and its [target catalogue](../research/programs/ordinary-components/LEADERBOARD.md) are a principal additional classical entry point. Its intermediate K02 target remains open. See #115 for the proposed review, not a staffed programme.
+
 ## How to read the catalogue
 
 Question status describes the remaining task. Evidence describes what has been established and at what scope. The stable GitHub issue numbers identify active work, and [claims.json](../claims.json) identifies individual recorded results.
@@ -31,7 +33,7 @@ Coordinate in [#17](https://github.com/bruscaj/open-collatz/issues/17). The [pai
 
 | Question | A concrete first result |
 | --- | --- |
-| How do several nearby launches evolve under the same source digit? | Derive both children of a three-arm binary cylinder and verify their joint parity law. |
+| How do several nearby launches evolve under the same source digit? | Review one specific common-cylinder recurrence from parked #90; do not duplicate its existing reconstruction. Seek a distinct extension or precise gap. |
 | Can simultaneous counted fusion be proved for several arms? | Bound the spread in grow counts for three arms with bounded initial offsets in one stated schedule. |
 | What are the return and absorption tails of the relative process? | Derive an explicit hitting-time bound in one periodic schedule and state the sampling measure and clock. |
 | What happens in the middle of the expansion-resolved fusion spectrum? | Give matching bounds or strict separation from the known outer regimes in one interior range. |
@@ -53,7 +55,7 @@ Coordinate in [#19](https://github.com/bruscaj/open-collatz/issues/19). Start fr
 
 ## Inverse pressure and integer fibers
 
-Coordinate in [#21](https://github.com/bruscaj/open-collatz/issues/21). See PBA-40/43/46/56/57 and PPG-14 in the manuscript update.
+Coordinate in [#21](https://github.com/bruscaj/open-collatz/issues/21). The original 92-row task is parked pending its exact public bank, weighting and stopping rule; the rows below are mathematical questions, not available reproduction assignments. A different public bank is a distinct task. For an executable starting point see [#18](https://github.com/bruscaj/open-collatz/issues/18) and the [inverse track](tracks/inverse-dynamics.md). See PBA-40/43/46/56/57 and PPG-14 in the manuscript update.
 
 | Question | A concrete first result |
 | --- | --- |
@@ -66,7 +68,7 @@ Coordinate in [#21](https://github.com/bruscaj/open-collatz/issues/21). See PBA-
 
 ## Arithmetic bridges and critical behavior
 
-Coordinate in [#20](https://github.com/bruscaj/open-collatz/issues/20). See PPG-06–10 and PPG-13/14 in the manuscript update.
+Coordinate in [#20](https://github.com/bruscaj/open-collatz/issues/20). The original fixed-rational benchmark is parked pending its exact public inputs or an explicitly independent baseline; do not compare incompatible numerical errors. See PPG-06–10 and PPG-13/14 in the manuscript update.
 
 | Question | A concrete first result |
 | --- | --- |

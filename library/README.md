@@ -14,9 +14,18 @@ Explore [formalization relationships and references](formalization-links.md) to 
 
 ## Start reading
 
+The subject map below is a navigation layer, not a theorem hierarchy or a claim of comprehensive coverage. Classical and independent reading routes come first. Some subjects still link directly to existing literature sections or research records; consolidate them only where a genuine reading gap is identified. The stopping-time/descent guide is the first knowledge-first pilot. Existing specialist programs and historical source paths remain available.
+
 | Topic | Source |
 | --- | --- |
 | Classical Collatz and Syracuse dynamics | [Start with classical dynamics](topics/classical-dynamics.md), [research directions and literature](../docs/research-directions.md) |
+| Stopping times, descent and orbit minima | [Question-oriented reading guide](topics/stopping-times-and-descent.md), [classical theorem cards](literature/classical-theorems.md) |
+| Density and exceptional sets | [Descent and density](topics/stopping-times-and-descent.md#density-and-orbit-minima), [published result landscape](literature/results.md#descent-density-and-orbit-minima), [current external work](literature/current-work.md) |
+| Cycles and verified computation | [Literature guide](literature/cycles-and-computation.md), [result landscape](literature/results.md#cycles-and-computation) |
+| Classical inverse trees and sufficient sets | [Theorem cards](literature/classical-theorems.md), [inverse frontier review](literature/inverse-frontier-review.md) |
+| Counterexample components and basin structure | [Ordinary-component program](../research/programs/ordinary-components/README.md), [target catalogue](../research/programs/ordinary-components/LEADERBOARD.md) |
+| Symbolic and other dynamical spaces | [Independent reading guide](literature/other-systems.md), [finite parity words](topics/finite-parity-words.md) |
+| Generalized and polynomial maps | [Independent model comparison](literature/polynomial-and-generalized.md) |
 | Periodically forced dynamics | [Program guide](../docs/general/periodic-forcing.md) |
 | Finite parity words and affine dynamics | [Read the worked topic](topics/finite-parity-words.md), [REL-03](results/REL-03.md) |
 | Perturbation distance and trajectory fusion | [Track and mathematics](../docs/tracks/perturbation-distance.md) |
