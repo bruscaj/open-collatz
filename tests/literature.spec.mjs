@@ -127,7 +127,9 @@ test("library and community pathways: literature filters and deep links work loc
  await input.fill("no_such_reference_qxrz");await expect(page.locator("#literature-empty")).toBeVisible();await expect(page.locator(".lit-ref:visible")).toHaveCount(0);
  await page.getByRole("button",{name:"Clear filters"}).focus();await page.keyboard.press("Enter");await expect(input).toBeFocused();await expect(page.locator(".lit-ref:visible")).toHaveCount(86);
  await expect(page.getByRole("combobox",{name:"Topic",exact:true})).toBeVisible();
- await page.getByLabel("Topic",{exact:true}).selectOption("topic-1");await expect(page.locator(".lit-ref:visible")).toHaveCount(8);
+ await page.getByLabel("Topic",{exact:true}).selectOption("topic-2");await expect(page.locator(".lit-ref:visible")).toHaveCount(9);
+ await expect(page.locator("#ref-garcia-tal1999")).toBeVisible();
+ await page.getByLabel("Topic",{exact:true}).selectOption("topic-1");await expect(page.locator(".lit-ref:visible")).toHaveCount(7);
  await page.evaluate(()=>location.hash="ref-everett1977");await expect(page.locator("#ref-everett1977")).toBeVisible();await expect(page.getByLabel("Topic",{exact:true})).toHaveValue("");
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
 });
