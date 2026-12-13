@@ -23,7 +23,7 @@ The subject map below is a navigation layer, not a theorem hierarchy or a claim 
 | Density and exceptional sets | [Descent and density](topics/stopping-times-and-descent.md#density-and-orbit-minima), [published result landscape](literature/results.md#descent-density-and-orbit-minima), [current external work](literature/current-work.md) |
 | Cycles and verified computation | [Literature guide](literature/cycles-and-computation.md), [result landscape](literature/results.md#cycles-and-computation) |
 | Classical inverse trees and sufficient sets | [Theorem cards](literature/classical-theorems.md), [inverse frontier review](literature/inverse-frontier-review.md) |
-| Counterexample components and basin structure | [Ordinary-component program](../research/programs/ordinary-components/README.md), [target catalogue](../research/programs/ordinary-components/LEADERBOARD.md) |
+| Counterexample components and basin structure | [From orbit theorems to component populations](topics/component-populations.md), [ordinary-component program](../research/programs/ordinary-components/README.md), [target catalogue](../research/programs/ordinary-components/LEADERBOARD.md) |
 | Symbolic and other dynamical spaces | [Independent reading guide](literature/other-systems.md), [finite parity words](topics/finite-parity-words.md) |
 | Generalized and polynomial maps | [Independent model comparison](literature/polynomial-and-generalized.md) |
 | Periodically forced dynamics | [Program guide](../docs/general/periodic-forcing.md) |
