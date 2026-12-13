@@ -24,6 +24,16 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci --ignore-scripts
+      - name: Read accepted source history
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          repository: bruscaj/open-collatz
+          ref: main
+          path: .reading-source
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify generated reading pages against accepted source
+        run: node tools/check-reading-publication.mjs .reading-source
       - name: Verify generated brief and vendored Markdown
         run: |
           node tools/update-agent-brief.mjs
