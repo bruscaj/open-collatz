@@ -88,3 +88,27 @@ The earlier exact-head browser run at 3a8d12eb1a5b655ccf3d0c031305a2844cb6e7e6 p
 ## Follow-up: first-contribution discovery — 7 December 2026
 
 On the deployed #101 source, the Community page still gave the older shrink-lap, merger and recurrence examples disproportionate prominence; their implementation work is now in #30. The latest available scheduled data snapshot at inspection did not contain the two new classical review issues #122 and #123. Rather than maintain another stale task list, the new Home link leads to a static Community section with the live GitHub starter label filter, pilot feedback, and the merged task-specific verification guide (#120). Existing example and agent routes are preserved and their review/learning purpose clarified. A 320px no-JavaScript regression checks the route and destinations in both configured browsers; execution awaits CI. This is source inspection and a proposed simulated test, not a human usability study or live external form test. No source data, generated catalogue, dependency, automation, proof status or agent permission changed.
+
+
+### Recent pull snapshot release candidate — 13 December 2026
+
+PR #136 retains the explicit descending-update API request in the browser and
+bundled-data generator. The complete bundle was regenerated on
+2026-12-13T18:55:41.813136+00:00 from source
+`18740962bd1271908032a4235423c2481181e234`; its 67 claim records are identical
+to `claims.json` at that immutable revision. The bundle retains all four views,
+comments and contributors and includes recent #143, #142, #141, #140, #136,
+#135 and #133. The raw API payload is preserved, including one out-of-order
+`updated_at` pair (#125/#121) despite the explicit descending request; this
+receipt does not claim perfect upstream ordering or an atomic cross-endpoint
+snapshot. The 100-record limit remains explicit.
+
+The unchanged repository generator ran with a read-only public-HTTPS adapter for
+its `gh api` subprocess calls because the local GitHub CLI had no authenticated
+session. No generator transport or credentials were changed in the repository.
+Generated briefs and vendored Markdown match their maintained generators; CNAME
+is unchanged. Dependency installation passed. The local Playwright browser
+download was unavailable, so no fresh local browser pass is claimed. Require the
+new candidate's hosted Website checks before release; the earlier run
+48083967718 passed on the previous candidate. Human reader feedback and deployed
+site verification are separate from these checks.
