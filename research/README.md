@@ -2,7 +2,7 @@
 
 Research is the working layer of Open Collatz: programs coordinate people, while investigations capture mathematical questions, studies and approaches. A program may link several investigations; an investigation can support several programs. The [library](../library/README.md) consolidates the mathematics that emerges.
 
-- [Collatz Counterexample Structure](programs/ordinary-components/README.md): principal ordinary-Collatz research direction, [target catalogue](programs/ordinary-components/LEADERBOARD.md), and [evidence and remaining gaps](programs/ordinary-components/EVIDENCE.md). The catalogue concerns hypothetical components; K02 remains open.
+- [Collatz Counterexample Structure](programs/ordinary-components/README.md): principal ordinary-Collatz research direction, [source-theorem reading guide](../library/topics/component-populations.md), [target catalogue](programs/ordinary-components/LEADERBOARD.md), and [evidence and remaining gaps](programs/ordinary-components/EVIDENCE.md). The catalogue concerns hypothetical components; K02 remains open.
 - [Programs](programs/README.md): coordinated directions, existing research and how to propose new ones.
 - [Integrated research review index](integration.md): source-pinned packages, shared definitions, overlapping proof scopes and review gates.
 - [Investigations](investigations/README.md): open problems, exploratory studies, proof routes and mathematical methods.

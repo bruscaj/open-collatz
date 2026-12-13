@@ -3779,8 +3779,8 @@
     },
     {
       "path": "library/README.md",
-      "bytes": 7468,
-      "sha256": "b3622a7d04f856a606f8ba4b66e985816f6a7fb0f86d166881c539486e3339d3"
+      "bytes": 7549,
+      "sha256": "92e890c06d68444e9baeefc800d6f6e50d4b8e7873693ebc655adf5682809741"
     },
     {
       "path": "library/formal-mathematics.md",
@@ -3795,12 +3795,12 @@
     {
       "path": "library/literature/README.md",
       "bytes": 5924,
-      "sha256": "918f142ffb4f76fa75a86d4d0f870971cfcaca11264f200fee1b6cc814f1391b"
+      "sha256": "c83709b8c09e0cb51214b21b7f7006705567f904d0c1a0c09f9e085105025efb"
     },
     {
       "path": "library/literature/bibliography.md",
-      "bytes": 36142,
-      "sha256": "79cbf37fa59a35158039e1b8903a7f5a747af0f061756299cdf48d31d9760323"
+      "bytes": 36704,
+      "sha256": "78cabf7a101e956742944d37f5594823f077f6de9aa19357a39a1ba917d27351"
     },
     {
       "path": "library/literature/classical-theorems.md",
@@ -3886,6 +3886,11 @@
       "path": "library/topics/common-futures.md",
       "bytes": 6760,
       "sha256": "8cdba43874442e2bdec92954c70af43a25c30f587bb2da7e525f6669fe021018"
+    },
+    {
+      "path": "library/topics/component-populations.md",
+      "bytes": 28103,
+      "sha256": "309f203f2905c162a0de0d532a60f5c2f95c84aa362dc06e3d9bcbcd4eea860a"
     },
     {
       "path": "library/topics/finite-parity-words.md",
@@ -4109,8 +4114,8 @@
     },
     {
       "path": "research/README.md",
-      "bytes": 4144,
-      "sha256": "07a0b9d4ef14dd43cbc2d5926676da6047745ec3c1350a98cad95ac9cda8c07e"
+      "bytes": 4220,
+      "sha256": "a83cf137f34cac7b8a8ef21e72a3c05747c0042e4dfef37d2ab328283a5f0572"
     },
     {
       "path": "research/integration.md",
