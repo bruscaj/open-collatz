@@ -79,8 +79,8 @@
     },
     {
       "path": ".github/workflows/verify.yml",
-      "bytes": 32338,
-      "sha256": "2e12016bc81868d7e5dfea06c7be8905b401ae2370ea67e5098756502b7f78b8"
+      "bytes": 32429,
+      "sha256": "da5e384c37e6b3ad993f01433e8755044e4125474edae67194eaabd1b83d8592"
     },
     {
       "path": ".github/workflows/volunteer-queue.yml",
@@ -944,8 +944,8 @@
     },
     {
       "path": "community/ROADMAP.md",
-      "bytes": 41865,
-      "sha256": "2ca60b67dfa878654b94428f3d61c32259886b76234c2d3bd3eeff2218087985"
+      "bytes": 44883,
+      "sha256": "eff1404024878b9be5b0506f05febcdc88964043e0928e4161a42a58cf970518"
     },
     {
       "path": "community/architecture.md",
@@ -1119,8 +1119,8 @@
     },
     {
       "path": "docs/project-admin-progress.md",
-      "bytes": 37012,
-      "sha256": "4f00c739ff39416f3e578e049274a6ab609303fc5003bc524bbce653de610667"
+      "bytes": 47492,
+      "sha256": "57e51ddfcbf0ed7f812b9148871401d09a4f5d9b5556976e2463a4260e59448c"
     },
     {
       "path": "docs/propose-program.md",
@@ -3774,8 +3774,8 @@
     },
     {
       "path": "lean/verify.py",
-      "bytes": 11356,
-      "sha256": "8fe057c4152744deb153366698234d83176ecb32079e4207df5cbccf29d275fb"
+      "bytes": 11368,
+      "sha256": "16e25b5b68362ca442e2ab6b6f32bd10dcff5e39360eb34a7ad181a706b624dd"
     },
     {
       "path": "library/README.md",

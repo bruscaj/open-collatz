@@ -7,7 +7,8 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: verify-${{ github.workflow }}-${{ github.head_ref || github.ref_name }}
+  # Fork branch names can repeat across pull requests and match upstream main.
+  group: verify-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
   # Preserve running evidence jobs when a reviewed checkpoint is pushed.
   cancel-in-progress: false
 jobs:

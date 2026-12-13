@@ -80,7 +80,7 @@ def source_inventory(project: str) -> tuple[dict, int]:
     root = HERE / project
     wrappers = {"Audit.lean", "Inventory.lean",
                 "Collatz.lean" if project == "inverse" else "All.lean"}
-    actual = {str(path.relative_to(root)) for path in root.rglob("*.lean")
+    actual = {path.relative_to(root).as_posix() for path in root.rglob("*.lean")
               if ".lake" not in path.parts}
     expected = set(SOURCE_FILES[project]) | wrappers | set(ADVERSARIAL_FILES[project])
     if actual != expected:
@@ -177,7 +177,7 @@ def main() -> None:
                     raise RuntimeError(f"{project}: complete module axiom audit was empty")
                 for entry in declarations:
                     entry.update(expected_declarations[entry["declaration"]])
-                hashes = {str(p.relative_to(HERE / project)): hashlib.sha256(p.read_bytes()).hexdigest()
+                hashes = {p.relative_to(HERE / project).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
                           for p in sorted((HERE / project).rglob("*.lean"))}
                 report["projects"][project] = {
                     "status": "passed", "lean_version": expected, "clean_build": True,
