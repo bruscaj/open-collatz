@@ -1,8 +1,12 @@
 // Generate static literature from a reviewed source checkout.
 import {execFileSync} from "node:child_process";
 import {writeFileSync} from "node:fs";
+import {createRequire} from "node:module";
 import {resolve} from "node:path";
 import {fileURLToPath,pathToFileURL} from "node:url";
+import GithubSlugger from "github-slugger";
+const markdownit=createRequire(import.meta.url)("../vendor/markdown-it/markdown-it.min.js");
+const bibliographyPath="library/literature/bibliography.md";
 const readerRoutes=[["Established results","results.md","What is proved about descent, inverse trees, cycles, dynamics and generalized maps."],["Classical theorem cards","classical-theorems.md","Precise statements, original authors, clocks and assumptions."],["Recent research and corrections","current-work.md","Preprints, errata, reported formalizations and review targets, distinguished from established results."],["Independent formalizations","cycle-formalization-review.md","Pinned external cycle proof packages, named hypotheses and limits."],["Related dynamical systems","other-systems.md","2-adic, symbolic, polynomial and generalized models; distinctions from integer convergence."],["Library coverage and curation","coverage.md","Remaining gaps, attribution and contribution standards."]];
 const labs=[["Modular orbit hitting","modular-orbit-hitting.md","A nine-vertex graph and the valuation argument behind Monks and collaborators’ hitting theorem.","Number theory · by hand or code"],["Stopping-time distributions","stopping-time-lab.md","Count all finite parity words by dynamic programming; distinguish first descent from endpoint anomalies.","Probability · exact computation"],["Inverse-growth certificates","inverse-certificate-lab.md","Search for weights in classical Krasikov–Lagarias inequalities and verify them exactly.","Numerical analysis · proof review"],["Rational cycles","cycle-formalization-review.md","Enumerate primitive words, reconstruct rational cycles and distinguish integer cycles.","Discrete dynamics · enumeration"],["Polynomial Collatz","polynomial-and-generalized.md","Explore maps over finite fields and compare two iteration clocks.","Algebra · computation"],["Mixed-base rewriting","rewriting-certificate-lab.md","Reproduce published matrix certificates for modular restrictions; distinguish relative from full termination.","Computer science · verification"],["Current frontier reading","inverse-frontier-review.md","Compare reported inverse-growth and transport results against source statements and formal artifacts.","Research · source review"]];
 function parseBibliography(md){
@@ -18,7 +22,31 @@ function parseBibliography(md){
 }
 function escapeHtml(s){return s.replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#39;")}
 const readingPaths=new Set(["README.md","bibliography.md",...readerRoutes.map(([,path])=>path),...labs.map(([,path])=>path)]);
-function renderInline(s,revision){
+function sourceTarget(href){
+ const [path,rawFragment,...extra]=href.split("#");
+ if(extra.length||!/^(?:[a-zA-Z0-9_.-]+\/)*[a-zA-Z0-9_.-]+\.md$/.test(path))throw Error("Unsafe source URL: "+href);
+ const parts=bibliographyPath.split("/").slice(0,-1);
+ for(const part of path.split("/")){
+  if(part===".."){if(!parts.length)throw Error("Source path outside repository: "+href);parts.pop();}
+  else if(part!==".")parts.push(part);
+ }
+ let fragment;
+ if(rawFragment!==undefined){
+  try{fragment=decodeURIComponent(rawFragment);}catch{throw Error("Invalid source fragment: "+href);}
+  if(!/^[\p{L}\p{M}\p{N}_-]+$/u.test(fragment))throw Error("Invalid source fragment: "+href);
+ }
+ return {path:parts.join("/"),fragment};
+}
+function headingIds(markdown){
+ // Parse Markdown first: github-slugger expects plain heading text, not markup.
+ // Its per-document state accounts for repeated headings, including Unicode.
+ // Custom HTML id/name anchors are unsupported and fail closed when requested.
+ const tokens=markdownit({html:true,linkify:false,typographer:false}).parse(markdown,{}),slugger=new GithubSlugger(),ids=new Set();
+ const text=children=>(children??[]).map(t=>t.type==="text"||t.type==="code_inline"?t.content:t.type==="image"?text(t.children):t.type==="softbreak"||t.type==="hardbreak"?"\n":"").join("");
+ for(let i=0;i<tokens.length;i++)if(tokens[i].type==="heading_open"&&tokens[i+1]?.type==="inline")ids.add(slugger.slug(text(tokens[i+1].children)));
+ return ids;
+}
+function renderInline(s,revision,resolveSourceLink){
  // Only the curated table's text and Markdown links, not arbitrary HTML or Markdown.
  let out="",i=0;
  while(i<s.length){
@@ -29,9 +57,11 @@ function renderInline(s,revision){
   let end=marker+2,depth=1;for(;end<s.length;end++){if(s[end]==="(")depth++;else if(s[end]===")"&&--depth===0)break}
   if(depth!==0)throw Error("Unclosed source link");
   let label=s.slice(start+1,marker),href=s.slice(marker+2,end);
-  // Resolve only known same-directory reading-card links against the pinned source.
+  // The source-bound builder checks every relative target against Git blobs.
+  // Keep the original isolated renderer's known reading-card links compatible.
   const local=href.match(/^([a-z0-9-]+\.md)(?:#[a-z0-9-]+)?$/);
-  if(local&&/^[0-9a-f]{40}$/.test(revision||"")&&readingPaths.has(local[1]))href="https://github.com/bruscaj/open-collatz/blob/"+revision+"/library/literature/"+href;
+  if(resolveSourceLink&&!href.startsWith("https://"))href=resolveSourceLink(href);
+  else if(local&&/^[0-9a-f]{40}$/.test(revision||"")&&readingPaths.has(local[1]))href="https://github.com/bruscaj/open-collatz/blob/"+revision+"/library/literature/"+href;
   // Accept only absolute HTTPS URLs with an ASCII hostname and no user info or backslash.
   // Preserve original balanced-parentheses DOI paths instead of truncating at the first ')'.
   if(!/^https:\/\/[a-zA-Z0-9](?:[a-zA-Z0-9.-]*[a-zA-Z0-9])?(?::[0-9]+)?(?:[/?#][^\s<>"\\]*)?$/.test(href)||/[\x00-\x1f\x7f]/.test(href))throw Error("Unsafe source URL: "+href);
@@ -39,13 +69,13 @@ function renderInline(s,revision){
  }
  return out;
 }
-function renderLiterature(md,revision){
+function renderLiterature(md,revision,resolveSourceLink){
  if(!/^[0-9a-f]{40}$/.test(revision))throw Error("Full source commit SHA required");
  const groups=parseBibliography(md),total=groups.reduce((s,g)=>s+g.refs.length,0),E=escapeHtml,pinned="https://github.com/bruscaj/open-collatz/blob/"+revision+"/",doc=path=>pinned+"library/literature/"+path;
  const card=([title,path,desc,kind])=>`<article class="pathway">${kind?`<p class="kicker">${E(kind)}</p>`:""}<h3>${E(title)}</h3><p>${E(desc)}</p><a href="${doc(path)}">${kind?"Open "+E(title.toLowerCase())+" activity":"Read "+E(title.toLowerCase())} ↗</a></article>`;
  const menu=groups.map(g=>`<a href="#${g.id}">${E(g.title)} (${g.refs.length})</a>`).join("");
  const options=groups.map(g=>`<option value="${g.id}">${E(g.title)}</option>`).join("");
- const entries=groups.map(g=>`<section class="lit-topic" id="${g.id}" aria-labelledby="${g.id}-title"><h3 id="${g.id}-title">${E(g.title)} <span class="lit-count">(${g.refs.length})</span></h3><ol class="lit-references" role="list">${g.refs.map(r=>`<li class="lit-ref" id="ref-${r.id}" data-reference="${r.id}"><p class="lit-citation">${renderInline(r.citation,revision)}</p><p class="lit-source"><span class="lit-label">Source and status:</span> ${renderInline(r.source,revision)}</p><p class="lit-scope">${renderInline(r.scope,revision)}</p><a class="lit-id" href="#ref-${r.id}">${E(r.id)}</a></li>`).join("\n")}</ol></section>`).join("\n");
+ const entries=groups.map(g=>`<section class="lit-topic" id="${g.id}" aria-labelledby="${g.id}-title"><h3 id="${g.id}-title">${E(g.title)} <span class="lit-count">(${g.refs.length})</span></h3><ol class="lit-references" role="list">${g.refs.map(r=>`<li class="lit-ref" id="ref-${r.id}" data-reference="${r.id}"><p class="lit-citation">${renderInline(r.citation,revision,resolveSourceLink)}</p><p class="lit-source"><span class="lit-label">Source and status:</span> ${renderInline(r.source,revision,resolveSourceLink)}</p><p class="lit-scope">${renderInline(r.scope,revision,resolveSourceLink)}</p><a class="lit-id" href="#ref-${r.id}">${E(r.id)}</a></li>`).join("\n")}</ol></section>`).join("\n");
  return `<!doctype html>
 <html lang="en">
 <head>
@@ -99,12 +129,34 @@ function renderLiterature(md,revision){
 </html>
 `;
 }
-export {parseBibliography,renderInline,renderLiterature};
+function buildLiterature(checkout,revision){
+ if(!checkout||!/^[0-9a-f]{40}$/.test(revision||""))throw Error("Source checkout and full source commit SHA required");
+ const git=(...args)=>execFileSync("git",["-C",checkout,...args],{encoding:"utf8",maxBuffer:2*1024*1024,stdio:["ignore","pipe","pipe"]});
+ if(git("rev-parse","--verify",revision+"^{commit}").trim()!==revision)throw Error("Source commit mismatch");
+ const sources=new Map(),prefix="https://github.com/bruscaj/open-collatz/blob/"+revision+"/";
+ function readSource(path){
+  if(!sources.has(path)){
+   const entry=git("ls-tree","-z",revision,"--",path).match(/^(100644|100755) blob [0-9a-f]{40}\t([^\0]+)\0$/);
+   if(!entry||entry[2]!==path)throw Error("Missing regular Markdown source at "+revision+": "+path);
+   sources.set(path,{markdown:git("show",revision+":"+path)});
+  }
+  return sources.get(path);
+ }
+ function resolveSourceLink(href){
+  const target=sourceTarget(href),source=readSource(target.path);
+  if(target.fragment!==undefined){
+   source.headings??=headingIds(source.markdown);
+   if(!source.headings.has(target.fragment))throw Error("Missing Markdown fragment at "+revision+": "+target.path+"#"+target.fragment);
+  }
+  return prefix+target.path+(target.fragment===undefined?"":"#"+encodeURIComponent(target.fragment));
+ }
+ for(const path of readingPaths)readSource("library/literature/"+path);
+ readSource("docs/research-priorities.md");
+ return renderLiterature(readSource(bibliographyPath).markdown,revision,resolveSourceLink);
+}
+export {parseBibliography,renderInline,renderLiterature,buildLiterature};
 if(process.argv[1]&&pathToFileURL(resolve(process.argv[1])).href===import.meta.url){
  const [checkout,revision]=process.argv.slice(2);
  if(!checkout||!revision||!/^[0-9a-f]{40}$/.test(revision))throw Error("Usage: node tools/update-literature.mjs SOURCE_CHECKOUT FULL_COMMIT_SHA");
- const git=(...args)=>execFileSync("git",["-C",checkout,...args],{encoding:"utf8",maxBuffer:2*1024*1024});
- if(git("rev-parse",revision+"^{commit}").trim()!==revision)throw Error("Source commit mismatch");
- for(const path of readingPaths)git("cat-file","-e",revision+":library/literature/"+path);
- writeFileSync(fileURLToPath(new URL("../literature.html",import.meta.url)),renderLiterature(git("show",revision+":library/literature/bibliography.md"),revision));
+ writeFileSync(fileURLToPath(new URL("../literature.html",import.meta.url)),buildLiterature(checkout,revision));
 }
