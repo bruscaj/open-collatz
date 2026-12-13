@@ -74,8 +74,8 @@
     },
     {
       "path": ".github/workflows/site-snapshot.yml",
-      "bytes": 1252,
-      "sha256": "ee3ee372957bd6d449c7b7b3918f494da71ed62e101b03c9862cc1da92428912"
+      "bytes": 1338,
+      "sha256": "8ba580e9f25b31f3d7d434bed53a28051278e1951abfa76f7347b3bf62128eaa"
     },
     {
       "path": ".github/workflows/verify.yml",
@@ -3774,8 +3774,8 @@
     },
     {
       "path": "lean/verify.py",
-      "bytes": 11368,
-      "sha256": "16e25b5b68362ca442e2ab6b6f32bd10dcff5e39360eb34a7ad181a706b624dd"
+      "bytes": 11436,
+      "sha256": "81d838a4ebdf33ebdf2dffdf8982a978554f04b8f4cdf02175ac6b7212e0b009"
     },
     {
       "path": "library/README.md",
