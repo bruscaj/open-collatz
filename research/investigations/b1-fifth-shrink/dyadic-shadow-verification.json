@@ -1,0 +1,368 @@
+{
+  "status": "PASS",
+  "scope": "Exact lemma arithmetic plus finite exhaustive partner-word audit; arbitrary-horizon theorem is the accompanying written argument, not enumeration.",
+  "model": "fixed seven-step normalized forcing; B(t)=(p1,6t); original B1 parameter rank",
+  "source_main": "18740962bd1271908032a4235423c2481181e234",
+  "pr143_head": "569dc6a19aa805390220b23525d7336dcde2d5d8",
+  "shadow": "-589213/500337",
+  "prefix_growth_bits": [
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    0
+  ],
+  "offset_3adic_valuations": [
+    3,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0
+  ],
+  "source_shrink_sum": "572203/27",
+  "minimum_translated_sum": "1072540/27",
+  "first_positive_bounds": [
+    "33190",
+    "102889/3",
+    "29533",
+    "96067/3"
+  ],
+  "all_zero_sum": 40105,
+  "finite_partner_audits": [
+    {
+      "source_clock": 8,
+      "source_stride": 128,
+      "source_base": 19,
+      "source_grows": 4,
+      "partner_words_checked": 129,
+      "descending_candidates": 0
+    },
+    {
+      "source_clock": 9,
+      "source_stride": 256,
+      "source_base": 19,
+      "source_grows": 5,
+      "partner_words_checked": 258,
+      "descending_candidates": 0
+    },
+    {
+      "source_clock": 10,
+      "source_stride": 512,
+      "source_base": 19,
+      "source_grows": 6,
+      "partner_words_checked": 516,
+      "descending_candidates": 0
+    },
+    {
+      "source_clock": 11,
+      "source_stride": 1024,
+      "source_base": 19,
+      "source_grows": 7,
+      "partner_words_checked": 1032,
+      "descending_candidates": 0
+    },
+    {
+      "source_clock": 12,
+      "source_stride": 2048,
+      "source_base": 1043,
+      "source_grows": 8,
+      "partner_words_checked": 2064,
+      "descending_candidates": 0
+    },
+    {
+      "source_clock": 13,
+      "source_stride": 4096,
+      "source_base": 1043,
+      "source_grows": 9,
+      "partner_words_checked": 4128,
+      "descending_candidates": 0
+    },
+    {
+      "source_clock": 14,
+      "source_stride": 8192,
+      "source_base": 5139,
+      "source_grows": 10,
+      "partner_words_checked": 8256,
+      "descending_candidates": 0
+    },
+    {
+      "source_clock": 15,
+      "source_stride": 16384,
+      "source_base": 13331,
+      "source_grows": 11,
+      "partner_words_checked": 16513,
+      "descending_candidates": 0
+    },
+    {
+      "source_clock": 16,
+      "source_stride": 32768,
+      "source_base": 13331,
+      "source_grows": 12,
+      "partner_words_checked": 33026,
+      "descending_candidates": 0
+    },
+    {
+      "source_clock": 17,
+      "source_stride": 65536,
+      "source_base": 13331,
+      "source_grows": 13,
+      "partner_words_checked": 66052,
+      "descending_candidates": 0
+    }
+  ],
+  "total_partner_words_checked": 131974,
+  "protected_progressions": [
+    {
+      "source_cap": 8,
+      "modulus": "128",
+      "residue": "19"
+    },
+    {
+      "source_cap": 9,
+      "modulus": "256",
+      "residue": "19"
+    },
+    {
+      "source_cap": 15,
+      "modulus": "16384",
+      "residue": "13331"
+    },
+    {
+      "source_cap": 16,
+      "modulus": "32768",
+      "residue": "13331"
+    },
+    {
+      "source_cap": 22,
+      "modulus": "2097152",
+      "residue": "1520659"
+    },
+    {
+      "source_cap": 29,
+      "modulus": "268435456",
+      "residue": "240595987"
+    },
+    {
+      "source_cap": 50,
+      "modulus": "562949953421312",
+      "residue": "126087863940115"
+    },
+    {
+      "source_cap": 100,
+      "modulus": "633825300114114700748351602688",
+      "residue": "107443368827767361486301115411"
+    }
+  ],
+  "fifth_shrink_checks": [
+    {
+      "valuation": 7,
+      "input": "147",
+      "clock": 9
+    },
+    {
+      "valuation": 8,
+      "input": "275",
+      "clock": 10
+    },
+    {
+      "valuation": 9,
+      "input": "531",
+      "clock": 11
+    },
+    {
+      "valuation": 10,
+      "input": "19",
+      "clock": 12
+    },
+    {
+      "valuation": 11,
+      "input": "3091",
+      "clock": 13
+    },
+    {
+      "valuation": 12,
+      "input": "1043",
+      "clock": 14
+    },
+    {
+      "valuation": 13,
+      "input": "5139",
+      "clock": 15
+    },
+    {
+      "valuation": 14,
+      "input": "29715",
+      "clock": 16
+    },
+    {
+      "valuation": 15,
+      "input": "46099",
+      "clock": 17
+    },
+    {
+      "valuation": 16,
+      "input": "13331",
+      "clock": 18
+    },
+    {
+      "valuation": 17,
+      "input": "78867",
+      "clock": 19
+    },
+    {
+      "valuation": 18,
+      "input": "209939",
+      "clock": 20
+    },
+    {
+      "valuation": 19,
+      "input": "996371",
+      "clock": 21
+    },
+    {
+      "valuation": 20,
+      "input": "472083",
+      "clock": 22
+    },
+    {
+      "valuation": 21,
+      "input": "3617811",
+      "clock": 23
+    },
+    {
+      "valuation": 22,
+      "input": "1520659",
+      "clock": 24
+    },
+    {
+      "valuation": 23,
+      "input": "14103571",
+      "clock": 25
+    },
+    {
+      "valuation": 24,
+      "input": "22492179",
+      "clock": 26
+    },
+    {
+      "valuation": 25,
+      "input": "5714963",
+      "clock": 27
+    },
+    {
+      "valuation": 26,
+      "input": "39269395",
+      "clock": 28
+    },
+    {
+      "valuation": 27,
+      "input": "106378259",
+      "clock": 29
+    },
+    {
+      "valuation": 28,
+      "input": "240595987",
+      "clock": 30
+    },
+    {
+      "valuation": 29,
+      "input": "1045902355",
+      "clock": 31
+    },
+    {
+      "valuation": 30,
+      "input": "1582773267",
+      "clock": 32
+    },
+    {
+      "valuation": 31,
+      "input": "2656515091",
+      "clock": 33
+    },
+    {
+      "valuation": 32,
+      "input": "509031443",
+      "clock": 34
+    },
+    {
+      "valuation": 33,
+      "input": "13393933331",
+      "clock": 35
+    },
+    {
+      "valuation": 34,
+      "input": "4803998739",
+      "clock": 36
+    },
+    {
+      "valuation": 35,
+      "input": "21983867923",
+      "clock": 37
+    },
+    {
+      "valuation": 36,
+      "input": "125063083027",
+      "clock": 38
+    },
+    {
+      "valuation": 37,
+      "input": "56343606291",
+      "clock": 39
+    },
+    {
+      "valuation": 38,
+      "input": "468660466707",
+      "clock": 40
+    },
+    {
+      "valuation": 39,
+      "input": "193782559763",
+      "clock": 41
+    },
+    {
+      "valuation": 40,
+      "input": "1843050001427",
+      "clock": 42
+    }
+  ],
+  "protected_input_eventual_descent": {
+    "source_stride": 8589934592,
+    "source_base": 13331,
+    "partner_stride": 6530347008,
+    "partner_base": 10127,
+    "source_clock": 33,
+    "partner_clock": 12,
+    "endpoint": {
+      "stride": 2324522934,
+      "base": 3609,
+      "phase": 6
+    }
+  },
+  "mixed_stride_scope_control": {
+    "source_stride": 384,
+    "source_base": 147,
+    "partner_stride": 128,
+    "partner_base": 49,
+    "source_clock": 7,
+    "partner_clock": 7,
+    "endpoint": {
+      "stride": 1458,
+      "base": 561,
+      "phase": 1
+    },
+    "source_grows": 4,
+    "partner_grows": 5
+  },
+  "limitations": [
+    "No assertion of noncapture or failure of pointwise smaller-partner meetings.",
+    "No obstruction to mixed dyadic-ternary source strides.",
+    "No obstruction to unbounded variable clocks or countably infinite banks.",
+    "No Lean formalization or independent human review supplied."
+  ],
+  "checker_sha256": "93c671c666635c0dd321c3c5235e0b0672f767350b1b1fda0c6bee0446ebb7ec"
+}

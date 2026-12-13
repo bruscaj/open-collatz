@@ -29,7 +29,7 @@ These are existing public projects, grouped by mathematical subject. The toolcha
 | [sprint](../lean/sprint/) | Smaller separately pinned supporting project. | [Legacy declaration inventory](../lean/inventory.json), [scope and pinned build guide](../lean/README.md). |
 | [frontier](../lean/frontier/) | Guarded reductions, repayment and precise remaining seven-step capture obligations. | [Legacy declaration inventory](../lean/inventory.json), [REL-21](results/REL-21.md), [B1 source](../lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean). |
 
-The legacy inventory records 825 named public source theorems across the four projects in the release snapshot. That is a source-declaration count, not a count of distinct mathematical advances or complete paper-level proofs. The full audit also covers private and generated theorem declarations. See the source guide for the counting convention.
+The legacy inventory records 831 named public source theorems across the four projects in the release snapshot. That is a source-declaration count, not a count of distinct mathematical advances or complete paper-level proofs. The full audit also covers private and generated theorem declarations. See the source guide for the counting convention.
 
 ### Classical Syracuse finite-information potentials
 

@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "independence": "No project/checker imports; no file writes.",
+  "source_main": "18740962bd1271908032a4235423c2481181e234",
+  "pr143_head": "569dc6a19aa805390220b23525d7336dcde2d5d8",
+  "parameter_controls": 10000,
+  "largest_valuation_in_parameter_controls": 20,
+  "four_shrink_bounds": [
+    "33190",
+    "102889/3",
+    "29533",
+    "96067/3"
+  ],
+  "formal_partner_words": 16384,
+  "source_clock_range": [
+    8,
+    14
+  ],
+  "later_certificate_endpoint": [
+    6,
+    2324522934,
+    3609
+  ],
+  "later_certificate_growth_counts": [
+    18,
+    5
+  ],
+  "scope": "Finite independent consistency controls, not an arbitrary-clock proof, Lean verification, or human review."
+}

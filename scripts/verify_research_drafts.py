@@ -27,9 +27,10 @@ CHORD_DIRS = tuple(INV / "logarithmic-chords" / name for name in (
 ))
 SHIFTED_REPAIR = INV / "shifted-component-repair"
 FINITE_REPAIR = INV / "finite-repair-bank-obstruction"
+B1_FIFTH_SHRINK = INV / "b1-fifth-shrink"
 # The runner copies each of these complete directories, including Markdown.
 # Keep this input boundary shared with the CI scope selector.
-REPLAY_INPUT_DIRS = (*CHORD_DIRS, SHIFTED_REPAIR, FINITE_REPAIR, CCA, CE, IG)
+REPLAY_INPUT_DIRS = (*CHORD_DIRS, SHIFTED_REPAIR, FINITE_REPAIR, B1_FIFTH_SHRINK, CCA, CE, IG)
 
 CCA_FILES = (
     "verify.js", "verify_catalogue.js", "verify_cca08_10.js",
@@ -162,6 +163,10 @@ def main():
         replay(repair, "periodic_anchor.py", receipt="periodic_anchor.txt",
                generated=("negative_anchor_witnesses.csv",))
         replay(repair, "audit.py", receipt="audit.txt")
+        replay(B1_FIFTH_SHRINK, "check_dyadic_shadow.py",
+               generated=("dyadic-shadow-verification.json",))
+        replay(B1_FIFTH_SHRINK, "audit/check_independent_audit.py",
+               receipt="audit/independent-audit-verification.json", kind="json")
 
         for name in CCA_FILES:
             records = replay(CCA, name, kind="json")

@@ -23,6 +23,7 @@ An investigation is a durable entry point into a mathematical question, study or
 | Geometric inquiry (review draft) | [Logarithmic-circle observability and obstructions](logarithmic-chords/README.md) |
 | Shifted label repair (review draft) | [shifted component-label repair](shifted-component-repair/README.md) |
 | Finite repair-bank obstruction (review draft) | [finite recursive repair-bank obstruction](finite-repair-bank-obstruction/README.md) |
+| Seven-step certificate obstruction (review draft) | [B1 fifth-shrink clock bound and ternary escape](b1-fifth-shrink/README.md) |
 | Controlled inverse capacity (review draft) | [One-block witnesses, phase clocks and resonance](controlled-inverse-capacity/README.md) |
 | Ordinary component selection (review draft) | [Inverse-gain collision banks and minimum-sheet realization](inverse-gain-collision-banks/README.md) |
 

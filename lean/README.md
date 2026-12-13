@@ -17,7 +17,7 @@ neither unconditional seven-step capture nor the ordinary Collatz conjecture
 is proved. The inverse-tree results retain their separate existential-seed
 scope.
 
-The fourth project, [frontier](frontier/), proves the single-B1 equivalence, the explicit five-guard complement theorem, unbounded guarded reductions and legal repayment. Its 32 source modules are audited alongside the original three projects. The original snapshot description above applies to those three projects.
+The fourth project, [frontier](frontier/), proves the single-B1 equivalence, the explicit five-guard complement theorem, unbounded guarded reductions, legal repayment and the mixed-ternary progress described below. Its 33 source modules are audited alongside the original three projects. The original snapshot description above applies to those three projects.
 
 ## Reproduce the checks
 
@@ -33,7 +33,7 @@ The runner builds clean temporary copies of all four projects. It discards
 ambient Lean search paths, checks the version, runs the namespace axiom audit,
 and extracts every named public source theorem's elaborated type and transitive
 axiom dependencies. It additionally audits **every theorem declaration in each of the
-51 mathematical modules**, including the release bridge, unused private theorems and
+52 mathematical modules**, including the release bridge, unused private theorems and
 generated theorem helpers. The runner rejects an omitted source module, a mismatch
 between named source theorems and the Lean inventory, unexpected axioms, and a
 mismatch with the saved inventory. A Python text scan enforces the simple
@@ -85,13 +85,13 @@ quantifiers and hypotheses; the summaries below are a reading guide.
 | `inverse/` | 4.24.0 | 10 upstream + 1 release bridge | 110 | 37 |
 | `perturbed/` | 4.19.0 | 6 | 86 | 43 |
 | `sprint/` | 4.24.0 | 2 | 5 | 0 |
-| `frontier/` | 4.24.0 | 32 | 624 | 8 |
-| **Total** | two pinned versions | **51** | **825** | **88** |
+| `frontier/` | 4.24.0 | 33 | 630 | 8 |
+| **Total** | two pinned versions | **52** | **831** | **88** |
 
 The source counts count explicit `theorem` declarations. Generated equations,
 induction helpers, and private declarations are audited too, but they are not
 counted as additional named public results. `inventory.json` records the exact
-statements, source locations, hashes, and axiom closures for the 825 named public
+statements, source locations, hashes, and axiom closures for the 831 named public
 theorems, together with the complete-module audit counts.
 
 ### General signed physical foundations
@@ -168,6 +168,24 @@ not be cited with an expanded zero-state domain. The older four-family section,
 its relational merger rules, and the optimality obstruction for positive
 phase-affine ranks are not formalized by these modules. No remaining universal
 family hypothesis is discharged.
+
+### Mixed-ternary B1 progress
+
+[B1TernaryEscape.lean](frontier/Collatz/SevenStepCertificate/B1TernaryEscape.lean)
+adds six declarations in `Collatz.SevenStepCertificate`. For every natural
+`n`, `B(384*n+147)` and the smaller positive `B(128*n+49)` meet after seven
+ticks at the full normalized phased state `(.p1,1458*n+561)`, with
+`B(t)=(.p1,6*t)`. The endpoint, merger and original-parameter progress
+theorems include the boundary `n=0`.
+
+`b1_ternary_escape_residue_progress` proves `B1SelfProgress t` whenever
+`t % 128 = 19` and `t % 3 = 0`.
+`b1_ternary_escape_outside_self_certified` shows that this family lies
+outside the original five sufficient guards. This is a progress rule;
+unconditional capture of every parameter in the complement remains open.
+The related [fifth-shrink obstruction](../research/investigations/b1-fifth-shrink/README.md)
+concerns pure-dyadic source strides and is a written argument, not part of
+these Lean proofs.
 
 ### Three-step inverse branches and trees
 
@@ -251,6 +269,16 @@ theorem dependency audits accepted only `propext`,
 `Quot.sound`, and `Classical.choice`; the exact subset for each named theorem is
 in `inventory.json`. No `sorryAx`, custom axiom, or native-evaluation axiom is
 accepted by the audit.
+
+On 2026-12-13, the mixed-ternary B1 progress addition received a fresh clean
+frontier-only build, adversarial replay, namespace audit and full inventory
+audit: 33 modules, 630 named public theorems and 5,321 theorem/helper
+constants. All 825 prior public records were preserved, with six additions.
+The other three projects' source hashes matched the accepted records; they
+were not rebuilt in that run. The historical inventory step transcripts
+remain intact and are explicitly annotated. The [source-bound receipt](../research/investigations/b1-fifth-shrink/lean-frontier-verification.json)
+records the new declarations, axioms, commands and source hashes. This
+verification does not formalize the separate written fifth-shrink obstruction.
 
 This verifies the formal declarations and their dependencies under Lean's
 usual trusted implementation and standard axioms. No independent kernel checker

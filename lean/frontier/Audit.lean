@@ -6,6 +6,7 @@ import Collatz.SevenStepCertificate.B1AllGuards
 import Collatz.SevenStepCertificate.RefinedFrontier
 import Collatz.SevenStepCertificate.B1FinalObligation
 import Collatz.SevenStepCertificate.B1ComplementWitness
+import Collatz.SevenStepCertificate.B1TernaryEscape
 
 #print axioms Collatz.SevenStepCertificate.update_faithful
 #print axioms Collatz.SevenStepCertificate.run_faithful
@@ -57,6 +58,13 @@ import Collatz.SevenStepCertificate.B1ComplementWitness
 #print axioms Collatz.SevenStepCertificate.b1_complement_witness_19
 #print axioms Collatz.SevenStepCertificate.global_capture_iff_final_obligation
 #print axioms Collatz.SevenStepCertificate.global_safe_physical_capture_of_final_obligation
+
+#print axioms Collatz.SevenStepCertificate.b1_ternary_escape_source
+#print axioms Collatz.SevenStepCertificate.b1_ternary_escape_partner
+#print axioms Collatz.SevenStepCertificate.b1_ternary_escape_merger
+#print axioms Collatz.SevenStepCertificate.b1_ternary_escape_progress
+#print axioms Collatz.SevenStepCertificate.b1_ternary_escape_residue_progress
+#print axioms Collatz.SevenStepCertificate.b1_ternary_escape_outside_self_certified
 
 open Lean Elab Command
 
