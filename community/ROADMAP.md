@@ -1,6 +1,21 @@
 # Open Collatz development roadmap
 
-Status: proposed. The levels measure operational readiness, not mathematical progress toward solving Collatz. Preserve broad mathematical scope while limiting active commitments and infrastructure to actual demand.
+The readiness levels remain proposed. The current operating cycle below records maintainer direction; the levels measure operational readiness, not mathematical progress toward solving Collatz. Preserve broad mathematical scope while limiting active commitments and infrastructure to actual demand.
+
+## Operating priority — 13 December 2026
+
+**Get the existing project operating properly.** The knowledge-first product direction remains in force. For this cycle, prioritize contributor intake, reliable local verification, CI behavior, release maintenance and clear work dispositions. New mathematical research is secondary; preserve existing research drafts and voluntary contribution routes without proactively expanding them.
+
+The [current maintenance checkpoint](../docs/project-admin-progress.md#current-operating-checkpoint--13-december-2026) owns the inspected source pins, live-thread dispositions, completed release receipts and exact next actions. GitHub remains the live coordination record. Use that existing record rather than create another queue, planning file or administrative issue.
+
+- Finish one coherent source-maintenance candidate covering the demonstrated contributor/tooling and CI defects with the affected operating instructions. Preserve existing assurance gates and distinguish changes actually verified from planned fixes.
+- Resolve existing intake and integration boundaries: identify whether work awaits a technical workflow, contributor choice, personal consent, human mathematical review or maintainer acceptance. An invitation is not an assignment; do not allocate a reviewer or commit another person's time.
+- Keep included component PRs with their single integration candidate, preserve parked optional work and hold proactive research expansion during this cycle. Completed releases and old CI observations are evidence, not instructions to rerun the same work.
+- Verify the resulting public contribution and reading routes. Automated checks can establish technical behavior; an actual consenting participant is still needed for the roadmap's user-experience exit gate.
+
+Technical verification, source acceptance and mathematical endorsement remain separate. A passing check does not accept a source change, a merge does not establish independent human review, and source acceptance does not itself deploy a website projection. This work order changes no permission, attribution, mathematical review or publication requirement.
+
+Use the older dated checkpoints below for history and longer-term design. Their unfinished task descriptions do not override the current maintenance record.
 
 ## Knowledge-first implementation — 11 December 2026
 
@@ -59,6 +74,8 @@ The readiness tests are proposed, not claims that they have passed.
 
 ## Current direction — 7 December 2026
 
+Historical direction checkpoint. The [current operating priority](#operating-priority--13-december-2026) and [maintenance record](../docs/project-admin-progress.md#current-operating-checkpoint--13-december-2026) supersede its queue-specific next actions while preserving the readiness gates.
+
 The initial navigation and intake releases are now merged. The current project-first priority is to make the existing public project useful, navigable, reviewable and sustainable. External submissions #113, #118 and #119 establish that independent participants have arrived; they do not establish independent acceptance, staffed programs or completion of the Level 2 pilot gates. Level 1 capabilities are implemented in substantial part, but its user-journey acceptance test remains outstanding.
 
 The [maintenance ledger](../docs/project-admin-progress.md#current-project-stabilization-checkpoint--7-december-2026) records the dated baseline, workstream dispositions and next gates. Prefer finishing existing reviewable changes, making contribution routes clear, reducing duplicate work, and verifying the actual contributor journey. GitHub issues remain the live coordination record; no separate queue or administrative issue per small edit.
@@ -76,6 +93,8 @@ The [maintenance ledger](../docs/project-admin-progress.md#current-project-stabi
 No migration quota, automatic claim promotion, or preferential treatment for the founding team's mathematics. The existing readiness levels are still the acceptance framework, not a progress score.
 
 ## Forward operating plan — proposed 7 December 2026
+
+Historical planning windows from the 7 December checkpoint. Completed releases, author responses and verification outcomes are updated in the [current maintenance record](../docs/project-admin-progress.md#current-operating-checkpoint--13-december-2026); do not restart an old pending task from this section alone.
 
 This extends the existing readiness levels rather than replacing them. The horizons below are planning windows from the current stabilization checkpoint, not delivery promises or mathematical deadlines. No volunteer, reviewer, coordinator or outside project is presumed available. If capacity or interest is absent, remain at the earlier readiness level and concentrate on the library; an excellent small mathematical resource is a legitimate outcome.
 
