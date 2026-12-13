@@ -37,6 +37,7 @@ SOURCE_FILES = {
         "Collatz/SevenStepCertificate/B1RepaymentPrimitive.lean",
         "Collatz/SevenStepCertificate/B1SelfReturns.lean",
         "Collatz/SevenStepCertificate/B1Terminals.lean",
+        "Collatz/SevenStepCertificate/B1TernaryEscape.lean",
         "Collatz/SevenStepCertificate/Basic.lean",
         "Collatz/SevenStepCertificate/Certificates.lean",
         "Collatz/SevenStepCertificate/FrontierIdentities.lean",

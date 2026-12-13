@@ -1,0 +1,256 @@
+{
+  "schema": 1,
+  "status": "passed",
+  "scope": "Fresh clean native frontier build and complete frontier audit only; other project records retained from accepted base",
+  "date_utc": "2026-12-13",
+  "mathematical_base_commit": "18740962bd1271908032a4235423c2481181e234",
+  "source_binding": "Exact integrated frontier Lean and configuration SHA-256 values below; no ambient build products or Lean search paths used.",
+  "toolchain": "info: frontier: no previous manifest, creating one from scratch\ninfo: toolchain not updated; already up-to-date\nLean (version 4.24.0, x86_64-unknown-linux-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "clean_temporary_build": true,
+  "frontier": {
+    "lean_version": "4.24.0",
+    "theorem_count": 630,
+    "private_source_theorem_count": 8,
+    "module_audit": {
+      "modules": [
+        "Collatz.SevenStepCertificate",
+        "Collatz.SevenStepCertificate.A3Recursive",
+        "Collatz.SevenStepCertificate.A3TwoStage",
+        "Collatz.SevenStepCertificate.B1AllGuards",
+        "Collatz.SevenStepCertificate.B1ComplementWitness",
+        "Collatz.SevenStepCertificate.B1Entry",
+        "Collatz.SevenStepCertificate.B1FinalObligation",
+        "Collatz.SevenStepCertificate.B1Primitives",
+        "Collatz.SevenStepCertificate.B1Recursive",
+        "Collatz.SevenStepCertificate.B1Repayment",
+        "Collatz.SevenStepCertificate.B1RepaymentArithmetic",
+        "Collatz.SevenStepCertificate.B1RepaymentPrimitive",
+        "Collatz.SevenStepCertificate.B1SelfReturns",
+        "Collatz.SevenStepCertificate.B1Terminals",
+        "Collatz.SevenStepCertificate.B1TernaryEscape",
+        "Collatz.SevenStepCertificate.Basic",
+        "Collatz.SevenStepCertificate.Certificates",
+        "Collatz.SevenStepCertificate.FrontierIdentities",
+        "Collatz.SevenStepCertificate.N03Recursive",
+        "Collatz.SevenStepCertificate.N03TwoStage",
+        "Collatz.SevenStepCertificate.RefinedFrontier",
+        "Collatz.SevenStepCertificate.Relational",
+        "Collatz.SevenStepCertificate.ResidualInduction",
+        "A3SharedComponent",
+        "AffineCounterTermination",
+        "ResidualVerification",
+        "B1GuardComplement",
+        "CoverAlgebra",
+        "FamilyCoverTheory",
+        "GeneralRepaymentBound",
+        "PeriodComposition",
+        "RepaymentBound",
+        "RepaymentPhysical"
+      ],
+      "theorem_constants_including_private_and_generated": 5321
+    },
+    "adversarial_files": [
+      "FrontierAdversarial.lean"
+    ],
+    "sources_sha256": {
+      "A3SharedComponent.lean": "c3f4e82eda0114f7d05827feba361a02db0437be133a2a10fe339084f8c60a55",
+      "AffineCounterTermination.lean": "cbf9cf2d01cc05dc4df7e422d29d64d4ee41dd42e79b0df1aaf3334d946a32d4",
+      "All.lean": "fe33beee62249946e2a9ece6dd1d71df8241e20ff49449ca215b3392b464fe2a",
+      "Audit.lean": "506dba74e7cb839661f76493a509eadc7b106d5bdae9d8c93fa302bb29bd86fc",
+      "B1GuardComplement.lean": "9748f615fcd4569024db32687d641c0f8feceacbc1e5eee6e07550f7755047e3",
+      "Collatz/SevenStepCertificate/A3Recursive.lean": "8f522f185244fd5c1589476e05ddd2e3b93903df729724a3f5f2f36dd8934904",
+      "Collatz/SevenStepCertificate/A3TwoStage.lean": "f6ab005cac982b7eb83ba21660e0d2b7f2e86af19f5eec779df5908b11c91768",
+      "Collatz/SevenStepCertificate/B1AllGuards.lean": "2ddfeac0270a71c7e77ccab59ec98ac51aa274a756be8b9df530320da5e6695f",
+      "Collatz/SevenStepCertificate/B1ComplementWitness.lean": "9954513736f06c9e2431c2a48bf3ffbdd237e74cb04b9cebdb63251db0222bf1",
+      "Collatz/SevenStepCertificate/B1Entry.lean": "5f3cb6c634e316e941edf0ddbf2dd4302cfae24940e48c5bb77283044067f60b",
+      "Collatz/SevenStepCertificate/B1FinalObligation.lean": "e40fe5103c108f3c8ef0e760e13338d2715b604a78184c81f38ee3c69f638eed",
+      "Collatz/SevenStepCertificate/B1Primitives.lean": "61e9cb0f7c7843ec2964b99fe4b57f90fefea54351fb957b7a484f77e1c47896",
+      "Collatz/SevenStepCertificate/B1Recursive.lean": "620109c4390b09cc682b8c32f81f8ca2d14ed0356d929881494ee06c8e105af6",
+      "Collatz/SevenStepCertificate/B1Repayment.lean": "12e2ae3333ad17aa7cf8233f0222da79c97489080ee76e0e2fcb32ead8980d58",
+      "Collatz/SevenStepCertificate/B1RepaymentArithmetic.lean": "271c0ee5e47b2264910ea0235ab69430edc6712147893d7191e931aec96a6648",
+      "Collatz/SevenStepCertificate/B1RepaymentPrimitive.lean": "8ce43de2a99e3fdd0adb0b08a65d7a000163db8cefdba87af06e8f9516b67176",
+      "Collatz/SevenStepCertificate/B1SelfReturns.lean": "47115ea5e975aa2b72ad369f4e4a111726ab5b7cf0240e1f42f99aac582a011c",
+      "Collatz/SevenStepCertificate/B1Terminals.lean": "99d7dd7defbbbde9e31cf39ddadce0dfd1fd807921be180b5e5fd48119daecfb",
+      "Collatz/SevenStepCertificate/B1TernaryEscape.lean": "915e8a42f3c6644b5eaf858dc39d3353d49706da3dfbf4923fd225006d3d8f47",
+      "Collatz/SevenStepCertificate/Basic.lean": "3ea011e1896ced3098c4d348846af8aed4af71386e5ade6464bb0e4f8b95e0b0",
+      "Collatz/SevenStepCertificate/Certificates.lean": "ee40a7381914d60c2cd3c45fc8167bf3cb39dba99bf52fffb1da40409271773e",
+      "Collatz/SevenStepCertificate/FrontierIdentities.lean": "574eec8a3d965acc2776b1b93d309d15611559c6d8c83eba145092c30149e5d3",
+      "Collatz/SevenStepCertificate/N03Recursive.lean": "4d3882551c8a62b122595878bd36b675cca79c4fa42d70d948ff6fd65364d23b",
+      "Collatz/SevenStepCertificate/N03TwoStage.lean": "154815d6c8ebe8b8770ec2017907dc2255b8e4bb098e807bd72f8628fe3b813e",
+      "Collatz/SevenStepCertificate/RefinedFrontier.lean": "4078e5b9bb797cbcd9829e1c6a9a2885d1798319d5fa68fdee3285ff48365468",
+      "Collatz/SevenStepCertificate/Relational.lean": "98454db090320e49644c2e2d95aa0d818f87b852c1d39607d72a83e200726c54",
+      "Collatz/SevenStepCertificate/ResidualInduction.lean": "55b3b72a71b3ad61bb7f5498b5561aac061559ecf2b66ff38ee4bad00876b157",
+      "Collatz/SevenStepCertificate.lean": "cbbb245ae5fb4925ddaf94a072521d66ecc64163d504fedde6189ff13f5e4c38",
+      "CoverAlgebra.lean": "590a1ab178d2de703dbf9753db50da5f55fb4aa72774c785f60b2ab6d50fe3cd",
+      "FamilyCoverTheory.lean": "450512e372bd03aff278ca74252fde0f8d1f843c7c0741ca3821d131f1a96d58",
+      "FrontierAdversarial.lean": "90746e90bd06ef419dcd831d26ce875e1e2658ee1938d8416c6819a08b792c91",
+      "GeneralRepaymentBound.lean": "8c36b33068c84c88d20ad0768ee62ddcd432e44eab0c613a5809f93f26ba0522",
+      "Inventory.lean": "201165bf0c7dff163264c2c75d70fcc24449261513afa45e608bbc151468a9f9",
+      "PeriodComposition.lean": "1f4f211adcff9ac6eaf2fb6b346eeedfa847458bc97ddbb95513f9f59d8c542e",
+      "RepaymentBound.lean": "ce0d1edbceb2afea0d49636295d6609a74f40ff3c3d5ebc9c4cb99e6d5344b52",
+      "RepaymentPhysical.lean": "8293ff0af1fac12e45baa0220456cb7d6874b9d45be50695b9180ea306d68559",
+      "ResidualVerification.lean": "bc254360c163486c7caf3e0613973b31759ca55b69bde6adabd8e66652c161a0"
+    }
+  },
+  "configuration_sha256": {
+    "lean/frontier/lean-toolchain": "42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434",
+    "lean/frontier/lakefile.toml": "29f1c6ebc284c4376cd3a05a7c56424eabd5baee4d55483bdc7b84ff55b4dba7",
+    "lean/verify.py": "cc6e85de2cd68d9ae59480f1ee7fe1edbba751b0aeca3b5a0489e9b7ea0e04aa"
+  },
+  "commands": [
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "--version"
+      ],
+      "exit_code": 0,
+      "seconds": 0.11,
+      "stdout_sha256": "165250b02224d53755b7246541fae2623cddfa557881b9a2fd5b8468a864ba19"
+    },
+    {
+      "command": [
+        "lake",
+        "build"
+      ],
+      "exit_code": 0,
+      "seconds": 135.645,
+      "stdout_sha256": "cd162276020d21c2c10d0403560fe1fbf2059ff55ff010694b8e02ec99cdf247"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "FrontierAdversarial.lean"
+      ],
+      "exit_code": 0,
+      "seconds": 1.241,
+      "stdout_sha256": "8cf138a816c5d2d103dc4aae427fde5a3d0378b252999d0a0ed456548a989a59"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Audit.lean"
+      ],
+      "exit_code": 0,
+      "seconds": 105.271,
+      "stdout_sha256": "ddd5e47b7f42f01415a9bd3316545df8ac77f231fe74f7636aa2dac0a6540e2b"
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-DwarningAsError=true",
+        "Inventory.lean"
+      ],
+      "exit_code": 0,
+      "seconds": 519.888,
+      "stdout_sha256": "4c0fc1975b3328748126bd015a33665a89a5af231e211f645a135e4ca3626a12"
+    }
+  ],
+  "preservation": {
+    "prior_public_records": 825,
+    "prior_records_unchanged": true,
+    "new_public_records": 6,
+    "combined_public_records": 831,
+    "other_project_source_hashes_match_base": [
+      "inverse",
+      "perturbed",
+      "sprint"
+    ],
+    "other_projects_rebuilt": false,
+    "historical_inventory_step_transcripts_retained": true
+  },
+  "new_declarations": [
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "declaration": "Collatz.SevenStepCertificate.b1_ternary_escape_merger",
+      "statement": "\u2200 (n : Nat),\n  Collatz.SevenStepCertificate.run (Collatz.SevenStepCertificate.Phase.p1, 6 * (384 * n + 147)) 7 =\n    Collatz.SevenStepCertificate.run (Collatz.SevenStepCertificate.Phase.p1, 6 * (128 * n + 49)) 7",
+      "source": "Collatz/SevenStepCertificate/B1TernaryEscape.lean",
+      "line": 77
+    },
+    {
+      "axioms": [
+        "Classical.choice",
+        "propext",
+        "Quot.sound"
+      ],
+      "declaration": "Collatz.SevenStepCertificate.b1_ternary_escape_outside_self_certified",
+      "statement": "\u2200 (n : Nat), \u00acCollatz.SevenStepCertificate.B1SelfCertified (384 * n + 147)",
+      "source": "Collatz/SevenStepCertificate/B1TernaryEscape.lean",
+      "line": 96
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "declaration": "Collatz.SevenStepCertificate.b1_ternary_escape_partner",
+      "statement": "\u2200 (n : Nat),\n  Collatz.SevenStepCertificate.run (Collatz.SevenStepCertificate.Phase.p1, 6 * (128 * n + 49)) 7 =\n    (Collatz.SevenStepCertificate.Phase.p1, 1458 * n + 561)",
+      "source": "Collatz/SevenStepCertificate/B1TernaryEscape.lean",
+      "line": 44
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "declaration": "Collatz.SevenStepCertificate.b1_ternary_escape_progress",
+      "statement": "\u2200 (n : Nat), Collatz.SevenStepCertificate.B1SelfProgress (384 * n + 147)",
+      "source": "Collatz/SevenStepCertificate/B1TernaryEscape.lean",
+      "line": 82
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "declaration": "Collatz.SevenStepCertificate.b1_ternary_escape_residue_progress",
+      "statement": "\u2200 (t : Nat), t % 128 = 19 \u2192 t % 3 = 0 \u2192 Collatz.SevenStepCertificate.B1SelfProgress t",
+      "source": "Collatz/SevenStepCertificate/B1TernaryEscape.lean",
+      "line": 88
+    },
+    {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "declaration": "Collatz.SevenStepCertificate.b1_ternary_escape_source",
+      "statement": "\u2200 (n : Nat),\n  Collatz.SevenStepCertificate.run (Collatz.SevenStepCertificate.Phase.p1, 6 * (384 * n + 147)) 7 =\n    (Collatz.SevenStepCertificate.Phase.p1, 1458 * n + 561)",
+      "source": "Collatz/SevenStepCertificate/B1TernaryEscape.lean",
+      "line": 12
+    }
+  ],
+  "limits": [
+    "Written fifth-shrink obstruction is not formalized by this Lean module.",
+    "Other three legacy projects were not rebuilt in this run.",
+    "External Lean projects and independent kernel not run.",
+    "No independent human review."
+  ],
+  "verified_frontier_source_commit": "95219feb8b01462a13f2939a88ad86f99bc3a1c3",
+  "documentation_reconciliation": {
+    "main_commit": "1c75546430da2ade8ebf325e34f0db8c886a9642",
+    "main_delta_from_mathematical_base": [
+      "MANIFEST.json",
+      "library/README.md",
+      "library/literature/README.md",
+      "library/literature/bibliography.md",
+      "library/topics/component-populations.md",
+      "research/README.md"
+    ],
+    "frontier_source_hashes_unchanged": true,
+    "frontier_source_files_checked": 37,
+    "configuration_hashes_unchanged": true,
+    "prior_public_records_recompared": 825
+  }
+}

@@ -12,6 +12,7 @@ import Collatz.SevenStepCertificate.B1RepaymentArithmetic
 import Collatz.SevenStepCertificate.B1RepaymentPrimitive
 import Collatz.SevenStepCertificate.B1SelfReturns
 import Collatz.SevenStepCertificate.B1Terminals
+import Collatz.SevenStepCertificate.B1TernaryEscape
 import Collatz.SevenStepCertificate.Basic
 import Collatz.SevenStepCertificate.Certificates
 import Collatz.SevenStepCertificate.FrontierIdentities
