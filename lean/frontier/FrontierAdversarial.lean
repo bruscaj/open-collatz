@@ -43,3 +43,39 @@ example (hB1 : B1ComplementObligation) (hA3 : A3ComplementObligation)
 #print axioms Collatz.SevenStepCertificate.global_capture_iff_final_obligation
 #print axioms Collatz.SevenStepCertificate.a3_two_stage_merger
 #print axioms Collatz.SevenStepCertificate.n03_two_stage_merger
+
+-- Safe signed zero is phase-dependent; the clamped inverse need not recover an unsafe state.
+example : FamilyCoverTheory.Safe (.p2, 0) := by
+  simp only [FamilyCoverTheory.Safe, FamilyCoverTheory.height]
+  decide
+example : FamilyCoverBridge.toNormalized (.p2, 0) = (.p2, 1) := by decide
+example : ¬ FamilyCoverTheory.Safe (.p3, 0) := by
+  simp only [FamilyCoverTheory.Safe, FamilyCoverTheory.height]
+  decide
+example : FamilyCoverBridge.toNormalized (.p3, 0) = (.p3, 0) := by decide
+example : FamilyCoverBridge.toSigned (FamilyCoverBridge.toNormalized (.p0, -2)) ≠
+    (.p0, -2) := by decide
+example : ¬ FamilyCoverTheory.Safe (FamilyCoverBridge.toSigned (.p0, 0)) := by
+  rw [FamilyCoverBridge.toSigned_safe_iff]
+  decide
+example : FamilyCoverBridge.toSigned (.p3, 1) ≠ (.p3, 0) := by decide
+
+-- A checked use of the independent signed theorem at the normalized API.
+-- This is the same seven-step identity, not a new family or capture claim.
+example (q : Nat) : run (.p2, 128*q+19) 7 = (.p2, q+1) := by
+  have h := FamilyCoverBridge.toSigned_run (.p2, 128*q+19) (by omega) 7
+  have start : FamilyCoverBridge.toSigned (.p2, 128*q+19) =
+      (.p2, 128*(q : Int)+18) := by
+    apply Prod.ext
+    · rfl
+    · simp only [FamilyCoverBridge.toSigned, physical, height]
+      omega
+  have finish : FamilyCoverBridge.toSigned (.p2, q+1) = (.p2, (q : Int)) := by
+    apply Prod.ext
+    · rfl
+    · simp only [FamilyCoverBridge.toSigned, physical, height]
+      omega
+  rw [start, (FamilyCoverTheory.phase_two_all_shrink_lap (q : Int) (by omega)).1,
+    ← finish] at h
+  simpa only [FamilyCoverBridge.toNormalized_toSigned] using
+    congrArg FamilyCoverBridge.toNormalized h
