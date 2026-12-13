@@ -944,8 +944,8 @@
     },
     {
       "path": "community/ROADMAP.md",
-      "bytes": 37170,
-      "sha256": "f0b25192d613cae0614dac8d66005f88c65d4194d3a58a46eb1ecb6a8967fadc"
+      "bytes": 41865,
+      "sha256": "2ca60b67dfa878654b94428f3d61c32259886b76234c2d3bd3eeff2218087985"
     },
     {
       "path": "community/architecture.md",
@@ -999,8 +999,8 @@
     },
     {
       "path": "community/synthesis.md",
-      "bytes": 4576,
-      "sha256": "3776993c70ae5a3a49abecf328b0109ee4bb77b259c53c459b7768746f56d76e"
+      "bytes": 5640,
+      "sha256": "e6b07fac2ed786b22e1919e9e2be971b02d9624a6b43a53323223932ee72807d"
     },
     {
       "path": "docs/README.md",
@@ -3769,8 +3769,8 @@
     },
     {
       "path": "library/README.md",
-      "bytes": 5772,
-      "sha256": "3b60c0be926aef5123ae535364ee5cc599c54c5a1a0eb88bd440de2ea555e583"
+      "bytes": 7468,
+      "sha256": "b3622a7d04f856a606f8ba4b66e985816f6a7fb0f86d166881c539486e3339d3"
     },
     {
       "path": "library/formal-mathematics.md",
@@ -3869,8 +3869,8 @@
     },
     {
       "path": "library/topics/classical-dynamics.md",
-      "bytes": 3656,
-      "sha256": "3ab2117ffd00c0ce5a46ebd1af567e0c8e9a12d3cec535245d77b5b434d759c7"
+      "bytes": 3905,
+      "sha256": "d5c76ead59e008ab466b7f5059b781c60d45752e1a017a3787657a04f42f0a06"
     },
     {
       "path": "library/topics/common-futures.md",
@@ -3881,6 +3881,11 @@
       "path": "library/topics/finite-parity-words.md",
       "bytes": 6606,
       "sha256": "cf66d5ffa5ad30536245ee1521c2ec953c44c6cb2adbc53b7451abff16ae8e84"
+    },
+    {
+      "path": "library/topics/stopping-times-and-descent.md",
+      "bytes": 10593,
+      "sha256": "f3255dcbaebb51421fb731f1045ce794559cb360b40ac259a1ae5c6118252e0b"
     },
     {
       "path": "paper.pdf",
