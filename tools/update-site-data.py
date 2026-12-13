@@ -19,7 +19,7 @@ snapshot = {
     "revision": revision,
     "views": {
         "issues": api(REPO + "/issues?state=open&sort=updated&per_page=100"),
-        "pulls": api(REPO + "/pulls?state=all&sort=updated&per_page=100"),
+        "pulls": api(REPO + "/pulls?state=all&sort=updated&direction=desc&per_page=100"),
         "releases": api(REPO + "/releases?per_page=100"),
         "claims": json.loads(base64.b64decode(claims["content"])),
     },
