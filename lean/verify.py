@@ -88,7 +88,7 @@ def source_inventory(project: str) -> tuple[dict, int]:
     declarations = {}
     private_count = 0
     for relative in SOURCE_FILES[project]:
-        content = (root / relative).read_text()
+        content = (root / relative).read_text(encoding="utf-8")
         namespaces = re.findall(r"^namespace\s+(\S+)\s*$", content, re.MULTILINE)
         if len(namespaces) != 1:
             raise RuntimeError(f"{relative}: update the inventory for changed namespace layout")
@@ -107,7 +107,7 @@ def source_inventory(project: str) -> tuple[dict, int]:
 
 def run(command: list[str], cwd: Path, env: dict[str, str]) -> dict:
     start = time.monotonic()
-    result = subprocess.run(command, cwd=cwd, env=env, text=True,
+    result = subprocess.run(command, cwd=cwd, env=env, text=True, encoding="utf-8",
                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
     record = {"command": [Path(command[0]).name, *command[1:]],
               "exit_code": result.returncode,
@@ -138,7 +138,7 @@ def main() -> None:
             env.pop("LEAN_SRC_PATH", None)
             if install:
                 env["PATH"] = str(install.resolve() / "bin") + os.pathsep + env.get("PATH", "")
-                lake = str(install.resolve() / "bin/lake")
+                lake = str(install.resolve() / "bin" / ("lake.exe" if os.name == "nt" else "lake"))
             else:
                 lake = shutil.which("lake", path=env.get("PATH"))
                 if not lake:
@@ -187,7 +187,7 @@ def main() -> None:
                 print(f"{project}: clean build and full module axiom audit passed; "
                       f"{len(declarations)} named public source theorems")
         if args.check_inventory:
-            recorded = json.loads(args.check_inventory.read_text())
+            recorded = json.loads(args.check_inventory.read_text(encoding="utf-8"))
             for project in PROJECTS:
                 for field in ("lean_version", "theorem_count", "private_source_theorem_count",
                               "module_audit", "adversarial_files", "sources_sha256", "declarations"):
@@ -202,7 +202,7 @@ def main() -> None:
     finally:
         if args.output:
             args.output.parent.mkdir(parents=True, exist_ok=True)
-            args.output.write_text(json.dumps(report, indent=2) + "\n")
+            args.output.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

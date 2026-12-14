@@ -2,7 +2,9 @@
 """Regression controls for conservative scope selection and required job results."""
 import contextlib
 import io
+from pathlib import Path
 import subprocess
+import tempfile
 import unittest
 from unittest.mock import patch
 
@@ -92,14 +94,19 @@ class ScopeTests(unittest.TestCase):
                     self.assertEqual(ci.select_scope("pull_request", BASE, HEAD), "full")
 
     def test_selected_gate_results(self):
+        self.assertIn("windows-contributor", ci.FULL_JOBS)
         for selected in ("docs", "manuscript", "full"):
             with self.subTest(scope=selected), contextlib.redirect_stdout(io.StringIO()):
                 ci.verify_gate(gate_record(selected))
         for selected, job, result in (
             ("full", "external-rate", "skipped"),
             ("full", "external-pressure", "failure"),
+            ("full", "windows-contributor", "failure"),
+            ("full", "windows-contributor", "skipped"),
+            ("full", "windows-contributor", "cancelled"),
             ("docs", "documentation", "cancelled"),
             ("docs", "full-evidence", "success"),
+            ("docs", "windows-contributor", "success"),
             ("manuscript", "manuscript", "skipped"),
         ):
             with self.subTest(scope=selected, job=job, result=result):
@@ -111,6 +118,10 @@ class ScopeTests(unittest.TestCase):
         del missing["external-critical"]
         with self.assertRaises(SystemExit):
             ci.verify_gate(missing)
+        missing_windows = gate_record("full")
+        del missing_windows["windows-contributor"]
+        with self.assertRaises(SystemExit):
+            ci.verify_gate(missing_windows)
         extra = gate_record("full")
         extra["unexpected"] = {"result": "success"}
         with self.assertRaises(SystemExit):
@@ -119,6 +130,26 @@ class ScopeTests(unittest.TestCase):
         invalid["plan"]["outputs"]["scope"] = "unknown"
         with self.assertRaises(SystemExit):
             ci.verify_gate(invalid)
+
+    def test_docs_use_utf8_under_legacy_file_default(self):
+        original_read = Path.read_text
+
+        def legacy_read(path, *args, **kwargs):
+            kwargs.setdefault("encoding", "cp1252")
+            return original_read(path, *args, **kwargs)
+
+        with tempfile.TemporaryDirectory(prefix="collatz-doc-encoding-") as directory:
+            root = Path(directory)
+            (root / "docs").mkdir()
+            (root / "README.md").write_text("[Source](docs/caf\u00e9.md)\n", encoding="utf-8")
+            (root / "docs/caf\u00e9.md").write_text("# R\u00e9sultat\n", encoding="utf-8")
+            paths = "README.md\0docs/caf\u00e9.md\0".encode("utf-8")
+            with patch.object(ci, "check_manifest", return_value=2), \
+                    patch.object(ci, "git", return_value=paths), \
+                    patch.object(Path, "cwd", return_value=root), \
+                    patch.object(Path, "read_text", new=legacy_read), \
+                    contextlib.redirect_stdout(io.StringIO()):
+                ci.verify_docs()
 
 
 if __name__ == "__main__":

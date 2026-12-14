@@ -20,7 +20,7 @@ def canonical(value):
 
 
 def check_manifest():
-    manifest = json.loads((ROOT / "MANIFEST.json").read_text())
+    manifest = json.loads((ROOT / "MANIFEST.json").read_text(encoding="utf-8"))
     seen = set()
     for entry in manifest["files"]:
         relative = Path(entry["path"])
@@ -62,13 +62,16 @@ def main():
     env = dict(os.environ)
     env.pop("PYTHONOPTIMIZE", None)
     env["PYTHONDONTWRITEBYTECODE"] = "1"
+    # Repository text and child-process output have one encoding on every OS.
+    env["PYTHONUTF8"] = "1"
+    env["PYTHONIOENCODING"] = "utf-8"
     with tempfile.TemporaryDirectory(prefix="collatz-release-") as directory:
         tmp = Path(directory)
 
         def run(label, command, expected=None):
             start = time.monotonic()
             process = subprocess.run([str(x) for x in command], cwd=ROOT, env=env,
-                                     text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+                                     text=True, encoding="utf-8", stdout=subprocess.PIPE, stderr=subprocess.PIPE)
             record = {"label": label, "exit_code": process.returncode,
                       "seconds": round(time.monotonic()-start, 3)}
             report["checks"].append(record)
@@ -78,7 +81,7 @@ def main():
                 raise RuntimeError(f"Failed: {label}")
             if expected:
                 generated = json.loads(process.stdout)
-                recorded = json.loads((ROOT / expected).read_text())
+                recorded = json.loads((ROOT / expected).read_text(encoding="utf-8"))
                 if canonical(generated) != canonical(recorded):
                     raise ValueError(f"Generated JSON differs: {expected}")
                 record["all_json_fields_match"] = True
@@ -185,8 +188,8 @@ def main():
                 receipt = tmp / "selector.json"
                 run("composed B1 selector and physical replays",
                     [py, selector / "verify_b1_selector.py", "--output", receipt])
-                observed = json.loads(receipt.read_text())
-                recorded = json.loads((ROOT / selector / "b1_selector_verification.json").read_text())
+                observed = json.loads(receipt.read_text(encoding="utf-8"))
+                recorded = json.loads((ROOT / selector / "b1_selector_verification.json").read_text(encoding="utf-8"))
                 for result in (observed, recorded):
                     result.pop("elapsed_seconds")
                 if observed != recorded:
@@ -214,7 +217,7 @@ def main():
                 run("all eight-impulse core words", [py, imp / "full_excursions/run.py", "--workers", args.workers,
                                                     "--output-dir", out])
                 for name in ("partitions.json", "results.json"):
-                    if canonical(json.loads((out/name).read_text())) != canonical(json.loads((ROOT/imp/"full_excursions"/name).read_text())):
+                    if canonical(json.loads((out/name).read_text(encoding="utf-8"))) != canonical(json.loads((ROOT/imp/"full_excursions"/name).read_text(encoding="utf-8"))):
                         raise ValueError("Exhaustive eight census differs: " + name)
                 report["eight_full_archive_matches"] = True
                 eight = tmp / "eight-independent"
@@ -263,7 +266,7 @@ def main():
         finally:
             if args.report:
                 args.report.resolve().parent.mkdir(parents=True, exist_ok=True)
-                args.report.write_text(json.dumps(report,indent=2)+"\n")
+                args.report.write_text(json.dumps(report,indent=2)+"\n", encoding="utf-8", newline="\n")
     print(f"{args.mode} verification passed. Consult README for the scope of this mode.")
 
 
