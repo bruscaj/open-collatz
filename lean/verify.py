@@ -138,7 +138,7 @@ def main() -> None:
             env.pop("LEAN_SRC_PATH", None)
             if install:
                 env["PATH"] = str(install.resolve() / "bin") + os.pathsep + env.get("PATH", "")
-                lake = str(install.resolve() / "bin/lake")
+                lake = str(install.resolve() / "bin" / ("lake.exe" if os.name == "nt" else "lake"))
             else:
                 lake = shutil.which("lake", path=env.get("PATH"))
                 if not lake:
