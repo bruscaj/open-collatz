@@ -2293,8 +2293,8 @@
       "status": "passed",
       "lean_version": "4.24.0",
       "clean_build": true,
-      "theorem_count": 624,
-      "private_source_theorem_count": 8,
+      "theorem_count": 628,
+      "private_source_theorem_count": 11,
       "module_audit": {
         "modules": [
           "Collatz.SevenStepCertificate",
@@ -2330,7 +2330,7 @@
           "RepaymentBound",
           "RepaymentPhysical"
         ],
-        "theorem_constants_including_private_and_generated": 5283
+        "theorem_constants_including_private_and_generated": 5319
       },
       "adversarial_files": [
         "FrontierAdversarial.lean"
@@ -2339,12 +2339,12 @@
         "A3SharedComponent.lean": "c3f4e82eda0114f7d05827feba361a02db0437be133a2a10fe339084f8c60a55",
         "AffineCounterTermination.lean": "cbf9cf2d01cc05dc4df7e422d29d64d4ee41dd42e79b0df1aaf3334d946a32d4",
         "All.lean": "32fae0179a0c250382bc24d1f746542acc365c850d1940801df7c8a2c998cebf",
-        "Audit.lean": "822936c169a2d827b6861b94200c25f3535814168b3ee6848c7d6b6d73404aba",
+        "Audit.lean": "db298c20ff129c68df6a5f8a6c1e3bcfc6322e84433c34b4b9f65e3e19021d56",
         "B1GuardComplement.lean": "9748f615fcd4569024db32687d641c0f8feceacbc1e5eee6e07550f7755047e3",
         "Collatz/SevenStepCertificate/A3Recursive.lean": "8f522f185244fd5c1589476e05ddd2e3b93903df729724a3f5f2f36dd8934904",
         "Collatz/SevenStepCertificate/A3TwoStage.lean": "f6ab005cac982b7eb83ba21660e0d2b7f2e86af19f5eec779df5908b11c91768",
         "Collatz/SevenStepCertificate/B1AllGuards.lean": "2ddfeac0270a71c7e77ccab59ec98ac51aa274a756be8b9df530320da5e6695f",
-        "Collatz/SevenStepCertificate/B1ComplementWitness.lean": "9954513736f06c9e2431c2a48bf3ffbdd237e74cb04b9cebdb63251db0222bf1",
+        "Collatz/SevenStepCertificate/B1ComplementWitness.lean": "443f17e496557f40c019895bf4fd40e064d20e81634e4e53563355c1f4589a3e",
         "Collatz/SevenStepCertificate/B1Entry.lean": "5f3cb6c634e316e941edf0ddbf2dd4302cfae24940e48c5bb77283044067f60b",
         "Collatz/SevenStepCertificate/B1FinalObligation.lean": "e40fe5103c108f3c8ef0e760e13338d2715b604a78184c81f38ee3c69f638eed",
         "Collatz/SevenStepCertificate/B1Primitives.lean": "61e9cb0f7c7843ec2964b99fe4b57f90fefea54351fb957b7a484f77e1c47896",
@@ -2367,7 +2367,7 @@
         "FamilyCoverTheory.lean": "450512e372bd03aff278ca74252fde0f8d1f843c7c0741ca3821d131f1a96d58",
         "FrontierAdversarial.lean": "90746e90bd06ef419dcd831d26ce875e1e2658ee1938d8416c6819a08b792c91",
         "GeneralRepaymentBound.lean": "8c36b33068c84c88d20ad0768ee62ddcd432e44eab0c613a5809f93f26ba0522",
-        "Inventory.lean": "3ab5060fbbd135d0701ecc7b9f5d37347e0332db747af13b47ae9f4132bab07c",
+        "Inventory.lean": "b649185f530781d05ec4462469dd1ed1d9a97c9cedd0b74ba1a2d0dca62ed287",
         "PeriodComposition.lean": "1f4f211adcff9ac6eaf2fb6b346eeedfa847458bc97ddbb95513f9f59d8c542e",
         "RepaymentBound.lean": "ce0d1edbceb2afea0d49636295d6609a74f40ff3c3d5ebc9c4cb99e6d5344b52",
         "RepaymentPhysical.lean": "8293ff0af1fac12e45baa0220456cb7d6874b9d45be50695b9180ea306d68559",
@@ -4128,6 +4128,34 @@
           "statement": "\u2200 (t : Nat),\n  Collatz.SevenStepCertificate.run (Collatz.SevenStepCertificate.Phase.p1, 6 * (192 * t + 187)) 7 =\n    (Collatz.SevenStepCertificate.Phase.p1, 27 * t + 27)",
           "source": "Collatz/SevenStepCertificate/B1Entry.lean",
           "line": 1681
+        },
+        {
+          "axioms": [],
+          "declaration": "Collatz.SevenStepCertificate.b1_lift19_count",
+          "statement": "Collatz.SevenStepCertificate.b1Lift19Rows.length = 74 \u2227\n  (List.map Prod.fst Collatz.SevenStepCertificate.b1Lift19Rows).Nodup \u2227\n    (Collatz.SevenStepCertificate.b1Lift19Rows.all fun r => decide (r.fst < 128)) = true",
+          "source": "Collatz/SevenStepCertificate/B1ComplementWitness.lean",
+          "line": 115
+        },
+        {
+          "axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "declaration": "Collatz.SevenStepCertificate.b1_lift19_meeting",
+          "statement": "\u2200 (i c d k n : Nat),\n  (i, c, d, k) \u2208 Collatz.SevenStepCertificate.b1Lift19Rows \u2192\n    (k = 1 \u2228 k = 8 \u2228 k = 15) \u2227\n      0 < c * n + d \u2227\n        c * n + d < 16384 * n + (128 * i + 19) \u2227\n          Collatz.SevenStepCertificate.run (Collatz.SevenStepCertificate.Phase.p1, 6 * (16384 * n + (128 * i + 19)))\n              15 =\n            Collatz.SevenStepCertificate.run (Collatz.SevenStepCertificate.Phase.p1, 6 * (c * n + d)) k",
+          "source": "Collatz/SevenStepCertificate/B1ComplementWitness.lean",
+          "line": 129
+        },
+        {
+          "axioms": [
+            "Quot.sound",
+            "propext",
+            "Classical.choice"
+          ],
+          "declaration": "Collatz.SevenStepCertificate.b1_lift19_progress",
+          "statement": "\u2200 (t : Nat),\n  Collatz.SevenStepCertificate.B1Lift19Guard t \u2192\n    \u00acCollatz.SevenStepCertificate.B1SelfCertified t \u2227 Collatz.SevenStepCertificate.B1SelfProgress t",
+          "source": "Collatz/SevenStepCertificate/B1ComplementWitness.lean",
+          "line": 144
         },
         {
           "axioms": [
@@ -6214,6 +6242,17 @@
           "statement": "(\u2200 (p : Collatz.SevenStepCertificate.Phase) (z : Nat), 0 < z \u2192 Collatz.SevenStepCertificate.Captured (p, z)) \u2194\n  Collatz.SevenStepCertificate.B1Obligation",
           "source": "Collatz/SevenStepCertificate/B1Entry.lean",
           "line": 2096
+        },
+        {
+          "axioms": [
+            "propext",
+            "Quot.sound",
+            "Classical.choice"
+          ],
+          "declaration": "Collatz.SevenStepCertificate.global_capture_iff_b1_lift19_remainder",
+          "statement": "(\u2200 (p : Collatz.SevenStepCertificate.Phase) (z : Nat), 0 < z \u2192 Collatz.SevenStepCertificate.Captured (p, z)) \u2194\n  \u2200 (t : Nat),\n    0 < t \u2192\n      \u00acCollatz.SevenStepCertificate.B1SelfCertified t \u2192\n        \u00acCollatz.SevenStepCertificate.B1Lift19Guard t \u2192\n          Collatz.SevenStepCertificate.Captured (Collatz.SevenStepCertificate.Phase.p1, 6 * t)",
+          "source": "Collatz/SevenStepCertificate/B1ComplementWitness.lean",
+          "line": 152
         },
         {
           "axioms": [

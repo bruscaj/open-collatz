@@ -55,6 +55,10 @@ import Collatz.SevenStepCertificate.B1ComplementWitness
 #print axioms Collatz.SevenStepCertificate.b1_repayment_merger
 #print axioms Collatz.SevenStepCertificate.b1_repayment_self_progress
 #print axioms Collatz.SevenStepCertificate.b1_complement_witness_19
+#print axioms Collatz.SevenStepCertificate.b1_lift19_count
+#print axioms Collatz.SevenStepCertificate.b1_lift19_meeting
+#print axioms Collatz.SevenStepCertificate.b1_lift19_progress
+#print axioms Collatz.SevenStepCertificate.global_capture_iff_b1_lift19_remainder
 #print axioms Collatz.SevenStepCertificate.global_capture_iff_final_obligation
 #print axioms Collatz.SevenStepCertificate.global_safe_physical_capture_of_final_obligation
 

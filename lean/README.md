@@ -94,14 +94,34 @@ quantifiers and hypotheses; the summaries below are a reading guide.
 | `inverse/` | 4.24.0 | 10 upstream + 1 release bridge | 110 | 37 |
 | `perturbed/` | 4.19.0 | 6 | 86 | 43 |
 | `sprint/` | 4.24.0 | 2 | 5 | 0 |
-| `frontier/` | 4.24.0 | 32 | 624 | 8 |
-| **Total** | two pinned versions | **51** | **825** | **88** |
+| `frontier/` | 4.24.0 | 32 | 628 | 11 |
+| **Total** | two pinned versions | **51** | **829** | **91** |
 
 The source counts count explicit `theorem` declarations. Generated equations,
 induction helpers, and private declarations are audited too, but they are not
 counted as additional named public results. `inventory.json` records the exact
-statements, source locations, hashes, and axiom closures for the 825 named public
+statements, source locations, hashes, and axiom closures for the 829 named public
 theorems, together with the complete-module audit counts.
+
+### Two-clock descent in the B1 complement
+
+In the seven-step system, write `t = 16384*n + 128*i + 19` with `0 ≤ i < 128` and
+`n ≥ 0`. The [lift table](frontier/Collatz/SevenStepCertificate/B1ComplementWitness.lean)
+contains 74 distinct indices (`b1_lift19_count`). Thus it covers 37/64 of the
+residue classes **within** `t ≡ 19 mod 128` at this modulus.
+
+Each row `(i,c,d,k)` gives a smaller positive B1 parameter `s = c*n + d`.
+At clock 15 from `(.p1,6*t)` and clock `k` from `(.p1,6*s)`, the full phased
+states agree (`b1_lift19_meeting`). For example, `t = 16384*n + 275` and
+`s = 1152*n + 19` reach `(.p2,2187*n + 38)` at clocks 15 and 8.
+The proof checks the parity of the affine slope before each step, so the
+branch choice holds for every `n`.
+
+`b1_lift19_progress` places every listed launch outside `B1SelfCertified`
+and proves progress in the original rank. By strong induction,
+`global_capture_iff_b1_lift19_remainder` leaves the positive B1 launches
+satisfying neither the five original guards nor `B1Lift19Guard` as the
+remaining capture obligation. Capture on that remainder is open.
 
 ### General signed physical foundations
 
