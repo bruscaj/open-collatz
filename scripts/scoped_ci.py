@@ -19,7 +19,7 @@ DOC_FILES = {
 FULL_JOBS = {
     "full-evidence", "external-support", "external-analysis-h1", "external-population",
     "external-rate", "external-bridge", "external-optimization",
-    "external-unrestricted", "external-critical", "external-pressure",
+    "external-unrestricted", "external-critical", "external-pressure", "windows-contributor",
 }
 LOCAL_LINK = re.compile(r"\]\((?:<([^>\n]+)>|([^\s()]+))(?:\s+[\"'][^\n]*?[\"'])?\)")
 SHA = re.compile(r"[a-f0-9]{40}")
@@ -92,7 +92,7 @@ def verify_docs():
         if not is_doc(name):
             continue
         path = root / name
-        for match in LOCAL_LINK.finditer(path.read_text()):
+        for match in LOCAL_LINK.finditer(path.read_text(encoding="utf-8")):
             target = urlsplit(match.group(1) or match.group(2))
             if target.scheme or target.netloc or not target.path or target.path.startswith("/"):
                 continue

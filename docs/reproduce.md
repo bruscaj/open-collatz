@@ -14,6 +14,78 @@ uncertain diff, use the full suite. Pushes to `main` and manual dispatches also
 run the full suite. The required `evidence` check reports the selected scope
 and confirms that every selected job passed.
 
+### Preserve the committed checkout bytes
+
+`MANIFEST.json` checks file bytes, including line endings. The repository's
+`.gitattributes` sets `* -text` to preserve the committed bytes on checkout and
+check-in, including the existing CSV evidence that uses CRLF. This uses Git's
+[documented no-conversion attribute](https://git-scm.com/docs/gitattributes#_text);
+you do not need to change your global `core.autocrlf` setting. Preserve each
+file's existing line endings when editing, and save Markdown and Python text
+as UTF-8.
+
+An older checkout may already contain converted line endings. Preserve your
+edits and untracked reports, then create a fresh clone or a separate worktree
+at a revision containing the attributes rule. Keep the old workspace until
+your work is safely carried over. Run the documentation check on the fresh,
+unchanged checkout before editing or refreshing its manifest. A new manifest
+must describe intentional source changes; it must not hide checkout conversion.
+
+### Native Windows contributor checks
+
+Install Git, [Python](https://docs.python.org/3/using/windows.html) 3.10 or later,
+Node.js 18 or later for the quick checks, and [elan](https://github.com/leanprover/elan)
+for the four legacy Lean projects. From a clean repository root in PowerShell:
+
+```powershell
+py -3 --version
+py -3 scripts/scoped_ci.py docs
+py -3 scripts/verify.py --mode quick
+elan toolchain install leanprover/lean4:v4.19.0
+elan toolchain install leanprover/lean4:v4.24.0
+py -3 lean/verify.py --check-inventory lean/inventory.json --output build/lean-verification.json
+py -3 scripts/scoped_ci.py docs
+git status --short
+```
+
+Use `python` instead of `py -3` if that command selects your Python 3.10+
+installation. These commands do not require `make` or a `python3` alias. For
+an intended documentation change, follow the staging and manifest-refresh
+steps below using `py -3 scripts/refresh_manifest.py` and
+`py -3 scripts/scoped_ci.py docs`.
+
+The `windows-contributor` job in [the verification workflow](../.github/workflows/verify.yml)
+is required for the full CI scope. It checks an unchanged checkout's manifest
+and documentation, runs the existing 18 quick checks, builds and audits all
+four legacy Lean projects with official pinned Lean 4.19.0 and 4.24.0, and
+checks manifest cleanliness after writing the report. Use the required job's
+actual outcome and preserved report for the exact tested revision; a source
+inspection or a Linux run alone does not establish that the Windows path passed.
+The Windows job does not cover the large C++ censuses, TeX builds, or the
+separate external proof-assurance packages. Those retain their own commands,
+required jobs and source-pinned receipts.
+
+### Keep generated reports outside the payload
+
+Write local Lean verification reports to `build/lean-verification.json`.
+The existing `build/` exclusion keeps generated reports out of Git and the
+public payload manifest. An older root-level `lean-verification.json` is an
+unexpected payload file and blocks both checking and manifest refresh.
+Preserve it under an unused name before continuing. For example, in PowerShell:
+
+```powershell
+New-Item -ItemType Directory -Path build -Force | Out-Null
+if (Test-Path -LiteralPath build/lean-verification.previous.json) {
+    throw "Choose an unused destination name to preserve both reports."
+}
+Move-Item -LiteralPath lean-verification.json -Destination build/lean-verification.previous.json
+```
+
+This example keeps the old report separately from the next run's output.
+Keep unrelated or private files outside the checkout rather than adding new
+manifest exclusions. If a workspace contains other work you need to preserve,
+use a fresh clone or worktree for the unchanged-source check.
+
 ### Choose the smallest useful check for your contribution
 
 A first contribution does not require a full research-suite installation. Reading,

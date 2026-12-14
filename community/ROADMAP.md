@@ -1,6 +1,43 @@
 # Open Collatz development roadmap
 
-Status: proposed. The levels measure operational readiness, not mathematical progress toward solving Collatz. Preserve broad mathematical scope while limiting active commitments and infrastructure to actual demand.
+The readiness levels remain proposed. The current operating cycle below records maintainer direction; the levels measure operational readiness, not mathematical progress toward solving Collatz. Preserve broad mathematical scope while limiting active commitments and infrastructure to actual demand.
+
+## Operating priority — 13 December 2026
+
+**Get the existing project operating properly.** The knowledge-first product direction remains in force. For this cycle, prioritize contributor intake, reliable local verification, CI behavior, release maintenance and clear work dispositions. New mathematical research is secondary; preserve existing research drafts and voluntary contribution routes without proactively expanding them.
+
+The [current maintenance checkpoint](../docs/project-admin-progress.md#current-operating-checkpoint--13-december-2026) owns the inspected source pins, live-thread dispositions, completed release receipts and exact next actions. GitHub remains the live coordination record. Use that existing record rather than create another queue, planning file or administrative issue.
+
+- Finish one coherent source-maintenance candidate covering the demonstrated contributor/tooling and CI defects with the affected operating instructions. Preserve existing assurance gates and distinguish changes actually verified from planned fixes.
+- Resolve existing intake and integration boundaries: identify whether work awaits a technical workflow, contributor choice, personal consent, human mathematical review or maintainer acceptance. An invitation is not an assignment; do not allocate a reviewer or commit another person's time.
+- Keep included component PRs with their single integration candidate, preserve parked optional work and hold proactive research expansion during this cycle. Completed releases and old CI observations are evidence, not instructions to rerun the same work.
+- Verify the resulting public contribution and reading routes. Automated checks can establish technical behavior; an actual consenting participant is still needed for the roadmap's user-experience exit gate.
+
+Technical verification, source acceptance and mathematical endorsement remain separate. A passing check does not accept a source change, a merge does not establish independent human review, and source acceptance does not itself deploy a website projection. This work order changes no permission, attribution, mathematical review or publication requirement.
+
+Use the older dated checkpoints below for history and longer-term design. Their unfinished task descriptions do not override the current maintenance record.
+
+## Knowledge-first implementation — 11 December 2026
+
+Maintainer direction for the next development cycle: Open Collatz is first a public, collaboratively maintained mathematical library and research project. Interactive demonstrations and puzzles are optional recreation. Preserve their useful existing functionality and the site identity; do not prioritize additional interactive tools or require them for library readiness. The project must be useful with JavaScript disabled. This section supersedes the older feature priorities below, not the existing readiness, evidence or contributor-consent gates.
+
+Keep Library, Research and Community as the navigation roots. Organize discovery by mathematical subject and precise questions, not by the founding team's output, file layout or raw GitHub activity. Classical mathematics and independent literature get a clear entry point; related maps remain first-class subjects with their own conventions. Keep original authorship, public source pins, negative findings and mathematical limitations visible. Do not create a second claim registry, task queue, proof acceptance system or database.
+
+| Development sequence | Initial scope | Acceptance before expansion |
+| --- | --- | --- |
+| 0 — Stabilize | Reconcile existing integration decisions and maintenance work. Preserve sources, review gates, public URLs and established automation boundaries. | Each pending change has a justified disposition; no duplicate candidate or cosmetic churn. |
+| 1 — Organize mathematics | Build the subject map in the existing Library index; identify canonical reading sources, evidence and gaps. | One coherent discovery path per subject; independent work visible; missing evidence explicitly marked. |
+| 2 — Public library pilot | Consolidate [stopping times and descent](../library/topics/stopping-times-and-descent.md) into one maintained question-oriented reading guide, then present it on the site after source review. | Reader can distinguish four stopping quantities, find primary sources, state the current gaps, and reach a related investigation without reading the repository. |
+| 3 — Frontier discovery | Connect independent classical questions, the ordinary-components catalogue and other research programs through subject links. | Exact question, source/attribution, known partial results, actual obstruction and a credible bounded next step; no implied staffing or complete coverage. |
+| 4 — Continuous synthesis | Route literature surveillance and accepted contributions into the affected topic/claim or investigation; publish only material mathematical changes. | Traceable source revisions and changed mathematical content; distinguish new evidence, correction, review and open gaps from GitHub activity. |
+| 5 — Contribution experience | Test actual reader, reviewer, independent author and researcher journeys through the existing pilot. | Consenting participant feedback, review receipts and maintainable workload; keep informal participation optional. |
+| 6 — Scale on evidence | Replicate successful topic patterns; evaluate advanced search, dependency views and external interoperability only when necessary. | Existing Level 2–5 gates and demonstrated use, not a calendar deadline. |
+
+Initial working order: stabilization and canonical inventory; subject taxonomy; question-oriented reading and evidence standards; one source-reviewed topic; website integration; independent frontier discovery; critique with real readers. The first 90 days are a planning horizon, not a promise to reach a particular readiness level. Mathematical research continues in parallel. Prefer one coherent source maintenance candidate and one website candidate; the [maintenance ledger](../docs/project-admin-progress.md) and GitHub remain the operational records. Do not add a new administrative issue for each step.
+
+A subject page should answer: what is the exact question, what is known, what is not known, which mathematical conventions and measures matter, where are the original statements and evidence, and what could a reader investigate or review? The original source or theorem card remains authoritative for a cited result. Mathematical resolution, evidence type, human review, investigation activity and literature freshness are separate dimensions. Do not infer one from another.
+
+Reassess priorities after the first topic and a small consenting user trial. Defer optional features, private-research migration quotas, mass metadata rewrites and speculative infrastructure. A valuable reading resource can succeed even if no new participant joins a coordinated proof attack.
 
 ## Product and contribution design
 
@@ -27,7 +64,7 @@ The four entry intentions are **understand**, **investigate**, **strengthen**, a
 | Level | Deliverables | Exit gate |
 | --- | --- | --- |
 | 0. Public research repository (current baseline) | Existing papers, claim records, Lean projects, exact certificates, discussions and starter tasks. | Inventory existing public assets and preserve the evidence gates. |
-| 1. Accessible mathematical library | Navigation roots, polished topic and result pages, stable IDs and sources, two small exact interactive explorations, program and investigation indexes. | A newcomer, mathematician and Lean user can find relevant material and the actual mathematical frontier without reading the whole repository. No existing reproduction path breaks. |
+| 1. Accessible mathematical library | Navigation roots, polished topic and result pages, stable IDs and sources, program and investigation indexes; recreational examples optional. | A newcomer, mathematician and Lean user can find relevant material and the actual mathematical frontier without reading the whole repository. No existing reproduction path breaks. |
 | 2. Contribution-ready community | Ready Lean tasks, external-result intake, scoped reviews, synthesis, attribution and clear discussion routes. | A small consenting trial completes one formalization/mapping, one external result intake, one independent human review and one synthesis contribution. Record setup friction and maintainer time. |
 | 3. Collaborative research laboratory | One active Polymath-style program, compressed state, discussions, bounded tasks and shared coordination; trial a Lean-seeded proposal. | Several contribution/review/synthesis cycles complete; someone besides the founder coordinates a bounded part; review queue stays manageable. |
 | 4. Distributed research network | Real opt-in volunteer pilot, external proof registrations and a small Choir/Lean Blueprint interoperability trial where useful. | Real end-to-end volunteer sessions and external result integration succeed without relaxing security, proof or statement-equivalence requirements. |
@@ -36,6 +73,8 @@ The four entry intentions are **understand**, **investigate**, **strengthen**, a
 The readiness tests are proposed, not claims that they have passed.
 
 ## Current direction — 7 December 2026
+
+Historical direction checkpoint. The [current operating priority](#operating-priority--13-december-2026) and [maintenance record](../docs/project-admin-progress.md#current-operating-checkpoint--13-december-2026) supersede its queue-specific next actions while preserving the readiness gates.
 
 The initial navigation and intake releases are now merged. The current project-first priority is to make the existing public project useful, navigable, reviewable and sustainable. External submissions #113, #118 and #119 establish that independent participants have arrived; they do not establish independent acceptance, staffed programs or completion of the Level 2 pilot gates. Level 1 capabilities are implemented in substantial part, but its user-journey acceptance test remains outstanding.
 
@@ -54,6 +93,8 @@ The [maintenance ledger](../docs/project-admin-progress.md#current-project-stabi
 No migration quota, automatic claim promotion, or preferential treatment for the founding team's mathematics. The existing readiness levels are still the acceptance framework, not a progress score.
 
 ## Forward operating plan — proposed 7 December 2026
+
+Historical planning windows from the 7 December checkpoint. Completed releases, author responses and verification outcomes are updated in the [current maintenance record](../docs/project-admin-progress.md#current-operating-checkpoint--13-december-2026); do not restart an old pending task from this section alone.
 
 This extends the existing readiness levels rather than replacing them. The horizons below are planning windows from the current stabilization checkpoint, not delivery promises or mathematical deadlines. No volunteer, reviewer, coordinator or outside project is presumed available. If capacity or interest is absent, remain at the earlier readiness level and concentrate on the library; an excellent small mathematical resource is a legitimate outcome.
 
@@ -180,7 +221,7 @@ The foundational and minimal-pilot source and website releases (#80, #81, #83, #
 | A: organize | Add navigation roots, inventory and migration rules, preserve technical paths and CI. | No duplicated canonical mathematical source; manifest and links checked. |
 | B: prototype | Consolidate one existing topic and one investigation; prototype a claim page linking precise statement, evidence, Lean, review and open gap. | An uninvolved reader can identify scope and next task. |
 | C: contribute | Prepare a small set of ready formalization/review/synthesis tasks from the existing issues; pilot external result intake. | Search existing declarations and active PRs first; every task has public inputs and a reviewable stopping point. |
-| D: experience | On gh-pages, use the existing site and brief builder to present Library, Research, Community and an obvious Explore/Contribute path. Polish trajectory exploration and a second explorer connected to real mathematics. | No new authentication or hosted model service; first-time visitors can do a useful activity without setup. |
+| D: experience | On gh-pages, use the existing site and brief builder to present Library, Research, Community and an obvious Explore/Contribute path. Prioritize source-linked mathematical reading and research discovery; maintain existing recreational functionality without expanding it by default. | No new authentication or hosted model service; first-time visitors can do a useful activity without setup. |
 | E: test | Invite a limited group (suggested 3-5 participants spanning several journeys). Observe first-use friction, duplicate work, review latency and whether results are integrated. | Fix observed blockers before broader recruitment. |
 | F: expand | Trial one active program and distributed formalization/compute only when ready. | Meet the Level 3/4 gates; preserve volunteer consent, limits and reproducibility. |
 

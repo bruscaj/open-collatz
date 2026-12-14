@@ -80,7 +80,7 @@ def source_inventory(project: str) -> tuple[dict, int]:
     root = HERE / project
     wrappers = {"Audit.lean", "Inventory.lean",
                 "Collatz.lean" if project == "inverse" else "All.lean"}
-    actual = {str(path.relative_to(root)) for path in root.rglob("*.lean")
+    actual = {path.relative_to(root).as_posix() for path in root.rglob("*.lean")
               if ".lake" not in path.parts}
     expected = set(SOURCE_FILES[project]) | wrappers | set(ADVERSARIAL_FILES[project])
     if actual != expected:
@@ -88,7 +88,7 @@ def source_inventory(project: str) -> tuple[dict, int]:
     declarations = {}
     private_count = 0
     for relative in SOURCE_FILES[project]:
-        content = (root / relative).read_text()
+        content = (root / relative).read_text(encoding="utf-8")
         namespaces = re.findall(r"^namespace\s+(\S+)\s*$", content, re.MULTILINE)
         if len(namespaces) != 1:
             raise RuntimeError(f"{relative}: update the inventory for changed namespace layout")
@@ -107,7 +107,7 @@ def source_inventory(project: str) -> tuple[dict, int]:
 
 def run(command: list[str], cwd: Path, env: dict[str, str]) -> dict:
     start = time.monotonic()
-    result = subprocess.run(command, cwd=cwd, env=env, text=True,
+    result = subprocess.run(command, cwd=cwd, env=env, text=True, encoding="utf-8",
                             stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
     record = {"command": [Path(command[0]).name, *command[1:]],
               "exit_code": result.returncode,
@@ -138,7 +138,7 @@ def main() -> None:
             env.pop("LEAN_SRC_PATH", None)
             if install:
                 env["PATH"] = str(install.resolve() / "bin") + os.pathsep + env.get("PATH", "")
-                lake = str(install.resolve() / "bin/lake")
+                lake = str(install.resolve() / "bin" / ("lake.exe" if os.name == "nt" else "lake"))
             else:
                 lake = shutil.which("lake", path=env.get("PATH"))
                 if not lake:
@@ -177,7 +177,7 @@ def main() -> None:
                     raise RuntimeError(f"{project}: complete module axiom audit was empty")
                 for entry in declarations:
                     entry.update(expected_declarations[entry["declaration"]])
-                hashes = {str(p.relative_to(HERE / project)): hashlib.sha256(p.read_bytes()).hexdigest()
+                hashes = {p.relative_to(HERE / project).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
                           for p in sorted((HERE / project).rglob("*.lean"))}
                 report["projects"][project] = {
                     "status": "passed", "lean_version": expected, "clean_build": True,
@@ -187,7 +187,7 @@ def main() -> None:
                 print(f"{project}: clean build and full module axiom audit passed; "
                       f"{len(declarations)} named public source theorems")
         if args.check_inventory:
-            recorded = json.loads(args.check_inventory.read_text())
+            recorded = json.loads(args.check_inventory.read_text(encoding="utf-8"))
             for project in PROJECTS:
                 for field in ("lean_version", "theorem_count", "private_source_theorem_count",
                               "module_audit", "adversarial_files", "sources_sha256", "declarations"):
@@ -202,7 +202,7 @@ def main() -> None:
     finally:
         if args.output:
             args.output.parent.mkdir(parents=True, exist_ok=True)
-            args.output.write_text(json.dumps(report, indent=2) + "\n")
+            args.output.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
