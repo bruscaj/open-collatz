@@ -22,13 +22,14 @@ custom domain and native Vercel redirects.
 
 ## Browser regression checks
 
-Use Node.js 22 or later and Python 3. Install the pinned development tools with
+Use Node.js 22.12.0 or later and Python 3. Install the pinned development tools with
 `npm ci`, then install the test browser with `npx playwright install chromium webkit`.
 Run `npm test`. The suite runs Chromium and focused WebKit checks. Playwright starts and stops the local static server, tests GitHub
 failure fallbacks, security controls, page loading, and desktop/mobile paper reading.
 Failure traces and the HTML report are saved locally and ignored by Git. Open the
-report with `npx playwright show-report`. The site remains buildless; Node is only
-needed for development checks. See the audit for coverage limits and CI follow-up.
+report with `npx playwright show-report`. The deployed site serves static files;
+Node is used for the maintained reading-page builders and development checks.
+See the audit for coverage limits and CI follow-up.
 
 Markdown rendering uses a pinned local markdown-it bundle. See the [vendor record](vendor/markdown-it/README.md) for licenses and the reproducible update command. The [PDF.js vendor record](vendor/pdfjs/README.md) documents its pinned package and reproduction steps.
 
@@ -99,11 +100,23 @@ To refresh the bibliography, run `node tools/update-literature.mjs /path/to/main
 
 ### Verify reading pages before publication
 
-Run `node tools/check-reading-publication.mjs /path/to/main-source-checkout`, then `npm test`. Supply a checkout of accepted `bruscaj/open-collatz` main with its full history. The check freezes that checkout's HEAD, requires each page's recorded source commit to be in its accepted history, verifies the stopping guide's source path and blob, and compares the complete generated HTML bytes. It reads Git objects and writes nothing. Uncommitted source edits are ignored. A changed body, invalid encoding, forged provenance or unaccepted source revision fails the check.
+Run `node tools/check-reading-publication.mjs /path/to/main-source-checkout`, then `npm test`. Supply a checkout of accepted `bruscaj/open-collatz` main with its full history. The check freezes that checkout's HEAD, requires each page's recorded source commit to be in its accepted history, verifies each topic guide's source path and blob, and compares the complete generated HTML bytes. It reads Git objects and writes nothing. Uncommitted source edits are ignored. A changed body, invalid encoding, forged provenance or unaccepted source revision fails the check.
 
-The read-only Website checks workflow performs this same check using a separate full-history checkout of canonical main with credentials disabled. The two generated pages are `literature.html` and `stopping-descent.html`. Existing accepted pins remain valid: the stopping guide still uses `9483a668c936c272de693b92537cc3facf38b941`, whose source is unchanged. Updating unrelated source files does not require regenerating it. This check establishes consistency with each page's declared source; mathematical review remains a separate gate.
+The read-only Website checks workflow performs this same check using a separate full-history checkout of canonical main with credentials disabled. The three generated pages are `literature.html`, `stopping-descent.html` and `component-populations.html`. Existing accepted pins remain valid: the stopping guide still uses `9483a668c936c272de693b92537cc3facf38b941`, whose source is unchanged. Updating unrelated source files does not require regenerating it. This check establishes consistency with each page's declared source; mathematical review remains a separate gate.
 
-The accepted component-population guide is available through ordinary source links from Library and Research. Its full mathematical rendering remains in the source repository. The static reading pages and the board's live or saved data are separate publications. Read `site-data.json` for the current bundled snapshot metadata; the runtime prefers live or newer valid scheduled data.
+### Component populations: static mathematical reading
+
+`component-populations.html` publishes the complete accepted `library/topics/component-populations.md` guide at source `ce745da445e0d4adc62039e0aa9477c1e8cae749`, with Git blob `ea37a91fa70e4a756bd44371ac515d0b065a1538`. Library, Research and the counterexample catalogue link to this reader. Its definitions, source attributions, countermodels, completion criteria and review limits come from the source guide. Publishing the reader changes no target status or mathematical claim.
+
+To refresh it, run `node tools/update-component-reading.mjs /path/to/main-source-checkout FULL_COMMIT_SHA`, then the publication checker and browser suite above. The builder reads committed Git objects, validates repository-relative files and heading fragments at that exact revision, and stops on unsafe links or unsupported mathematical input. The page retains source revision/path/blob metadata and a link to the original Markdown. H2 sections form the contents navigation; H3 subsections keep their own stable anchors.
+
+Mathematics is rendered at build time as native MathML with the original TeX preserved in annotations. The public reader requires no JavaScript, third-party requests, client math renderer or downloaded math fonts. Display equations and tables have keyboard-focusable scrolling regions. Automated Chromium and WebKit checks cover the narrow-screen and desktop reading routes; these checks are not a participant or screen-reader usability study.
+
+Build-only dependencies are pinned in `package-lock.json`: [KaTeX](https://github.com/KaTeX/KaTeX) 0.19.1 and [@mdit/plugin-tex](https://github.com/mdit-plugins/mdit-plugins) 1.3.0, both MIT-licensed. The maintained delimiter parser feeds a strict renderer that rejects unsupported or trusted commands instead of silently publishing malformed mathematics. Update with `npm install --save-dev --save-exact katex@VERSION @mdit/plugin-tex@VERSION`; review upstream changes and licenses, regenerate the component reader, inspect the MathML/source annotations and run the publication and full browser checks. Any generated-byte changes must be reviewed with the dependency update. The unchanged stopping guide uses its existing renderer and requires no mathematical dependency in the public page.
+
+The locked transitive additions are `@mdit/helper` 1.2.1 and `commander` 15.1.0, also MIT-licensed; the latter sets the Node 22.12.0 minimum. Mathematical headings are rejected explicitly because this reader's plain-text title, contents and heading-fragment policy cannot preserve their notation. A future source change requiring them needs a deliberate renderer update.
+
+The static reading pages and the board's live or saved data are separate publications. Read `site-data.json` for the current bundled snapshot metadata; the runtime prefers live or newer valid scheduled data.
 
 ## Optional mathematical play and informal community
 

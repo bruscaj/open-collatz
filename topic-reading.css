@@ -5,6 +5,7 @@
 .topic-reading .library-jump { margin-bottom: 1.4rem; }
 .topic-prose { min-width: 0; font-size: 1rem; line-height: 1.7; overflow-wrap: anywhere; }
 .topic-prose h2 { margin: 2rem 0 .7rem; font: 500 clamp(1.15rem, 2.4vw, 1.45rem)/1.4 var(--mono); scroll-margin-top: 1rem; }
+.component-reading h3 { margin: 1.5rem 0 .6rem; font: 500 clamp(1rem, 2.1vw, 1.2rem)/1.45 var(--mono); scroll-margin-top: 1rem; }
 .topic-prose p { margin: .65rem 0 1rem; max-width: 82ch; }
 .topic-prose ul { padding-inline-start: 1.25rem; }
 .topic-prose li { margin-block: .4rem; }
@@ -15,5 +16,10 @@
 .topic-table :is(th,td) { padding: .7rem .65rem; vertical-align: top; text-align: left; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
 .topic-table th { background: var(--wash,#eeefed); font-weight: 650; }
 .topic-table tbody tr:last-child td { border-bottom: 0; }
+.topic-math { max-width: 100%; overflow-x: auto; margin: 1rem 0 1.5rem; padding: .5rem .25rem; }
+.topic-math:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.topic-math math { width: max-content; min-width: 100%; }
+.topic-math-inline { display: inline-block; max-width: 100%; overflow-x: auto; vertical-align: middle; }
+.topic-math-inline math { white-space: nowrap; }
 .topic-provenance { overflow-wrap: anywhere; margin-top: 1.4rem; }
 @media(max-width: 650px) { .topic-prose { line-height: 1.65; } .topic-table table { font-size: .9rem; } }

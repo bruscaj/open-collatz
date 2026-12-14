@@ -1,4 +1,4 @@
-// Check the two existing generated reading pages without writing or fetching.
+// Check the generated reading pages without writing or fetching.
 import {execFileSync} from "node:child_process";
 import {readFileSync} from "node:fs";
 import {createRequire} from "node:module";
@@ -6,6 +6,7 @@ import {join,resolve} from "node:path";
 import {fileURLToPath,pathToFileURL} from "node:url";
 import {buildLiterature} from "./update-literature.mjs";
 import {renderTopic} from "./update-stopping-reading.mjs";
+import {buildComponent,componentPath} from "./update-component-reading.mjs";
 
 const markdownit=createRequire(import.meta.url)("../vendor/markdown-it/markdown-it.min.js");
 const siteRoot=fileURLToPath(new URL("../",import.meta.url));
@@ -28,7 +29,7 @@ function checkReadingPublication(checkout,directory=siteRoot){
  const accepted=git("rev-parse","--verify","HEAD^{commit}").trim();
  if(!fullSha.test(accepted))throw Error("Invalid accepted source revision");
  const results=[];
- for(const file of ["literature.html","stopping-descent.html"]){
+ for(const file of ["literature.html","stopping-descent.html","component-populations.html"]){
   const actual=readFileSync(join(directory,file)),html=actual.toString("utf8");
   const revision=mainAttribute(html,file==="literature.html"?"data-literature-revision":"data-source-revision");
   if(!fullSha.test(revision))throw Error(file+": full source commit SHA required");
@@ -37,6 +38,12 @@ function checkReadingPublication(checkout,directory=siteRoot){
   catch{throw Error(file+": source revision is outside accepted main history");}
   let expected,blob;
   if(file==="literature.html")expected=buildLiterature(checkout,revision);
+  else if(file==="component-populations.html"){
+   if(mainAttribute(html,"data-source-path")!==componentPath)throw Error(file+": unexpected source path");
+   blob=mainAttribute(html,"data-source-blob");
+   if(!fullSha.test(blob)||git("rev-parse",revision+":"+componentPath).trim()!==blob)throw Error(file+": source blob mismatch");
+   expected=buildComponent(checkout,revision);
+  }
   else{
    if(mainAttribute(html,"data-source-path")!==topicPath)throw Error(file+": unexpected source path");
    blob=mainAttribute(html,"data-source-blob");
