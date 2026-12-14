@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-ALLOWED = {".github", ".gitignore", "AGENTS.md", "CITATION.cff", "LICENSE", "CHANGELOG.md", "Makefile", "README.md",
+ALLOWED = {".gitattributes", ".github", ".gitignore", "AGENTS.md", "CITATION.cff", "LICENSE", "CHANGELOG.md", "Makefile", "README.md",
            "certificates", "claims.json", "docs", "figures", "lean", "paper.pdf",
            "paper.tex", "requirements-figures.txt", "scripts", "tex", "papers", "verification", "library", "research", "community"}
 IGNORED = {".git", ".lake", "__pycache__", "build"}
@@ -13,7 +13,7 @@ GENERATED = {".pyc", ".olean", ".ilean", ".trace", ".aux", ".log", ".out",
 
 
 def payload_paths():
-    for path in sorted(ROOT.rglob("*")):
+    for path in sorted(ROOT.rglob("*"), key=lambda path: path.relative_to(ROOT).parts):
         relative = path.relative_to(ROOT)
         if any(part in IGNORED for part in relative.parts):
             continue
@@ -34,7 +34,7 @@ def main():
                       "sha256": hashlib.sha256(data).hexdigest()})
     value = {"schema": 1, "scope": "Exact public payload; excludes this manifest and generated build files.",
              "files": files}
-    (ROOT/"MANIFEST.json").write_text(json.dumps(value, indent=2)+"\n")
+    (ROOT/"MANIFEST.json").write_text(json.dumps(value, indent=2)+"\n", encoding="utf-8", newline="\n")
     print(f"Manifest refreshed: {len(files)} files")
 
 

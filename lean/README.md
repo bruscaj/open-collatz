@@ -26,8 +26,13 @@ pinned Lean distributions contain every dependency; these projects do not use
 Mathlib or third-party Lake packages. From the release root, run:
 
 ```sh
-python3 lean/verify.py --check-inventory lean/inventory.json --output lean-verification.json
+python3 lean/verify.py --check-inventory lean/inventory.json --output build/lean-verification.json
 ```
+
+On Windows, use `py -3` in place of `python3`, or `python` if it selects Python
+3.10 or later. The [native Windows contributor checks](../docs/reproduce.md#native-windows-contributor-checks)
+include the two pinned toolchain installations, a checkout integrity check,
+and the complete command in PowerShell.
 
 The runner builds clean temporary copies of all four projects. It discards
 ambient Lean search paths, checks the version, runs the namespace axiom audit,
@@ -53,12 +58,16 @@ python3 lean/verify.py \
   --toolchain-419 /path/to/lean-4.19.0-linux \
   --toolchain-424 /path/to/lean-4.24.0-linux \
   --check-inventory lean/inventory.json \
-  --output lean-verification.json
+  --output build/lean-verification.json
 ```
 
-The two path arguments name installation roots containing `bin/lake`, not the
-`bin` directories. The commands work without a checkout of the research repo.
-The output report is generated evidence and need not be committed.
+The two path arguments name installation roots containing `bin/lake`
+(`bin/lake.exe` on Windows), not the `bin` directories. The commands work without
+a checkout of the research repo. The runner creates the report's parent
+directory. Keep this generated evidence under the existing ignored `build/`
+directory so subsequent manifest checks still examine only the release payload.
+If an older command left `lean-verification.json` at the repository root,
+[preserve that report before continuing](../docs/reproduce.md#keep-generated-reports-outside-the-payload).
 
 To inspect a project directly, change to its directory and run:
 
