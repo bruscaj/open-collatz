@@ -7,13 +7,15 @@
     "vendor:markdown": "python3 tools/vendor-markdown.py"
   },
   "devDependencies": {
+    "@mdit/plugin-tex": "1.3.0",
     "@playwright/test": "1.65.1",
-    "github-slugger": "2.0.0"
+    "github-slugger": "2.0.0",
+    "katex": "0.19.1"
   },
   "dependencies": {
     "markdown-it": "15.0.3"
   },
   "engines": {
-    "node": ">=22"
+    "node": ">=22.12.0"
   }
 }

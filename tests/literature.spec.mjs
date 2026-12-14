@@ -109,7 +109,9 @@ test("library and community pathways: independent literature works without JavaS
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  for(const path of ["library.html","research.html"]){
   await page.goto(new URL(path,baseURL).href);
-  await expect(page.getByRole("link",{name:"Read the component-population guide ↗",exact:true})).toHaveAttribute("href","https://github.com/bruscaj/open-collatz/blob/0cba13fe6325d73b127df35b1b7bde0c5621425f/library/topics/component-populations.md");
+  const guides=page.getByRole("link",{name:"Read the component-population guide ↗",exact:true});
+  await expect(guides).toHaveCount(path==="research.html"?2:1);
+  for(const guide of await guides.all())await expect(guide).toHaveAttribute("href","component-populations.html");
   expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  }
  await page.getByRole("navigation",{name:"Main navigation"}).getByRole("link",{name:"Community",exact:true}).click();
