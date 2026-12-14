@@ -153,7 +153,7 @@ for(const width of [320,1280]){
    const jump=toc.getByRole("link",{name:"6. Where a useful new argument would enter",exact:true});
    await jump.focus();await page.keyboard.press("Enter");
    await expect(page).toHaveURL(/#6-where-a-useful-new-argument-would-enter$/);
-   await expect(page.locator("#6-where-a-useful-new-argument-would-enter")).toBeVisible();
+   await expect(page.getByRole("heading",{name:"6. Where a useful new argument would enter",exact:true})).toBeVisible();
    await page.goto(new URL("component-populations.html#uniform-sparsity-gives-a-real-local-consequence",baseURL).href);
    await expect(page.getByRole("heading",{name:"Uniform sparsity gives a real local consequence",exact:true})).toBeVisible();
    await expect(prose.getByRole("link",{name:"SP02–SP03",exact:true})).toHaveAttribute("href",sourcePrefix+"research/programs/ordinary-components/LEADERBOARD.md#sp--representative-counts-and-summability-same-classes-for-each-type-total-minority");
