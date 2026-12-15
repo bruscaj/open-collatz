@@ -3804,8 +3804,8 @@
     },
     {
       "path": "library/literature/bibliography.md",
-      "bytes": 36704,
-      "sha256": "78cabf7a101e956742944d37f5594823f077f6de9aa19357a39a1ba917d27351"
+      "bytes": 37428,
+      "sha256": "8a35f85640bc9be4a47916ceeb1f2dc6110338838ea0a76c84feb31c154db2a5"
     },
     {
       "path": "library/literature/classical-theorems.md",
@@ -3819,8 +3819,8 @@
     },
     {
       "path": "library/literature/current-work.md",
-      "bytes": 304399,
-      "sha256": "65b08de760592e0166a1b520e7acab2f48d0a79c69bcae9e509f7ea38e1854fb"
+      "bytes": 309010,
+      "sha256": "15075b16a50fb042a148b06d294ef8cd5497d7ea88f2ea1aa58c235ca4fcd0dc"
     },
     {
       "path": "library/literature/cycle-formalization-review.md",
