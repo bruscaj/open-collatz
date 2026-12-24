@@ -6,6 +6,8 @@ This is one research program within [Open Collatz](../../README.md). The [period
 
 Every safe phased state is captured **if and only if** each positive B1 launch outside five explicit guards is captured. Here B1 means starting at physical height `6t−1` in phase one. The Lean proof verifies the equivalence, including a whole progression outside the guards. Proving capture on that complement remains open. [The exact Lean theorem](../../lean/frontier/Collatz/SevenStepCertificate/B1FinalObligation.lean) · [Manuscript section](../../papers/periodic_forcing/tex/frontier.tex)
 
+A [two-clock descent proof](../../lean/README.md#two-clock-descent-in-the-b1-complement) removes 74 of the 128 lifts of `t ≡ 19 mod 128` modulo 16384 from the remaining B1 obligation. The other 54 lifts and the rest of the complement still require a capture argument.
+
 Almost every B1 parameter in each fixed progression merges with its smaller neighbor. The parameters for which the argument gives no merger still matter for universal capture. A separate theorem puts an ancestor of each target inside every sufficiently large interval of fixed relative width. The release also includes regular-domain entry, signed phase comparisons, an alternative phase-two criterion, complete two-clock examples, and the independently replayable proof supplements. [Research update and evidence](../../certificates/frontier/README.md)
 
 ## Perturbation distance and basin algebra
@@ -47,7 +49,7 @@ The [claim map](../../claims.json) records evidence and transfer limits. Entries
 
 ## Lean coverage
 
-The four legacy Lean projects contain 51 mathematical modules. Their clean builds compare 825 named public theorem declarations and the module-wide axiom audits against the committed inventory. The frontier project includes the single-B1 equivalence, guarded exits, repayment, and a counterexample to coverage by the five guards. A separate Lean 4.35.0 project proves five abstract integer prefix/depth supporting statements; it proves none of the external headline claims. [Lean coverage](../../lean/README.md) · [Exact theorem inventory](../../lean/inventory.json)
+The four legacy Lean projects contain 51 mathematical modules. Their clean builds compare 829 named public theorem declarations and the module-wide axiom audits against the committed inventory. The frontier project includes the single-B1 equivalence, guarded exits, repayment, and a counterexample to coverage by the five guards. A separate Lean 4.35.0 project proves five abstract integer prefix/depth supporting statements; it proves none of the external headline claims. [Lean coverage](../../lean/README.md) · [Exact theorem inventory](../../lean/inventory.json)
 
 The pinned versions are Lean **4.24.0** for `frontier`, `inverse`, and `sprint`, and **4.19.0** for `perturbed`. No mathlib dependency is needed. The audited theorem dependencies use only `propext`, `Quot.sound`, and `Classical.choice`; no `sorryAx` or custom axiom occurs. The four legacy projects have not had independent kernel replay. The five newer abstract prefix/depth supporting statements passed sandboxed proof-closure replay, frozen-statement comparison and independent checkers; [exact scoped receipts](../../verification/external_prefix/README.md) state the checked source commit and limitations.
 

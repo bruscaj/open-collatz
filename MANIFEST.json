@@ -1059,8 +1059,8 @@
     },
     {
       "path": "docs/general/periodic-forcing.md",
-      "bytes": 9824,
-      "sha256": "03b0a5e30f2327809cfbc8c9fbe5f5c1b6c0093e52409da8143a07e2c613daf3"
+      "bytes": 10095,
+      "sha256": "8e57d9ef36c6fcdc3c2756242e0896fe713081400c8a05a5a092bf9c7e33410f"
     },
     {
       "path": "docs/general/program-template.md",
@@ -1259,8 +1259,8 @@
     },
     {
       "path": "lean/README.md",
-      "bytes": 19352,
-      "sha256": "2aad3797e8550c4235bb670844e5afaa9f2924a8880d29e5da9e3668d25447b4"
+      "bytes": 20459,
+      "sha256": "76cce748ae02985ffcbce4b2e5adeb193ba5dae4091854f40a8a71b1342f746e"
     },
     {
       "path": "lean/external_analysis/.gitignore",
@@ -3409,8 +3409,8 @@
     },
     {
       "path": "lean/frontier/Audit.lean",
-      "bytes": 4156,
-      "sha256": "822936c169a2d827b6861b94200c25f3535814168b3ee6848c7d6b6d73404aba"
+      "bytes": 4420,
+      "sha256": "db298c20ff129c68df6a5f8a6c1e3bcfc6322e84433c34b4b9f65e3e19021d56"
     },
     {
       "path": "lean/frontier/B1GuardComplement.lean",
@@ -3434,8 +3434,8 @@
     },
     {
       "path": "lean/frontier/Collatz/SevenStepCertificate/B1ComplementWitness.lean",
-      "bytes": 1489,
-      "sha256": "9954513736f06c9e2431c2a48bf3ffbdd237e74cb04b9cebdb63251db0222bf1"
+      "bytes": 7814,
+      "sha256": "443f17e496557f40c019895bf4fd40e064d20e81634e4e53563355c1f4589a3e"
     },
     {
       "path": "lean/frontier/Collatz/SevenStepCertificate/B1Entry.lean",
@@ -3549,8 +3549,8 @@
     },
     {
       "path": "lean/frontier/Inventory.lean",
-      "bytes": 36254,
-      "sha256": "3ab5060fbbd135d0701ecc7b9f5d37347e0332db747af13b47ae9f4132bab07c"
+      "bytes": 36490,
+      "sha256": "b649185f530781d05ec4462469dd1ed1d9a97c9cedd0b74ba1a2d0dca62ed287"
     },
     {
       "path": "lean/frontier/PeriodComposition.lean",
@@ -3584,8 +3584,8 @@
     },
     {
       "path": "lean/inventory.json",
-      "bytes": 710143,
-      "sha256": "626eed79c45a8d6464fa1c64515a70170c8fa882d938ac7138ac8f9f6096715f"
+      "bytes": 712664,
+      "sha256": "bf1e5f2b54dc3a942b0e44d9643db71da0f5063dfb27d9abfebc46b845f3f38b"
     },
     {
       "path": "lean/inverse/Audit.lean",
@@ -3789,8 +3789,8 @@
     },
     {
       "path": "library/formal-mathematics.md",
-      "bytes": 11775,
-      "sha256": "247b63801aa1abf2d34dc9e7179469e8bc928c5dbb5536705682f2f8d85015f9"
+      "bytes": 11751,
+      "sha256": "52584f36f2493734651d13b8c07e2574f8ec33a6250308f84b33d02fd73f9083"
     },
     {
       "path": "library/formalization-links.md",
