@@ -97,15 +97,17 @@ test("library and community pathways: independent literature works without JavaS
  await page.goto(new URL("index.html",baseURL).href);
  await page.getByRole("link",{name:"Independent literature and reading guides ↗",exact:true}).click();
  await expect(page.getByRole("heading",{name:"Independent literature",exact:true})).toBeVisible();
- await expect(page.locator("[data-reference]")).toHaveCount(86);
+ await expect(page.locator("[data-reference]")).toHaveCount(87);
  await expect(page.locator(".lit-topic")).toHaveCount(15);
  await expect(page.locator("#literature-controls")).toBeHidden();
  await expect(page.locator("#ref-everett1977 a").first()).toHaveAttribute("href","https://doi.org/10.1016/0001-8708(77)90087-1");
- await expect(page.locator("#ref-laarhoven-deweger2013 .lit-scope a")).toHaveAttribute("href","https://github.com/bruscaj/open-collatz/blob/0cba13fe6325d73b127df35b1b7bde0c5621425f/library/literature/other-systems.md#residue-graphs--thijs-laarhoven-and-benne-de-weger");
- await expect(page.locator("#ref-garcia-tal1999 .lit-scope a")).toHaveAttribute("href","https://github.com/bruscaj/open-collatz/blob/0cba13fe6325d73b127df35b1b7bde0c5621425f/library/topics/component-populations.md#uniform-sparsity-gives-a-real-local-consequence");
+ await expect(page.locator("#ref-laarhoven-deweger2013 .lit-scope a")).toHaveAttribute("href","https://github.com/bruscaj/open-collatz/blob/de3d64a09fa3031ec3ce967fe72804fd4cf0cea5/library/literature/other-systems.md#residue-graphs--thijs-laarhoven-and-benne-de-weger");
+ await expect(page.locator("#ref-garcia-tal1999 .lit-scope a")).toHaveAttribute("href","https://github.com/bruscaj/open-collatz/blob/de3d64a09fa3031ec3ce967fe72804fd4cf0cea5/library/topics/component-populations.md#uniform-sparsity-gives-a-real-local-consequence");
+ await expect(page.locator("#ref-manoharan2026-odd-window .lit-scope a")).toHaveAttribute("href","https://github.com/bruscaj/open-collatz/blob/de3d64a09fa3031ec3ce967fe72804fd4cf0cea5/library/literature/current-work.md#15-december-2026--public-submission-152-finite-odd-count-descent");
+ await expect(page.locator("#ref-manoharan2026-odd-window")).toContainText("The universal qualifying-window hypothesis remains open.");
  await expect(page.locator("#ref-fourier-wren-linear2026")).toContainText("conditional");
  await expect(page.getByRole("link",{name:"Open stopping-time distributions activity ↗"})).toHaveAttribute("href",/stopping-time-lab\.md$/);
- await expect(page.locator("#main")).toHaveAttribute("data-literature-revision","0cba13fe6325d73b127df35b1b7bde0c5621425f");
+ await expect(page.locator("#main")).toHaveAttribute("data-literature-revision","de3d64a09fa3031ec3ce967fe72804fd4cf0cea5");
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  for(const path of ["library.html","research.html"]){
   await page.goto(new URL(path,baseURL).href);
@@ -123,11 +125,11 @@ test("library and community pathways: independent literature works without JavaS
 test("library and community pathways: literature filters and deep links work locally by keyboard",async({page})=>{
  await page.route("https://api.github.com/**",r=>r.abort());await page.route("https://raw.githubusercontent.com/**",r=>r.abort());
  await page.setViewportSize({width:390,height:844});await page.goto("literature.html#references");
- await expect(page.locator("#literature-status")).toHaveText("86 references across 15 topical groups.");
+ await expect(page.locator("#literature-status")).toHaveText("87 references across 15 topical groups.");
  const input=page.getByRole("searchbox",{name:"Search references"});
- await input.fill("Nashida");await expect(page.locator(".lit-ref:visible").first()).toBeVisible();expect(await page.locator(".lit-ref:visible").count()).toBeLessThan(86);
+ await input.fill("Nashida");await expect(page.locator(".lit-ref:visible").first()).toBeVisible();expect(await page.locator(".lit-ref:visible").count()).toBeLessThan(87);
  await input.fill("no_such_reference_qxrz");await expect(page.locator("#literature-empty")).toBeVisible();await expect(page.locator(".lit-ref:visible")).toHaveCount(0);
- await page.getByRole("button",{name:"Clear filters"}).focus();await page.keyboard.press("Enter");await expect(input).toBeFocused();await expect(page.locator(".lit-ref:visible")).toHaveCount(86);
+ await page.getByRole("button",{name:"Clear filters"}).focus();await page.keyboard.press("Enter");await expect(input).toBeFocused();await expect(page.locator(".lit-ref:visible")).toHaveCount(87);
  await expect(page.getByRole("combobox",{name:"Topic",exact:true})).toBeVisible();
  await page.getByLabel("Topic",{exact:true}).selectOption("topic-2");await expect(page.locator(".lit-ref:visible")).toHaveCount(9);
  await expect(page.locator("#ref-garcia-tal1999")).toBeVisible();
@@ -137,7 +139,7 @@ test("library and community pathways: literature filters and deep links work loc
 });
 test("literature source snapshot has unique IDs and evidence boundaries",()=>{
  const html=readFileSync(new URL("../literature.html",import.meta.url),"utf8");
- const ids=[...html.matchAll(/data-reference="([^"]+)"/g)].map(m=>m[1]);expect(ids).toHaveLength(86);expect(new Set(ids).size).toBe(86);
+ const ids=[...html.matchAll(/data-reference="([^"]+)"/g)].map(m=>m[1]);expect(ids).toHaveLength(87);expect(new Set(ids).size).toBe(87);
  expect(html).toContain("Current source bibliography");expect(html).toContain("not a catalogue of verified theorems");
 });
 
