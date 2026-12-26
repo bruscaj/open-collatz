@@ -8,7 +8,7 @@ Starting with the 1790 residual residues modulo 2^21, split each
 remaining residue t0 modulo M/2 into t0 and t0+M/2 modulo M at each
 clock k=23,...,29, where M=2^(k-1). Search inverse affine rays of
 depth at most k through clock 25. For clocks 26 through 29 use
-only the first two phase-compatible partner clocks (including
+initially the first two phase-compatible partner clocks (including
 zero when applicable) to limit the cost of replay. Every successful certificate compares two entire
 affine trajectories using the physical replay in lifts19.py and an
 independent normalized-coordinate replay. If the partner is c*n+d
@@ -20,7 +20,17 @@ At modulus 2^24 the residual 9245 classes comprise all the missing
 classes of this search among 6912*8 classes. Exactly 46051 classes
 are certified by the two scripts together; the 74 parent classes
 from PR #143 are excluded from both counts. At modulus 2^28,
-799457 of 884736 classes are certified, leaving 85279. Failure to find a
+the first pass covers 799457 of 884736 classes. The indexed pass
+adds 5790, leaving 79489.
+
+For partner depth L = 15 or 22 put S = 2^(L-1). A launch with
+parameter S*q+r, 1 <= r <= S, has normalized endpoint s*q+y at
+phase 2. The first multiplier is 3 and the initial slope is 6*S,
+so s is 9 times a power of 3. For a source endpoint a*n+b, match
+s dividing a and y congruent to b modulo s. Substituting
+q=(a/s)*n+(b-y)/s gives partner parameter c*n+d. The check d>0
+forces q>=0 throughout since r<=S. Direct forward replay verifies
+each match. Only survivors enter the next pass. Failure to find a
 certificate is not evidence for noncapture or nonexistence of a
 partner. AI-assisted written argument with exact executable checks,
 not a Lean formalization.
@@ -72,6 +82,51 @@ def replay(t, M, k, c, d, l, a, b, p):
     old.require(old.physical(c, d, l) == (a, b, p))
     old.require(normalized(M, t, k) == (a, b, p))
     old.require(normalized(c, d, l) == (a, b, p))
+
+
+def indexed_pass(res, source, depth):
+    """Join exact affine endpoints at the source clock and a partner clock."""
+    M = 2**28
+    stride = 2**(depth-1)
+    targets = {t: old.physical(M, t, source) for t in res}
+    unique = {a for a, b, p in targets.values()}
+    max_slope = max(unique)
+    slopes = set()
+    power = 9
+    while power <= max_slope:
+        if any(a % power == 0 and stride*(a//power) <= M for a in unique):
+            slopes.add(power)
+        power *= 3
+    wanted = {(s, b % s) for a, b, p in targets.values()
+              for s in slopes if a % s == 0 and stride*(a//s) <= M}
+    index = {}
+    for r in range(1, stride+1):
+        s, y, _ = old.physical(stride, r, depth)
+        key = (s, y % s)
+        if key in wanted:
+            index.setdefault(key, []).append((r, y))
+    remaining = []
+    for t, (a, b, p) in targets.items():
+        found = False
+        for s in sorted(slopes):
+            if a % s or stride*(a//s) > M:
+                continue
+            for r, y in index.get((s, b % s), ()):
+                c = stride*(a//s)
+                d = r + stride*((b-y)//s)
+                if 0 < d < t:
+                    replay(t, M, source, c, d, depth, a, b, p)
+                    if "--rows" in sys.argv:
+                        print(source, t, c, d, depth, a, b, p)
+                    found = True
+                    break
+            if found:
+                break
+        if not found:
+            remaining.append(t)
+    print("Source", source, "partner", depth, "new", len(res)-len(remaining),
+          "remaining", len(remaining), flush=True)
+    return remaining
 
 
 def main():
@@ -149,6 +204,12 @@ def main():
         res = new
     old.require(len(res) == 85279)
     print("Total certified at modulus 2^28:", 6912*128-len(res), "of", 6912*128)
+
+
+    for depth, expected_remaining in ((15, 81048), (22, 79489)):
+        res = indexed_pass(res, 29, depth)
+        old.require(len(res) == len(set(res)) == expected_remaining)
+    print("After indexed passes:", 6912*128-len(res), "of", 6912*128)
 
 
 if __name__ == "__main__":
