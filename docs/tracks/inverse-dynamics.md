@@ -9,3 +9,5 @@
 - [One-step robust inverse-potential obstruction](../../certificates/research_migration/robust_inverse_potential_ceiling/README.md) — limited to the stated operator.
 
 - [Low-bit prediction limits for known forced basins](../../certificates/research_migration/low_bit_basin_prediction/README.md) — finite and analytic bounds with the REL-07 dependency.
+
+- [Common-residue inverse-growth exponent improvement (Issue #18, review candidate)](../../certificates/inverse/JOINT_GROWTH.md) — written argument and exact finite certificate; no Lean or independent human review yet.
