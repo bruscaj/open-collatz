@@ -58,7 +58,7 @@ SOURCE_FILES = {
     ],
     "inverse": ["Collatz/Admissibility.lean", "Collatz/BinaryZoom.lean",
                 "Collatz/Branches.lean", "Collatz/Coverage.lean",
-                "Collatz/CycleMultiplier.lean", "Collatz/Physical.lean",
+                "Collatz/CycleMultiplier.lean", "Collatz/Mod9Equality.lean", "Collatz/Physical.lean",
                 "Collatz/ReleaseBridge.lean", "Collatz/SevenFrontier.lean",
                 "Collatz/SevenRows.lean", "Collatz/SevenStep.lean", "Collatz/Tree.lean"],
     "perturbed": ["Collatz.lean", "BasinGrowth.lean", "InverseBranch.lean",

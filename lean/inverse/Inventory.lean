@@ -1,6 +1,7 @@
 import Lean
 import Collatz
 import Collatz.ReleaseBridge
+import Collatz.Mod9Equality
 
 open Lean Elab Command
 
@@ -8,6 +9,7 @@ open Lean Elab Command
 -- checks every theorem constant in the project namespaces transitively.
 run_cmd do
   let selected : List Name := [
+    ``Mod9Attempt.equality_claim,
     ``Collatz.Physical.safe_tail,
     ``Collatz.Physical.floor_invariant,
     ``Collatz.Physical.admissible_of_floor,
