@@ -1,0 +1,33 @@
+Base de3d64a09fa3031ec3ce967fe72804fd4cf0cea5
+Local exact arithmetic checks, 2026-12-27 JST
+g++ (Debian 14.2.0-19) 14.2.0
+Python 3.12.16
+g++ -O3 -std=c++17 -Wall -Wextra -Werror: exit 0
+normalized and physical complete enumerations: both exit 0
+example 28 205520897 2 729 559 19683 15071
+example 28 68157441 1 59049 14994 59049 14994
+example 28 9994241 3 19683 734 729 28
+example 21 1867777 2 81 73 2187 1949
+example 21 598017 1 6561 1872 6561 1872
+example 14 257 2 9 1 243 5
+example 21 2046209 3 6561 6404 243 238
+example 14 1089 1 243 17 243 17
+example 14 2166 3 6561 869 243 33
+example 7 120 2 27 26 729 680
+ticks 7 modulus 128 raw_merge 0 raw_same 1 raw_reverse 0 new_merge 0 new_same 1 new_reverse 0 covered 1 remaining 127 excluded_m1 0
+ticks 14 modulus 16384 raw_merge 206 raw_same 35 raw_reverse 3 new_merge 206 new_same 34 new_reverse 3 covered 371 remaining 16013 excluded_m1 0
+ticks 21 modulus 2097152 raw_merge 71842 raw_same 3484 raw_reverse 2757 new_merge 45268 new_same 3415 new_reverse 2751 covered 98922 remaining 1998230 excluded_m1 2
+ticks 28 modulus 268435456 raw_merge 14965268 raw_same 359880 raw_reverse 401792 new_merge 5716396 new_same 351781 new_reverse 396077 covered 19126270 remaining 249309186 excluded_m1 11
+PASS exact synchronized screen; universal residual remains open
+cmp both summary and complete row files: identical
+rows: 6515932; bytes: 309073221
+SHA-256 06998c0d2c048ec02ee2a321d5fae4a3916833bc34fce95fb23f4433645dcab0
+21 679 2 (6561, 3) (177147, 59)
+21 681 3 (177147, 59) (6561, 3)
+28 1577 2 (531441, 4) (14348907, 86)
+28 358 3 (43046721, 59) (1594323, 3)
+PASS direct replay of old screen and four new short witnesses
+python3 -O extended_screen_check.py: identical to normal run, exit 0
+g++ -O2 -fsanitize=undefined -fno-sanitize-recover=undefined -std=c++17 -Wall -Wextra -Werror; normalized run exit 0, identical summary
+Existing baseline verify.py and python3 -O verify.py: both exit 0; match pinned verification.json
+Full release suite not run; Lean not attempted; no independent human review; CI pending.

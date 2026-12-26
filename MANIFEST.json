@@ -203,6 +203,11 @@
       "sha256": "ec595ca371dbd79c2c1dbc57067314f2175bf61ad150993f6cbe740f3b08ee24"
     },
     {
+      "path": "certificates/frontier/affine_root/EXTENDED_SCREEN.md",
+      "bytes": 9292,
+      "sha256": "446ebb12960d1ddeb7ba772161a40787b7b0dd1a7c79aade99b4ed1ff5952c8c"
+    },
+    {
       "path": "certificates/frontier/affine_root/PROOF.md",
       "bytes": 10101,
       "sha256": "40677aac594c57f04ac4d58f218fbb1f9a53919f1a440288fa771cc0438b6af4"
@@ -216,6 +221,21 @@
       "path": "certificates/frontier/affine_root/block_partition.py",
       "bytes": 7605,
       "sha256": "7ff16cb207eacc1048ee39af4da12e1d0280eeae3390d16bc5d749a57f47ee13"
+    },
+    {
+      "path": "certificates/frontier/affine_root/extended_screen.cpp",
+      "bytes": 5575,
+      "sha256": "a5dc51456fcbd7dcfc59d4f9cb462aefa649609643510726121064a578b3a718"
+    },
+    {
+      "path": "certificates/frontier/affine_root/extended_screen_check.py",
+      "bytes": 1858,
+      "sha256": "02b34d96dcaebf91aac4520fa1c9ebadaf131eb96e73eb865eb248f3180811cc"
+    },
+    {
+      "path": "certificates/frontier/affine_root/extended_screen_receipt.txt",
+      "bytes": 2051,
+      "sha256": "6856f95df6dffca53561961d27803f37cf2412b42bde331859a43c71c0b89650"
     },
     {
       "path": "certificates/frontier/affine_root/full_review.py",
@@ -1099,8 +1119,8 @@
     },
     {
       "path": "docs/problems/capture-alternatives.md",
-      "bytes": 713,
-      "sha256": "3d89ab58a3fb46d5317d6e10b732e45159b95ae23850a573ad64c48cfd65ebcd"
+      "bytes": 1087,
+      "sha256": "45dd677f1b4c19ea6ffc986b34f9b21f4a8646fb91245a17cd751d0944c191b7"
     },
     {
       "path": "docs/problems/m4.md",
