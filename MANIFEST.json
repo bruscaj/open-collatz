@@ -718,6 +718,11 @@
       "sha256": "9696b6b8eb1fe8809d114e922bfea8816a44b044cc924f24d94d44cd7e4354d1"
     },
     {
+      "path": "certificates/independent_frontier/first_level_mixing/sparse_tail.py",
+      "bytes": 4862,
+      "sha256": "a191d7d050de1c248ebf5ab1aa7a9cee3e3902d70b16b8d3b41fddb8de7a95e3"
+    },
+    {
       "path": "certificates/independent_frontier/first_level_mixing/verify.mjs",
       "bytes": 3915,
       "sha256": "61fecf3f3b284a74186bfa50b1b49ffed583b4f360fdc45e680866bce5c5381e"
@@ -4133,9 +4138,14 @@
       "sha256": "58a6bc98382e87fbb6c78d91946d9f9f1c364cc4f99ea6750590e8e783161ff7"
     },
     {
+      "path": "research/investigations/classical-first-level-mixing-tail.md",
+      "bytes": 10731,
+      "sha256": "55923dfd628e66c58307ab1163fde20bad438e38abd7f63fc11ea7980398d96b"
+    },
+    {
       "path": "research/investigations/classical-first-level-mixing.md",
-      "bytes": 5748,
-      "sha256": "a2aafce7df6a3e04c71a37609bd46dc6d0103f2d1a99b1ea3b4a888b1bf80281"
+      "bytes": 6215,
+      "sha256": "bb5743ca4f48ea6066f5f8ea17660af964b3483060cbd350e9942aea7220f68a"
     },
     {
       "path": "research/investigations/classical-kl-atom-floor.md",
