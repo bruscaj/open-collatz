@@ -46,3 +46,7 @@ Candidate next work:
 - compare the relevant prior standard-map work of Leen (identified in the preprint's references) before asserting any improvement.
 
 Acceptance: a proved bound, proved obstruction, source correspondence or independent exact replay of a named slice. A finite extension alone does not solve Problem 14.1, does not establish a new universal decay bound, and does not prove density-one convergence to 1. Invite collaborators to use the existing issue and #22 for review, #23 for formal reference; no participant or external author is assigned.
+
+## Sparse-tail subproblem
+
+See [Sparse omissions in the first-level mixing distance](classical-first-level-mixing-tail.md) for a written collision proof: an explicit conditional lower bound for all omission counts and exact parent occupancy formulas for at most three omissions. Its Python controls independently check exact slices against the existing receipt. It treats a far binomial tail, not the central-window bound or the averaged exponential decay question.
