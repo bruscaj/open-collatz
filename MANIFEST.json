@@ -178,6 +178,26 @@
       "sha256": "a9e65e972be30b86c3eeeac2dc5f66ac62def56e9e268f044196ca1242612561"
     },
     {
+      "path": "certificates/forcing/SHORT_CYCLES.md",
+      "bytes": 11224,
+      "sha256": "9a413cfa804fbd15b6a018bba362fa5264f33436d0c17fda20ed18bfd3cc474d"
+    },
+    {
+      "path": "certificates/forcing/check_minimum_periods.py",
+      "bytes": 2506,
+      "sha256": "cafb4e87964e8e788e37625eb68778201aadbf88b3f2ba15010b52acdecb0daa"
+    },
+    {
+      "path": "certificates/forcing/check_short_cycles.cpp",
+      "bytes": 7915,
+      "sha256": "3084f7a6de2a3f405c294f769b1d19097cb94611052c7c996661545769532991"
+    },
+    {
+      "path": "certificates/forcing/short_cycles_receipt.txt",
+      "bytes": 3276,
+      "sha256": "6e34299261978e27fcf231d5d823fc2a2bfaf249e5767d61f0a5b3ecdf2c469d"
+    },
+    {
       "path": "certificates/frontier/README.md",
       "bytes": 9382,
       "sha256": "af9f805cc980398fd64f1fedda453b89fa4c4512b8ccb65b0acf8b735e9e745e"
@@ -1224,8 +1244,8 @@
     },
     {
       "path": "docs/tracks/forcing-words.md",
-      "bytes": 638,
-      "sha256": "45417ec2b2a27f4b4b88a8dde843baef4c5301cbc7f52a367e03bdafd8bd8492"
+      "bytes": 904,
+      "sha256": "5e2aca1066debd4d5c1b8c87eae9ae29dca44ed787dfbe7051cb2f2005f823c7"
     },
     {
       "path": "docs/tracks/inverse-dynamics.md",
