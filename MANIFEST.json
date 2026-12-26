@@ -288,6 +288,11 @@
       "sha256": "27fff763c84d3078353b861d970011fc1626fe38bcaf0b18c5fd30f7831ee2a0"
     },
     {
+      "path": "certificates/frontier/basin_frontier/lifts19_refinement.py",
+      "bytes": 4422,
+      "sha256": "1ceadcef98ad6534567be72f8632901c83689eeb98129d2af2ce99d863bf723f"
+    },
+    {
       "path": "certificates/frontier/basin_frontier/obstruction_verification.json",
       "bytes": 2345,
       "sha256": "97f1ee613793513692e9f615f778495ae60693be3526c04d86325492a543e975"
