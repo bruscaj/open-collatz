@@ -1,4 +1,4 @@
-"""Refine the undecided residues from lifts19.py through source clock 25.
+"""Refine the undecided residues from lifts19.py through source clock 29.
 
 Run python3 certificates/frontier/basin_frontier/lifts19_refinement.py
 or add --rows for exact certificates. Scope: conditional strict descent
@@ -6,8 +6,10 @@ of B1 parameters in the seven-step map, not global capture.
 
 Starting with the 1790 residual residues modulo 2^21, split each
 remaining residue t0 modulo M/2 into t0 and t0+M/2 modulo M at each
-clock k=23,24,25, where M=2^(k-1). Search inverse affine rays of
-depth at most k. Every successful certificate compares two entire
+clock k=23,...,29, where M=2^(k-1). Search inverse affine rays of
+depth at most k through clock 25. For clocks 26 through 29 use
+only the first two phase-compatible partner clocks (including
+zero when applicable) to limit the cost of replay. Every successful certificate compares two entire
 affine trajectories using the physical replay in lifts19.py and an
 independent normalized-coordinate replay. If the partner is c*n+d
 for source M*n+t, then 0<c<=M and 0<d<t give strict decrease for
@@ -17,7 +19,8 @@ Disjointness follows by expanding only the remaining residues.
 At modulus 2^24 the residual 9245 classes comprise all the missing
 classes of this search among 6912*8 classes. Exactly 46051 classes
 are certified by the two scripts together; the 74 parent classes
-from PR #143 are excluded from both counts. Failure to find a
+from PR #143 are excluded from both counts. At modulus 2^28,
+799457 of 884736 classes are certified, leaving 85279. Failure to find a
 certificate is not evidence for noncapture or nonexistence of a
 partner. AI-assisted written argument with exact executable checks,
 not a Lean formalization.
@@ -117,6 +120,35 @@ def main():
         res = new
     old.require(len(res)==9245)
     print("Total certified at modulus 2^24:", 6912*8-len(res), "of",6912*8)
+
+
+    short = {26: {5: 815, 12: 1020}, 27: {6: 804, 13: 280},
+             28: {7: 8141}, 29: {1: 23472, 8: 3871}}
+    for k in range(26, 30):
+        M = 2**(k-1)
+        new = []
+        counts = Counter()
+        cap = 7 + k % 7
+        for parent in res:
+            for t in (parent, parent + M//2):
+                a, b, p = old.physical(M, t, k)
+                hit = partner(t, M, a, b, p, cap)
+                if hit is None:
+                    new.append(t)
+                    continue
+                c, d, l = hit
+                replay(t, M, k, c, d, l, a, b, p)
+                counts[l] += 1
+                if "--rows" in sys.argv:
+                    print(k, t, c, d, l, a, b, p)
+        old.require(len(new) == len(set(new)))
+        old.require(len(new) + sum(counts.values()) == 2*len(res))
+        old.require(counts == short[k])
+        print(k, "new", sum(counts.values()), "remaining", len(new),
+              "by partner clock", sorted(counts.items()), flush=True)
+        res = new
+    old.require(len(res) == 85279)
+    print("Total certified at modulus 2^28:", 6912*128-len(res), "of", 6912*128)
 
 
 if __name__ == "__main__":
