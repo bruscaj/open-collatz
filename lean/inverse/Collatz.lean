@@ -1,3 +1,4 @@
+import Collatz.Mod9Equality
 import Collatz.CycleMultiplier
 import Collatz.Branches
 import Collatz.Tree

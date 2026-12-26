@@ -7,8 +7,8 @@
       "status": "passed",
       "lean_version": "4.24.0",
       "clean_build": true,
-      "theorem_count": 110,
-      "private_source_theorem_count": 37,
+      "theorem_count": 111,
+      "private_source_theorem_count": 91,
       "module_audit": {
         "modules": [
           "Collatz.Admissibility",
@@ -35,14 +35,15 @@
         "Collatz/Branches.lean": "2388b657fa7e99d6c1d0f7c5a4e86ad04b9fcad9822611db72db8fef65861511",
         "Collatz/Coverage.lean": "1481fdbf27bf835f51fa3603ff541ab33a0df7c9749c5701825d3ba4582b9630",
         "Collatz/CycleMultiplier.lean": "d4033b39bf8988e53fd23bde43d6b55e8d8be77ddec57b33517cd545cd08c80e",
+        "Collatz/Mod9Equality.lean": "7660a20f565856b8294ccd5bd52fa89d036331f9b584e53b3a1102a27aee7d89",
         "Collatz/Physical.lean": "eec783e5f87f1ba8418ad85997cd44c6f6f92443fad36add61c6776c65f1b770",
         "Collatz/ReleaseBridge.lean": "19ab43f0eaf78f50732956e8b9cc6051d67227833d3643ef31c4658375a7ab14",
         "Collatz/SevenFrontier.lean": "4727cfb9e3d256f508e7b7c1de9379aa94ad11c60c7a6b54bb986db8199190ce",
         "Collatz/SevenRows.lean": "f5e834161bbbce7db3406325f98631efbee59b5ee8a977cc6ad29f2719c5edb0",
         "Collatz/SevenStep.lean": "f899f7d9b520704c32247af9706ac72240fa0a78f64703c6d243b835b7746164",
         "Collatz/Tree.lean": "bdf7416235e7ba3171189876caffc74f6736a8145bc6ed0340f6eaf84ec275e4",
-        "Collatz.lean": "2a0155d23de4e4c6f949e1fac3e9ae479b3e9095acfc43a58e5935eecf8cb7fb",
-        "Inventory.lean": "7710eb6d6bc98e8422e40a961522d299f169840a76e53f851af337e76e471efb",
+        "Collatz.lean": "8c142306c0cbc04d83807e490f61c9aa31507e9f45881af0291b7f963b58a677",
+        "Inventory.lean": "22fd8b50616fdf360323624310d7699e753281c04a275fa312a7b5edff84ba1c",
         "SevenAdversarial.lean": "a821ff8f809d748fa81a2030b73220030d340b98850f93df7a2b1550a4f89d30"
       },
       "declarations": [
@@ -1143,6 +1144,17 @@
           "statement": "\u2200 (n : Nat), Collatz.run (Collatz.Phase.plus, n) 3 = (Collatz.Phase.plus, Collatz.oneLap n)",
           "source": "Collatz/Branches.lean",
           "line": 82
+        },
+        {
+          "axioms": [
+            "propext",
+            "Quot.sound",
+            "Classical.choice"
+          ],
+          "declaration": "Mod9Attempt.equality_claim",
+          "statement": "Mod9Attempt.EqualityClaim",
+          "source": "Collatz/Mod9Equality.lean",
+          "line": 789
         }
       ],
       "steps": [
