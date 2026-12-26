@@ -723,6 +723,11 @@
       "sha256": "61fecf3f3b284a74186bfa50b1b49ffed583b4f360fdc45e680866bce5c5381e"
     },
     {
+      "path": "certificates/inverse/JOINT_GROWTH.md",
+      "bytes": 9267,
+      "sha256": "ec4f2d72a85fa960453cd8681b625c2a5b4e9419a4ac39e85c05f18d7b1b5617"
+    },
+    {
       "path": "certificates/inverse/certificate.json",
       "bytes": 19377,
       "sha256": "1c3d4d6984d6cdd3e438572d9534107f59bb81508bdfe6cd5527c413ba022aa7"
@@ -746,6 +751,16 @@
       "path": "certificates/inverse/growth_certificate.json",
       "bytes": 261501,
       "sha256": "ad4c4f45d45d94f4f5ff08ace7f878bdf7c118cbe702ce7ec9c04b85f7fa00ed"
+    },
+    {
+      "path": "certificates/inverse/joint_residue_check.cpp",
+      "bytes": 2285,
+      "sha256": "3400c29c9369ba30ec1dd97e4661d010b9e2f78f50edb9037823f615742d47e3"
+    },
+    {
+      "path": "certificates/inverse/joint_residue_growth.py",
+      "bytes": 3734,
+      "sha256": "03287e31360163b65e46473572a2e321d6ef59c8cef710e9e92f863c649d1bac"
     },
     {
       "path": "certificates/inverse/translation_examples.json",
@@ -1229,8 +1244,8 @@
     },
     {
       "path": "docs/tracks/inverse-dynamics.md",
-      "bytes": 1219,
-      "sha256": "e38061fa24800ff4d1dc1639ea9e8f801522329bb48df2043fc3e59bc509190b"
+      "bytes": 1441,
+      "sha256": "3d7977d88068ba007a50db7a7e5da4e42e6882e296f149c7a483b7d43abf8123"
     },
     {
       "path": "docs/tracks/perturbation-distance.md",
