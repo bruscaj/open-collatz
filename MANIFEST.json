@@ -278,9 +278,24 @@
       "sha256": "7798e2d1254a518bdb7e9c52c517951bb015f0987083d675269be91e939f53c0"
     },
     {
+      "path": "certificates/frontier/basin_frontier/DEEPEN.md",
+      "bytes": 5625,
+      "sha256": "48e6806b4d16ffc8c0bd72741e34ed4af456aedb96ba72f5525de5bd75e084ff"
+    },
+    {
       "path": "certificates/frontier/basin_frontier/PROOF.md",
       "bytes": 29860,
       "sha256": "34f7a8818a0532c2802d4e370aa5ee5eab4119378c584f0721a76a263a5c285e"
+    },
+    {
+      "path": "certificates/frontier/basin_frontier/deepen.cpp",
+      "bytes": 3774,
+      "sha256": "4a958ad5a8c5a01c38b8a9e35d5508708e27ad101c9841cce9094cd93a5d5f7f"
+    },
+    {
+      "path": "certificates/frontier/basin_frontier/deepen_receipt.txt",
+      "bytes": 1803,
+      "sha256": "a1d7c3f350e419164090a4c5d30ce254b7a4f42f2b1f3a80b7a1e7ce3c2ab2c6"
     },
     {
       "path": "certificates/frontier/basin_frontier/lifts19.py",
@@ -301,6 +316,11 @@
       "path": "certificates/frontier/basin_frontier/obstructions.py",
       "bytes": 6607,
       "sha256": "b04f961e5dd4d593768ef47281c8bee1151e4c1112acd97a1eefd32e4a5922ae"
+    },
+    {
+      "path": "certificates/frontier/basin_frontier/run_deepen.py",
+      "bytes": 3509,
+      "sha256": "d7d409b4c8da6e974e785b8f4a84c48343dae71d0d224d3a6f1bc937f183afa4"
     },
     {
       "path": "certificates/frontier/basin_frontier/selector.py",

@@ -1,0 +1,22 @@
+Base: 9cc29f2251ce821bf4128a06f7285270007e21d7
+Local execution 2026-12-27 JST
+g++ (Debian 14.2.0-19) 14.2.0
+Python 3.12.16
+Pinned lifts19_refinement.main(): exit 0; 468630 residuals; exact set match to separately reconstructed earlier rows.
+g++ -O3 -std=c++17 -Wall -Wextra -Werror deepen.cpp -o deepen: exit 0
+./deepen res32fast.txt new.rows 35: complete output and final residual.
+clock 32 new 14155 remaining 454475 by partner 18:9467 25:4108 32:580 total 6623413/7077888
+clock 33 new 76262 remaining 832688 by partner 5:28429 12:43726 19:2604 26:1375 33:128 total 13323088/14155776
+clock 34 new 40606 remaining 1624770 by partner 6:18408 13:19482 20:1470 27:992 34:254 total 26686782/28311552
+clock 35 new 347824 remaining 2901716 by partner 7:205442 14:127083 21:7683 28:6231 35:1385 total 53721388/56623104
+Python independent replay and disjointness check (run_deepen.audit): exit 0
+AUDIT clock 32 new 14155 remaining 454475 by partner [(18, 9467), (25, 4108), (32, 580)] total 6623413/7077888
+AUDIT clock 33 new 76262 remaining 832688 by partner [(5, 28429), (12, 43726), (19, 2604), (26, 1375), (33, 128)] total 13323088/14155776
+AUDIT clock 34 new 40606 remaining 1624770 by partner [(6, 18408), (13, 19482), (20, 1470), (27, 992), (34, 254)] total 26686782/28311552
+AUDIT clock 35 new 347824 remaining 2901716 by partner [(7, 205442), (14, 127083), (21, 7683), (28, 6231), (35, 1385)] total 53721388/56623104
+PASS all new rows independently replayed and disjoint
+Exact row count: 478847
+e9e197b0fa88720411f09f68c0f7f19c01fc46d2ebe9602fdd3a216d7aee2d3a  new.rows
+9b21b2889b450d615fc1d6913e431e4799a4e223b99a5f68e6a638f4a7f65055  new.rows.remaining
+aa2de4d938b1e9def324245c286b733936490a9a1d2f773e370e44340ecba8c0  res32fast.txt
+Full release suite and Lean not run; no independent human review.
