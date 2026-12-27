@@ -1,0 +1,26 @@
+Base: c89c4d3c3eb9fa7539163c964bc06fb20064e40b
+Local execution 2026-12-27 JST
+GCC 14.2.0; Python 3.12.16.
+Verified previous residual SHA-256 matches deepen_receipt.txt.
+An initial finite-exception search at binary modulus 2^34, q<=8,
+processed all 2,901,716 survivors and found zero additional hits.
+g++ -O3 -std=c++17 -Wall -Wextra -Werror -fopenmp ternary.cpp -o ternary
+./ternary residual35.txt ternary.rows 4 : exit 0; all 8,705,148 children.
+The source comments and final PASS wording were clarified after
+the run; the same search/validation code recompiled successfully.
+new 2906305 remaining 5798843 total 164070469/169869312
+partner 35 2906305 (all other clocks zero)
+Every emitted row uses strict d<t, q=0.
+g++ -O3 -std=c++17 -Wall -Wextra -Werror ternary_audit.cpp -o ternary_audit
+./ternary_audit residual35.txt ternary.rows ternary.rows.remaining : exit 0
+AUDIT accepted 2906305 remaining 5798843 coverage 164070469/169869312
+partner 35 2906305
+PASS physical affine replay and exact disjoint partition
+PASS Python exact sample 2907
+9b21b2889b450d615fc1d6913e431e4799a4e223b99a5f68e6a638f4a7f65055  residual35.txt
+33a408b452486d369eeb582991bc0c75b68ba110f6c563bcb4dcffaaeaf07f83  ternary.rows
+6c89b7a2c8173a38101f745d7c18c6fb57916acf9637116bdac7a448d788f498  ternary.rows.remaining
+Python sample: run_ternary.audit_python(ternary.rows) exited 0.
+python3 -m py_compile run_ternary.py: exit 0.
+Combined driver not rerun end-to-end; full repository tests, Lean
+formalization, independent human review and global capture not claimed.
