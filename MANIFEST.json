@@ -278,9 +278,59 @@
       "sha256": "7798e2d1254a518bdb7e9c52c517951bb015f0987083d675269be91e939f53c0"
     },
     {
+      "path": "certificates/frontier/basin_frontier/CLOCK36.md",
+      "bytes": 3933,
+      "sha256": "aa72f682a8cd3ed1f1992c556206016bce985523d8b9a2566373a29f71f33910"
+    },
+    {
+      "path": "certificates/frontier/basin_frontier/DEEPEN.md",
+      "bytes": 5625,
+      "sha256": "48e6806b4d16ffc8c0bd72741e34ed4af456aedb96ba72f5525de5bd75e084ff"
+    },
+    {
       "path": "certificates/frontier/basin_frontier/PROOF.md",
       "bytes": 29860,
       "sha256": "34f7a8818a0532c2802d4e370aa5ee5eab4119378c584f0721a76a263a5c285e"
+    },
+    {
+      "path": "certificates/frontier/basin_frontier/TERNARY.md",
+      "bytes": 4954,
+      "sha256": "e9d7c69ab120d91b7a775f49e4cdb0cee4f280dc0ba51b10dd287ba8b613519f"
+    },
+    {
+      "path": "certificates/frontier/basin_frontier/clock36.cpp",
+      "bytes": 3404,
+      "sha256": "07d69167d542b0c87a2f3b52c2830787f61ea036529c9aefbac546a526b579e7"
+    },
+    {
+      "path": "certificates/frontier/basin_frontier/clock36_audit.cpp",
+      "bytes": 2431,
+      "sha256": "38e2cada245866b98fc1a853f8d0732eb4c2ea8dbdb5716230a3c5c200232f7a"
+    },
+    {
+      "path": "certificates/frontier/basin_frontier/clock36_receipt.txt",
+      "bytes": 1250,
+      "sha256": "d8bad528c5938ed62fb1361a5f60817240f0a26fdd9bcaea760598190aff397f"
+    },
+    {
+      "path": "certificates/frontier/basin_frontier/deepen.cpp",
+      "bytes": 3774,
+      "sha256": "4a958ad5a8c5a01c38b8a9e35d5508708e27ad101c9841cce9094cd93a5d5f7f"
+    },
+    {
+      "path": "certificates/frontier/basin_frontier/deepen_receipt.txt",
+      "bytes": 1803,
+      "sha256": "a1d7c3f350e419164090a4c5d30ce254b7a4f42f2b1f3a80b7a1e7ce3c2ab2c6"
+    },
+    {
+      "path": "certificates/frontier/basin_frontier/lifts19.py",
+      "bytes": 4567,
+      "sha256": "27fff763c84d3078353b861d970011fc1626fe38bcaf0b18c5fd30f7831ee2a0"
+    },
+    {
+      "path": "certificates/frontier/basin_frontier/lifts19_refinement.py",
+      "bytes": 12710,
+      "sha256": "56c3efd3e3bfbdae7f3e565c96cefcb6980052ac6b599cec17264cf027c686b9"
     },
     {
       "path": "certificates/frontier/basin_frontier/obstruction_verification.json",
@@ -293,9 +343,39 @@
       "sha256": "b04f961e5dd4d593768ef47281c8bee1151e4c1112acd97a1eefd32e4a5922ae"
     },
     {
+      "path": "certificates/frontier/basin_frontier/run_clock36.py",
+      "bytes": 2975,
+      "sha256": "0ef0340add20257291a158a90bbe8db8af1f919b5e94613dacc6a9596db905d4"
+    },
+    {
+      "path": "certificates/frontier/basin_frontier/run_deepen.py",
+      "bytes": 3509,
+      "sha256": "d7d409b4c8da6e974e785b8f4a84c48343dae71d0d224d3a6f1bc937f183afa4"
+    },
+    {
+      "path": "certificates/frontier/basin_frontier/run_ternary.py",
+      "bytes": 2904,
+      "sha256": "d0b076b9669f09c7943230881355fc352bd39a0b9c2cc64a004c9c9ddb3a3e5b"
+    },
+    {
       "path": "certificates/frontier/basin_frontier/selector.py",
       "bytes": 3934,
       "sha256": "61c62b0f41bd0244e35e15b10b087d07faf7c85b64f21fa2c09aed75eb4d2b5a"
+    },
+    {
+      "path": "certificates/frontier/basin_frontier/ternary.cpp",
+      "bytes": 5151,
+      "sha256": "16569256736198d4476fc28e858ff012012200103c2365f8b07f4fcc5168c086"
+    },
+    {
+      "path": "certificates/frontier/basin_frontier/ternary_audit.cpp",
+      "bytes": 2449,
+      "sha256": "a572aec3320b5dcdf96a5b0f23a4a585a38da90af193df29e89df88f873d094a"
+    },
+    {
+      "path": "certificates/frontier/basin_frontier/ternary_receipt.txt",
+      "bytes": 1541,
+      "sha256": "fc9dc1f4af60daa71b1770d1e55db56302d20f58fe630c3c31ec872573cd2bea"
     },
     {
       "path": "certificates/frontier/basin_frontier/two_clock.py",
@@ -3418,6 +3498,11 @@
       "sha256": "9748f615fcd4569024db32687d641c0f8feceacbc1e5eee6e07550f7755047e3"
     },
     {
+      "path": "lean/frontier/Collatz/SevenStepCertificate.lean",
+      "bytes": 6403,
+      "sha256": "cbbb245ae5fb4925ddaf94a072521d66ecc64163d504fedde6189ff13f5e4c38"
+    },
+    {
       "path": "lean/frontier/Collatz/SevenStepCertificate/A3Recursive.lean",
       "bytes": 5305,
       "sha256": "8f522f185244fd5c1589476e05ddd2e3b93903df729724a3f5f2f36dd8934904"
@@ -3523,11 +3608,6 @@
       "sha256": "55b3b72a71b3ad61bb7f5498b5561aac061559ecf2b66ff38ee4bad00876b157"
     },
     {
-      "path": "lean/frontier/Collatz/SevenStepCertificate.lean",
-      "bytes": 6403,
-      "sha256": "cbbb245ae5fb4925ddaf94a072521d66ecc64163d504fedde6189ff13f5e4c38"
-    },
-    {
       "path": "lean/frontier/CoverAlgebra.lean",
       "bytes": 12968,
       "sha256": "590a1ab178d2de703dbf9753db50da5f55fb4aa72774c785f60b2ab6d50fe3cd"
@@ -3593,6 +3673,11 @@
       "sha256": "7d268d3566ee27e86529f20aad3274bb9570bea82fc6a90dd8d3970cd6683846"
     },
     {
+      "path": "lean/inverse/Collatz.lean",
+      "bytes": 150,
+      "sha256": "2a0155d23de4e4c6f949e1fac3e9ae479b3e9095acfc43a58e5935eecf8cb7fb"
+    },
+    {
       "path": "lean/inverse/Collatz/Admissibility.lean",
       "bytes": 16313,
       "sha256": "3a57cdf6e16952443788413c15a86c9c7652baeb160f0cf8d32b1adee8583de5"
@@ -3646,11 +3731,6 @@
       "path": "lean/inverse/Collatz/Tree.lean",
       "bytes": 7448,
       "sha256": "bdf7416235e7ba3171189876caffc74f6736a8145bc6ed0340f6eaf84ec275e4"
-    },
-    {
-      "path": "lean/inverse/Collatz.lean",
-      "bytes": 150,
-      "sha256": "2a0155d23de4e4c6f949e1fac3e9ae479b3e9095acfc43a58e5935eecf8cb7fb"
     },
     {
       "path": "lean/inverse/Inventory.lean",
