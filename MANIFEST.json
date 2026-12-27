@@ -278,6 +278,11 @@
       "sha256": "7798e2d1254a518bdb7e9c52c517951bb015f0987083d675269be91e939f53c0"
     },
     {
+      "path": "certificates/frontier/basin_frontier/CLOCK36.md",
+      "bytes": 3933,
+      "sha256": "aa72f682a8cd3ed1f1992c556206016bce985523d8b9a2566373a29f71f33910"
+    },
+    {
       "path": "certificates/frontier/basin_frontier/DEEPEN.md",
       "bytes": 5625,
       "sha256": "48e6806b4d16ffc8c0bd72741e34ed4af456aedb96ba72f5525de5bd75e084ff"
@@ -291,6 +296,21 @@
       "path": "certificates/frontier/basin_frontier/TERNARY.md",
       "bytes": 4954,
       "sha256": "e9d7c69ab120d91b7a775f49e4cdb0cee4f280dc0ba51b10dd287ba8b613519f"
+    },
+    {
+      "path": "certificates/frontier/basin_frontier/clock36.cpp",
+      "bytes": 3404,
+      "sha256": "07d69167d542b0c87a2f3b52c2830787f61ea036529c9aefbac546a526b579e7"
+    },
+    {
+      "path": "certificates/frontier/basin_frontier/clock36_audit.cpp",
+      "bytes": 2431,
+      "sha256": "38e2cada245866b98fc1a853f8d0732eb4c2ea8dbdb5716230a3c5c200232f7a"
+    },
+    {
+      "path": "certificates/frontier/basin_frontier/clock36_receipt.txt",
+      "bytes": 1250,
+      "sha256": "d8bad528c5938ed62fb1361a5f60817240f0a26fdd9bcaea760598190aff397f"
     },
     {
       "path": "certificates/frontier/basin_frontier/deepen.cpp",
@@ -321,6 +341,11 @@
       "path": "certificates/frontier/basin_frontier/obstructions.py",
       "bytes": 6607,
       "sha256": "b04f961e5dd4d593768ef47281c8bee1151e4c1112acd97a1eefd32e4a5922ae"
+    },
+    {
+      "path": "certificates/frontier/basin_frontier/run_clock36.py",
+      "bytes": 2975,
+      "sha256": "0ef0340add20257291a158a90bbe8db8af1f919b5e94613dacc6a9596db905d4"
     },
     {
       "path": "certificates/frontier/basin_frontier/run_deepen.py",

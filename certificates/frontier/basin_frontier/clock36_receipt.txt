@@ -1,0 +1,24 @@
+Base: 2b551d4333910c44556351ae95a7f336a5da9d55
+Local execution 2026-12-27 JST; GCC C++17 and OpenMP, Python 3.
+Previous residual SHA-256:
+6c89b7a2c8173a38101f745d7c18c6fb57916acf9637116bdac7a448d788f498
+Matches preceding ternary_receipt.txt.
+Initial C++ search and separate physical-partition verifier completed.
+The arbitrary-precision Python sample also passed.
+Repeated via cached-input driver:
+python3 run_clock36.py --previous-residual <pinned-residual> --threads 4
+Exit 0. Both output hashes matched the initial separate run.
+new 2532737 remaining 9064949 total 330673675/339738624
+partner 1 2334993
+partner 8 197744
+AUDIT accepted 2532737 remaining 9064949 coverage 330673675/339738624
+partner 1 2334993
+partner 8 197744
+PASS physical affine replay and exact disjoint partition
+PASS Python arbitrary-precision affine sample 2533
+daa8da90fc7caa1980503b0a386c113e00316baa9f734e98e0a659ce78447f97 clock36.rows
+5e5ff91ea5488c3d35ae41cdacba98bf3fb9a6001af6e6050bfbf292259652ed clock36.rows.remaining
+The default regeneration path was not rerun from scratch in this
+extension; it reuses the previous checked scripts and enforces
+the exact residual hash. No full release suite, Lean formalization,
+independent human review or global capture claimed.
