@@ -17,7 +17,7 @@ The following are exact minima, **within this criterion**, not just upper bounds
 | 5 | 21 | 23 |
 | 6 | 23 | 23 |
 
-No qualifying primitive period p<=24 resets N=7. No claim about the minimum for N>=7 beyond this lower bound is made. These are one-lap reset minima with the specified base response, **not** minima for eventual synchronization, a different reference set, unsafe zero launches or unrestricted forcing.
+No qualifying primitive period p<=24 resets N=7. The extension below settles N=7 through 10. These are one-lap reset minima with the specified base response, **not** minima for eventual synchronization, a different reference set, unsafe zero launches or unrestricted forcing.
 
 ## Why the finite search is complete
 
@@ -89,4 +89,141 @@ Both commands were executed in an isolated Linux workspace with Python 3.12.16 a
 
 - Prior work: Open Collatz contributors, the cited foundations and synchronization theorem, source pinned above. The finite census is an extension of the question explicitly posed in #16; it does not re-prove the source's asymptotic existence result. We checked the current issue, its comments, relevant PR titles and the public repository manifest for overlap; this is not a comprehensive literature novelty claim.
 - Submitter: soRaX-dot-curiou5. OpenAI ChatGPT assisted with the reduction, both programs, tests and drafting; no separate human reproduction or review is claimed. Proposed evidence for review, not a status change to an accepted theorem.
-- Remaining work: improve the exact search or use a structural lower bound for N>=7, and independently review the enumeration and target criterion. The parent issue remains open; ordinary Collatz convergence and the seven-step capture problem are unaffected.
+- Remaining work: improve the exact search or use a structural lower bound for N>=11, and independently review the enumeration and target criterion. The parent issue remains open; ordinary Collatz convergence and the seven-step capture problem are unaffected.
+
+
+## Extension: five exact capacity problems for periods 25 through 29
+
+Using the same launch set, phase convention and closed response as above,
+maximize capacity separately for each primitive period. Counts are up to
+rotation. The earlier expected.txt covers periods 2 through 24 only.
+
+| Period | Primitive classes | Maximum N | Maximizers |
+|---:|---:|---:|---:|
+|25|1,342,176|6|9|
+|26|2,580,795|8|1|
+|27|4,971,008|8|10|
+|28|9,586,395|10|4|
+|29|18,512,790|10|2|
+
+Consequently the least primitive periods for N=7,8,9,10 are respectively
+**26,26,28,28**. If restricted to odd primes all four minima are **29**.
+Indeed, capacity is monotone in the required interval by inclusion.
+The previous maximum through period 24 is six, and the rows above
+exclude every shorter eligible period and give attaining witnesses.
+No period through 29 works for N=11.
+
+### Finite proof and reproduction
+
+For each period the lower bound follows by replaying the displayed witness.
+The upper bound uses the exhaustive rotation and forced-response argument
+above. In the physical scan extend the period guard to 29. For seeds
+through 2^29 the height plus three grows by at most a factor 3/2 per tick,
+so even tripled intermediates fit signed 64-bit arithmetic. The 29-bit
+words and shifts fit the existing types. Run from this directory:
+
+```sh
+sed 's/maxp>25/maxp>29/' census.cpp > /tmp/reset29.cpp
+g++ -std=c++17 -O3 /tmp/reset29.cpp -o /tmp/reset29
+/tmp/reset29 29 > /tmp/physical29
+```
+
+The extension run used a parallel outer scan for 25–29 with synchronized
+histogram updates and lexicographic tie breaking. The serial command above
+reproduces the same enumeration. Each line gives period, class count,
+maximum, multiplicity, least maximizing height word and capacity histogram.
+
+```text
+25 1342176 6 9 0000000100100010010001001 0:1336506,1:993,2:4455,4:188,5:25,6:9,
+26 2580795 8 1 00010011100110100111001001 0:2567095,1:2813,2:10348,4:424,5:53,6:61,8:1,
+27 4971008 8 10 000000000100111010000101001 0:4950388,1:3664,2:15865,4:850,5:131,6:100,8:10,
+28 9586395 10 4 0000000000101001110010010001 0:9539926,1:8894,2:35158,4:1794,5:270,6:325,8:24,10:4,
+29 18512790 10 2 00001000100100010010011111101 0:18439495,1:12625,2:55715,4:3680,5:592,6:628,8:53,10:2,
+```
+
+A second computation uses the positive coordinate z=n+1−h and a recursive
+binary necklace generator. At each position it copies the current period
+or increases the copied bit and resets the candidate period to the entire
+new prefix. This is the binary prenecklace recurrence, retaining only
+full-period leaves. Completeness can also be checked by the primitive
+word counts: p times the class count equals 2^p minus the primitive
+word counts at every proper divisor, including two constant words at 1.
+These identities passed through 29. The independent physical scan
+directly tests every rotation without relying on that recurrence.
+
+In the second computation a trajectory starts at z=n+1−h and a tick
+sends z to (m z + z mod 2)/2 with m=3 when z mod 2 equals h and 1
+otherwise, by substitution. The response test converts back via n=z+h−1.
+The abort at seed 12 makes an underestimated search bound fail loudly.
+No abort occurred. Save the following as /tmp/positive29.cpp and run
+with GCC 14.2 or compatible C++17:
+
+```sh
+g++ -std=c++17 -O3 /tmp/positive29.cpp -o /tmp/positive29
+/tmp/positive29 > /tmp/check29
+diff -u /tmp/physical29 /tmp/check29
+```
+
+```cpp
+#include <iostream>
+#include <map>
+#include <string>
+#include <algorithm>
+#include <cstdlib>
+int h[64], p;
+long long tick(long long z,int i){
+    return ((z%2==h[i]?3:1)*z+z%2)/2;
+}
+long long lap(int i,int n){
+    long long z=n+1-h[i];
+    for(int j=i;j<i+p;++j) z=tick(z,j);
+    return z;
+}
+int capacity(){
+    long long b[30];
+    bool zero=false;
+    for(int i=0;i<p;++i){
+        b[i]=lap(i,h[i]);
+        if(b[i]+h[i]>3 || lap(i,1)!=b[i])return 0;
+        zero |= b[i]+h[i]==1;
+    }
+    if(!zero)return 0;
+    for(int i=0;i<p;++i)
+        if(tick(b[i],i)!=b[(i+1)%p])return 0;
+    for(int n=2;n<=12;++n)
+        for(int i=0;i<p;++i)
+            if(lap(i,n)!=b[i])return n-1;
+    std::abort(); // no silent truncation
+}
+std::map<int,int> hist;
+int total,best;
+std::string witness;
+void gen(int i,int d){
+    if(i==p){
+        if(d!=p)return;
+        std::copy(h,h+p,h+p);
+        int c=capacity();
+        ++hist[c]; ++total;
+        if(c>best){
+            best=c;witness.clear();
+            for(int j=0;j<p;++j)witness+=char('0'+h[j]);
+        }
+        return;
+    }
+    h[i]=h[i-d]; gen(i+1,d);
+    if(!h[i-d]){h[i]=1;gen(i+1,i+1);}
+}
+int main(){
+    for(p=2;p<=29;++p){
+        total=0;best=-1;hist.clear();h[0]=0;gen(1,1);
+        std::cout<<p<<" "<<total<<" "<<best<<" "<<hist[best]<<" "<<witness<<" ";
+        for(auto [k,v]:hist)std::cout<<k<<":"<<v<<",";
+        std::cout<<std::endl;
+    }
+}
+```
+
+The positive-coordinate output matched the existing 2–24 receipt and
+the five new physical rows exactly, including witnesses and histograms.
+AI-assisted finite proof and checks, no Lean or independent human audit.
+The scope remains the stated one-lap reset criterion under #16.
