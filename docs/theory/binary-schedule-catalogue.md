@@ -13,22 +13,208 @@ z mod 2 = h and m=1 otherwise. A grow tick has m=3. Read words left to right.
 
 ## How few Fourier modes can a primitive mask retain? (#14)
 
-For each fixed prime p, length L=p^a with a≥2 and binary weight p,
-the exact minimum number of nonzero DFT coefficients (including DC)
-among masks of least period L is **L − (p−1)p^(a−2)**.
+### Exact answer for arbitrary length and weight
 
-Indeed, write the mask polynomial as a sum of p monomials. Vanishing at
-one root of exact order p^j forces the cyclotomic factor Φ_(p^j) by
-irreducibility over the rationals. Two distinct such factors would make
-the value at 1 divisible by p², impossible. Order L is impossible too:
-a multiple of Φ_L of degree below L repeats the same block of length
-L/p exactly p times, by the explicit formula
-Φ_L = 1 + X^(L/p) + ... + X^((p−1)L/p).
-Thus at most φ(L/p) modes vanish. Take ones at i·p^(a−2), 0≤i<p.
-At a primitive (L/p)-th root these terms sum to zero. The cyclic gap
-after the last one is uniquely largest, ruling out a proper period.
-If DC is excluded subtract one. Taking cyclic differences removes
-only DC from the nonzero spectrum.
+Let n≥2 and 1≤w<n. Use binary masks of length n, least cyclic period n,
+with w ones. Count complex DFT frequencies separately, including DC.
+Subtract one throughout for nonconstant modes, or equivalently for the
+support of the cyclic first difference. Constant masks are ineligible.
+For unrestricted weight take the minimum over w. This addresses the
+mask question, not the subsequent affine denominator problem.
+See the [programme register](../../tex/perturbation_basin_register.tex),
+PPG-12 and PPG-15, for prior prime-power and top-mode results.
+
+Here is a finite divisor formula with an attaining construction. It
+uses no floating-point zero tests. For S a subset of divisors d>1 of n
+with lcm(S)=n, form
+
+    Q_S(X) = (X−1) ∏_{d in S} Φ_d(X) = Σ_{i=0}^r q_i X^i,
+    r(S) = 1 + Σ_{d in S} φ(d).
+
+Here Φ is the cyclotomic polynomial, φ the totient and q_r=1.
+For each binary prefix of r bits extend to length n by
+
+    a_(j+r) = −Σ_{i<r} q_i a_(j+i),    0 ≤ j < n−r.
+
+Define B_S(t) as the sum of t^(sum of entries) over extensions that
+remain binary and differ from every rotation by n/p for primes p|n.
+Then the exact minimum is
+
+    M(n,w) = min { r(S) : [t^w] B_S(t) > 0 }.
+
+An extension contributing to the first feasible degree is optimal.
+This is an algorithmic formula for general n. Its worst-case cost can
+be exponential. For prime powers the closed answer below needs no search.
+
+**Proof.** Let E denote cyclic forward shift. Its complex eigenbasis
+consists of Fourier characters. A rational vector has support in entire
+order classes, since a zero of its rational mask polynomial at one
+primitive d-th root forces divisibility by Φ_d. Its least period is
+the lcm of the orders present, since E^k fixes precisely those modes
+whose orders divide k. Nonzero weight forces DC. Hence the exact
+support of any admissible mask supplies one S with r equal to its
+support size. It belongs to ker Q_S(E), so its prefix reconstructs it.
+
+Conversely Q_S divides X^n−1. Extending the recurrence indefinitely
+therefore forces a_(j+n)=a_j for every j≥0 by applying the quotient
+polynomial in the forward shift. The finite extension is already
+cyclically consistent. The rotation test is exact since every proper
+period dividing n divides n/p for some prime p|n. Each surviving
+extension thus has least period n and at most r(S) modes. Together
+the two inequalities give equality, even if some candidate spaces
+contain vectors with fewer modes. The all-orders choice guarantees
+existence. In the implementation the cyclic equations are rechecked
+and all nontrivial proper divisor shifts tested (weight excludes period
+one). The initial contiguous run of w ones is primitive by its unique
+rising edge and has n−gcd(n,w)+1 modes by the geometric series.
+Thus only strictly smaller degrees need testing.
+
+### Closed form at every prime power
+
+For n=p^a, p prime, a≥1, put v=v_p(w) and L=p^(a−1−v). Then
+
+    M(p^a,w) = p^a − p^(a−1) + L.
+
+**Lower bound.** The top order must survive by the lcm condition.
+Each missing order p^j forces a distinct cyclotomic factor of the
+mask polynomial. Their monic product divides it over the integers,
+so evaluating at 1 gives p per missing order. At most v orders can
+vanish. The v largest eligible classes together contain p^(a−1)−L
+frequencies by telescoping their totients. This proves the bound.
+
+**Attainment.** Write w/p^v=qL+b, 0≤b<L. Then 0≤q<p. For each
+0≤i<n/p put ones at i+t(n/p) for exactly the first
+q + [i mod L < b] values of t starting at zero. Summing over i gives
+p^v(qL+b)=w. Some column is partly filled: if q=0 then b>0,
+otherwise the column at i=b has between 1 and p−1 entries.
+Thus shift n/p fails and the mask is primitive. Modulo X^(n/p)−1
+the column sums consist of p^v repeats of a length-L block. At any
+(n/p)-th root whose order does not divide L, the geometric repetition
+factor is zero. These are exactly the v desired order classes.
+The lower bound now proves optimality. In particular for w=p, a≥2,
+this recovers the earlier special case.
+
+### Reproducible controls
+
+Examples including DC: M(12,5)=8, M(18,5)=12, M(20,7)=12 and
+M(24,7)=12. For the last, one witness is 100001100000110000100100.
+The block below compares all 120 parameter pairs for 2≤n≤16 with
+direct rotation-class enumeration. The independent support test uses
+integer elimination on the matrix of all rotations: its rank equals
+the number of nonzero Fourier coefficients by Fourier diagonalization.
+Another 139 parameter pairs test the prime-power construction directly.
+The proof, not the sampling, gives the general result. Run with Python
+3.9+ and assertions enabled.
+
+<details><summary>Exact solver, witnesses and tests</summary>
+
+```python
+from itertools import combinations
+from math import gcd, lcm
+from functools import lru_cache
+
+def divisors(n):
+    return [d for d in range(1,n+1) if n%d==0]
+
+def mul(a,b):
+    c=[0]*(len(a)+len(b)-1)
+    for i,x in enumerate(a):
+        for j,y in enumerate(b):
+            c[i+j]+=x*y
+    return c
+
+@lru_cache(None)
+def phi(d):
+    a=[-1]+[0]*(d-1)+[1]
+    for e in divisors(d)[:-1]:
+        b=phi(e)
+        q=[0]*(len(a)-len(b)+1)
+        for j in reversed(range(len(q))):
+            q[j]=a[j+len(b)-1]
+            for i,v in enumerate(b):
+                a[i+j]-=v*q[j]
+        assert not any(a)
+        a=q
+    return tuple(a)
+
+def minimum(n,w):
+    assert n>=2 and 0<w<n
+    D=divisors(n)[1:]
+    best=n-gcd(n,w)+1
+    witness=(1,)*w+(0,)*(n-w)
+    options=[]
+    for j in range(1,len(D)+1):
+        for S in combinations(D,j):
+            if lcm(*S)!=n: continue
+            r=1+sum(len(phi(d))-1 for d in S)
+            if r<best: options.append((r,S))
+    for r,S in sorted(options):
+        if r>=best: break
+        Q=[-1,1]
+        for d in S: Q=mul(Q,phi(d))
+        for h in range(max(0,w-n+r),min(w,r)+1):
+            for I in combinations(range(r),h):
+                a=[0]*r
+                for i in I: a[i]=1
+                for j in range(n-r):
+                    b=-sum(Q[i]*a[j+i] for i in range(r))
+                    if b not in (0,1): break
+                    a.append(b)
+                if len(a)!=n or sum(a)!=w: continue
+                if any(a==a[d:]+a[:d] for d in D if d<n): continue
+                if any(sum(v*a[(j+i)%n] for i,v in enumerate(Q))
+                       for j in range(n-r,n)): continue
+                return r,tuple(a)
+    return best,witness
+
+def prime_power(p,a,w):
+    n=p**a
+    assert 0<w<n
+    v=0
+    while w%p==0:
+        v+=1
+        w//=p
+    L=p**(a-1-v)
+    q,b=divmod(w,L)
+    return n-p**(a-1)+L,tuple(int(i//(n//p)<q+(i%L<b)) for i in range(n))
+
+# Independent rank test by integer row elimination on the circulant.
+def rank(a):
+    basis={}
+    for j in range(len(a)):
+        row=list(a[j:]+a[:j])
+        for i in range(len(a)):
+            if not row[i]: continue
+            if i not in basis:
+                basis[i]=row
+                break
+            t=basis[i]
+            row=[t[i]*x-row[i]*y for x,y in zip(row,t)]
+            g=gcd(*row)
+            if g: row=[x//g for x in row]
+    return len(basis)
+
+def primitive(a):
+    return all(a!=a[j:]+a[:j] for j in range(1,len(a)))
+
+for n in range(2,17):
+    opt={}
+    for mask in range(1,2**n-1):
+        a=tuple((mask>>j)&1 for j in range(n))
+        if any(a>=a[j:]+a[:j] for j in range(1,n)): continue
+        w=sum(a)
+        opt[w]=min(opt.get(w,n),rank(a))
+    for w in range(1,n):
+        r,a=minimum(n,w)
+        assert primitive(a) and sum(a)==w and rank(a)==r==opt[w]
+for p,k in [(2,5),(3,3),(5,2),(7,2),(11,1)]:
+    for w in range(1,p**k):
+        r,a=prime_power(p,k,w)
+        assert primitive(a) and sum(a)==w and rank(a)==r
+print("PASS")
+```
+
+</details>
 
 ## How robust is synchronization under permitted edits? (#16)
 
@@ -135,8 +321,8 @@ Canonicality concerns the parameter graph, not uniqueness of witnesses.
 
 ## Checks and limits
 
-Run the block with Python 3 and assertions enabled. The Fourier tests
-use integer coefficient equality in the explicit cyclotomic blocks.
+Run the block with Python 3 and assertions enabled. The final block retains the earlier weight-p checks by
+integer coefficient equality in the explicit cyclotomic blocks.
 The finite examples supplement the arguments above. No Lean build,
 independent human review or literature priority is claimed. OpenAI
 ChatGPT assisted with derivation, writing and computation.
