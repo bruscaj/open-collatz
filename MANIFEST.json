@@ -133,6 +133,26 @@
       "sha256": "e530517d9d985f1d7ada1059c9faf09be12b5a541bc0eb014c84fc1a76b6af2d"
     },
     {
+      "path": "certificates/all_phase_reset_census/README.md",
+      "bytes": 8525,
+      "sha256": "d6d3ebce13fe27ed7a5736231706735a470f4fd66ee12a545481fbca2cb52aa0"
+    },
+    {
+      "path": "certificates/all_phase_reset_census/census.cpp",
+      "bytes": 1743,
+      "sha256": "09b3b8f447c38afc14941d1a618687ec3f9a5a8499f602dcbc8ce80df5b1336e"
+    },
+    {
+      "path": "certificates/all_phase_reset_census/check.py",
+      "bytes": 2540,
+      "sha256": "bc46dea66ce27558200b41f1e64803b970198308beb2149ca7a5dbdd6ac67ea5"
+    },
+    {
+      "path": "certificates/all_phase_reset_census/expected.txt",
+      "bytes": 921,
+      "sha256": "627a3d392e9b23da259da089a8b577440460fb66fc9a31e56ebe90f7c8f40772"
+    },
+    {
       "path": "certificates/exposition/examples.json",
       "bytes": 12602,
       "sha256": "0af3a1c0ac5e2c942dba7c6869c9a6f5e59550b69c6e0e8ef64b7eafb4d1b473"
@@ -1224,8 +1244,8 @@
     },
     {
       "path": "docs/tracks/forcing-words.md",
-      "bytes": 638,
-      "sha256": "45417ec2b2a27f4b4b88a8dde843baef4c5301cbc7f52a367e03bdafd8bd8492"
+      "bytes": 795,
+      "sha256": "23781c9e2a7f2efc23b23d87907f35b2b929bae780995ab7d5e68f42580700c9"
     },
     {
       "path": "docs/tracks/inverse-dynamics.md",
