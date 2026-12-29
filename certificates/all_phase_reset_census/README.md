@@ -227,3 +227,207 @@ The positive-coordinate output matched the existing 2–24 receipt and
 the five new physical rows exactly, including witnesses and histograms.
 AI-assisted finite proof and checks, no Lean or independent human audit.
 The scope remains the stated one-lap reset criterion under #16.
+
+
+## Minimum impulse support for 50 fixed period and launch bounds
+
+For each pair (p,N) below, minimize the number of nonzero impulses per
+lap under the same primitive all-phase reset criterion. Each entry is
+**minimum / number of minimizing rotation classes**. A dash means no
+eligible word exists. These are 50 finite optimization instances of #16.
+The eight empty cases also follow from the preceding capacity maxima.
+
+| N | p=25 | p=26 | p=27 | p=28 | p=29 |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 8 / 65 | 8 / 706 | 8 / 141 | 8 / 1216 | 8 / 273 |
+| 2 | 8 / 47 | 8 / 526 | 8 / 101 | 8 / 909 | 8 / 198 |
+| 3 | 10 / 84 | 8 / 43 | 8 / 3 | 8 / 94 | 8 / 7 |
+| 4 | 10 / 84 | 8 / 43 | 8 / 3 | 8 / 94 | 8 / 7 |
+| 5 | 10 / 16 | 8 / 18 | 8 / 1 | 8 / 44 | 8 / 1 |
+| 6 | 10 / 4 | 8 / 14 | 10 / 39 | 8 / 36 | 10 / 119 |
+| 7 | — | 14 / 1 | 12 / 4 | 10 / 3 | 10 / 5 |
+| 8 | — | 14 / 1 | 12 / 4 | 10 / 3 | 10 / 5 |
+| 9 | — | — | — | 12 / 3 | 14 / 1 |
+| 10 | — | — | — | 12 / 3 | 14 / 1 |
+
+For example N=8 needs 14 impulses at period 26, 12 at period 27
+and 10 at either 28 or 29. At N=10, going from 28 to 29 increases
+the optimum from 12 to 14. Thus an extra tick need not reduce cost.
+
+### Proof by exhaustive enumeration
+
+Since d_i=h_(i+1)−h_i, support is the number of cyclic bit transitions,
+including the closing edge. It is rotation invariant and even because
+rises and falls pair. The physical checker counts set bits in the XOR
+with a one-place rotation. The positive checker compares neighboring
+bits directly. For a word of capacity c the feasible columns in N
+are exactly 1 through min(c,10), by nesting of the launch intervals.
+The physical scan keeps the running minimum, its multiplicity and the
+least witness, resetting the count on a strict improvement. The second
+scan tallies every support size and takes the first occupied bin.
+By the complete primitive enumeration above, these counts exhaust
+each feasible set and prove both optimality and emptiness where indicated.
+
+Both GCC 14.2 C++17 runs gave identical outputs across 36,993,164
+classes. All five capacity rows agreed with the prior census. Separate
+Python physical replay checked all 42 nonempty witnesses for primitivity,
+support, safety, common response and closure at every phase.
+No Lean verification or human audit is claimed.
+
+### Reproduction
+
+Save the two blocks as physical50.cpp and positive50.cpp respectively.
+The period header follows the preceding census format. Subsequent lines
+give p, N, minimum, multiplicity and least binary height witness.
+Zero minimum with zero multiplicity and a zero string denotes emptiness.
+
+```sh
+g++ -O3 -std=c++17 -fopenmp physical50.cpp -o physical50
+g++ -O3 -std=c++17 positive50.cpp -o positive50
+OMP_NUM_THREADS=7 ./physical50 29 > physical50.txt
+./positive50 > positive50.txt
+diff -u physical50.txt positive50.txt
+```
+
+<details><summary>Physical checker (adapted from census.cpp)</summary>
+
+```cpp
+#include <algorithm>
+#include <cstdint>
+#include <cstdlib>
+#include <iostream>
+#include <map>
+#include <string>
+#include <vector>
+using I = int64_t;
+I step(I n){return n%2 ? (3*n+1)/2 : n/2;}
+int height(uint32_t w,int p,int i){return (w>>(p-1-i%p))&1;}
+I run(uint32_t w,int p,int i,I n){
+ for(int j=0;j<p;++j){
+  int h=height(w,p,i+j),next=height(w,p,i+j+1);
+  n=step(n)+next-h;
+  if(n<next) std::abort();
+ }
+ return n;
+}
+// Return exact greatest supported positive launch upper bound;
+// 0 means no valid reset of [1,1].
+int capacity(uint32_t w,int p){
+ std::vector<I> b(p);
+ for(int i=0;i<p;++i){
+  b[i]=run(w,p,i,height(w,p,i));
+  if(b[i]>2 || run(w,p,i,1)!=b[i])return 0;
+ }
+ if(std::count(b.begin(),b.end(),0)==0)return 0;
+ for(int i=0;i<p;++i)
+  if(step(b[i])+height(w,p,i+1)-height(w,p,i)!=b[(i+1)%p])return 0;
+ for(int n=2;n<=(1<<p);++n){
+  for(int i=0;i<p;++i)if(run(w,p,i,n)!=b[i])return n-1;
+ }
+ std::abort();
+}
+std::string str(uint32_t w,int p){std::string s;for(int i=0;i<p;++i)s+=char('0'+height(w,p,i));return s;}
+int main(int argc,char**argv){
+ int maxp=argc>1?std::stoi(argv[1]):23;
+ if(maxp<2||maxp>29)return 1;
+ for(int p=25;p<=maxp;++p){
+  uint32_t limit=1u<<p,mask=limit-1;int best=-1;uint32_t witness=0;std::map<int,int> hist;int cnt=0; int cost[11]={},ways[11]={};uint32_t win[11]={};
+  #pragma omp parallel for schedule(dynamic,65536)
+  for(uint32_t w=1;w<limit/2;++w){ // canonical nonconstant representative must start at 0
+   uint32_t rot=w;bool canonical=true;
+   for(int i=1;i<p;++i){rot=((rot<<1)&mask)|(rot>>(p-1));if(rot<=w){canonical=false;break;}}
+   if(!canonical)continue;
+   int v=capacity(w,p);
+   #pragma omp critical
+   {for(int n=1;n<=v && n<=10;++n){
+     int t=__builtin_popcount(w^(((w<<1)&mask)|(w>>(p-1))));
+     if(!cost[n]||t<cost[n]){cost[n]=t;ways[n]=0;win[n]=w;}
+     if(t==cost[n]){++ways[n];win[n]=std::min(win[n],w);}
+   }++cnt;++hist[v];
+   if(v>best || (v==best && w<witness)){best=v;witness=w;}}
+  }
+  std::cout<<p<<" "<<cnt<<" "<<best<<" "<<hist[best]<<" "<<str(witness,p)<<" ";
+  for(auto [k,v]:hist)std::cout<<k<<":"<<v<<",";
+  std::cout<<std::endl;
+  for(int n=1;n<=10;n++)std::cout<<p<<" "<<n<<" "<<cost[n]<<" "<<ways[n]<<" "<<str(win[n],p)<<"\n";
+ }
+}
+```
+
+</details>
+
+<details><summary>Positive-coordinate checker</summary>
+
+```cpp
+#include <iostream>
+#include <map>
+#include <string>
+#include <algorithm>
+#include <cstdlib>
+int h[64], p;
+long long tick(long long z,int i){
+    return ((z%2==h[i]?3:1)*z+z%2)/2;
+}
+long long lap(int i,int n){
+    long long z=n+1-h[i];
+    for(int j=i;j<i+p;++j) z=tick(z,j);
+    return z;
+}
+int capacity(){
+    long long b[30];
+    bool zero=false;
+    for(int i=0;i<p;++i){
+        b[i]=lap(i,h[i]);
+        if(b[i]+h[i]>3 || lap(i,1)!=b[i])return 0;
+        zero |= b[i]+h[i]==1;
+    }
+    if(!zero)return 0;
+    for(int i=0;i<p;++i)
+        if(tick(b[i],i)!=b[(i+1)%p])return 0;
+    for(int n=2;n<=12;++n)
+        for(int i=0;i<p;++i)
+            if(lap(i,n)!=b[i])return n-1;
+    std::abort(); // no silent truncation
+}
+std::map<int,int> hist;
+int total,best;
+std::string witness;
+std::map<int,std::map<int,int>> tally;
+std::map<int,std::map<int,std::string>> first;
+void gen(int i,int d){
+    if(i==p){
+        if(d!=p)return;
+        std::copy(h,h+p,h+p);
+        int c=capacity();
+        if(c){
+            int t=0;std::string word;
+            for(int j=0;j<p;++j){t+=h[j]!=h[j+1];word+=char('0'+h[j]);}
+            for(int n=1;n<=c;++n)
+                if(!tally[n][t]++)first[n][t]=word;
+        }
+        ++hist[c]; ++total;
+        if(c>best){
+            best=c;witness.clear();
+            for(int j=0;j<p;++j)witness+=char('0'+h[j]);
+        }
+        return;
+    }
+    h[i]=h[i-d]; gen(i+1,d);
+    if(!h[i-d]){h[i]=1;gen(i+1,i+1);}
+}
+int main(){
+    for(p=25;p<=29;++p){
+        tally.clear();first.clear();total=0;best=-1;hist.clear();h[0]=0;gen(1,1);
+        std::cout<<p<<" "<<total<<" "<<best<<" "<<hist[best]<<" "<<witness<<" ";
+        for(auto [k,v]:hist)std::cout<<k<<":"<<v<<",";
+        std::cout<<std::endl;
+        for(int n=1;n<=10;++n){
+            int t=tally[n].empty()?0:tally[n].begin()->first;
+            std::cout<<p<<" "<<n<<" "<<t<<" "<<tally[n][t]<<" "
+                     <<(t?first[n][t]:std::string(p,'0'))<<std::endl;
+        }
+    }
+}
+```
+
+</details>
